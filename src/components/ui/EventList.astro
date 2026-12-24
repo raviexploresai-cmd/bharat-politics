@@ -1,0 +1,54 @@
+---
+/** Events grouped by year. Rows that come from the data tables are lighter than written ones. */
+import type { Ev } from '@/lib/events';
+import { TYPE_LABEL } from '@/lib/events';
+import { registry } from '@/lib/links';
+import { source } from '@/lib/sources';
+import { fmtDate } from '@/lib/format';
+interface Props { events: Ev[]; toggle?: boolean }
+const { events, toggle = events.some((e) => e.auto) && events.some((e) => !e.auto) } = Astro.props;
+const reg = await registry();
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))].map((y) => ({ y, list: events.filter((e) => e.date.startsWith(y)) }));
+const href = (e: Ev) => e.href ?? (e.link ? reg.get(e.link)?.href : undefined);
+const day = (d: string) => (d.length > 4 ? fmtDate(d).replace(/ \d{4}$/, '') : '');
+---
+<div class="evl">
+  {toggle && <label class="tg"><input type="checkbox" class="only" /> Hide elections and changes of government</label>}
+  <ol class="years">
+    {years.map(({ y, list }) => (
+      <li class:list={['yr', { quiet: list.every((e) => e.auto) }]}>
+        <p class="year y">{y}</p>
+        <ul>
+          {list.map((e) => { const h = href(e); return (
+            <li class:list={[{ auto: e.auto }]} id={e.auto ? undefined : e.id}>
+              <p class="d label">{day(e.date)}</p>
+              <div><p class="t">{h ? <a href={h}>{e.title}</a> : e.title}</p>{e.text && <p class="x">{e.text}{e.cites?.map((c) => <a class="s label" href={source(c).url} title={`Source: ${source(c).title}, ${source(c).publisher ?? ''}`}>Source</a>)}</p>}</div>
+              <span class="ty label">{TYPE_LABEL[e.type]}</span>
+            </li>); })}
+        </ul>
+      </li>
+    ))}
+  </ol>
+</div>
+<style>
+  .tg { display: inline-flex; gap: .55rem; align-items: center; font-family: var(--cond); font-weight: 600; margin: .4rem 0 1rem; min-height: 2.75rem; cursor: pointer; }
+  .tg input { width: 1.15rem; height: 1.15rem; accent-color: var(--indigo); }
+  .years { list-style: none; margin: 0; padding: 0; }
+  .yr { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1.5rem; border-top: 1px solid var(--rule); padding: .9rem 0 .5rem; }
+  .y { font-size: 2rem; line-height: 1; margin: .1rem 0 0; color: var(--maroon); }
+  .yr ul { list-style: none; margin: 0; padding: 0; }
+  .yr ul > li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr) 8.5rem; gap: 0 1.2rem; padding: .15rem 0 .55rem; }
+  .yr p { margin: 0; }
+  .d { padding-top: .32rem; }
+  .t { font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; }
+  .t a { color: var(--ink); text-decoration-color: var(--rule-strong); }
+  .t a:hover { color: var(--terracotta); }
+  .x { color: var(--ink-2); max-width: 40rem; line-height: 1.5; }
+  .s { margin-left: .5rem; color: var(--ink-3); font-weight: 500; }
+  .ty { text-align: right; padding-top: .32rem; }
+  .auto .t { font-family: var(--sans); font-size: 1.0625rem; }
+  .auto .x { font-size: 1rem; }
+  .evl:has(.only:checked) .auto, .evl:has(.only:checked) .quiet { display: none; }
+  @media (max-width: 52rem) { .yr { grid-template-columns: 1fr; } .yr ul { margin-top: .5rem; } .yr ul > li { grid-template-columns: 5rem minmax(0, 1fr); } .ty { display: none; } }
+  @media (max-width: 30rem) { .yr ul > li { grid-template-columns: 1fr; } }
+</style>

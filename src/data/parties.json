@@ -1943,6 +1943,33 @@
 "ended": "1975",
 "family": "regional"
 },
+"gpp": {
+"id": "gpp",
+"abbr": "GPP",
+"name": "Gujarat Parivartan Party",
+"color": "#d99a4e",
+"founded": "2012",
+"ended": "2014",
+"family": "sangh"
+},
+"praja-parishad": {
+"id": "praja-parishad",
+"abbr": "JPP",
+"name": "Jammu Praja Parishad",
+"color": "#c98a3a",
+"founded": "1947",
+"ended": "1963",
+"family": "sangh"
+},
+"muf": {
+"id": "muf",
+"abbr": "MUF",
+"name": "Muslim United Front",
+"color": "#5f8f6b",
+"founded": "1986",
+"ended": "1987",
+"family": "regional"
+},
 "x-kjd": {
 "id": "x-kjd",
 "abbr": "KJD",

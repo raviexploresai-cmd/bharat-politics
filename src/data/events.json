@@ -1,0 +1,2958 @@
+[
+{
+"id": "1947-06-03-plan-to-divide-india-announced",
+"date": "1947-06-03",
+"title": "Plan to divide India announced",
+"type": "government",
+"text": "Lord Mountbatten announced the plan to transfer power to two dominions, India and Pakistan. The Congress, the Muslim League and Sikh leaders accepted it.",
+"link": "history/partition-and-integration",
+"cites": [
+"w:Partition of India"
+]
+},
+{
+"id": "1947-07-18-indian-independence-act-receives-royal-assent",
+"date": "1947-07-18",
+"title": "Indian Independence Act receives royal assent",
+"type": "law",
+"text": "The British Parliament’s Act ended British rule and released the princely states from British paramountcy.",
+"link": "history/partition-and-integration",
+"cites": [
+"w:Indian Independence Act 1947"
+]
+},
+{
+"id": "1947-08-15-india-becomes-independent",
+"date": "1947-08-15",
+"title": "India becomes independent",
+"type": "government",
+"text": "Jawaharlal Nehru took office as the first Prime Minister and Lord Mountbatten as Governor-General of the Dominion of India.",
+"link": "history/partition-and-integration",
+"cites": [
+"w:Independence Day (India)"
+]
+},
+{
+"id": "1947-08-17-boundary-award-for-punjab-and-bengal-published",
+"date": "1947-08-17",
+"title": "Boundary award for Punjab and Bengal published",
+"type": "government",
+"text": "Cyril Radcliffe’s line was made public two days after independence. Partition displaced well over a crore of people and estimates of deaths run from two lakh to twenty lakh.",
+"units": [
+"punjab",
+"west-bengal",
+"assam"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Radcliffe Line"
+]
+},
+{
+"id": "1947-10-26-maharaja-of-jammu-and-kashmir-signs-accession-to-india",
+"date": "1947-10-26",
+"title": "Maharaja of Jammu and Kashmir signs accession to India",
+"type": "conflict",
+"text": "Hari Singh acceded after armed tribesmen from Pakistan entered the state. Indian troops were flown to Srinagar the next day.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Instrument of Accession (Jammu and Kashmir)"
+]
+},
+{
+"id": "1947-11-09-india-takes-over-junagadh",
+"date": "1947-11-09",
+"title": "India takes over Junagadh",
+"type": "government",
+"text": "The Nawab had acceded to Pakistan although most of the state’s people were Hindu. A plebiscite in February 1948 favoured India.",
+"units": [
+"gujarat"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Indian annexation of Junagadh"
+]
+},
+{
+"id": "1948-01-30-mahatma-gandhi-assassinated",
+"date": "1948-01-30",
+"title": "Mahatma Gandhi assassinated",
+"type": "crisis",
+"text": "Nathuram Godse shot Gandhi at a prayer meeting in New Delhi.",
+"units": [
+"delhi"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Assassination of Mahatma Gandhi"
+]
+},
+{
+"id": "1948-02-04-rashtriya-swayamsevak-sangh-banned",
+"date": "1948-02-04",
+"title": "Rashtriya Swayamsevak Sangh banned",
+"type": "government",
+"text": "The ban followed Gandhi’s assassination. It was lifted on 11 July 1949 after the organisation adopted a written constitution.",
+"link": "history/partition-and-integration",
+"cites": [
+"w:Rashtriya Swayamsevak Sangh"
+]
+},
+{
+"id": "1948-06-21-c-rajagopalachari-becomes-governor-general",
+"date": "1948-06-21",
+"title": "C. Rajagopalachari becomes Governor-General",
+"type": "government",
+"text": "Rajagopalachari was the only Indian to hold the office, which ended when the Republic began.",
+"link": "history/partition-and-integration",
+"cites": [
+"w:C. Rajagopalachari"
+]
+},
+{
+"id": "1948-09-17-hyderabad-surrenders-to-indian-forces",
+"date": "1948-09-17",
+"title": "Hyderabad surrenders to Indian forces",
+"type": "conflict",
+"text": "A military operation begun on 13 September ended the Nizam’s bid to keep the state outside the Union.",
+"units": [
+"telangana",
+"maharashtra",
+"karnataka"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Indian annexation of Hyderabad"
+]
+},
+{
+"id": "1949-01-01-ceasefire-in-kashmir",
+"date": "1949-01-01",
+"title": "Ceasefire in Kashmir",
+"type": "conflict",
+"text": "Fighting between India and Pakistan stopped just before midnight on 1 January, leaving the state divided.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:India–Pakistan war of 1947–1948"
+]
+},
+{
+"id": "1949-11-26-constitution-adopted",
+"date": "1949-11-26",
+"title": "Constitution adopted",
+"type": "constitution",
+"text": "The Constituent Assembly adopted the Constitution after almost three years of work.",
+"link": "constitution/making",
+"cites": [
+"w:Constitution of India"
+]
+},
+{
+"id": "1950-01-25-election-commission-of-india-established",
+"date": "1950-01-25",
+"title": "Election Commission of India established",
+"type": "constitution",
+"text": "The Commission was set up the day before the Republic. Sukumar Sen became the first Chief Election Commissioner in March 1950.",
+"link": "constitution/election-commission",
+"cites": [
+"w:Election Commission of India"
+]
+},
+{
+"id": "1950-01-26-india-becomes-a-republic",
+"date": "1950-01-26",
+"title": "India becomes a republic",
+"type": "constitution",
+"text": "The Constitution came into force and Rajendra Prasad was sworn in as the first President.",
+"link": "constitution/making",
+"cites": [
+"w:Republic Day (India)"
+]
+},
+{
+"id": "1950-01-28-supreme-court-inaugurated",
+"date": "1950-01-28",
+"title": "Supreme Court inaugurated",
+"type": "court",
+"text": "The Court first sat in a chamber of Parliament House. H. J. Kania was the first Chief Justice of India.",
+"units": [
+"delhi"
+],
+"link": "constitution/supreme-court",
+"cites": [
+"w:Supreme Court of India"
+]
+},
+{
+"id": "1950-03-15-planning-commission-set-up",
+"date": "1950-03-15",
+"title": "Planning Commission set up",
+"type": "economy",
+"text": "A Cabinet resolution created the Commission, chaired by the Prime Minister, to plan the use of the country’s resources.",
+"link": "history/planning-commission",
+"cites": [
+"w:Planning Commission (India)"
+]
+},
+{
+"id": "1950-04-08-nehru-liaquat-pact-signed",
+"date": "1950-04-08",
+"title": "Nehru–Liaquat Pact signed",
+"type": "foreign",
+"text": "India and Pakistan promised to protect their minorities. Syama Prasad Mookerjee and K. C. Neogy left the Union Cabinet in protest.",
+"units": [
+"west-bengal",
+"assam",
+"tripura"
+],
+"link": "history/partition-and-integration",
+"cites": [
+"w:Liaquat–Nehru Pact"
+]
+},
+{
+"id": "1950-12-15-vallabhbhai-patel-dies",
+"date": "1950-12-15",
+"title": "Vallabhbhai Patel dies",
+"type": "government",
+"text": "Patel, Deputy Prime Minister and Home Minister, had directed the integration of the princely states.",
+"units": [
+"maharashtra"
+],
+"link": "people/vallabhbhai-patel",
+"cites": [
+"w:Vallabhbhai Patel"
+]
+},
+{
+"id": "1951-06-18-first-amendment-to-the-constitution",
+"date": "1951-06-18",
+"title": "First Amendment to the Constitution",
+"type": "constitution",
+"text": "It allowed special provision for backward classes, protected land reform laws and widened the permitted limits on free speech.",
+"link": "constitution/amendments",
+"cites": [
+"w:First Amendment of the Constitution of India"
+]
+},
+{
+"id": "1951-10-21-bharatiya-jana-sangh-founded",
+"date": "1951-10-21",
+"title": "Bharatiya Jana Sangh founded",
+"type": "party",
+"text": "Syama Prasad Mookerjee founded the party with support from the Rashtriya Swayamsevak Sangh.",
+"units": [
+"delhi"
+],
+"link": "parties/bjs",
+"cites": [
+"w:Bharatiya Jana Sangh"
+]
+},
+{
+"id": "1951-10-25-voting-begins-in-the-first-general-election",
+"date": "1951-10-25",
+"title": "Voting begins in the first general election",
+"type": "election",
+"text": "Polling went on until 21 February 1952. Every adult citizen aged 21 or over could vote.",
+"link": "elections/1951",
+"cites": [
+"w:1951–52 Indian general election"
+]
+},
+{
+"id": "1952-05-13-first-lok-sabha-meets-for-the-first-time",
+"date": "1952-05-13",
+"title": "First Lok Sabha meets for the first time",
+"type": "government",
+"text": "G. V. Mavalankar was elected Speaker two days later.",
+"units": [
+"delhi"
+],
+"link": "parliament/lok-sabha",
+"cites": [
+"w:1st Lok Sabha"
+]
+},
+{
+"id": "1952-07-24-delhi-agreement-on-kashmir",
+"date": "1952-07-24",
+"title": "Delhi Agreement on Kashmir",
+"type": "government",
+"text": "Nehru and Sheikh Abdullah agreed on how far the Union’s authority would reach in the state.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "history/article-370",
+"cites": [
+"w:Jammu and Kashmir (state)"
+]
+},
+{
+"id": "1952-12-15-potti-sriramulu-dies-on-fast-for-an-andhra-state",
+"date": "1952-12-15",
+"title": "Potti Sriramulu dies on fast for an Andhra state",
+"type": "movement",
+"text": "His death after 56 days without food led to riots. Four days later the government agreed to form Andhra State.",
+"units": [
+"andhra-pradesh",
+"tamil-nadu"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:Andhra State"
+]
+},
+{
+"id": "1953-06-23-syama-prasad-mookerjee-dies-in-detention-in-srinagar",
+"date": "1953-06-23",
+"title": "Syama Prasad Mookerjee dies in detention in Srinagar",
+"type": "crisis",
+"text": "The Jana Sangh president had entered Jammu and Kashmir without the permit then required.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "people/syama-prasad-mookerjee",
+"cites": [
+"w:Shyama Prasad Mukherjee"
+]
+},
+{
+"id": "1953-08-08-sheikh-abdullah-dismissed-and-arrested",
+"date": "1953-08-08",
+"title": "Sheikh Abdullah dismissed and arrested",
+"type": "government",
+"text": "The Sadr-i-Riyasat dismissed the Prime Minister of Jammu and Kashmir. Bakshi Ghulam Mohammad replaced him.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "people/sheikh-abdullah",
+"cites": [
+"w:Sheikh Abdullah"
+]
+},
+{
+"id": "1953-10-01-andhra-state-formed",
+"date": "1953-10-01",
+"title": "Andhra State formed",
+"type": "reorganisation",
+"text": "Andhra State was carved out of Madras State for Telugu speakers, with Kurnool as its capital.",
+"units": [
+"andhra-pradesh",
+"tamil-nadu"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:Andhra State"
+]
+},
+{
+"id": "1953-12-22-states-reorganisation-commission-appointed",
+"date": "1953-12-22",
+"title": "States Reorganisation Commission appointed",
+"type": "reorganisation",
+"text": "Fazl Ali, H. N. Kunzru and K. M. Panikkar were asked to advise on redrawing the states. They reported on 30 September 1955.",
+"link": "history/states-reorganisation",
+"cites": [
+"w:1969 Telangana Agitation"
+]
+},
+{
+"id": "1954-04-29-panchsheel-agreement-with-china-signed",
+"date": "1954-04-29",
+"title": "Panchsheel agreement with China signed",
+"type": "foreign",
+"text": "The agreement on trade with Tibet set out five principles of peaceful coexistence.",
+"link": "history/nehru-era",
+"cites": [
+"w:1954 Sino-Indian Agreement"
+]
+},
+{
+"id": "1954-11-01-french-settlements-handed-over-to-india",
+"date": "1954-11-01",
+"title": "French settlements handed over to India",
+"type": "reorganisation",
+"text": "Pondicherry, Karaikal, Mahe and Yanam passed to Indian administration. The treaty of cession took legal effect in 1962.",
+"units": [
+"puducherry"
+],
+"link": "states/puducherry",
+"cites": [
+"w:Puducherry (union territory)"
+]
+},
+{
+"id": "1955-05-18-hindu-marriage-act-passed",
+"date": "1955-05-18",
+"title": "Hindu Marriage Act passed",
+"type": "law",
+"text": "The Act made monogamy the rule for Hindus and allowed divorce. Three more Hindu law Acts followed in 1956.",
+"link": "policies/hindu-code-bills",
+"cites": [
+"w:Hindu Marriage Act, 1955"
+]
+},
+{
+"id": "1955-07-01-state-bank-of-india-created",
+"date": "1955-07-01",
+"title": "State Bank of India created",
+"type": "economy",
+"text": "The government took control of the Imperial Bank of India and renamed it.",
+"link": "history/planning-commission",
+"cites": [
+"w:State Bank of India"
+]
+},
+{
+"id": "1956-10-14-b-r-ambedkar-converts-to-buddhism",
+"date": "1956-10-14",
+"title": "B. R. Ambedkar converts to Buddhism",
+"type": "society",
+"text": "Ambedkar and several lakh followers took Buddhist vows at Nagpur. Ambedkar died on 6 December.",
+"units": [
+"maharashtra"
+],
+"link": "movements/dalit-movement",
+"cites": [
+"w:B. R. Ambedkar"
+]
+},
+{
+"id": "1956-11-01-states-reorganised-on-linguistic-lines",
+"date": "1956-11-01",
+"title": "States reorganised on linguistic lines",
+"type": "reorganisation",
+"text": "The States Reorganisation Act and the Seventh Amendment replaced the old classes of states with 14 states and 6 Union Territories.",
+"units": [
+"andhra-pradesh",
+"karnataka",
+"kerala",
+"madhya-pradesh",
+"rajasthan",
+"tamil-nadu",
+"punjab",
+"maharashtra",
+"gujarat"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:States Reorganisation Act, 1956"
+]
+},
+{
+"id": "1957-04-05-communists-take-office-in-kerala",
+"date": "1957-04-05",
+"title": "Communists take office in Kerala",
+"type": "government",
+"text": "E. M. S. Namboodiripad headed one of the first communist governments in the world to come to power through elections.",
+"units": [
+"kerala"
+],
+"link": "states/kerala",
+"cites": [
+"w:E. M. S. Namboodiripad"
+]
+},
+{
+"id": "1958-02-18-finance-minister-t-t-krishnamachari-resigns",
+"date": "1958-02-18",
+"title": "Finance Minister T. T. Krishnamachari resigns",
+"type": "crisis",
+"text": "An inquiry by M. C. Chagla into investments by the Life Insurance Corporation held the minister responsible. It is known as the Mundhra affair.",
+"link": "history/nehru-era",
+"cites": [
+"w:T. T. Krishnamachari"
+]
+},
+{
+"id": "1959-06-04-swatantra-party-announced",
+"date": "1959-06-04",
+"title": "Swatantra Party announced",
+"type": "party",
+"text": "C. Rajagopalachari and others who opposed state control of the economy launched the party.",
+"units": [
+"tamil-nadu"
+],
+"link": "parties/swatantra",
+"cites": [
+"w:Swatantra Party"
+]
+},
+{
+"id": "1959-07-31-kerala-government-dismissed",
+"date": "1959-07-31",
+"title": "Kerala government dismissed",
+"type": "government",
+"text": "The Centre imposed President’s Rule after months of protest against the communist ministry’s education law. The dismissal is still debated.",
+"units": [
+"kerala"
+],
+"link": "centre-state/presidents-rule",
+"cites": [
+"w:E. M. S. Namboodiripad"
+]
+},
+{
+"id": "1959-10-02-panchayati-raj-launched-at-nagaur",
+"date": "1959-10-02",
+"title": "Panchayati raj launched at Nagaur",
+"type": "government",
+"text": "Rajasthan was the first state to set up the three-level system of village, block and district councils.",
+"units": [
+"rajasthan"
+],
+"link": "constitution/local-government",
+"cites": [
+"w:Panchayati raj in India"
+]
+},
+{
+"id": "1959-10-21-indian-policemen-killed-at-kongka-pass",
+"date": "1959-10-21",
+"title": "Indian policemen killed at Kongka Pass",
+"type": "conflict",
+"text": "Nine or ten men died in a clash with Chinese troops, and relations with China worsened.",
+"units": [
+"ladakh"
+],
+"link": "history/sino-indian-war",
+"cites": [
+"w:Kongka Pass"
+]
+},
+{
+"id": "1960-05-01-bombay-state-divided-into-maharashtra-and-gujarat",
+"date": "1960-05-01",
+"title": "Bombay State divided into Maharashtra and Gujarat",
+"type": "reorganisation",
+"text": "Two popular movements had asked for separate Marathi and Gujarati states.",
+"units": [
+"maharashtra",
+"gujarat"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:Bombay State"
+]
+},
+{
+"id": "1960-09-19-indus-waters-treaty-signed",
+"date": "1960-09-19",
+"title": "Indus Waters Treaty signed",
+"type": "foreign",
+"text": "Nehru and Ayub Khan signed the treaty at Karachi. It gave India the three eastern rivers and Pakistan the three western ones.",
+"link": "history/nehru-era",
+"cites": [
+"w:Indus Waters Treaty"
+]
+},
+{
+"id": "1961-12-19-portuguese-rule-in-goa-ends",
+"date": "1961-12-19",
+"title": "Portuguese rule in Goa ends",
+"type": "conflict",
+"text": "The Indian armed forces took Goa, Daman and Diu in an operation that lasted about two days.",
+"units": [
+"goa"
+],
+"link": "states/goa",
+"cites": [
+"w:Indian annexation of Goa"
+]
+},
+{
+"id": "1962-10-20-war-with-china-begins",
+"date": "1962-10-20",
+"title": "War with China begins",
+"type": "conflict",
+"text": "Chinese troops attacked in Ladakh and in the North-East Frontier Agency. China declared a ceasefire on 21 November.",
+"units": [
+"ladakh",
+"arunachal-pradesh"
+],
+"link": "history/sino-indian-war",
+"cites": [
+"w:Sino-Indian War"
+]
+},
+{
+"id": "1962-10-26-first-national-emergency-proclaimed",
+"date": "1962-10-26",
+"title": "First national emergency proclaimed",
+"type": "constitution",
+"text": "The emergency declared during the war with China stayed in force until January 1968.",
+"link": "constitution/emergency-provisions",
+"cites": [
+"w:State of emergency"
+]
+},
+{
+"id": "1963-10-02-chief-ministers-resign-under-the-kamaraj-plan",
+"date": "1963-10-02",
+"title": "Chief Ministers resign under the Kamaraj Plan",
+"type": "party",
+"text": "K. Kamaraj, Biju Patnaik and other senior Congress leaders left office to work for the party organisation.",
+"units": [
+"tamil-nadu",
+"odisha"
+],
+"link": "people/k-kamaraj",
+"cites": [
+"w:Biju Patnaik"
+]
+},
+{
+"id": "1963-12-01-nagaland-becomes-a-state",
+"date": "1963-12-01",
+"title": "Nagaland becomes a state",
+"type": "reorganisation",
+"text": "The state was formed after an agreement with the Naga People’s Convention.",
+"units": [
+"nagaland"
+],
+"link": "states/nagaland",
+"cites": [
+"w:Nagaland"
+]
+},
+{
+"id": "1964-04-11-communist-party-of-india-splits",
+"date": "1964-04-11",
+"title": "Communist Party of India splits",
+"type": "party",
+"text": "Thirty-two members walked out of the National Council. The Communist Party of India (Marxist) was formed later that year.",
+"link": "parties/cpim",
+"cites": [
+"w:Communist Party of India (Marxist)"
+]
+},
+{
+"id": "1964-05-27-jawaharlal-nehru-dies-in-office",
+"date": "1964-05-27",
+"title": "Jawaharlal Nehru dies in office",
+"type": "government",
+"text": "Home Minister Gulzarilal Nanda was sworn in as acting Prime Minister the same day.",
+"units": [
+"delhi"
+],
+"link": "history/nehru-era",
+"cites": [
+"w:Jawaharlal Nehru"
+]
+},
+{
+"id": "1964-06-09-lal-bahadur-shastri-becomes-prime-minister",
+"date": "1964-06-09",
+"title": "Lal Bahadur Shastri becomes Prime Minister",
+"type": "government",
+"text": "Congress president K. Kamaraj had managed the choice of a successor by consensus.",
+"units": [
+"delhi"
+],
+"link": "history/shastri-government",
+"cites": [
+"w:Lal Bahadur Shastri"
+]
+},
+{
+"id": "1965-01-26-hindi-becomes-the-official-language-of-the-union",
+"date": "1965-01-26",
+"title": "Hindi becomes the official language of the Union",
+"type": "movement",
+"text": "Protests and self-immolations in Madras State led Shastri to promise that English would continue as long as non-Hindi states wanted it.",
+"units": [
+"tamil-nadu"
+],
+"link": "movements/anti-hindi-agitations",
+"cites": [
+"w:Anti-Hindi agitations of Tamil Nadu"
+]
+},
+{
+"id": "1965-08-05-second-war-with-pakistan",
+"date": "1965-08-05",
+"title": "Second war with Pakistan",
+"type": "conflict",
+"text": "Infiltration into Kashmir led to full-scale war. The United Nations brought about a ceasefire on 23 September.",
+"units": [
+"jammu-and-kashmir",
+"punjab",
+"rajasthan",
+"gujarat"
+],
+"link": "history/war-of-1965",
+"cites": [
+"w:India–Pakistan war of 1965"
+]
+},
+{
+"id": "1966-01-10-tashkent-declaration-signed",
+"date": "1966-01-10",
+"title": "Tashkent Declaration signed",
+"type": "foreign",
+"text": "India and Pakistan agreed to go back to the positions held before 5 August 1965.",
+"link": "history/war-of-1965",
+"cites": [
+"w:Tashkent Declaration"
+]
+},
+{
+"id": "1966-01-11-lal-bahadur-shastri-dies-in-tashkent",
+"date": "1966-01-11",
+"title": "Lal Bahadur Shastri dies in Tashkent",
+"type": "government",
+"text": "Gulzarilal Nanda was again acting Prime Minister for thirteen days.",
+"link": "history/shastri-government",
+"cites": [
+"w:Lal Bahadur Shastri"
+]
+},
+{
+"id": "1966-01-24-indira-gandhi-becomes-prime-minister",
+"date": "1966-01-24",
+"title": "Indira Gandhi becomes Prime Minister",
+"type": "government",
+"text": "Congress members of Parliament had elected Indira Gandhi over Morarji Desai by 355 votes to 169.",
+"units": [
+"delhi"
+],
+"link": "people/indira-gandhi",
+"cites": [
+"w:Indira Gandhi"
+]
+},
+{
+"id": "1966-02-28-armed-revolt-in-the-mizo-hills",
+"date": "1966-02-28",
+"title": "Armed revolt in the Mizo Hills",
+"type": "conflict",
+"text": "The Mizo National Front declared independence on 1 March. The government used the army and, in March, the air force.",
+"units": [
+"mizoram"
+],
+"link": "states/mizoram",
+"cites": [
+"w:Mizo National Front uprising"
+]
+},
+{
+"id": "1966-06-06-rupee-devalued",
+"date": "1966-06-06",
+"title": "Rupee devalued",
+"type": "economy",
+"text": "The rupee went from 4.76 to 7.50 to the dollar after two bad harvests and pressure on foreign exchange.",
+"link": "history/economy-1966",
+"cites": [
+"w:Indian rupee"
+]
+},
+{
+"id": "1966-11-01-punjab-divided-and-haryana-formed",
+"date": "1966-11-01",
+"title": "Punjab divided and Haryana formed",
+"type": "reorganisation",
+"text": "The Punjab Reorganisation Act met the Akali demand for a Punjabi-speaking state.",
+"units": [
+"punjab",
+"haryana",
+"himachal-pradesh",
+"chandigarh"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:Punjab Reorganisation Act, 1966"
+]
+},
+{
+"id": "1967-02-17-fourth-general-election-begins",
+"date": "1967-02-17",
+"title": "Fourth general election begins",
+"type": "election",
+"text": "The Congress kept a reduced majority in the Lok Sabha and lost control of several states.",
+"link": "elections/1967",
+"cites": [
+"w:1967 Indian general election"
+]
+},
+{
+"id": "1967-03-06-dravida-munnetra-kazhagam-takes-office-in-madras",
+"date": "1967-03-06",
+"title": "Dravida Munnetra Kazhagam takes office in Madras",
+"type": "government",
+"text": "C. N. Annadurai became Chief Minister. The Congress has not led the state’s government since.",
+"units": [
+"tamil-nadu"
+],
+"link": "parties/dmk",
+"cites": [
+"w:C. N. Annadurai"
+]
+},
+{
+"id": "1967-05-25-police-firing-at-naxalbari",
+"date": "1967-05-25",
+"title": "Police firing at Naxalbari",
+"type": "movement",
+"text": "Eleven people died in a police firing during a peasant uprising that gave the Naxalite movement its name.",
+"units": [
+"west-bengal"
+],
+"link": "movements/naxalism",
+"cites": [
+"w:Naxalbari uprising"
+]
+},
+{
+"id": "1967-haryana-legislator-changes-party-three-times-in-a-fortnight",
+"date": "1967",
+"title": "Haryana legislator changes party three times in a fortnight",
+"type": "party",
+"text": "Gaya Lal’s moves gave Indian politics the phrase “Aaya Ram, Gaya Ram” for defections.",
+"units": [
+"haryana"
+],
+"link": "history/anti-defection-law",
+"cites": [
+"w:Aaya Ram Gaya Ram"
+]
+},
+{
+"id": "1969-07-19-fourteen-banks-nationalised",
+"date": "1969-07-19",
+"title": "Fourteen banks nationalised",
+"type": "economy",
+"text": "An ordinance took over the largest private commercial banks. Morarji Desai had lost the Finance portfolio three days before.",
+"link": "history/bank-nationalisation",
+"cites": [
+"w:Banking in India"
+]
+},
+{
+"id": "1969-08-20-v-v-giri-wins-the-presidential-election",
+"date": "1969-08-20",
+"title": "V. V. Giri wins the presidential election",
+"type": "election",
+"text": "Giri, backed by Indira Gandhi, defeated the official Congress candidate N. Sanjiva Reddy.",
+"link": "history/congress-split",
+"cites": [
+"w:1969 Indian presidential election"
+]
+},
+{
+"id": "1969-11-12-congress-expels-indira-gandhi-and-splits",
+"date": "1969-11-12",
+"title": "Congress expels Indira Gandhi and splits",
+"type": "party",
+"text": "Two parties came out of the split. Indira Gandhi’s side kept most of the party’s members of Parliament.",
+"link": "history/congress-split",
+"cites": [
+"w:Syndicate Congress"
+]
+},
+{
+"id": "1970-09-06-president-withdraws-recognition-of-the-princes",
+"date": "1970-09-06",
+"title": "President withdraws recognition of the princes",
+"type": "constitution",
+"text": "The Supreme Court struck down the order in December 1970. The Twenty-sixth Amendment ended the princes’ privy purses in 1971.",
+"link": "history/privy-purses",
+"cites": [
+"w:Nalagarh State"
+]
+},
+{
+"id": "1971-01-25-himachal-pradesh-becomes-a-state",
+"date": "1971-01-25",
+"title": "Himachal Pradesh becomes a state",
+"type": "reorganisation",
+"text": "Himachal Pradesh was the eighteenth state of the Union.",
+"units": [
+"himachal-pradesh"
+],
+"link": "states/himachal-pradesh",
+"cites": [
+"w:Himachal Pradesh"
+]
+},
+{
+"id": "1971-03-10-indira-gandhi-s-congress-wins-two-thirds-of-the-lok-sabha",
+"date": "1971-03-10",
+"title": "Indira Gandhi’s Congress wins two thirds of the Lok Sabha",
+"type": "election",
+"text": "The campaign slogan was “Garibi Hatao”, or remove poverty.",
+"link": "elections/1971",
+"cites": [
+"w:1971 Indian general election"
+]
+},
+{
+"id": "1971-08-09-treaty-with-the-soviet-union-signed",
+"date": "1971-08-09",
+"title": "Treaty with the Soviet Union signed",
+"type": "foreign",
+"text": "The Treaty of Peace, Friendship and Cooperation was signed during the crisis in East Pakistan.",
+"units": [
+"delhi"
+],
+"link": "history/bangladesh-war",
+"cites": [
+"w:Indo-Soviet Treaty of Friendship and Cooperation"
+]
+},
+{
+"id": "1971-12-03-third-war-with-pakistan-begins",
+"date": "1971-12-03",
+"title": "Third war with Pakistan begins",
+"type": "conflict",
+"text": "Pakistan’s air force struck Indian airfields after months of crisis in East Pakistan.",
+"link": "history/bangladesh-war",
+"cites": [
+"w:India–Pakistan war of 1971"
+]
+},
+{
+"id": "1971-12-16-pakistani-forces-surrender-at-dhaka",
+"date": "1971-12-16",
+"title": "Pakistani forces surrender at Dhaka",
+"type": "conflict",
+"text": "About 93,000 people were taken prisoner and Bangladesh became independent.",
+"link": "history/bangladesh-war",
+"cites": [
+"w:India–Pakistan war of 1971"
+]
+},
+{
+"id": "1972-01-21-north-east-reorganised",
+"date": "1972-01-21",
+"title": "North-East reorganised",
+"type": "reorganisation",
+"text": "Manipur, Meghalaya and Tripura became states. Mizoram and Arunachal Pradesh became Union Territories.",
+"units": [
+"manipur",
+"meghalaya",
+"tripura",
+"assam",
+"mizoram",
+"arunachal-pradesh"
+],
+"link": "history/states-reorganisation",
+"cites": [
+"w:Meghalaya"
+]
+},
+{
+"id": "1972-07-02-simla-agreement-signed",
+"date": "1972-07-02",
+"title": "Simla Agreement signed",
+"type": "foreign",
+"text": "India and Pakistan agreed to settle disputes bilaterally and to respect the line of control in Kashmir.",
+"units": [
+"himachal-pradesh",
+"jammu-and-kashmir"
+],
+"link": "history/bangladesh-war",
+"cites": [
+"w:Simla Agreement"
+]
+},
+{
+"id": "1973-04-24-kesavananda-bharati-judgment",
+"date": "1973-04-24",
+"title": "Kesavananda Bharati judgment",
+"type": "court",
+"text": "The Supreme Court held by 7 to 6 that Parliament cannot amend the basic structure of the Constitution.",
+"units": [
+"kerala"
+],
+"link": "cases/kesavananda-bharati",
+"cites": [
+"w:Kesavananda Bharati v. State of Kerala"
+]
+},
+{
+"id": "1973-04-25-chief-justice-chosen-over-three-senior-judges",
+"date": "1973-04-25",
+"title": "Chief Justice chosen over three senior judges",
+"type": "court",
+"text": "A. N. Ray was appointed over the heads of three judges, who resigned.",
+"link": "history/emergency",
+"cites": [
+"w:A. N. Ray"
+]
+},
+{
+"id": "1974-05-08-national-railway-strike-begins",
+"date": "1974-05-08",
+"title": "National railway strike begins",
+"type": "movement",
+"text": "About 17 lakh workers took part in the strike led by George Fernandes. It ended on 27 May after mass arrests.",
+"link": "movements/railway-strike-1974",
+"cites": [
+"w:1974 railway strike in India"
+]
+},
+{
+"id": "1974-05-18-first-nuclear-test-at-pokhran",
+"date": "1974-05-18",
+"title": "First nuclear test at Pokhran",
+"type": "foreign",
+"text": "The government called the test, code-named Smiling Buddha, a peaceful nuclear explosion.",
+"units": [
+"rajasthan"
+],
+"link": "history/pokhran-1974",
+"cites": [
+"w:Smiling Buddha"
+]
+},
+{
+"id": "1974-06-05-jayaprakash-narayan-calls-for-total-revolution",
+"date": "1974-06-05",
+"title": "Jayaprakash Narayan calls for “total revolution”",
+"type": "movement",
+"text": "The call was made at a rally in Patna during the student movement against the Bihar government.",
+"units": [
+"bihar"
+],
+"link": "movements/jp-movement",
+"cites": [
+"w:Bihar Movement"
+]
+},
+{
+"id": "1975-05-16-sikkim-becomes-the-22nd-state",
+"date": "1975-05-16",
+"title": "Sikkim becomes the 22nd state",
+"type": "reorganisation",
+"text": "A referendum had approved joining India and the end of the monarchy.",
+"units": [
+"sikkim"
+],
+"link": "states/sikkim",
+"cites": [
+"w:Sikkim"
+]
+},
+{
+"id": "1975-06-12-allahabad-high-court-voids-indira-gandhi-s-election",
+"date": "1975-06-12",
+"title": "Allahabad High Court voids Indira Gandhi’s election",
+"type": "court",
+"text": "Justice Jagmohanlal Sinha found electoral malpractice on two technical grounds and barred the Prime Minister from office for six years.",
+"units": [
+"uttar-pradesh"
+],
+"link": "cases/indira-nehru-gandhi-v-raj-narain",
+"cites": [
+"w:State of Uttar Pradesh v. Raj Narain"
+]
+},
+{
+"id": "1975-06-25-emergency-declared",
+"date": "1975-06-25",
+"title": "Emergency declared",
+"type": "constitution",
+"text": "President Fakhruddin Ali Ahmed signed the proclamation on the Prime Minister’s advice. Opposition leaders were arrested and the press was censored.",
+"link": "history/emergency",
+"cites": [
+"w:The Emergency (India)"
+]
+},
+{
+"id": "1976-01-31-dmk-government-of-tamil-nadu-dismissed",
+"date": "1976-01-31",
+"title": "DMK government of Tamil Nadu dismissed",
+"type": "government",
+"text": "The Centre dismissed M. Karunanidhi’s ministry during the Emergency.",
+"units": [
+"tamil-nadu"
+],
+"link": "history/emergency",
+"cites": [
+"w:M. Karunanidhi"
+]
+},
+{
+"id": "1976-04-supreme-court-rules-on-detention-without-trial",
+"date": "1976-04",
+"title": "Supreme Court rules on detention without trial",
+"type": "court",
+"text": "In the habeas corpus case four of five judges held that detainees could not approach the courts during the Emergency. H. R. Khanna dissented.",
+"link": "cases/adm-jabalpur",
+"cites": [
+"w:Hans Raj Khanna"
+]
+},
+{
+"id": "1976-11-02-lok-sabha-passes-the-forty-second-amendment",
+"date": "1976-11-02",
+"title": "Lok Sabha passes the Forty-second Amendment",
+"type": "constitution",
+"text": "It cut back judicial review, added the words “socialist” and “secular” to the Preamble and listed citizens’ duties.",
+"link": "constitution/amendments",
+"cites": [
+"w:Forty-second Amendment of the Constitution of India"
+]
+},
+{
+"id": "1977-01-18-elections-called-and-political-prisoners-released",
+"date": "1977-01-18",
+"title": "Elections called and political prisoners released",
+"type": "election",
+"text": "Indira Gandhi announced that the Lok Sabha election would be held in March.",
+"link": "history/emergency",
+"cites": [
+"w:The Emergency (India)"
+]
+},
+{
+"id": "1977-03-24-morarji-desai-becomes-prime-minister",
+"date": "1977-03-24",
+"title": "Morarji Desai becomes Prime Minister",
+"type": "government",
+"text": "Desai headed the first non-Congress government at the Centre, formed by the new Janata Party.",
+"units": [
+"delhi"
+],
+"link": "history/janata-government",
+"cites": [
+"w:Morarji Desai"
+]
+},
+{
+"id": "1977-05-28-shah-commission-appointed",
+"date": "1977-05-28",
+"title": "Shah Commission appointed",
+"type": "government",
+"text": "J. C. Shah, a former Chief Justice, was asked to inquire into excesses committed during the Emergency.",
+"link": "history/emergency",
+"cites": [
+"w:Shah Commission"
+]
+},
+{
+"id": "1978-maneka-gandhi-judgment",
+"date": "1978",
+"title": "Maneka Gandhi judgment",
+"type": "court",
+"text": "The Supreme Court held that a law taking away personal liberty must lay down a fair, just and reasonable procedure.",
+"link": "cases/maneka-gandhi",
+"cites": [
+"w:Maneka Gandhi v. Union of India"
+]
+},
+{
+"id": "1979-06-assam-movement-begins",
+"date": "1979-06",
+"title": "Assam movement begins",
+"type": "movement",
+"text": "The All Assam Students’ Union launched a campaign for the removal of illegal immigrants from the electoral rolls and the state.",
+"units": [
+"assam"
+],
+"link": "history/assam-movement",
+"cites": [
+"w:Assam Movement"
+]
+},
+{
+"id": "1979-07-28-charan-singh-becomes-prime-minister",
+"date": "1979-07-28",
+"title": "Charan Singh becomes Prime Minister",
+"type": "government",
+"text": "The Janata Party had split. Singh resigned on 20 August without facing the Lok Sabha and stayed on as caretaker.",
+"units": [
+"delhi"
+],
+"link": "history/janata-government",
+"cites": [
+"w:Charan Singh"
+]
+},
+{
+"id": "1979-second-backward-classes-commission-set-up",
+"date": "1979",
+"title": "Second Backward Classes Commission set up",
+"type": "government",
+"text": "The commission under B. P. Mandal was asked to identify socially and educationally backward classes. It reported in December 1980.",
+"link": "history/mandal-commission",
+"cites": [
+"w:Mandal Commission"
+]
+},
+{
+"id": "1980-01-14-indira-gandhi-returns-as-prime-minister",
+"date": "1980-01-14",
+"title": "Indira Gandhi returns as Prime Minister",
+"type": "government",
+"text": "Congress (I) had won 353 seats.",
+"units": [
+"delhi"
+],
+"link": "elections/1980",
+"cites": [
+"w:Indira Gandhi"
+]
+},
+{
+"id": "1980-04-06-bharatiya-janata-party-founded",
+"date": "1980-04-06",
+"title": "Bharatiya Janata Party founded",
+"type": "party",
+"text": "Former members of the Jana Sangh left the Janata Party in a dispute over their links with the Rashtriya Swayamsevak Sangh. Atal Bihari Vajpayee was the first president.",
+"units": [
+"delhi"
+],
+"link": "parties/bjp",
+"cites": [
+"w:Bharatiya Janata Party"
+]
+},
+{
+"id": "1980-07-31-minerva-mills-judgment",
+"date": "1980-07-31",
+"title": "Minerva Mills judgment",
+"type": "court",
+"text": "The Supreme Court struck down parts of the Forty-second Amendment and held that limited power to amend is itself part of the basic structure.",
+"link": "cases/minerva-mills",
+"cites": [
+"w:Minerva Mills v. Union of India"
+]
+},
+{
+"id": "1980-six-more-banks-nationalised",
+"date": "1980",
+"title": "Six more banks nationalised",
+"type": "economy",
+"text": "The second round took the government’s share of banking to about nine tenths.",
+"link": "history/bank-nationalisation",
+"cites": [
+"w:Banking in India"
+]
+},
+{
+"id": "1981-judges-transfer-case-decided",
+"date": "1981",
+"title": "Judges’ transfer case decided",
+"type": "court",
+"text": "The first of the Judges Cases gave the executive the last word in appointing judges. Later cases reversed this.",
+"link": "cases/judges-cases",
+"cites": [
+"w:Collegium system"
+]
+},
+{
+"id": "1983-02-18-killings-at-nellie",
+"date": "1983-02-18",
+"title": "Killings at Nellie",
+"type": "conflict",
+"text": "Around 2,000 people, mostly Muslims of Bengali origin, were killed in Assam during an election held against strong opposition.",
+"units": [
+"assam"
+],
+"link": "history/assam-movement",
+"cites": [
+"w:Nellie massacre"
+]
+},
+{
+"id": "1983-06-sarkaria-commission-on-centre-state-relations-set-up",
+"date": "1983-06",
+"title": "Sarkaria Commission on Centre–State relations set up",
+"type": "government",
+"text": "The commission under R. S. Sarkaria reported in 1988 with 247 recommendations.",
+"link": "centre-state/sarkaria-commission",
+"cites": [
+"w:Sarkaria Commission"
+]
+},
+{
+"id": "1984-04-14-bahujan-samaj-party-founded",
+"date": "1984-04-14",
+"title": "Bahujan Samaj Party founded",
+"type": "party",
+"text": "Kanshi Ram launched the party on the birth anniversary of B. R. Ambedkar.",
+"link": "parties/bsp",
+"cites": [
+"w:Bahujan Samaj Party"
+]
+},
+{
+"id": "1984-06-01-operation-blue-star-begins",
+"date": "1984-06-01",
+"title": "Operation Blue Star begins",
+"type": "conflict",
+"text": "The army removed armed militants led by Jarnail Singh Bhindranwale from the Golden Temple complex at Amritsar. Hundreds of people died and the shrine was damaged.",
+"units": [
+"punjab"
+],
+"link": "history/operation-blue-star",
+"cites": [
+"w:Operation Blue Star"
+]
+},
+{
+"id": "1984-10-31-indira-gandhi-assassinated",
+"date": "1984-10-31",
+"title": "Indira Gandhi assassinated",
+"type": "crisis",
+"text": "Two of the Prime Minister’s Sikh bodyguards carried out the killing. Rajiv Gandhi was sworn in the same day.",
+"units": [
+"delhi"
+],
+"link": "history/assassination-of-indira-gandhi",
+"cites": [
+"w:Assassination of Indira Gandhi"
+]
+},
+{
+"id": "1984-11-01-violence-against-sikhs-in-delhi-and-other-cities",
+"date": "1984-11-01",
+"title": "Violence against Sikhs in Delhi and other cities",
+"type": "conflict",
+"text": "Organised mobs killed thousands of Sikhs over about four days. The official count for Delhi is 2,733.",
+"units": [
+"delhi",
+"uttar-pradesh"
+],
+"link": "history/anti-sikh-riots-1984",
+"cites": [
+"w:1984 anti-Sikh riots"
+]
+},
+{
+"id": "1984-12-02-gas-leak-at-the-union-carbide-plant-in-bhopal",
+"date": "1984-12-02",
+"title": "Gas leak at the Union Carbide plant in Bhopal",
+"type": "crisis",
+"text": "Methyl isocyanate gas killed thousands of people and injured several lakh.",
+"units": [
+"madhya-pradesh"
+],
+"link": "history/bhopal-disaster",
+"cites": [
+"w:Bhopal disaster"
+]
+},
+{
+"id": "1985-01-30-anti-defection-law-passed",
+"date": "1985-01-30",
+"title": "Anti-defection law passed",
+"type": "constitution",
+"text": "The Fifty-second Amendment added the Tenth Schedule. Legislators who leave their party or defy its whip can lose their seats.",
+"link": "history/anti-defection-law",
+"cites": [
+"w:Anti-defection law (India)"
+]
+},
+{
+"id": "1985-04-23-shah-bano-judgment",
+"date": "1985-04-23",
+"title": "Shah Bano judgment",
+"type": "court",
+"text": "The Supreme Court upheld a divorced Muslim woman’s right to maintenance under the general law. Parliament limited the effect of the ruling in 1986.",
+"units": [
+"madhya-pradesh"
+],
+"link": "history/shah-bano",
+"cites": [
+"w:Mohd. Ahmed Khan v. Shah Bano Begum"
+]
+},
+{
+"id": "1985-07-24-punjab-accord-signed",
+"date": "1985-07-24",
+"title": "Punjab Accord signed",
+"type": "government",
+"text": "Rajiv Gandhi and Harchand Singh Longowal agreed on terms to end the crisis. Longowal was assassinated on 20 August.",
+"units": [
+"punjab"
+],
+"link": "history/punjab-accord",
+"cites": [
+"w:Harchand Singh Longowal"
+]
+},
+{
+"id": "1985-08-15-assam-accord-signed",
+"date": "1985-08-15",
+"title": "Assam Accord signed",
+"type": "government",
+"text": "The agreement ended six years of agitation and set 25 March 1971 as the cut-off date for detecting foreigners.",
+"units": [
+"assam"
+],
+"link": "history/assam-accord",
+"cites": [
+"w:Assam Accord"
+]
+},
+{
+"id": "1986-06-30-mizoram-peace-accord-signed",
+"date": "1986-06-30",
+"title": "Mizoram Peace Accord signed",
+"type": "government",
+"text": "Laldenga’s Mizo National Front gave up arms after twenty years. Mizoram became a state in February 1987.",
+"units": [
+"mizoram"
+],
+"link": "states/mizoram",
+"cites": [
+"w:Mizoram Peace Accord"
+]
+},
+{
+"id": "1986-locks-opened-at-the-disputed-site-in-ayodhya",
+"date": "1986",
+"title": "Locks opened at the disputed site in Ayodhya",
+"type": "court",
+"text": "A district judge allowed Hindu worship inside the Babri Masjid. The Babri Masjid Action Committee was formed soon after.",
+"units": [
+"uttar-pradesh"
+],
+"link": "history/ayodhya",
+"cites": [
+"w:Ayodhya dispute"
+]
+},
+{
+"id": "1987-02-20-mizoram-and-arunachal-pradesh-become-states",
+"date": "1987-02-20",
+"title": "Mizoram and Arunachal Pradesh become states",
+"type": "reorganisation",
+"text": "They were the 23rd and 24th states of the Union.",
+"units": [
+"mizoram",
+"arunachal-pradesh"
+],
+"link": "states/mizoram",
+"cites": [
+"w:Arunachal Pradesh"
+]
+},
+{
+"id": "1987-04-16-bofors-allegations-broadcast",
+"date": "1987-04-16",
+"title": "Bofors allegations broadcast",
+"type": "crisis",
+"text": "Swedish Radio said that bribes had been paid to win a contract for field guns. The affair shaped politics until the 1989 election.",
+"link": "history/bofors",
+"cites": [
+"w:Bofors scandal"
+]
+},
+{
+"id": "1987-05-30-goa-becomes-the-25th-state",
+"date": "1987-05-30",
+"title": "Goa becomes the 25th state",
+"type": "reorganisation",
+"text": "Daman and Diu remained a Union Territory.",
+"units": [
+"goa"
+],
+"link": "states/goa",
+"cites": [
+"w:Goa"
+]
+},
+{
+"id": "1987-07-29-indo-sri-lanka-accord-signed",
+"date": "1987-07-29",
+"title": "Indo-Sri Lanka Accord signed",
+"type": "foreign",
+"text": "Rajiv Gandhi and J. R. Jayewardene signed the agreement in Colombo. Indian troops served in Sri Lanka until March 1990.",
+"link": "history/ipkf",
+"cites": [
+"w:Indo-Sri Lankan Accord"
+]
+},
+{
+"id": "1989-03-28-voting-age-lowered-to-18",
+"date": "1989-03-28",
+"title": "Voting age lowered to 18",
+"type": "constitution",
+"text": "The Sixty-first Amendment came into force and added several crore voters.",
+"link": "constitution/amendments",
+"cites": [
+"w:Sixty-first Amendment of the Constitution of India"
+]
+},
+{
+"id": "1989-11-09-foundation-stone-laid-for-a-temple-at-ayodhya",
+"date": "1989-11-09",
+"title": "Foundation stone laid for a temple at Ayodhya",
+"type": "movement",
+"text": "The Vishva Hindu Parishad held the ceremony near the disputed site shortly before the general election.",
+"units": [
+"uttar-pradesh"
+],
+"link": "history/ayodhya",
+"cites": [
+"w:Ayodhya dispute"
+]
+},
+{
+"id": "1989-12-02-v-p-singh-becomes-prime-minister",
+"date": "1989-12-02",
+"title": "V. P. Singh becomes Prime Minister",
+"type": "government",
+"text": "The National Front governed with outside support from both the Bharatiya Janata Party and the Left.",
+"units": [
+"delhi"
+],
+"link": "elections/1989",
+"cites": [
+"w:V. P. Singh"
+]
+},
+{
+"id": "1989-12-08-home-minister-s-daughter-kidnapped-in-srinagar",
+"date": "1989-12-08",
+"title": "Home Minister’s daughter kidnapped in Srinagar",
+"type": "conflict",
+"text": "Rubaiya Sayeed was freed five days later in exchange for jailed militants. The insurgency in Kashmir was by then under way.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "states/jammu-and-kashmir",
+"cites": [
+"w:Kidnapping of Rubaiya Sayeed"
+]
+},
+{
+"id": "1990-01-19-exodus-of-kashmiri-hindus-from-the-valley",
+"date": "1990-01-19",
+"title": "Exodus of Kashmiri Hindus from the Valley",
+"type": "conflict",
+"text": "Most Pandit families left the Valley during early 1990 because of killings and threats. Estimates run from about 90,000 people upward.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "states/jammu-and-kashmir",
+"cites": [
+"w:Exodus of Kashmiri Hindus"
+]
+},
+{
+"id": "1990-08-07-mandal-reservations-announced",
+"date": "1990-08-07",
+"title": "Mandal reservations announced",
+"type": "government",
+"text": "V. P. Singh told Parliament that 27 per cent of central government jobs would be reserved for backward classes. Protests and counter-protests followed.",
+"link": "history/mandal-commission",
+"cites": [
+"w:Mandal Commission"
+]
+},
+{
+"id": "1990-10-23-l-k-advani-s-rath-yatra-stopped-in-bihar",
+"date": "1990-10-23",
+"title": "L. K. Advani’s rath yatra stopped in Bihar",
+"type": "movement",
+"text": "Lalu Prasad Yadav’s government arrested Advani at Samastipur. The Bharatiya Janata Party withdrew its support from V. P. Singh.",
+"units": [
+"bihar"
+],
+"link": "history/ayodhya",
+"cites": [
+"w:Ram Rath Yatra"
+]
+},
+{
+"id": "1990-11-10-chandra-shekhar-becomes-prime-minister",
+"date": "1990-11-10",
+"title": "Chandra Shekhar becomes Prime Minister",
+"type": "government",
+"text": "A breakaway group of about sixty members governed with outside support from the Congress.",
+"units": [
+"delhi"
+],
+"link": "people/chandra-shekhar",
+"cites": [
+"w:Chandra Shekhar"
+]
+},
+{
+"id": "1991-05-21-rajiv-gandhi-assassinated",
+"date": "1991-05-21",
+"title": "Rajiv Gandhi assassinated",
+"type": "crisis",
+"text": "A suicide bomber of the Liberation Tigers of Tamil Eelam killed the former Prime Minister at Sriperumbudur during the election campaign.",
+"units": [
+"tamil-nadu"
+],
+"link": "history/assassination-of-rajiv-gandhi",
+"cites": [
+"w:Assassination of Rajiv Gandhi"
+]
+},
+{
+"id": "1991-06-21-p-v-narasimha-rao-becomes-prime-minister",
+"date": "1991-06-21",
+"title": "P. V. Narasimha Rao becomes Prime Minister",
+"type": "government",
+"text": "Rao led a minority government and appointed Manmohan Singh as Finance Minister.",
+"units": [
+"delhi"
+],
+"link": "history/economic-liberalisation",
+"cites": [
+"w:P. V. Narasimha Rao"
+]
+},
+{
+"id": "1991-07-24-new-industrial-policy-and-reform-budget-presented",
+"date": "1991-07-24",
+"title": "New industrial policy and reform budget presented",
+"type": "economy",
+"text": "Most industrial licensing was abolished and foreign investment rules were eased during a balance of payments crisis.",
+"link": "history/economic-liberalisation",
+"cites": [
+"w:Economic liberalisation in India"
+]
+},
+{
+"id": "1991-delhi-promised-a-legislative-assembly",
+"date": "1991",
+"title": "Delhi promised a legislative assembly",
+"type": "constitution",
+"text": "The Sixty-ninth Amendment gave the national capital an elected assembly with limited powers. It was first elected in November 1993.",
+"units": [
+"delhi"
+],
+"link": "states/delhi",
+"cites": [
+"w:Delhi Legislative Assembly"
+]
+},
+{
+"id": "1992-11-16-mandal-judgment",
+"date": "1992-11-16",
+"title": "Mandal judgment",
+"type": "court",
+"text": "In Indra Sawhney the Supreme Court upheld the 27 per cent quota, kept out the “creamy layer” and set a general limit of 50 per cent.",
+"link": "cases/indra-sawhney",
+"cites": [
+"w:Indra Sawhney and Others v. Union of India"
+]
+},
+{
+"id": "1992-12-06-babri-masjid-demolished",
+"date": "1992-12-06",
+"title": "Babri Masjid demolished",
+"type": "crisis",
+"text": "A crowd gathered by Hindu organisations tore down the sixteenth-century mosque at Ayodhya. About 2,000 people died in the violence that followed.",
+"units": [
+"uttar-pradesh"
+],
+"link": "history/babri-demolition",
+"cites": [
+"w:Demolition of the Babri Masjid"
+]
+},
+{
+"id": "1993-03-12-serial-bomb-blasts-in-bombay",
+"date": "1993-03-12",
+"title": "Serial bomb blasts in Bombay",
+"type": "conflict",
+"text": "Twelve explosions killed 257 people.",
+"units": [
+"maharashtra"
+],
+"link": "history/babri-demolition",
+"cites": [
+"w:1993 Bombay bombings"
+]
+},
+{
+"id": "1993-04-24-panchayats-given-constitutional-status",
+"date": "1993-04-24",
+"title": "Panchayats given constitutional status",
+"type": "constitution",
+"text": "The Seventy-third Amendment came into force. A matching amendment for towns took effect on 1 June.",
+"link": "constitution/local-government",
+"cites": [
+"w:Panchayati raj in India"
+]
+},
+{
+"id": "1993-second-judges-case-decided",
+"date": "1993",
+"title": "Second Judges Case decided",
+"type": "court",
+"text": "The Supreme Court gave the Chief Justice and senior judges, the collegium, the leading role in judicial appointments.",
+"link": "cases/judges-cases",
+"cites": [
+"w:Collegium system"
+]
+},
+{
+"id": "1994-03-11-s-r-bommai-judgment",
+"date": "1994-03-11",
+"title": "S. R. Bommai judgment",
+"type": "court",
+"text": "The Supreme Court said the majority must be tested on the floor of the house and that President’s Rule can be reviewed by courts.",
+"units": [
+"karnataka"
+],
+"link": "cases/s-r-bommai",
+"cites": [
+"w:S. R. Bommai v. Union of India"
+]
+},
+{
+"id": "1995-01-01-india-joins-the-world-trade-organization",
+"date": "1995-01-01",
+"title": "India joins the World Trade Organization",
+"type": "economy",
+"text": "India was a founder member. Farmers’ groups and opposition parties had protested against the agreement.",
+"link": "history/economic-liberalisation",
+"cites": [
+"w:Five-Year Plans of India"
+]
+},
+{
+"id": "1996-05-16-atal-bihari-vajpayee-s-first-government-sworn-in",
+"date": "1996-05-16",
+"title": "Atal Bihari Vajpayee’s first government sworn in",
+"type": "government",
+"text": "The ministry resigned after 13 days because it could not find a majority.",
+"units": [
+"delhi"
+],
+"link": "elections/1996",
+"cites": [
+"w:Atal Bihari Vajpayee"
+]
+},
+{
+"id": "1996-06-01-h-d-deve-gowda-becomes-prime-minister",
+"date": "1996-06-01",
+"title": "H. D. Deve Gowda becomes Prime Minister",
+"type": "government",
+"text": "A United Front of thirteen parties governed with outside support from the Congress.",
+"units": [
+"delhi"
+],
+"link": "history/united-front",
+"cites": [
+"w:H. D. Deve Gowda"
+]
+},
+{
+"id": "1997-04-21-inder-kumar-gujral-becomes-prime-minister",
+"date": "1997-04-21",
+"title": "Inder Kumar Gujral becomes Prime Minister",
+"type": "government",
+"text": "The Congress had withdrawn support from Deve Gowda and agreed to back a new leader.",
+"units": [
+"delhi"
+],
+"link": "history/united-front",
+"cites": [
+"w:Inder Kumar Gujral"
+]
+},
+{
+"id": "1997-07-25-k-r-narayanan-becomes-president",
+"date": "1997-07-25",
+"title": "K. R. Narayanan becomes President",
+"type": "government",
+"text": "Narayanan was the first Dalit to hold the office.",
+"units": [
+"delhi"
+],
+"link": "people/k-r-narayanan",
+"cites": [
+"w:K. R. Narayanan"
+]
+},
+{
+"id": "1998-03-19-vajpayee-returns-as-prime-minister",
+"date": "1998-03-19",
+"title": "Vajpayee returns as Prime Minister",
+"type": "government",
+"text": "The new National Democratic Alliance governed for thirteen months before losing a confidence vote by a single vote.",
+"units": [
+"delhi"
+],
+"link": "elections/1998",
+"cites": [
+"w:Atal Bihari Vajpayee"
+]
+},
+{
+"id": "1998-05-11-nuclear-tests-at-pokhran",
+"date": "1998-05-11",
+"title": "Nuclear tests at Pokhran",
+"type": "foreign",
+"text": "Five devices were tested on 11 and 13 May. Pakistan tested its own later that month.",
+"units": [
+"rajasthan"
+],
+"link": "history/pokhran-1998",
+"cites": [
+"w:Pokhran-II"
+]
+},
+{
+"id": "1999-02-21-lahore-declaration-signed",
+"date": "1999-02-21",
+"title": "Lahore Declaration signed",
+"type": "foreign",
+"text": "Vajpayee had travelled to Lahore on the first bus of a new service. The two countries promised steps to avoid nuclear conflict.",
+"link": "history/kargil-war",
+"cites": [
+"w:Lahore Declaration"
+]
+},
+{
+"id": "1999-04-17-government-falls-by-one-vote",
+"date": "1999-04-17",
+"title": "Government falls by one vote",
+"type": "government",
+"text": "The All India Anna Dravida Munnetra Kazhagam had withdrawn its support. The confidence motion failed by 269 to 270.",
+"link": "elections/1999",
+"cites": [
+"w:Atal Bihari Vajpayee"
+]
+},
+{
+"id": "1999-05-03-intrusion-discovered-in-kargil",
+"date": "1999-05-03",
+"title": "Intrusion discovered in Kargil",
+"type": "conflict",
+"text": "The fighting lasted until 26 July. India recorded 527 soldiers killed.",
+"units": [
+"ladakh",
+"jammu-and-kashmir"
+],
+"link": "history/kargil-war",
+"cites": [
+"w:Kargil War"
+]
+},
+{
+"id": "1999-06-10-nationalist-congress-party-founded",
+"date": "1999-06-10",
+"title": "Nationalist Congress Party founded",
+"type": "party",
+"text": "Sharad Pawar, P. A. Sangma and Tariq Anwar formed the party after being expelled from the Congress for objecting to Sonia Gandhi’s foreign birth.",
+"units": [
+"maharashtra"
+],
+"link": "parties/ncp",
+"cites": [
+"w:Nationalist Congress Party"
+]
+},
+{
+"id": "1999-10-13-vajpayee-s-third-government-takes-office",
+"date": "1999-10-13",
+"title": "Vajpayee’s third government takes office",
+"type": "government",
+"text": "The National Democratic Alliance had won a clear majority. This was the first non-Congress government to complete a full term.",
+"units": [
+"delhi"
+],
+"link": "elections/1999",
+"cites": [
+"w:Atal Bihari Vajpayee"
+]
+},
+{
+"id": "1999-12-24-indian-airlines-flight-hijacked-to-kandahar",
+"date": "1999-12-24",
+"title": "Indian Airlines flight hijacked to Kandahar",
+"type": "crisis",
+"text": "Three jailed militants were released on 31 December in exchange for the passengers.",
+"link": "history/vajpayee-era",
+"cites": [
+"w:Indian Airlines Flight 814"
+]
+},
+{
+"id": "2000-11-01-chhattisgarh-becomes-a-state",
+"date": "2000-11-01",
+"title": "Chhattisgarh becomes a state",
+"type": "reorganisation",
+"text": "Uttaranchal followed on 9 November and Jharkhand on 15 November.",
+"units": [
+"chhattisgarh",
+"madhya-pradesh"
+],
+"link": "history/new-states-2000",
+"cites": [
+"w:Chhattisgarh"
+]
+},
+{
+"id": "2001-01-26-earthquake-in-gujarat",
+"date": "2001-01-26",
+"title": "Earthquake in Gujarat",
+"type": "crisis",
+"text": "About 20,000 people died, most of them in Kutch district.",
+"units": [
+"gujarat"
+],
+"link": "states/gujarat",
+"cites": [
+"w:2001 Gujarat earthquake"
+]
+},
+{
+"id": "2001-07-14-agra-summit",
+"date": "2001-07-14",
+"title": "Agra summit",
+"type": "foreign",
+"text": "Vajpayee and Pervez Musharraf met for two days without reaching an agreement.",
+"link": "history/vajpayee-era",
+"cites": [
+"w:Agra Summit"
+]
+},
+{
+"id": "2001-12-13-parliament-attacked",
+"date": "2001-12-13",
+"title": "Parliament attacked",
+"type": "conflict",
+"text": "Five gunmen entered the Parliament complex. Nine people were killed besides the attackers, and the army was moved to the border for ten months.",
+"units": [
+"delhi"
+],
+"link": "history/parliament-attack",
+"cites": [
+"w:2001 Indian Parliament attack"
+]
+},
+{
+"id": "2002-02-27-train-burning-at-godhra-and-violence-in-gujarat",
+"date": "2002-02-27",
+"title": "Train burning at Godhra and violence in Gujarat",
+"type": "conflict",
+"text": "Fifty-nine people died on the train. Official figures for the violence that followed are 790 Muslims and 254 Hindus killed.",
+"units": [
+"gujarat"
+],
+"link": "history/gujarat-2002",
+"cites": [
+"w:2002 Gujarat violence"
+]
+},
+{
+"id": "2002-07-25-a-p-j-abdul-kalam-becomes-president",
+"date": "2002-07-25",
+"title": "A. P. J. Abdul Kalam becomes President",
+"type": "government",
+"text": "The scientist was supported by both the ruling alliance and the Congress.",
+"units": [
+"delhi"
+],
+"link": "people/a-p-j-abdul-kalam",
+"cites": [
+"w:A. P. J. Abdul Kalam"
+]
+},
+{
+"id": "2003-candidates-must-disclose-cases-and-assets",
+"date": "2003",
+"title": "Candidates must disclose cases and assets",
+"type": "law",
+"text": "Parliament had tried to limit a 2002 court order. The Supreme Court restored the voter’s right to know in March 2003.",
+"link": "cases/association-for-democratic-reforms",
+"cites": [
+"w:Association for Democratic Reforms"
+]
+},
+{
+"id": "2004-05-13-congress-led-alliance-wins-the-general-election",
+"date": "2004-05-13",
+"title": "Congress-led alliance wins the general election",
+"type": "election",
+"text": "The National Democratic Alliance lost although most polls had predicted that it would win.",
+"link": "elections/2004",
+"cites": [
+"w:2004 Indian general election"
+]
+},
+{
+"id": "2004-05-22-manmohan-singh-becomes-prime-minister",
+"date": "2004-05-22",
+"title": "Manmohan Singh becomes Prime Minister",
+"type": "government",
+"text": "Sonia Gandhi had declined the post. The United Progressive Alliance governed with outside support from the Left.",
+"units": [
+"delhi"
+],
+"link": "history/upa-2004",
+"cites": [
+"w:Manmohan Singh"
+]
+},
+{
+"id": "2004-12-26-tsunami-strikes-the-southern-coast-and-the-andaman-and-nicob",
+"date": "2004-12-26",
+"title": "Tsunami strikes the southern coast and the Andaman and Nicobar Islands",
+"type": "crisis",
+"text": "More than 10,000 people were killed in India. The disaster led to a national law on disaster management in 2005.",
+"units": [
+"tamil-nadu",
+"andaman-and-nicobar-islands",
+"puducherry",
+"kerala",
+"andhra-pradesh"
+],
+"link": "states/andaman-and-nicobar-islands",
+"cites": [
+"w:2004 Indian Ocean earthquake and tsunami"
+]
+},
+{
+"id": "2005-06-15-right-to-information-act-passed",
+"date": "2005-06-15",
+"title": "Right to Information Act passed",
+"type": "law",
+"text": "The Act came fully into force on 12 October 2005 and gave citizens a right to ask for government records.",
+"link": "policies/right-to-information",
+"cites": [
+"w:Right to Information Act, 2005"
+]
+},
+{
+"id": "2005-08-23-rural-employment-guarantee-law-passed",
+"date": "2005-08-23",
+"title": "Rural employment guarantee law passed",
+"type": "law",
+"text": "Parliament guaranteed 100 days of paid work a year to each rural household that asked for it. The scheme began in February 2006.",
+"link": "policies/mgnrega",
+"cites": [
+"w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+]
+},
+{
+"id": "2006-12-18-forest-rights-act-passed",
+"date": "2006-12-18",
+"title": "Forest Rights Act passed",
+"type": "law",
+"text": "Forest-dwelling communities gained a way to claim title to land they had lived on and used.",
+"link": "policies/forest-rights",
+"cites": [
+"w:Forest Rights Act (India)"
+]
+},
+{
+"id": "2007-03-14-police-firing-at-nandigram",
+"date": "2007-03-14",
+"title": "Police firing at Nandigram",
+"type": "movement",
+"text": "Fourteen villagers were killed during protests against the acquisition of land for a chemical hub.",
+"units": [
+"west-bengal"
+],
+"link": "movements/land-acquisition",
+"cites": [
+"w:Nandigram violence"
+]
+},
+{
+"id": "2007-07-25-pratibha-patil-becomes-president",
+"date": "2007-07-25",
+"title": "Pratibha Patil becomes President",
+"type": "government",
+"text": "Patil was the first woman to hold the office.",
+"units": [
+"delhi"
+],
+"link": "people/pratibha-patil",
+"cites": [
+"w:Pratibha Patil"
+]
+},
+{
+"id": "2008-07-22-government-survives-confidence-vote-on-the-nuclear-deal",
+"date": "2008-07-22",
+"title": "Government survives confidence vote on the nuclear deal",
+"type": "government",
+"text": "The Left had withdrawn support over the agreement with the United States. The motion passed by 275 votes to 256.",
+"units": [
+"delhi"
+],
+"link": "history/indo-us-nuclear-deal",
+"cites": [
+"w:2008 vote of confidence in the Manmohan Singh ministry"
+]
+},
+{
+"id": "2008-10-10-civil-nuclear-agreement-with-the-united-states-signed",
+"date": "2008-10-10",
+"title": "Civil nuclear agreement with the United States signed",
+"type": "foreign",
+"text": "The agreement ended three decades of nuclear trade restrictions on India.",
+"link": "history/indo-us-nuclear-deal",
+"cites": [
+"w:India–United States Civil Nuclear Agreement"
+]
+},
+{
+"id": "2008-11-26-terrorist-attack-on-mumbai-begins",
+"date": "2008-11-26",
+"title": "Terrorist attack on Mumbai begins",
+"type": "conflict",
+"text": "Ten gunmen from Pakistan attacked several places over three days. A total of 175 people died, including nine attackers.",
+"units": [
+"maharashtra"
+],
+"link": "history/mumbai-attacks-2008",
+"cites": [
+"w:2008 Mumbai attacks"
+]
+},
+{
+"id": "2009-05-16-united-progressive-alliance-re-elected",
+"date": "2009-05-16",
+"title": "United Progressive Alliance re-elected",
+"type": "election",
+"text": "Manmohan Singh became the first Prime Minister since Nehru to return after a full five-year term.",
+"link": "elections/2009",
+"cites": [
+"w:2009 Indian general election"
+]
+},
+{
+"id": "2009-07-02-delhi-high-court-rules-on-section-377",
+"date": "2009-07-02",
+"title": "Delhi High Court rules on Section 377",
+"type": "court",
+"text": "The Court decriminalised consensual sex between adults of the same sex. The Supreme Court reversed this in 2013 and restored it in 2018.",
+"units": [
+"delhi"
+],
+"link": "cases/navtej-johar",
+"cites": [
+"w:Naz Foundation v. Government of NCT of Delhi"
+]
+},
+{
+"id": "2010-03-09-rajya-sabha-passes-the-women-s-reservation-bill",
+"date": "2010-03-09",
+"title": "Rajya Sabha passes the Women’s Reservation Bill",
+"type": "constitution",
+"text": "The Bill lapsed in the Lok Sabha. A new amendment for one-third of seats was passed in 2023.",
+"link": "constitution/womens-reservation",
+"cites": [
+"w:Women's Reservation Bill, 2010"
+]
+},
+{
+"id": "2010-04-01-right-to-education-comes-into-force",
+"date": "2010-04-01",
+"title": "Right to education comes into force",
+"type": "law",
+"text": "Children aged six to fourteen gained a legal right to free schooling.",
+"link": "policies/right-to-education",
+"cites": [
+"w:Right of Children to Free and Compulsory Education Act, 2009"
+]
+},
+{
+"id": "2010-11-16-audit-report-on-2g-spectrum-tabled-in-parliament",
+"date": "2010-11-16",
+"title": "Audit report on 2G spectrum tabled in Parliament",
+"type": "crisis",
+"text": "The Comptroller and Auditor General put the presumed loss at up to ₹1.76 lakh crore. All the accused in the main case were acquitted in 2017.",
+"link": "history/anti-corruption-movement",
+"cites": [
+"w:2G spectrum case"
+]
+},
+{
+"id": "2011-04-05-anna-hazare-begins-a-fast-for-a-lokpal",
+"date": "2011-04-05",
+"title": "Anna Hazare begins a fast for a Lokpal",
+"type": "movement",
+"text": "The campaign demanded an independent anti-corruption body. Parliament passed a Lokpal law in December 2013.",
+"units": [
+"delhi"
+],
+"link": "history/anti-corruption-movement",
+"cites": [
+"w:2011 Indian anti-corruption movement"
+]
+},
+{
+"id": "2011-05-20-mamata-banerjee-takes-office-in-west-bengal",
+"date": "2011-05-20",
+"title": "Mamata Banerjee takes office in West Bengal",
+"type": "government",
+"text": "The Trinamool Congress ended 34 years of Left Front government.",
+"units": [
+"west-bengal"
+],
+"link": "states/west-bengal",
+"cites": [
+"w:Mamata Banerjee"
+]
+},
+{
+"id": "2012-11-26-aam-aadmi-party-launched",
+"date": "2012-11-26",
+"title": "Aam Aadmi Party launched",
+"type": "party",
+"text": "Arvind Kejriwal and others from the anti-corruption movement formed the party.",
+"units": [
+"delhi"
+],
+"link": "parties/aap",
+"cites": [
+"w:Aam Aadmi Party"
+]
+},
+{
+"id": "2012-12-16-gang-rape-in-delhi-leads-to-nationwide-protests",
+"date": "2012-12-16",
+"title": "Gang rape in Delhi leads to nationwide protests",
+"type": "movement",
+"text": "The victim died on 29 December. Parliament toughened the criminal law in 2013 after a report by the Justice Verma committee.",
+"units": [
+"delhi"
+],
+"link": "movements/womens-movement",
+"cites": [
+"w:2012 Delhi gang rape and murder"
+]
+},
+{
+"id": "2013-07-05-food-security-ordinance-issued",
+"date": "2013-07-05",
+"title": "Food security ordinance issued",
+"type": "law",
+"text": "Parliament passed the National Food Security Act in September. It covers up to two thirds of the population.",
+"link": "policies/food-security",
+"cites": [
+"w:National Food Security Act, 2013"
+]
+},
+{
+"id": "2013-12-28-arvind-kejriwal-becomes-chief-minister-of-delhi",
+"date": "2013-12-28",
+"title": "Arvind Kejriwal becomes Chief Minister of Delhi",
+"type": "government",
+"text": "The new party governed for 49 days and returned with 67 of 70 seats in 2015.",
+"units": [
+"delhi"
+],
+"link": "states/delhi",
+"cites": [
+"w:Arvind Kejriwal"
+]
+},
+{
+"id": "2014-02-18-lok-sabha-passes-the-andhra-pradesh-reorganisation-bill",
+"date": "2014-02-18",
+"title": "Lok Sabha passes the Andhra Pradesh Reorganisation Bill",
+"type": "reorganisation",
+"text": "The Bill was passed amid disorder in the House, with live television coverage interrupted.",
+"units": [
+"telangana",
+"andhra-pradesh"
+],
+"link": "history/telangana",
+"cites": [
+"w:Andhra Pradesh Reorganisation Act, 2014"
+]
+},
+{
+"id": "2014-05-26-narendra-modi-becomes-prime-minister",
+"date": "2014-05-26",
+"title": "Narendra Modi becomes Prime Minister",
+"type": "government",
+"text": "The Bharatiya Janata Party had won 282 seats, the first single-party majority since 1984.",
+"units": [
+"delhi"
+],
+"link": "elections/2014",
+"cites": [
+"w:Narendra Modi"
+]
+},
+{
+"id": "2014-06-02-telangana-becomes-the-29th-state",
+"date": "2014-06-02",
+"title": "Telangana becomes the 29th state",
+"type": "reorganisation",
+"text": "K. Chandrashekar Rao was the first Chief Minister.",
+"units": [
+"telangana",
+"andhra-pradesh"
+],
+"link": "history/telangana",
+"cites": [
+"w:Telangana"
+]
+},
+{
+"id": "2014-08-28-jan-dhan-yojana-launched",
+"date": "2014-08-28",
+"title": "Jan Dhan Yojana launched",
+"type": "economy",
+"text": "The programme set out to give every household a bank account.",
+"link": "policies/jan-dhan",
+"cites": [
+"w:Pradhan Mantri Jan Dhan Yojana"
+]
+},
+{
+"id": "2015-01-01-niti-aayog-replaces-the-planning-commission",
+"date": "2015-01-01",
+"title": "NITI Aayog replaces the Planning Commission",
+"type": "government",
+"text": "The new body advises governments but does not allocate funds.",
+"link": "history/planning-commission",
+"cites": [
+"w:NITI Aayog"
+]
+},
+{
+"id": "2015-08-01-land-boundary-agreement-with-bangladesh-carried-out",
+"date": "2015-08-01",
+"title": "Land boundary agreement with Bangladesh carried out",
+"type": "reorganisation",
+"text": "The two countries exchanged 162 enclaves after the Hundredth Amendment.",
+"units": [
+"west-bengal",
+"assam",
+"meghalaya",
+"tripura"
+],
+"link": "states/west-bengal",
+"cites": [
+"w:India–Bangladesh enclaves"
+]
+},
+{
+"id": "2015-10-16-judicial-appointments-commission-struck-down",
+"date": "2015-10-16",
+"title": "Judicial appointments commission struck down",
+"type": "court",
+"text": "The Supreme Court held that the Ninety-ninth Amendment damaged the independence of the judiciary.",
+"link": "cases/njac",
+"cites": [
+"w:National Judicial Appointments Commission"
+]
+},
+{
+"id": "2016-03-16-lok-sabha-passes-the-aadhaar-bill",
+"date": "2016-03-16",
+"title": "Lok Sabha passes the Aadhaar Bill",
+"type": "law",
+"text": "The law gave statutory backing to the biometric identity number. It was passed as a money bill, which the opposition disputed.",
+"link": "policies/aadhaar",
+"cites": [
+"w:Aadhaar"
+]
+},
+{
+"id": "2016-11-08-500-and-1-000-notes-withdrawn",
+"date": "2016-11-08",
+"title": "₹500 and ₹1,000 notes withdrawn",
+"type": "economy",
+"text": "Narendra Modi announced that notes making up about 86 per cent of the currency by value would cease to be legal tender at midnight.",
+"link": "history/demonetisation",
+"cites": [
+"w:2016 Indian banknote demonetisation"
+]
+},
+{
+"id": "2017-07-01-goods-and-services-tax-begins",
+"date": "2017-07-01",
+"title": "Goods and Services Tax begins",
+"type": "economy",
+"text": "The tax replaced many central and state taxes. Rates are recommended by a council of the Centre and the states.",
+"link": "policies/gst",
+"cites": [
+"w:Goods and Services Tax (India)"
+]
+},
+{
+"id": "2017-08-22-instant-triple-talaq-held-invalid",
+"date": "2017-08-22",
+"title": "Instant triple talaq held invalid",
+"type": "court",
+"text": "The Supreme Court ruled by 3 to 2. Parliament made the practice a criminal offence in 2019.",
+"link": "cases/shayara-bano",
+"cites": [
+"w:Triple talaq in India"
+]
+},
+{
+"id": "2017-08-24-right-to-privacy-recognised",
+"date": "2017-08-24",
+"title": "Right to privacy recognised",
+"type": "court",
+"text": "Nine judges held without dissent that privacy is a fundamental right.",
+"link": "cases/puttaswamy",
+"cites": [
+"w:Puttaswamy v. Union of India"
+]
+},
+{
+"id": "2018-09-06-section-377-read-down",
+"date": "2018-09-06",
+"title": "Section 377 read down",
+"type": "court",
+"text": "Five judges held that consensual same-sex relations between adults are not a crime.",
+"link": "cases/navtej-johar",
+"cites": [
+"w:Navtej Singh Johar v. Union of India"
+]
+},
+{
+"id": "2019-01-12-ten-per-cent-quota-for-economically-weaker-sections",
+"date": "2019-01-12",
+"title": "Ten per cent quota for economically weaker sections",
+"type": "constitution",
+"text": "The One Hundred and Third Amendment received the President’s assent. The Supreme Court upheld it in 2022 by 3 to 2.",
+"link": "policies/reservations",
+"cites": [
+"w:One Hundred and Third Amendment of the Constitution of India"
+]
+},
+{
+"id": "2019-02-14-pulwama-attack",
+"date": "2019-02-14",
+"title": "Pulwama attack",
+"type": "conflict",
+"text": "A suicide bombing killed 40 members of the Central Reserve Police Force. India carried out an air strike at Balakot in Pakistan on 26 February.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "history/pulwama-balakot",
+"cites": [
+"w:2019 Pulwama attack"
+]
+},
+{
+"id": "2019-05-23-national-democratic-alliance-re-elected",
+"date": "2019-05-23",
+"title": "National Democratic Alliance re-elected",
+"type": "election",
+"text": "The Bharatiya Janata Party won 303 seats.",
+"link": "elections/2019",
+"cites": [
+"w:2019 Indian general election"
+]
+},
+{
+"id": "2019-08-05-special-status-of-jammu-and-kashmir-revoked",
+"date": "2019-08-05",
+"title": "Special status of Jammu and Kashmir revoked",
+"type": "constitution",
+"text": "A presidential order applied the whole Constitution to the state. Parliament voted to divide it into two Union Territories.",
+"units": [
+"jammu-and-kashmir",
+"ladakh"
+],
+"link": "history/article-370",
+"cites": [
+"w:Revocation of the special status of Jammu and Kashmir"
+]
+},
+{
+"id": "2019-11-09-supreme-court-awards-the-ayodhya-site-for-a-temple",
+"date": "2019-11-09",
+"title": "Supreme Court awards the Ayodhya site for a temple",
+"type": "court",
+"text": "Five judges ruled without dissent, ordered another five acres for a mosque and said the 1992 demolition had broken the law.",
+"units": [
+"uttar-pradesh"
+],
+"link": "cases/ayodhya-verdict",
+"cites": [
+"w:2019 Supreme Court verdict on Ayodhya dispute"
+]
+},
+{
+"id": "2019-12-11-parliament-passes-the-citizenship-amendment-bill",
+"date": "2019-12-11",
+"title": "Parliament passes the Citizenship Amendment Bill",
+"type": "law",
+"text": "It offers a faster route to citizenship for six religious groups from three neighbouring countries. Protests followed across the country.",
+"link": "history/citizenship-amendment",
+"cites": [
+"w:Citizenship (Amendment) Act, 2019"
+]
+},
+{
+"id": "2020-02-23-riots-in-north-east-delhi",
+"date": "2020-02-23",
+"title": "Riots in North East Delhi",
+"type": "conflict",
+"text": "Fifty-three people were killed, about two thirds of them Muslims.",
+"units": [
+"delhi"
+],
+"link": "history/citizenship-amendment",
+"cites": [
+"w:2020 Delhi riots"
+]
+},
+{
+"id": "2020-03-25-nationwide-covid-19-lockdown-begins",
+"date": "2020-03-25",
+"title": "Nationwide COVID-19 lockdown begins",
+"type": "crisis",
+"text": "The first lockdown was announced for 21 days and extended until the end of May. Large numbers of migrant workers left the cities.",
+"link": "history/covid-19",
+"cites": [
+"w:COVID-19 lockdown in India"
+]
+},
+{
+"id": "2020-06-15-indian-soldiers-killed-in-the-galwan-valley",
+"date": "2020-06-15",
+"title": "Indian soldiers killed in the Galwan Valley",
+"type": "conflict",
+"text": "Twenty Indian soldiers and at least four Chinese soldiers died in hand-to-hand fighting.",
+"units": [
+"ladakh"
+],
+"link": "contemporary/india-china-border",
+"cites": [
+"w:2020–2021 China–India skirmishes"
+]
+},
+{
+"id": "2020-09-27-farm-laws-receive-assent",
+"date": "2020-09-27",
+"title": "Farm laws receive assent",
+"type": "law",
+"text": "Farmers camped at the borders of Delhi from 26 November. The laws were withdrawn a year later.",
+"units": [
+"punjab",
+"haryana",
+"uttar-pradesh"
+],
+"link": "history/farm-laws",
+"cites": [
+"w:2020 Indian agriculture acts"
+]
+},
+{
+"id": "2021-11-19-prime-minister-announces-repeal-of-the-farm-laws",
+"date": "2021-11-19",
+"title": "Prime Minister announces repeal of the farm laws",
+"type": "government",
+"text": "Parliament passed the repeal bill on 29 November.",
+"units": [
+"punjab",
+"haryana",
+"uttar-pradesh"
+],
+"link": "history/farm-laws",
+"cites": [
+"w:2020–2021 Indian farmers' protest"
+]
+},
+{
+"id": "2022-07-25-droupadi-murmu-becomes-president",
+"date": "2022-07-25",
+"title": "Droupadi Murmu becomes President",
+"type": "government",
+"text": "Murmu is the first person from a tribal community to hold the office.",
+"units": [
+"delhi"
+],
+"link": "people/droupadi-murmu",
+"cites": [
+"w:Droupadi Murmu"
+]
+},
+{
+"id": "2023-05-03-ethnic-violence-begins-in-manipur",
+"date": "2023-05-03",
+"title": "Ethnic violence begins in Manipur",
+"type": "conflict",
+"text": "Fighting between Meitei and Kuki-Zo groups killed more than 250 people and displaced about 60,000.",
+"units": [
+"manipur"
+],
+"link": "history/manipur-violence",
+"cites": [
+"w:2023–2026 Manipur conflict"
+]
+},
+{
+"id": "2023-05-28-new-parliament-building-opened",
+"date": "2023-05-28",
+"title": "New Parliament building opened",
+"type": "government",
+"text": "Many opposition parties stayed away because the President had not been asked to open it.",
+"units": [
+"delhi"
+],
+"link": "parliament/buildings",
+"cites": [
+"w:Parliament House, New Delhi"
+]
+},
+{
+"id": "2023-09-28-women-s-reservation-amendment-receives-assent",
+"date": "2023-09-28",
+"title": "Women’s reservation amendment receives assent",
+"type": "constitution",
+"text": "The One Hundred and Sixth Amendment reserves a third of seats in the Lok Sabha and the assemblies. It takes effect after a census and delimitation.",
+"link": "constitution/womens-reservation",
+"cites": [
+"w:One Hundred and Sixth Amendment of the Constitution of India"
+]
+},
+{
+"id": "2023-12-11-supreme-court-upholds-the-end-of-article-370-s-special-statu",
+"date": "2023-12-11",
+"title": "Supreme Court upholds the end of Article 370’s special status",
+"type": "court",
+"text": "Five judges ruled without dissent and asked for assembly elections by 30 September 2024.",
+"units": [
+"jammu-and-kashmir",
+"ladakh"
+],
+"link": "cases/article-370-verdict",
+"cites": [
+"w:Article 370 of the Constitution of India"
+]
+},
+{
+"id": "2024-01-22-ram-temple-consecrated-at-ayodhya",
+"date": "2024-01-22",
+"title": "Ram temple consecrated at Ayodhya",
+"type": "society",
+"text": "The Prime Minister took part in the ceremony. Several opposition parties declined to attend.",
+"units": [
+"uttar-pradesh"
+],
+"link": "history/ayodhya",
+"cites": [
+"w:Ram Mandir"
+]
+},
+{
+"id": "2024-02-15-electoral-bonds-struck-down",
+"date": "2024-02-15",
+"title": "Electoral bonds struck down",
+"type": "court",
+"text": "The Supreme Court held that anonymous donations to parties violate voters’ right to information.",
+"link": "history/electoral-bonds",
+"cites": [
+"w:Electoral bonds"
+]
+},
+{
+"id": "2024-03-11-rules-for-the-citizenship-law-notified",
+"date": "2024-03-11",
+"title": "Rules for the citizenship law notified",
+"type": "law",
+"text": "The rules came more than four years after the Act.",
+"link": "history/citizenship-amendment",
+"cites": [
+"w:Citizenship (Amendment) Act, 2019"
+]
+},
+{
+"id": "2024-06-09-narendra-modi-sworn-in-for-a-third-term",
+"date": "2024-06-09",
+"title": "Narendra Modi sworn in for a third term",
+"type": "government",
+"text": "The Bharatiya Janata Party won 240 seats and depends on allies for a majority.",
+"units": [
+"delhi"
+],
+"link": "contemporary/coalition-government-2024",
+"cites": [
+"w:Third Modi ministry"
+]
+},
+{
+"id": "2024-07-01-new-criminal-codes-take-effect",
+"date": "2024-07-01",
+"title": "New criminal codes take effect",
+"type": "law",
+"text": "Three Acts replaced the Penal Code, the Code of Criminal Procedure and the Evidence Act.",
+"link": "policies/criminal-law-2023",
+"cites": [
+"w:Bharatiya Nyaya Sanhita, 2023"
+]
+},
+{
+"id": "2024-08-01-states-allowed-to-sub-classify-scheduled-castes",
+"date": "2024-08-01",
+"title": "States allowed to sub-classify Scheduled Castes",
+"type": "court",
+"text": "Seven judges ruled by 6 to 1 that states may divide the list to reach the most disadvantaged groups.",
+"units": [
+"punjab"
+],
+"link": "policies/reservations",
+"cites": [
+"w:State of Punjab v. Davinder Singh"
+]
+},
+{
+"id": "2024-12-17-simultaneous-elections-bill-introduced",
+"date": "2024-12-17",
+"title": "Simultaneous elections bill introduced",
+"type": "constitution",
+"text": "The One Hundred and Twenty-ninth Amendment Bill was sent to a joint committee.",
+"link": "contemporary/simultaneous-elections",
+"cites": [
+"w:One Nation, One Election"
+]
+},
+{
+"id": "2025-02-13-president-s-rule-in-manipur",
+"date": "2025-02-13",
+"title": "President’s Rule in Manipur",
+"type": "government",
+"text": "The Chief Minister, N. Biren Singh, had resigned four days earlier.",
+"units": [
+"manipur"
+],
+"link": "history/manipur-violence",
+"cites": [
+"w:N. Biren Singh"
+]
+},
+{
+"id": "2025-04-08-supreme-court-limits-how-long-a-governor-can-hold-a-bill",
+"date": "2025-04-08",
+"title": "Supreme Court limits how long a Governor can hold a Bill",
+"type": "court",
+"text": "In November the Court advised, on a reference by the President, that fixed time limits cannot be imposed.",
+"units": [
+"tamil-nadu"
+],
+"link": "centre-state/governors",
+"cites": [
+"w:State of Tamil Nadu v. Governor of Tamil Nadu"
+]
+},
+{
+"id": "2025-04-22-attack-on-tourists-near-pahalgam",
+"date": "2025-04-22",
+"title": "Attack on tourists near Pahalgam",
+"type": "conflict",
+"text": "Gunmen killed 26 people. India struck sites in Pakistan on 7 May and the two countries fought for four days.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "contemporary/operation-sindoor",
+"cites": [
+"w:2025 Pahalgam attack"
+]
+},
+{
+"id": "2025-04-30-caste-to-be-counted-in-the-next-census",
+"date": "2025-04-30",
+"title": "Caste to be counted in the next census",
+"type": "government",
+"text": "The Cabinet agreed to include caste in the census, the first full count since 1931.",
+"link": "contemporary/caste-census",
+"cites": [
+"w:2027 census of India"
+]
+},
+{
+"id": "2025-07-21-vice-president-jagdeep-dhankhar-resigns",
+"date": "2025-07-21",
+"title": "Vice-President Jagdeep Dhankhar resigns",
+"type": "government",
+"text": "C. P. Radhakrishnan was elected to the office on 9 September.",
+"units": [
+"delhi"
+],
+"link": "people/jagdeep-dhankhar",
+"cites": [
+"w:Jagdeep Dhankhar"
+]
+},
+{
+"id": "2025-11-14-national-democratic-alliance-wins-bihar",
+"date": "2025-11-14",
+"title": "National Democratic Alliance wins Bihar",
+"type": "election",
+"text": "The alliance won 202 of 243 seats.",
+"units": [
+"bihar"
+],
+"link": "states/bihar",
+"cites": [
+"w:2025 Bihar Legislative Assembly election"
+]
+},
+{
+"id": "2026-01-19-nitin-nabin-becomes-president-of-the-bharatiya-janata-party",
+"date": "2026-01-19",
+"title": "Nitin Nabin becomes president of the Bharatiya Janata Party",
+"type": "party",
+"text": "Nabin followed J. P. Nadda in the post.",
+"units": [
+"bihar"
+],
+"link": "parties/bjp",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-01-28-ajit-pawar-dies",
+"date": "2026-01-28",
+"title": "Ajit Pawar dies",
+"type": "government",
+"text": "Pawar was Deputy Chief Minister of Maharashtra and led the recognised Nationalist Congress Party.",
+"units": [
+"maharashtra"
+],
+"link": "people/ajit-pawar",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-02-04-elected-government-returns-in-manipur",
+"date": "2026-02-04",
+"title": "Elected government returns in Manipur",
+"type": "government",
+"text": "Yumnam Khemchand Singh became Chief Minister and President’s Rule ended after almost a year.",
+"units": [
+"manipur"
+],
+"link": "history/manipur-violence",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-03-11-motion-to-remove-speaker-om-birla-defeated",
+"date": "2026-03-11",
+"title": "Motion to remove Speaker Om Birla defeated",
+"type": "government",
+"text": "The opposition had accused the Speaker of partiality.",
+"units": [
+"delhi"
+],
+"link": "parliament/speaker",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-03-30-government-declares-the-naxalite-insurgency-over",
+"date": "2026-03-30",
+"title": "Government declares the Naxalite insurgency over",
+"type": "conflict",
+"text": "The Union Home Minister announced it to Parliament one day before the government’s own deadline.",
+"units": [
+"chhattisgarh",
+"jharkhand"
+],
+"link": "movements/naxalism",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-04-17-delimitation-amendment-fails-in-the-lok-sabha",
+"date": "2026-04-17",
+"title": "Delimitation amendment fails in the Lok Sabha",
+"type": "constitution",
+"text": "The Constitution (One Hundred and Thirty-first Amendment) Bill did not get the two-thirds majority it needed.",
+"link": "contemporary/delimitation",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-05-09-suvendu-adhikari-becomes-chief-minister-of-west-bengal",
+"date": "2026-05-09",
+"title": "Suvendu Adhikari becomes Chief Minister of West Bengal",
+"type": "government",
+"text": "The Bharatiya Janata Party had won the state for the first time, with 208 seats.",
+"units": [
+"west-bengal"
+],
+"link": "states/west-bengal",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-05-10-c-joseph-vijay-becomes-chief-minister-of-tamil-nadu",
+"date": "2026-05-10",
+"title": "C. Joseph Vijay becomes Chief Minister of Tamil Nadu",
+"type": "government",
+"text": "The actor’s new party, Tamilaga Vettri Kazhagam, ended almost six decades of rule by the two main Dravidian parties.",
+"units": [
+"tamil-nadu"
+],
+"link": "states/tamil-nadu",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-05-18-v-d-satheesan-becomes-chief-minister-of-kerala",
+"date": "2026-05-18",
+"title": "V. D. Satheesan becomes Chief Minister of Kerala",
+"type": "government",
+"text": "The United Democratic Front returned to power after ten years in opposition.",
+"units": [
+"kerala"
+],
+"link": "states/kerala",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-05-27-supreme-court-upholds-the-special-revision-of-voter-lists",
+"date": "2026-05-27",
+"title": "Supreme Court upholds the special revision of voter lists",
+"type": "court",
+"text": "The Court accepted the Election Commission’s power to carry out the Special Intensive Revision.",
+"link": "contemporary/special-intensive-revision",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-07-01-new-rural-employment-law-replaces-the-guarantee-of-2005",
+"date": "2026-07-01",
+"title": "New rural employment law replaces the guarantee of 2005",
+"type": "law",
+"text": "The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act took over from the earlier scheme.",
+"link": "policies/mgnrega",
+"cites": [
+"w:2026 in India"
+]
+},
+{
+"id": "2026-08-25-kerala-is-renamed-keralam",
+"date": "2026-08-25",
+"title": "Kerala is renamed Keralam",
+"type": "reorganisation",
+"text": "The change was made by an Act of Parliament after two resolutions of the state assembly.",
+"units": [
+"kerala"
+],
+"link": "states/kerala",
+"cites": [
+"w:2026 in India"
+]
+}
+]

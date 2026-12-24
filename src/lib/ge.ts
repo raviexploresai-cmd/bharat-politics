@@ -41,7 +41,7 @@ export function groups(g: GE, top = 7) {
   const head = real.slice(0, top).map((p) => ({ id: p[0], abbr: party(p[0]).abbr || party(p[0]).name, name: party(p[0]).name, color: party(p[0]).color, seats: p[2] }));
   const rest = real.slice(top).reduce((a, p) => a + p[2], 0);
   if (rest) head.push({ id: '_rest', abbr: 'Others', name: 'Other parties', color: '#8f8a80', seats: rest });
-  if (ind && ind[2]) head.push({ id: 'ind', abbr: 'Independents', name: 'Independents', color: '#cfc6b2', seats: ind[2] });
+  if (ind && ind[2]) head.push({ id: 'ind', abbr: 'Ind.', name: 'Independents', color: '#cfc6b2', seats: ind[2] });
   return head;
 }
 

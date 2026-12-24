@@ -4,7 +4,7 @@ Input: a clone of github.com/sameerumralkar/india-lok-sabha-results (MIT), whose
 the Election Commission report each seat was parsed from. Output: src/data/elections/*.json (build time)
 and public/data/{ge,ae}/*.json (loaded by the explorers).
 """
-import csv, gzip, json, os, re, sys, collections
+import difflib, csv, gzip, json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from partymap import eci, registry, ROOT
 SRC = sys.argv[1] if len(sys.argv) > 1 else '/home/user/sameerumralkar/india-lok-sabha-results/data'
@@ -19,12 +19,16 @@ def unit(s): return UNIT.get(s) or slug(s)
 
 SMALL = {'and','of','the','alias','urf','de','da','e'}
 KEEP = {'II','III','IV','VIII'}
+# table headings that the PDF transcription ran into the last name on a page
+JUNK = re.compile(r'\s*(?:%\s*Votes\b|\bCand Sl\b|\bCandidate Name\b|\bSex Age Category\b|\bGeneral Postal Total\b).*$', re.I | re.S)
 def person(n, year):
+    n = JUNK.sub('', n)
     n = re.sub(r'\s+', ' ', n.replace('\n', ' ')).strip(' .,')
+    n = re.sub(r'^\d{1,2}[ .)]+(?=[A-Za-z(])', '', n)   # serial number
     if ',' in n and int(year) <= 1962:
         a, b = n.split(',', 1); n = b.strip() + ' ' + a.strip()
     n = re.sub(r'\((?:[^)]*(?:WINNER|ELECTED)[^)]*)\)', '', n)
-    n = re.sub(r'^(?:SHRI|SMT|SH|KUM|KUMARI|SRI|MR|MRS|MS|THIRU|TMT|ADV|ADVOCATE)[\. ]+(?=\w)', '', n, flags=re.I)
+    n = re.sub(r'^(?:SHRI|SMT|SH|KUM|KUMARI|SRI|MR|MRS|MS|THIRU|TMT|ADV|ADVOCATE)[\. :]+(?=\w)', '', n, flags=re.I).replace('Prof:', 'Prof.')
     def w(t):
         if not t: return t
         if t.upper() in KEEP: return t.upper()
@@ -41,10 +45,11 @@ def person(n, year):
     s = re.sub(r"'S\b", "'s", s)
     return s[:1].upper() + s[1:]
 def place(n):
+    n = JUNK.sub('', n)
     n = re.sub(r'\s*\((SC|ST|GEN|BL|S\.C\.|S\.T\.)\)\s*$', '', n.strip(), flags=re.I)
     n = re.sub(r'\s+', ' ', n)
     s = ' '.join(re.sub(r"(^|[-(/'.])([a-z])", lambda m: m.group(1) + m.group(2).upper(), t.lower()) for t in n.split(' '))
-    return s
+    return re.sub(r'(?<![A-Za-z])(Ii|Iii|Iv|Vi|Vii|Viii)(?![A-Za-z])', lambda m: m[1].upper(), re.sub(r'\b([IV])(?: ([IV]))(?: ([IV]))?$', lambda m: ''.join(x for x in m.groups() if x), s))
 
 names = collections.defaultdict(collections.Counter)
 import sqlite3
@@ -68,11 +73,28 @@ def pid(code, year, state):
         auto[i] = dict(id=i, abbr=code, name=nm, color='#a8a294', founded=None, ended=None, family='minor', auto=True)
     return i
 
+def bare(n): return re.sub(r'\((sc|st|gen)\)|[^a-z]', '', n.lower())
+class Cands(dict):
+    """Candidate rows by (year, state, seat number). Where the source gives two seats one number, rows are told apart by name."""
+    def of(self, y, st, c, nk):
+        rows = self.get((y, st, int(c[nk + '_no'])), [])
+        names = {bare(r[nk + '_name']) for r in rows if r.get(nk + '_name')}
+        return rows if len(names) < 2 else [r for r in rows if bare(r[nk + '_name']) == bare(c[nk + '_name'])]
 def load(cand_iter, cons_iter, key):
-    C = collections.defaultdict(list)
-    for r in cand_iter: C[(r['year'], r['state'], int(r[key]))].append(r)
-    E = collections.defaultdict(list)
+    C = Cands()
+    for r in cand_iter: C.setdefault((r['year'], r['state'], int(r[key])), []).append(r)
+    E = collections.defaultdict(list); nk = key[:2]
     for r in cons_iter: E[(r['year'], r['state'])].append(r)
+    # the same seat listed twice under two spellings, once without any votes: keep the row that has the votes
+    for (y, st), cons in E.items():
+        byno = collections.defaultdict(list)
+        for c in cons: byno[int(c[key])].append(c)
+        for no, cs in byno.items():
+            full = [c for c in cs if num(c['valid_votes'])]
+            for c in cs:
+                if len(cs) > 1 and full and not num(c['valid_votes']) and any(difflib.SequenceMatcher(None, bare(c[nk + '_name']), bare(f[nk + '_name'])).ratio() > .6 for f in full):
+                    cons.remove(c); C[(y, st, no)] = [r for r in C[(y, st, no)] if bare(r[nk + '_name']) != bare(c[nk + '_name'])]
+                    print('dropped duplicate', y, st, no, c[nk + '_name'], '| kept', full[0][nk + '_name'])
     return C, E
 
 def seat(rows, c, nk, year, state):
@@ -99,6 +121,24 @@ def party_table(rows, year, state=None):
     T = sorted(A.values(), key=lambda a: (-a[2], -a[3]))
     return [a + [round(100 * a[3] / tot, 2) if tot else None] for a in T], tot
 
+FIXES = {(f['u'], f['key']): f for f in json.load(open(os.path.join(ROOT, 'data/curated/assembly-fixes.json')))}
+def apply_fix(rec, f):
+    """Corrections with a stated reason; every one is printed on the page of the election."""
+    row = {p[0]: p for p in rec['parties']}
+    def get(p):
+        assert p in reg or p in auto, p
+        if p not in row: row[p] = [p, 0, 0, 0, None]; rec['parties'].append(row[p])
+        return row[p]
+    for a, b, n in f.get('move', []):   # winners listed under another label; votes cannot be split
+        get(a)[2] -= n; get(b)[2] += n; row[a][3] = row[b][3] = 0; row[a][4] = row[b][4] = None; row[b][1] = 0
+    for p, n in f.get('add', []): get(p)[2] += n
+    for p, n in f.get('won', {}).items(): get(p)[2] = n
+    if 'seats' in f: rec['seats'] = f['seats']
+    rec['note'] = f['note']
+    if 'wiki' in f: rec['wiki'] = f['wiki']
+    rec['parties'].sort(key=lambda a: (-a[2], -a[3]))
+    if f.get('won') or f.get('add') or 'seats' in f: assert sum(p[2] for p in rec['parties']) == rec['seats'], (f['u'], f['key'], sum(p[2] for p in rec['parties']), rec['seats'])
+
 def main():
     # ---------------------------------------------------------------- general elections
     # polls deferred to 1985 (Assam, Punjab) and 1992 (Punjab) belong to the 1984 and 1991 general elections
@@ -111,7 +151,7 @@ def main():
     for c in fix['general']:
         tot = sum(x[2] for x in c['candidates']); y, st = c['year'], c['state']
         E[(y, st)].append(dict(c, reserved='GEN', seats='1', valid_votes=str(tot)))
-        C[(y, st, int(c['pc_no']))] = [dict(year=y, state=st, party=p, candidate=n, votes=str(v), vote_share=str(100 * v / tot), won=str(w), uncontested='0') for n, p, v, w in c['candidates']]
+        C[(y, st, int(c['pc_no']))] = [dict(year=y, state=st, party=p, pc_name=c['pc_name'], candidate=n, votes=str(v), vote_share=str(100 * v / tot), won=str(w), uncontested='0') for n, p, v, w in c['candidates']]
     years = sorted({y for y, _ in E}); ge = []
     summ = {r['year']: r for r in csv.DictReader(open(SRC + '/election_summary.csv'))}
     byyear = collections.defaultdict(list)
@@ -121,7 +161,7 @@ def main():
         states = []; pcs = []; srcs = collections.Counter()
         for (yy, st), cons in sorted(E.items()):
             if yy != y: continue
-            rows = [r for c in cons for r in C[(y, st, int(c['pc_no']))]]
+            rows = [r for c in cons for r in C.of(y, st, c, 'pc')]
             t, tv = party_table(rows, y)
             el = sum(num(c['electors']) or 0 for c in cons)
             vo = sum(num(c['voters']) or 0 for c in cons)
@@ -130,7 +170,7 @@ def main():
                                p=[a for a in t if a[2] > 0 or (a[4] or 0) >= 0.5]))
             for c in sorted(cons, key=lambda c: int(c['pc_no'])):
                 srcs[c['source']] += 1
-                pcs.append([unit(st), seat(C[(y, st, int(c['pc_no']))], c, 'pc', y, st)])
+                pcs.append([unit(st), seat(C.of(y, st, c, 'pc'), c, 'pc', y, st)])
         extra = [c for c in fix['general'] if c['year'] == y]; O = fix['official'].get(y, {})
         rec = dict(year=int(y), ls=int(S['lok_sabha']), seats=int(S['seats']) + len(extra), constituencies=int(S['constituencies']) + len(extra), candidates=int(S['candidates']) + sum(len(c['candidates']) for c in extra),
                    electors=O.get('electors', int(S['electors'])), valid=tot, turnout=None if y in ('1951', '1957') else O.get('turnout', float(S['turnout'])),
@@ -146,7 +186,7 @@ def main():
         if m and 'multi-member seat' not in m.group(3): notes[(m.group(2), m.group(1))].append(m.group(3))
     ae = []
     def emit(y, st, cons, name=None, label=None, renum=0):
-        rows = [r for c in cons for r in C[(y, st, int(c['ac_no']))]]
+        rows = [r for c in cons for r in C.of(y, st, c, 'ac')]
         t, tv = party_table(rows, y, st); el = sum(num(c['electors']) or 0 for c in cons)
         multi = any(int(c['seats'] or 1) > 1 for c in cons)
         cc = [c for c in cons if num(c['voters']) and num(c['electors'])]
@@ -156,8 +196,13 @@ def main():
                    parties=[a for a in t if a[2] > 0 or (a[4] or 0) >= 0.5], source=collections.Counter(c['source'] for c in cons).most_common(1)[0][0])
         if notes.get((y, st)): rec['notes'] = notes[(y, st)]
         if label: rec['label'] = label
+        fx = FIXES.pop((u, str(y)), None)
+        if fx: apply_fix(rec, fx)
         ae.append(rec)
-        acs = [seat(C[(y, st, int(c['ac_no']))], c, 'ac', y, st) for c in sorted(cons, key=lambda c: int(c['ac_no']))]
+        acs = [seat(C.of(y, st, c, 'ac'), c, 'ac', y, st) for c in sorted(cons, key=lambda c: int(c['ac_no']))]
+        for a in acs:
+            new = (fx or {}).get('relabel', {}); w = a['w'][0] if a['w'] else None
+            if w and w[1] == 'ind' and (a['name'] in new or '*' in new): w[1] = new.get(a['name']) or new['*']
         json.dump(dict(**rec, acs=acs), open(f'{OUT_P}/ae/{u}-{y}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     for (y, st), cons in sorted(E.items(), key=lambda x: (x[0][1], x[0][0])):
         if st == 'Andhra Pradesh' and y == '2014':
@@ -165,6 +210,15 @@ def main():
         elif st == 'Andhra Pradesh' and y == '1955': emit(y, st, cons, name='Andhra State')
         elif st == 'Bombay' and y == '1957': emit(y, st, cons, label='bilingual Bombay')
         else: emit(y, st, cons)
+    # elections the dataset lacks: party totals entered by hand, no constituency table
+    for x in json.load(open(os.path.join(ROOT, 'data/curated/assembly-extra.json')))['elections']:
+        assert sum(p[2] for p in x['p']) == x['seats'], (x['u'], x['year'])
+        for p in x['p']: assert p[0] in reg, p[0]
+        rec = dict(u=x['u'], name=x['u'], year=x['year'], seats=x['seats'], parties=x['p'], turnout=x.get('turnout'), wiki=x['w'], extra=1)
+        rec.update({k: x[k] for k in ('key', 'label', 'note') if k in x and x.get(k) != str(x['year'])})
+        ae.append(rec)
+    assert not FIXES, FIXES
+    ae.sort(key=lambda r: (r['u'], r['year'], r.get('key', '~')))
     json.dump(ae, open(OUT_B + '/assembly.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     used = {a[0] for r in ge + ae for a in r['parties']}
     P = {**reg, **{k: v for k, v in auto.items()}}

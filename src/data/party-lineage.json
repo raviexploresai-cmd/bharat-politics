@@ -1,0 +1,2052 @@
+{
+"parties": [
+{
+"id": "inc",
+"name": "Indian National Congress",
+"abbr": "INC",
+"family": "congress",
+"start": 1885,
+"end": null,
+"page": true,
+"color": "#2a6fb0",
+"how": "",
+"note": "Founded in Bombay in December 1885. After the 1969 and 1978 splits the faction led by Indira Gandhi kept the name: ECI listed it as Congress (R) in 1969–71 and Congress (I) from 1978, and simply as INC again from 1984."
+},
+{
+"id": "n-ext",
+"name": "Extremists (Garam Dal)",
+"abbr": "",
+"family": "congress",
+"start": 1907,
+"end": 1916,
+"page": false,
+"color": "#8f8a80",
+"how": "reunited with Congress at Lucknow",
+"note": "Tilak, Lajpat Rai and Bipin Chandra Pal's wing, separated from the Moderates at the Surat session."
+},
+{
+"id": "n-swaraj",
+"name": "Swaraj Party",
+"abbr": "",
+"family": "congress",
+"start": 1923,
+"end": 1935,
+"page": false,
+"color": "#8f8a80",
+"how": "folded back into Congress",
+"note": "Formed inside Congress by C. R. Das and Motilal Nehru to contest the legislative councils."
+},
+{
+"id": "n-csp",
+"name": "Congress Socialist Party",
+"abbr": "",
+"family": "janata",
+"start": 1934,
+"end": 1948,
+"page": false,
+"color": "#8f8a80",
+"how": "left Congress as the Socialist Party",
+"note": "A socialist caucus inside Congress led by Jayaprakash Narayan, Acharya Narendra Dev and Ram Manohar Lohia."
+},
+{
+"id": "aifb",
+"name": "All India Forward Bloc",
+"abbr": "AIFB",
+"family": "left",
+"start": 1939,
+"end": null,
+"page": true,
+"color": "#b0243a",
+"how": "",
+"note": "Founded by Subhas Chandra Bose after he resigned the Congress presidency. Part of the Left Front in West Bengal."
+},
+{
+"id": "pwp",
+"name": "Peasants and Workers Party of India",
+"abbr": "PWPI",
+"family": "left",
+"start": 1947,
+"end": null,
+"page": true,
+"color": "#b8433f",
+"how": "",
+"note": "Broke away from Congress in Maharashtra."
+},
+{
+"id": "kmpp",
+"name": "Kisan Mazdoor Praja Party",
+"abbr": "KMPP",
+"family": "janata",
+"start": 1951,
+"end": 1952,
+"page": true,
+"color": "#c98a2c",
+"how": "merged into the Praja Socialist Party",
+"note": "Formed by J. B. Kripalani after he left Congress."
+},
+{
+"id": "jharkhand-party",
+"name": "Jharkhand Party",
+"abbr": "JKP",
+"family": "regional",
+"start": 1949,
+"end": 1963,
+"page": true,
+"color": "#5f9a57",
+"how": "merged into Congress",
+"note": "Jaipal Singh's party for a Jharkhand state; merged into Congress in 1963. Splinters later revived the name."
+},
+{
+"id": "kec",
+"name": "Kerala Congress",
+"abbr": "KC",
+"family": "congress",
+"start": 1964,
+"end": null,
+"page": true,
+"color": "#c98d2e",
+"how": "",
+"note": "Broke away from Congress in Kerala; it has itself split many times since, e.g. Kerala Congress (M) in 1979."
+},
+{
+"id": "bangla-congress",
+"name": "Bangla Congress",
+"abbr": "BC",
+"family": "congress",
+"start": 1966,
+"end": 1971,
+"page": true,
+"color": "#7aa88c",
+"how": "faded; its leaders returned to Congress",
+"note": "Formed by Ajoy Mukherjee in West Bengal; he led the United Front governments of 1967 and 1969."
+},
+{
+"id": "bkd",
+"name": "Bharatiya Kranti Dal",
+"abbr": "BKD",
+"family": "janata",
+"start": 1967,
+"end": 1974,
+"page": true,
+"color": "#6f9e4c",
+"how": "merged into the Bharatiya Lok Dal",
+"note": "Charan Singh's party after he left Congress in Uttar Pradesh."
+},
+{
+"id": "utkal-congress",
+"name": "Utkal Congress",
+"abbr": "UC",
+"family": "congress",
+"start": 1969,
+"end": 1974,
+"page": true,
+"color": "#7f9fb7",
+"how": "merged into the Bharatiya Lok Dal",
+"note": "Biju Patnaik's breakaway from Congress in Odisha."
+},
+{
+"id": "n-nco",
+"name": "Congress (Organisation)",
+"abbr": "",
+"family": "congress",
+"start": 1969,
+"end": 1977,
+"page": false,
+"color": "#8f8a80",
+"how": "merged into the Janata Party",
+"note": "The old guard (Morarji Desai, K. Kamaraj, S. Nijalingappa) after the party expelled Indira Gandhi in 1969; her side, Congress (R), kept the bulk of the party."
+},
+{
+"id": "cfd",
+"name": "Congress for Democracy",
+"abbr": "CFD",
+"family": "congress",
+"start": 1977,
+"end": 1977,
+"page": true,
+"color": "#7fa8b9",
+"how": "merged into the Janata Party",
+"note": "Jagjivan Ram, H. N. Bahuguna and Nandini Satpathy left Congress weeks before the 1977 election; it fought on the BLD symbol with the Janata parties."
+},
+{
+"id": "n-incu",
+"name": "Congress (U) / Indian Congress (Socialist)",
+"abbr": "",
+"family": "congress",
+"start": 1978,
+"end": 1986,
+"page": false,
+"color": "#8f8a80",
+"how": "most of it rejoined Congress",
+"note": "The part of Congress that did not follow Indira Gandhi in 1978, led from 1979 by Devaraj Urs and later by Sharad Pawar, who took most of it back to Congress in 1986."
+},
+{
+"id": "n-janmorcha",
+"name": "Jan Morcha",
+"abbr": "",
+"family": "janata",
+"start": 1987,
+"end": 1988,
+"page": false,
+"color": "#8f8a80",
+"how": "merged into the Janata Dal",
+"note": "V. P. Singh's platform after he was expelled from Congress."
+},
+{
+"id": "hvp",
+"name": "Haryana Vikas Party",
+"abbr": "HVP",
+"family": "congress",
+"start": 1991,
+"end": 2004,
+"page": true,
+"color": "#8b9a4d",
+"how": "merged into Congress",
+"note": "Bansi Lal's party after he left Congress."
+},
+{
+"id": "tmc-m",
+"name": "Tamil Maanila Congress (Moopanar)",
+"abbr": "TMC(M)",
+"family": "congress",
+"start": 1996,
+"end": null,
+"page": true,
+"color": "#5e97bd",
+"how": "merged into Congress",
+"note": "G. K. Moopanar's breakaway, formed when Congress allied with the AIADMK.",
+"spans": [
+[
+1996,
+2002
+],
+[
+2014,
+null
+]
+]
+},
+{
+"id": "aitc",
+"name": "All India Trinamool Congress",
+"abbr": "AITC",
+"family": "congress",
+"start": 1998,
+"end": null,
+"page": true,
+"color": "#2f9d57",
+"how": "",
+"note": "Formed by Mamata Banerjee in West Bengal."
+},
+{
+"id": "ncp",
+"name": "Nationalist Congress Party",
+"abbr": "NCP",
+"family": "congress",
+"start": 1999,
+"end": null,
+"page": true,
+"color": "#2c8f95",
+"how": "",
+"note": "Formed by Sharad Pawar, P. A. Sangma and Tariq Anwar after they were expelled from Congress. In February 2024 ECI recognised Ajit Pawar's faction as the NCP."
+},
+{
+"id": "ncpsp",
+"name": "Nationalist Congress Party – Sharadchandra Pawar",
+"abbr": "NCP(SP)",
+"family": "congress",
+"start": 2024,
+"end": null,
+"page": true,
+"color": "#4aa4a6",
+"how": "",
+"note": "Name allotted to Sharad Pawar's faction after ECI awarded the NCP name and clock symbol to Ajit Pawar's faction."
+},
+{
+"id": "jkpdp",
+"name": "Jammu & Kashmir Peoples Democratic Party",
+"abbr": "JKPDP",
+"family": "regional",
+"start": 1999,
+"end": null,
+"page": true,
+"color": "#3f8f5a",
+"how": "",
+"note": "Formed by Mufti Mohammad Sayeed after he left Congress."
+},
+{
+"id": "hjc",
+"name": "Haryana Janhit Congress (BL)",
+"abbr": "HJC(BL)",
+"family": "congress",
+"start": 2007,
+"end": 2016,
+"page": true,
+"color": "#7f9b66",
+"how": "merged into Congress",
+"note": "Kuldeep Bishnoi's party after he left Congress."
+},
+{
+"id": "ysrcp",
+"name": "YSR Congress Party",
+"abbr": "YSRCP",
+"family": "congress",
+"start": 2011,
+"end": null,
+"page": true,
+"color": "#2d6db3",
+"how": "",
+"note": "Formed by Y. S. Jagan Mohan Reddy after he left Congress in Andhra Pradesh."
+},
+{
+"id": "ainrc",
+"name": "All India N.R. Congress",
+"abbr": "AINRC",
+"family": "congress",
+"start": 2011,
+"end": null,
+"page": true,
+"color": "#c5a83a",
+"how": "",
+"note": "N. Rangasamy's breakaway from Congress in Puducherry."
+},
+{
+"id": "npp",
+"name": "National People's Party",
+"abbr": "NPP",
+"family": "regional",
+"start": 2013,
+"end": null,
+"page": true,
+"color": "#c0662e",
+"how": "",
+"note": "Formed by P. A. Sangma after he left the NCP; based in Meghalaya and the North-East."
+},
+{
+"id": "n-plc",
+"name": "Punjab Lok Congress",
+"abbr": "",
+"family": "congress",
+"start": 2021,
+"end": 2022,
+"page": false,
+"color": "#8f8a80",
+"how": "merged into the BJP",
+"note": "Amarinder Singh's party after he resigned as Punjab chief minister and left Congress."
+},
+{
+"id": "hms",
+"name": "Akhil Bharatiya Hindu Mahasabha",
+"abbr": "HMS",
+"family": "hindu",
+"start": 1915,
+"end": null,
+"page": true,
+"color": "#d68a45",
+"how": "",
+"note": ""
+},
+{
+"id": "rrp",
+"name": "Akhil Bharatiya Ram Rajya Parishad",
+"abbr": "RRP",
+"family": "hindu",
+"start": 1948,
+"end": null,
+"page": true,
+"color": "#d9a257",
+"how": "",
+"note": "Founded by Swami Karpatri; a minor force after the 1960s."
+},
+{
+"id": "bjs",
+"name": "Bharatiya Jana Sangh",
+"abbr": "BJS",
+"family": "hindu",
+"start": 1951,
+"end": 1977,
+"page": true,
+"color": "#c9a227",
+"how": "merged into the Janata Party",
+"note": "Founded by Syama Prasad Mookerjee in October 1951."
+},
+{
+"id": "bjp",
+"name": "Bharatiya Janata Party",
+"abbr": "BJP",
+"family": "hindu",
+"start": 1980,
+"end": null,
+"page": true,
+"color": "#e0762a",
+"how": "",
+"note": "Founded in April 1980 by former Jana Sangh members who left the Janata Party, with Atal Bihari Vajpayee as president."
+},
+{
+"id": "jvm",
+"name": "Jharkhand Vikas Morcha (Prajatantrik)",
+"abbr": "JVM(P)",
+"family": "hindu",
+"start": 2006,
+"end": 2020,
+"page": true,
+"color": "#5f9c6c",
+"how": "merged into the BJP",
+"note": "Babulal Marandi's party after he left the BJP."
+},
+{
+"id": "kjp",
+"name": "Karnataka Janata Paksha",
+"abbr": "KJP",
+"family": "hindu",
+"start": 2012,
+"end": 2014,
+"page": true,
+"color": "#d8904f",
+"how": "merged into the BJP",
+"note": "B. S. Yediyurappa's party after he left the BJP; it contested the 2013 Karnataka election."
+},
+{
+"id": "socialist",
+"name": "Socialist Party (1948–52)",
+"abbr": "SP",
+"family": "janata",
+"start": 1948,
+"end": 1952,
+"page": true,
+"color": "#d1495b",
+"how": "merged into the Praja Socialist Party",
+"note": ""
+},
+{
+"id": "psp",
+"name": "Praja Socialist Party",
+"abbr": "PSP",
+"family": "janata",
+"start": 1952,
+"end": 1971,
+"page": true,
+"color": "#d9a02f",
+"how": "merged into the Socialist Party",
+"note": "Merger of the Socialist Party and the KMPP. A merger with Lohia's socialists in 1964 broke down the next year and the PSP carried on separately."
+},
+{
+"id": "socialist-lohia",
+"name": "Socialist Party (Lohia)",
+"abbr": "SOC",
+"family": "janata",
+"start": 1955,
+"end": 1964,
+"page": true,
+"color": "#d2664a",
+"how": "merged into the Samyukta Socialist Party",
+"note": "Ram Manohar Lohia's breakaway from the PSP."
+},
+{
+"id": "ssp",
+"name": "Samyukta Socialist Party",
+"abbr": "SSP",
+"family": "janata",
+"start": 1964,
+"end": 1971,
+"page": true,
+"color": "#dd7c56",
+"how": "merged into the Socialist Party",
+"note": ""
+},
+{
+"id": "socialist-1971",
+"name": "Socialist Party (1971–77)",
+"abbr": "SOP",
+"family": "janata",
+"start": 1971,
+"end": 1977,
+"page": true,
+"color": "#cf6b4e",
+"how": "merged into the Janata Party",
+"note": "Reunion of the PSP and SSP after the 1971 election; George Fernandes became its chairman."
+},
+{
+"id": "gp",
+"name": "All India Ganatantra Parishad",
+"abbr": "GP",
+"family": "janata",
+"start": 1950,
+"end": 1962,
+"page": true,
+"color": "#6c8fae",
+"how": "merged into the Swatantra Party",
+"note": "Party of Odisha's former princely rulers."
+},
+{
+"id": "swatantra",
+"name": "Swatantra Party",
+"abbr": "SWA",
+"family": "janata",
+"start": 1959,
+"end": 1974,
+"page": true,
+"color": "#4d93b8",
+"how": "merged into the Bharatiya Lok Dal",
+"note": "Free-market party founded by C. Rajagopalachari, N. G. Ranga and Minoo Masani; the main opposition in 1967."
+},
+{
+"id": "bld",
+"name": "Bharatiya Lok Dal",
+"abbr": "BLD",
+"family": "janata",
+"start": 1974,
+"end": 1977,
+"page": true,
+"color": "#6a9a45",
+"how": "merged into the Janata Party",
+"note": "Charan Singh's merger of the BKD, Swatantra, Utkal Congress, part of the SSP and smaller groups. The Janata alliance fought the 1977 election on the BLD symbol."
+},
+{
+"id": "janata",
+"name": "Janata Party",
+"abbr": "JNP",
+"family": "janata",
+"start": 1977,
+"end": 2013,
+"page": true,
+"color": "#2f8f7e",
+"how": "rump merged into the BJP",
+"note": "Merger of Congress (O), the Jana Sangh, the BLD, the Socialist Party and the CFD; it won the 1977 election (ECI lists its 295 seats under BLD). After most of it joined the Janata Dal in 1988, a rump under Subramanian Swamy carried on until it merged into the BJP."
+},
+{
+"id": "lok-dal",
+"name": "Lok Dal",
+"abbr": "LKD",
+"family": "janata",
+"start": 1979,
+"end": 1988,
+"page": true,
+"color": "#74a15c",
+"how": "merged into the Janata Dal",
+"note": "Charan Singh's breakaway that brought down the Morarji Desai government; renamed Lok Dal after the 1980 election."
+},
+{
+"id": "janata-dal",
+"name": "Janata Dal",
+"abbr": "JD",
+"family": "janata",
+"start": 1988,
+"end": 1999,
+"page": true,
+"color": "#3c9a5f",
+"how": "split into JD(S) and JD(U)",
+"note": "Formed in October 1988 under V. P. Singh; led the National Front government of 1989 and the United Front governments of 1996–98."
+},
+{
+"id": "sjp-r",
+"name": "Samajwadi Janata Party (Rashtriya)",
+"abbr": "SJP(R)",
+"family": "janata",
+"start": 1990,
+"end": null,
+"page": true,
+"color": "#5b9e78",
+"how": "",
+"note": "Chandra Shekhar's breakaway from the Janata Dal; he was prime minister in 1990–91."
+},
+{
+"id": "sp",
+"name": "Samajwadi Party",
+"abbr": "SP",
+"family": "janata",
+"start": 1992,
+"end": null,
+"page": true,
+"color": "#c8423a",
+"how": "",
+"note": "Formed by Mulayam Singh Yadav in Uttar Pradesh."
+},
+{
+"id": "samata",
+"name": "Samata Party",
+"abbr": "SAP",
+"family": "janata",
+"start": 1994,
+"end": 2003,
+"page": true,
+"color": "#7ba66a",
+"how": "merged into JD(U) (a rump kept the name)",
+"note": "George Fernandes and Nitish Kumar's breakaway from the Janata Dal, first called Janata Dal (George)."
+},
+{
+"id": "inld",
+"name": "Indian National Lok Dal",
+"abbr": "INLD",
+"family": "janata",
+"start": 1996,
+"end": null,
+"page": true,
+"color": "#5e8d3f",
+"how": "",
+"note": "Devi Lal's Haryana party, first called Haryana Lok Dal (Rashtriya)."
+},
+{
+"id": "rld",
+"name": "Rashtriya Lok Dal",
+"abbr": "RLD",
+"family": "janata",
+"start": 1996,
+"end": null,
+"page": true,
+"color": "#4d9a6b",
+"how": "",
+"note": "Ajit Singh's party in western Uttar Pradesh."
+},
+{
+"id": "rjd",
+"name": "Rashtriya Janata Dal",
+"abbr": "RJD",
+"family": "janata",
+"start": 1997,
+"end": null,
+"page": true,
+"color": "#1f8a4c",
+"how": "",
+"note": "Lalu Prasad Yadav's breakaway from the Janata Dal in July 1997."
+},
+{
+"id": "lok-shakti",
+"name": "Lok Shakti",
+"abbr": "LS",
+"family": "janata",
+"start": 1997,
+"end": 1999,
+"page": true,
+"color": "#7a9f8e",
+"how": "merged into JD(U)",
+"note": "Ramakrishna Hegde's party after his expulsion from the Janata Dal."
+},
+{
+"id": "bjd",
+"name": "Biju Janata Dal",
+"abbr": "BJD",
+"family": "janata",
+"start": 1997,
+"end": null,
+"page": true,
+"color": "#2f7d57",
+"how": "",
+"note": "Formed by Naveen Patnaik in Odisha, named after his father Biju Patnaik."
+},
+{
+"id": "jds",
+"name": "Janata Dal (Secular)",
+"abbr": "JD(S)",
+"family": "janata",
+"start": 1999,
+"end": null,
+"page": true,
+"color": "#4f8f52",
+"how": "",
+"note": "H. D. Deve Gowda's faction when the Janata Dal split over support for the NDA."
+},
+{
+"id": "jdu",
+"name": "Janata Dal (United)",
+"abbr": "JD(U)",
+"family": "janata",
+"start": 1999,
+"end": null,
+"page": true,
+"color": "#3f7d3a",
+"how": "",
+"note": "Sharad Yadav's faction of the Janata Dal with Lok Shakti; the Samata Party merged in 2003."
+},
+{
+"id": "ljp",
+"name": "Lok Janshakti Party",
+"abbr": "LJP",
+"family": "janata",
+"start": 2000,
+"end": 2021,
+"page": true,
+"color": "#3e7fae",
+"how": "split into LJP (Ram Vilas) and RLJP",
+"note": "Ram Vilas Paswan's breakaway from JD(U)."
+},
+{
+"id": "rlsp",
+"name": "Rashtriya Lok Samta Party",
+"abbr": "RLSP",
+"family": "janata",
+"start": 2013,
+"end": 2021,
+"page": true,
+"color": "#5c8f6d",
+"how": "merged into JD(U)",
+"note": "Upendra Kushwaha's party after he left JD(U)."
+},
+{
+"id": "hams",
+"name": "Hindustani Awam Morcha (Secular)",
+"abbr": "HAM(S)",
+"family": "janata",
+"start": 2015,
+"end": null,
+"page": true,
+"color": "#6b84a5",
+"how": "",
+"note": "Jitan Ram Manjhi's party after he left JD(U)."
+},
+{
+"id": "jjp",
+"name": "Jannayak Janta Party",
+"abbr": "JJP",
+"family": "janata",
+"start": 2018,
+"end": null,
+"page": true,
+"color": "#c2b03b",
+"how": "",
+"note": "Dushyant Chautala's breakaway from the INLD."
+},
+{
+"id": "ljprv",
+"name": "Lok Janshakti Party (Ram Vilas)",
+"abbr": "LJP(RV)",
+"family": "janata",
+"start": 2021,
+"end": null,
+"page": true,
+"color": "#3b6fb5",
+"how": "",
+"note": "Chirag Paswan's faction; ECI froze the LJP name and symbol in 2021 and gave each faction a new name."
+},
+{
+"id": "rljp",
+"name": "Rashtriya Lok Janshakti Party",
+"abbr": "RLJP",
+"family": "janata",
+"start": 2021,
+"end": null,
+"page": true,
+"color": "#5d86b8",
+"how": "",
+"note": "Pashupati Kumar Paras's faction of the LJP."
+},
+{
+"id": "cpi",
+"name": "Communist Party of India",
+"abbr": "CPI",
+"family": "left",
+"start": 1925,
+"end": null,
+"page": true,
+"color": "#c4342d",
+"how": "",
+"note": "Dates its founding to the Kanpur conference of December 1925; the CPI(M) dates it to an emigré group formed in Tashkent in 1920."
+},
+{
+"id": "rsp",
+"name": "Revolutionary Socialist Party",
+"abbr": "RSP",
+"family": "left",
+"start": 1940,
+"end": null,
+"page": true,
+"color": "#cf4a3b",
+"how": "",
+"note": "Grew out of the Anushilan Samiti revolutionaries of Bengal."
+},
+{
+"id": "suci",
+"name": "Socialist Unity Centre of India (Communist)",
+"abbr": "SUCI(C)",
+"family": "left",
+"start": 1948,
+"end": null,
+"page": true,
+"color": "#a83232",
+"how": "",
+"note": "Founded by Shibdas Ghosh."
+},
+{
+"id": "cpim",
+"name": "Communist Party of India (Marxist)",
+"abbr": "CPI(M)",
+"family": "left",
+"start": 1964,
+"end": null,
+"page": true,
+"color": "#9e1b1e",
+"how": "",
+"note": "Split from the CPI in 1964, broadly along the Sino-Soviet divide."
+},
+{
+"id": "n-cpiml",
+"name": "CPI (Marxist–Leninist)",
+"abbr": "",
+"family": "left",
+"start": 1969,
+"end": 1974,
+"page": false,
+"color": "#8f8a80",
+"how": "fragmented; the main line reorganised as CPI(ML) Liberation",
+"note": "Formed by Charu Majumdar and others from the Naxalbari uprising, breaking with the CPI(M)."
+},
+{
+"id": "cpiml",
+"name": "Communist Party of India (Marxist–Leninist) Liberation",
+"abbr": "CPI(ML)L",
+"family": "left",
+"start": 1974,
+"end": null,
+"page": true,
+"color": "#7d1417",
+"how": "",
+"note": "Contested through its open front, the Indian People's Front, until it entered elections under its own name."
+},
+{
+"id": "n-justice",
+"name": "Justice Party (South Indian Liberal Federation)",
+"abbr": "",
+"family": "dravidian",
+"start": 1916,
+"end": 1944,
+"page": false,
+"color": "#8f8a80",
+"how": "became the Dravidar Kazhagam",
+"note": "Non-Brahmin party that governed Madras Presidency for most of 1920–37."
+},
+{
+"id": "n-dk",
+"name": "Dravidar Kazhagam",
+"abbr": "",
+"family": "dravidian",
+"start": 1944,
+"end": null,
+"page": false,
+"color": "#8f8a80",
+"how": "",
+"note": "Periyar E. V. Ramasamy's movement; it does not contest elections."
+},
+{
+"id": "dmk",
+"name": "Dravida Munnetra Kazhagam",
+"abbr": "DMK",
+"family": "dravidian",
+"start": 1949,
+"end": null,
+"page": true,
+"color": "#c2262d",
+"how": "",
+"note": "Formed by C. N. Annadurai, who broke with Periyar; it first contested in 1957."
+},
+{
+"id": "aiadmk",
+"name": "All India Anna Dravida Munnetra Kazhagam",
+"abbr": "AIADMK",
+"family": "dravidian",
+"start": 1972,
+"end": null,
+"page": true,
+"color": "#1f7a43",
+"how": "",
+"note": "Formed by M. G. Ramachandran after his expulsion from the DMK."
+},
+{
+"id": "mdmk",
+"name": "Marumalarchi Dravida Munnetra Kazhagam",
+"abbr": "MDMK",
+"family": "dravidian",
+"start": 1994,
+"end": null,
+"page": true,
+"color": "#a83a3a",
+"how": "",
+"note": "Vaiko's breakaway from the DMK."
+},
+{
+"id": "n-aiml",
+"name": "All-India Muslim League",
+"abbr": "",
+"family": "regional",
+"start": 1906,
+"end": 1948,
+"page": false,
+"color": "#8f8a80",
+"how": "split by Partition; reconstituted in India as the IUML",
+"note": "Founded in Dhaka; led the movement for Pakistan."
+},
+{
+"id": "iuml",
+"name": "Indian Union Muslim League",
+"abbr": "IUML",
+"family": "regional",
+"start": 1948,
+"end": null,
+"page": true,
+"color": "#1e7d57",
+"how": "",
+"note": "Reconstituted in Madras in March 1948; strongest in Kerala."
+},
+{
+"id": "aimim",
+"name": "All India Majlis-e-Ittehadul Muslimeen",
+"abbr": "AIMIM",
+"family": "regional",
+"start": 1927,
+"end": null,
+"page": true,
+"color": "#2c7566",
+"how": "",
+"note": "Founded in Hyderabad State in 1927; revived in its present form in 1958."
+},
+{
+"id": "sad",
+"name": "Shiromani Akali Dal",
+"abbr": "SAD",
+"family": "regional",
+"start": 1920,
+"end": null,
+"page": true,
+"color": "#d98a1e",
+"how": "",
+"note": "The Sikh party of Punjab; it has split into rival Akali Dals many times."
+},
+{
+"id": "jkn",
+"name": "Jammu & Kashmir National Conference",
+"abbr": "JKNC",
+"family": "regional",
+"start": 1932,
+"end": null,
+"page": true,
+"color": "#b2322f",
+"how": "",
+"note": "Founded by Sheikh Abdullah as the Muslim Conference; renamed National Conference in 1939."
+},
+{
+"id": "scf",
+"name": "Scheduled Castes Federation",
+"abbr": "SCF",
+"family": "regional",
+"start": 1942,
+"end": 1957,
+"page": true,
+"color": "#3f5fa8",
+"how": "succeeded by the Republican Party of India",
+"note": "Founded by B. R. Ambedkar."
+},
+{
+"id": "rpi",
+"name": "Republican Party of India",
+"abbr": "RPI",
+"family": "regional",
+"start": 1957,
+"end": null,
+"page": true,
+"color": "#3a62b2",
+"how": "",
+"note": "Formed by Ambedkar's followers after his death; it has split into many factions, e.g. RPI (Athawale)."
+},
+{
+"id": "mnf",
+"name": "Mizo National Front",
+"abbr": "MNF",
+"family": "regional",
+"start": 1961,
+"end": null,
+"page": true,
+"color": "#3d6fa0",
+"how": "",
+"note": "Laldenga's movement; an armed insurgency until the 1986 Mizo Accord, then a party."
+},
+{
+"id": "shs",
+"name": "Shiv Sena",
+"abbr": "SHS",
+"family": "regional",
+"start": 1966,
+"end": null,
+"page": true,
+"color": "#e08a2c",
+"how": "",
+"note": "Founded by Bal Thackeray in Bombay. In February 2023 ECI awarded the name and bow-and-arrow symbol to Eknath Shinde's faction."
+},
+{
+"id": "mns",
+"name": "Maharashtra Navnirman Sena",
+"abbr": "MNS",
+"family": "regional",
+"start": 2006,
+"end": null,
+"page": true,
+"color": "#8a5a9e",
+"how": "",
+"note": "Raj Thackeray's breakaway from the Shiv Sena."
+},
+{
+"id": "shsubt",
+"name": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+"abbr": "SHS(UBT)",
+"family": "regional",
+"start": 2022,
+"end": null,
+"page": true,
+"color": "#e8a552",
+"how": "",
+"note": "Uddhav Thackeray's faction after Eknath Shinde's revolt in June 2022."
+},
+{
+"id": "jmm",
+"name": "Jharkhand Mukti Morcha",
+"abbr": "JMM",
+"family": "regional",
+"start": 1972,
+"end": null,
+"page": true,
+"color": "#2f8a3e",
+"how": "",
+"note": "Founded by Shibu Soren, Binod Bihari Mahato and A. K. Roy."
+},
+{
+"id": "tdp",
+"name": "Telugu Desam Party",
+"abbr": "TDP",
+"family": "regional",
+"start": 1982,
+"end": null,
+"page": true,
+"color": "#d9b21f",
+"how": "",
+"note": "Founded by N. T. Rama Rao; it won Andhra Pradesh within nine months."
+},
+{
+"id": "brs",
+"name": "Bharat Rashtra Samithi (formerly Telangana Rashtra Samithi)",
+"abbr": "BRS",
+"family": "regional",
+"start": 2001,
+"end": null,
+"page": true,
+"color": "#c4457f",
+"how": "",
+"note": "Formed by K. Chandrashekar Rao after he left the TDP; renamed Bharat Rashtra Samithi in 2022."
+},
+{
+"id": "bsp",
+"name": "Bahujan Samaj Party",
+"abbr": "BSP",
+"family": "regional",
+"start": 1984,
+"end": null,
+"page": true,
+"color": "#2f4fa3",
+"how": "",
+"note": "Founded by Kanshi Ram."
+},
+{
+"id": "ssp-sikkim",
+"name": "Sikkim Sangram Parishad",
+"abbr": "SSP",
+"family": "regional",
+"start": 1984,
+"end": null,
+"page": true,
+"color": "#b0823f",
+"how": "",
+"note": "Nar Bahadur Bhandari's party."
+},
+{
+"id": "agp",
+"name": "Asom Gana Parishad",
+"abbr": "AGP",
+"family": "regional",
+"start": 1985,
+"end": null,
+"page": true,
+"color": "#3f87b5",
+"how": "",
+"note": "Formed by leaders of the Assam movement after the 1985 Assam Accord."
+},
+{
+"id": "sdf",
+"name": "Sikkim Democratic Front",
+"abbr": "SDF",
+"family": "regional",
+"start": 1993,
+"end": null,
+"page": true,
+"color": "#4d8fbd",
+"how": "",
+"note": "Pawan Chamling's breakaway from the Sikkim Sangram Parishad; it governed Sikkim from 1994 to 2019."
+},
+{
+"id": "aap",
+"name": "Aam Aadmi Party",
+"abbr": "AAP",
+"family": "regional",
+"start": 2012,
+"end": null,
+"page": true,
+"color": "#2b7fb8",
+"how": "",
+"note": "Formed by Arvind Kejriwal out of the India Against Corruption movement."
+},
+{
+"id": "skm",
+"name": "Sikkim Krantikari Morcha",
+"abbr": "SKM",
+"family": "regional",
+"start": 2013,
+"end": null,
+"page": true,
+"color": "#c23b3f",
+"how": "",
+"note": "Prem Singh Tamang's breakaway from the SDF; in power in Sikkim since 2019."
+}
+],
+"events": [
+{
+"year": 1907,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-ext"
+],
+"text": "Surat split: the Extremists and Moderates part ways at the Congress session."
+},
+{
+"year": 1916,
+"type": "merger",
+"from": [
+"n-ext"
+],
+"to": [
+"inc"
+],
+"text": "Lucknow session: the Extremists return to Congress."
+},
+{
+"year": 1923,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-swaraj"
+],
+"text": "C. R. Das and Motilal Nehru form the Swaraj Party to enter the councils."
+},
+{
+"year": 1934,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-csp"
+],
+"text": "Socialists form the Congress Socialist Party inside Congress."
+},
+{
+"year": 1935,
+"type": "merger",
+"from": [
+"n-swaraj"
+],
+"to": [
+"inc"
+],
+"text": "The Swarajists fold back into Congress."
+},
+{
+"year": 1939,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"aifb"
+],
+"text": "Subhas Chandra Bose leaves the Congress presidency and forms the Forward Bloc."
+},
+{
+"year": 1944,
+"type": "rename",
+"from": [
+"n-justice"
+],
+"to": [
+"n-dk"
+],
+"text": "Under Periyar the Justice Party becomes the Dravidar Kazhagam."
+},
+{
+"year": 1947,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"pwp"
+],
+"text": "Peasants and Workers Party breaks away in Maharashtra."
+},
+{
+"year": 1948,
+"type": "split",
+"from": [
+"n-csp"
+],
+"to": [
+"socialist"
+],
+"text": "The socialists leave Congress and form the Socialist Party."
+},
+{
+"year": 1948,
+"type": "succession",
+"from": [
+"n-aiml"
+],
+"to": [
+"iuml"
+],
+"text": "After Partition the League’s Indian members reconstitute it as the Indian Union Muslim League."
+},
+{
+"year": 1949,
+"type": "split",
+"from": [
+"n-dk"
+],
+"to": [
+"dmk"
+],
+"text": "C. N. Annadurai breaks with Periyar and founds the DMK."
+},
+{
+"year": 1951,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"kmpp"
+],
+"text": "J. B. Kripalani leaves Congress and forms the Kisan Mazdoor Praja Party."
+},
+{
+"year": 1952,
+"type": "merger",
+"from": [
+"socialist",
+"kmpp"
+],
+"to": [
+"psp"
+],
+"text": "The Socialist Party and KMPP merge as the Praja Socialist Party."
+},
+{
+"year": 1955,
+"type": "split",
+"from": [
+"psp"
+],
+"to": [
+"socialist-lohia"
+],
+"text": "Ram Manohar Lohia leaves the PSP."
+},
+{
+"year": 1957,
+"type": "succession",
+"from": [
+"scf"
+],
+"to": [
+"rpi"
+],
+"text": "After Ambedkar’s death the Scheduled Castes Federation becomes the Republican Party of India."
+},
+{
+"year": 1962,
+"type": "merger",
+"from": [
+"gp"
+],
+"to": [
+"swatantra"
+],
+"text": "Odisha’s Ganatantra Parishad merges into the Swatantra Party."
+},
+{
+"year": 1963,
+"type": "merger",
+"from": [
+"jharkhand-party"
+],
+"to": [
+"inc"
+],
+"text": "Jaipal Singh merges the Jharkhand Party into Congress."
+},
+{
+"year": 1964,
+"type": "split",
+"from": [
+"cpi"
+],
+"to": [
+"cpim"
+],
+"text": "The CPI splits; the breakaway becomes the CPI (Marxist)."
+},
+{
+"year": 1964,
+"type": "merger",
+"from": [
+"socialist-lohia",
+"psp"
+],
+"to": [
+"ssp"
+],
+"text": "Lohia’s socialists and part of the PSP form the Samyukta Socialist Party; the rest of the PSP carries on."
+},
+{
+"year": 1964,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"kec"
+],
+"text": "Kerala Congress breaks away from Congress."
+},
+{
+"year": 1966,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"bangla-congress"
+],
+"text": "Ajoy Mukherjee forms the Bangla Congress in West Bengal."
+},
+{
+"year": 1966,
+"type": "founded",
+"from": [],
+"to": [
+"shs"
+],
+"text": "Bal Thackeray founds the Shiv Sena."
+},
+{
+"year": 1967,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"bkd"
+],
+"text": "Charan Singh quits Congress in Uttar Pradesh and forms the Bharatiya Kranti Dal."
+},
+{
+"year": 1969,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-nco"
+],
+"text": "Great Congress split: Indira Gandhi’s Congress (R) against the old guard’s Congress (O)."
+},
+{
+"year": 1969,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"utkal-congress"
+],
+"text": "Biju Patnaik forms the Utkal Congress in Odisha."
+},
+{
+"year": 1969,
+"type": "split",
+"from": [
+"cpim"
+],
+"to": [
+"n-cpiml"
+],
+"text": "Naxalite revolutionaries leave the CPI(M) and found the CPI (Marxist–Leninist)."
+},
+{
+"year": 1971,
+"type": "merger",
+"from": [
+"psp",
+"ssp"
+],
+"to": [
+"socialist-1971"
+],
+"text": "The PSP and SSP reunite as the Socialist Party."
+},
+{
+"year": 1972,
+"type": "split",
+"from": [
+"dmk"
+],
+"to": [
+"aiadmk"
+],
+"text": "M. G. Ramachandran is expelled from the DMK and founds the AIADMK."
+},
+{
+"year": 1974,
+"type": "merger",
+"from": [
+"bkd",
+"swatantra",
+"utkal-congress"
+],
+"to": [
+"bld"
+],
+"text": "Charan Singh merges the BKD, Swatantra, Utkal Congress and smaller parties into the Bharatiya Lok Dal."
+},
+{
+"year": 1974,
+"type": "rename",
+"from": [
+"n-cpiml"
+],
+"to": [
+"cpiml"
+],
+"text": "After the CPI(ML) fragments, its main line is reorganised; it later becomes CPI(ML) Liberation."
+},
+{
+"year": 1977,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"cfd"
+],
+"text": "Jagjivan Ram leaves Congress and forms the Congress for Democracy."
+},
+{
+"year": 1977,
+"type": "merger",
+"from": [
+"n-nco",
+"bjs",
+"bld",
+"socialist-1971",
+"cfd"
+],
+"to": [
+"janata"
+],
+"text": "The opposition merges into the Janata Party, which wins the post-Emergency election."
+},
+{
+"year": 1978,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-incu"
+],
+"text": "Congress splits again: Indira Gandhi’s Congress (I) against the rest, later Congress (U)."
+},
+{
+"year": 1979,
+"type": "split",
+"from": [
+"janata"
+],
+"to": [
+"lok-dal"
+],
+"text": "Charan Singh’s Janata Party (Secular) breaks away and brings down the Desai government."
+},
+{
+"year": 1980,
+"type": "split",
+"from": [
+"janata"
+],
+"to": [
+"bjp"
+],
+"text": "Former Jana Sangh members leave the Janata Party and found the BJP."
+},
+{
+"year": 1986,
+"type": "merger",
+"from": [
+"n-incu"
+],
+"to": [
+"inc"
+],
+"text": "Sharad Pawar takes most of the Indian Congress (Socialist) back into Congress."
+},
+{
+"year": 1987,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-janmorcha"
+],
+"text": "V. P. Singh, expelled from Congress, launches the Jan Morcha."
+},
+{
+"year": 1988,
+"type": "merger",
+"from": [
+"janata",
+"lok-dal",
+"n-janmorcha"
+],
+"to": [
+"janata-dal"
+],
+"text": "The Janata Party, Lok Dal and Jan Morcha form the Janata Dal; a rump Janata Party continues."
+},
+{
+"year": 1988,
+"type": "split",
+"from": [
+"aiadmk"
+],
+"to": [
+"aiadmk"
+],
+"text": "After MGR’s death the AIADMK splits between Janaki Ramachandran and J. Jayalalithaa; it reunites in 1989."
+},
+{
+"year": 1990,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"sjp-r"
+],
+"text": "Chandra Shekhar breaks away and becomes prime minister with Congress support."
+},
+{
+"year": 1991,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"hvp"
+],
+"text": "Bansi Lal’s Haryana Vikas Party."
+},
+{
+"year": 1992,
+"type": "split",
+"from": [
+"sjp-r"
+],
+"to": [
+"sp"
+],
+"text": "Mulayam Singh Yadav leaves and founds the Samajwadi Party."
+},
+{
+"year": 1993,
+"type": "split",
+"from": [
+"ssp-sikkim"
+],
+"to": [
+"sdf"
+],
+"text": "Pawan Chamling forms the Sikkim Democratic Front."
+},
+{
+"year": 1994,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"samata"
+],
+"text": "George Fernandes and Nitish Kumar break away; the group becomes the Samata Party."
+},
+{
+"year": 1994,
+"type": "split",
+"from": [
+"dmk"
+],
+"to": [
+"mdmk"
+],
+"text": "Vaiko is expelled from the DMK and forms the MDMK."
+},
+{
+"year": 1996,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"tmc-m"
+],
+"text": "G. K. Moopanar’s Tamil Maanila Congress opposes Congress’s AIADMK alliance."
+},
+{
+"year": 1996,
+"type": "split",
+"from": [
+"sjp-r"
+],
+"to": [
+"inld"
+],
+"text": "Devi Lal’s Haryana Lok Dal (Rashtriya), later the INLD."
+},
+{
+"year": 1996,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"rld"
+],
+"text": "Ajit Singh’s party, later the Rashtriya Lok Dal."
+},
+{
+"year": 1997,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"rjd"
+],
+"text": "Lalu Prasad Yadav leaves the Janata Dal and forms the RJD."
+},
+{
+"year": 1997,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"lok-shakti"
+],
+"text": "Expelled from the Janata Dal, Ramakrishna Hegde forms Lok Shakti."
+},
+{
+"year": 1997,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"bjd"
+],
+"text": "Naveen Patnaik forms the Biju Janata Dal in Odisha."
+},
+{
+"year": 1998,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"aitc"
+],
+"text": "Mamata Banerjee forms the Trinamool Congress."
+},
+{
+"year": 1999,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"ncp"
+],
+"text": "Sharad Pawar, P. A. Sangma and Tariq Anwar, expelled over Sonia Gandhi’s foreign origin, form the NCP."
+},
+{
+"year": 1999,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"jkpdp"
+],
+"text": "Mufti Mohammad Sayeed forms the PDP in Jammu & Kashmir."
+},
+{
+"year": 1999,
+"type": "split",
+"from": [
+"janata-dal"
+],
+"to": [
+"jds",
+"jdu"
+],
+"text": "The Janata Dal splits: Deve Gowda’s JD(S) and Sharad Yadav’s JD(U)."
+},
+{
+"year": 1999,
+"type": "merger",
+"from": [
+"lok-shakti"
+],
+"to": [
+"jdu"
+],
+"text": "Lok Shakti joins JD(U)."
+},
+{
+"year": 2000,
+"type": "split",
+"from": [
+"jdu"
+],
+"to": [
+"ljp"
+],
+"text": "Ram Vilas Paswan leaves JD(U) and forms the Lok Janshakti Party."
+},
+{
+"year": 2001,
+"type": "split",
+"from": [
+"tdp"
+],
+"to": [
+"brs"
+],
+"text": "K. Chandrashekar Rao leaves the TDP and founds the Telangana Rashtra Samithi."
+},
+{
+"year": 2002,
+"type": "merger",
+"from": [
+"tmc-m"
+],
+"to": [
+"inc"
+],
+"text": "The Tamil Maanila Congress merges back into Congress."
+},
+{
+"year": 2003,
+"type": "merger",
+"from": [
+"samata"
+],
+"to": [
+"jdu"
+],
+"text": "The Samata Party merges into JD(U)."
+},
+{
+"year": 2004,
+"type": "merger",
+"from": [
+"hvp"
+],
+"to": [
+"inc"
+],
+"text": "Bansi Lal merges the Haryana Vikas Party into Congress."
+},
+{
+"year": 2006,
+"type": "split",
+"from": [
+"shs"
+],
+"to": [
+"mns"
+],
+"text": "Raj Thackeray leaves the Shiv Sena and founds the MNS."
+},
+{
+"year": 2006,
+"type": "split",
+"from": [
+"bjp"
+],
+"to": [
+"jvm"
+],
+"text": "Babulal Marandi leaves the BJP and forms the JVM(P)."
+},
+{
+"year": 2007,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"hjc"
+],
+"text": "Kuldeep Bishnoi forms the Haryana Janhit Congress."
+},
+{
+"year": 2011,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"ysrcp"
+],
+"text": "Y. S. Jagan Mohan Reddy forms the YSR Congress Party."
+},
+{
+"year": 2011,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"ainrc"
+],
+"text": "N. Rangasamy forms the All India N.R. Congress in Puducherry."
+},
+{
+"year": 2012,
+"type": "split",
+"from": [
+"bjp"
+],
+"to": [
+"kjp"
+],
+"text": "B. S. Yediyurappa leaves the BJP and forms the Karnataka Janata Paksha."
+},
+{
+"year": 2012,
+"type": "founded",
+"from": [],
+"to": [
+"aap"
+],
+"text": "Arvind Kejriwal launches the Aam Aadmi Party."
+},
+{
+"year": 2013,
+"type": "split",
+"from": [
+"ncp"
+],
+"to": [
+"npp"
+],
+"text": "P. A. Sangma leaves the NCP and forms the National People’s Party."
+},
+{
+"year": 2013,
+"type": "split",
+"from": [
+"sdf"
+],
+"to": [
+"skm"
+],
+"text": "Prem Singh Tamang forms the Sikkim Krantikari Morcha."
+},
+{
+"year": 2013,
+"type": "split",
+"from": [
+"jdu"
+],
+"to": [
+"rlsp"
+],
+"text": "Upendra Kushwaha leaves JD(U) and forms the RLSP."
+},
+{
+"year": 2013,
+"type": "merger",
+"from": [
+"janata"
+],
+"to": [
+"bjp"
+],
+"text": "Subramanian Swamy merges the rump Janata Party into the BJP."
+},
+{
+"year": 2014,
+"type": "merger",
+"from": [
+"kjp"
+],
+"to": [
+"bjp"
+],
+"text": "Yediyurappa merges the KJP back into the BJP."
+},
+{
+"year": 2014,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"tmc-m"
+],
+"text": "G. K. Vasan leaves Congress and revives the Tamil Maanila Congress."
+},
+{
+"year": 2015,
+"type": "split",
+"from": [
+"jdu"
+],
+"to": [
+"hams"
+],
+"text": "Jitan Ram Manjhi leaves JD(U) and forms HAM (Secular)."
+},
+{
+"year": 2016,
+"type": "merger",
+"from": [
+"hjc"
+],
+"to": [
+"inc"
+],
+"text": "Kuldeep Bishnoi merges the HJC into Congress."
+},
+{
+"year": 2018,
+"type": "split",
+"from": [
+"inld"
+],
+"to": [
+"jjp"
+],
+"text": "Dushyant Chautala breaks away from the INLD and forms the Jannayak Janta Party."
+},
+{
+"year": 2020,
+"type": "merger",
+"from": [
+"jvm"
+],
+"to": [
+"bjp"
+],
+"text": "Babulal Marandi merges the JVM(P) into the BJP."
+},
+{
+"year": 2021,
+"type": "split",
+"from": [
+"ljp"
+],
+"to": [
+"ljprv",
+"rljp"
+],
+"text": "The LJP splits between Chirag Paswan and Pashupati Kumar Paras; ECI gives each faction a new name."
+},
+{
+"year": 2021,
+"type": "merger",
+"from": [
+"rlsp"
+],
+"to": [
+"jdu"
+],
+"text": "Upendra Kushwaha merges the RLSP into JD(U)."
+},
+{
+"year": 2021,
+"type": "split",
+"from": [
+"inc"
+],
+"to": [
+"n-plc"
+],
+"text": "Amarinder Singh leaves Congress and forms the Punjab Lok Congress."
+},
+{
+"year": 2022,
+"type": "merger",
+"from": [
+"n-plc"
+],
+"to": [
+"bjp"
+],
+"text": "The Punjab Lok Congress merges into the BJP."
+},
+{
+"year": 2022,
+"type": "split",
+"from": [
+"shs"
+],
+"to": [
+"shsubt"
+],
+"text": "Eknath Shinde’s revolt splits the Shiv Sena; ECI later recognises his faction as the Shiv Sena and Uddhav Thackeray’s as Shiv Sena (UBT)."
+},
+{
+"year": 2022,
+"type": "rename",
+"from": [
+"brs"
+],
+"to": [
+"brs"
+],
+"text": "Telangana Rashtra Samithi renamed Bharat Rashtra Samithi."
+},
+{
+"year": 2024,
+"type": "split",
+"from": [
+"ncp"
+],
+"to": [
+"ncpsp"
+],
+"text": "After Ajit Pawar’s 2023 revolt ECI recognises his faction as the NCP; Sharad Pawar’s becomes NCP – Sharadchandra Pawar."
+}
+]
+}

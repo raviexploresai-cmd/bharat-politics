@@ -1,0 +1,63 @@
+unit	place	lat	lon	from	to
+andhra-pradesh	Hyderabad	17.385	78.487	1956-11-01	2024-06-02
+andhra-pradesh	Amaravati	16.51	80.52	2024-06-02	
+andhra-state	Kurnool	15.83	78.04	1953-10-01	1956-11-01
+arunachal-pradesh	Itanagar	27.08	93.61	1974-04-20	
+arunachal-pradesh	Ziro	27.54	93.83	1972-01-21	1974-04-20
+assam	Shillong	25.58	91.89	1947-08-15	1973-01-01
+assam	Dispur	26.14	91.79	1973-01-01	
+bihar	Patna	25.61	85.14	1947-08-15	
+chhattisgarh	Raipur	21.25	81.63	2000-11-01	
+goa	Panaji	15.49	73.83	1987-05-30	
+goa-daman-and-diu	Panaji	15.49	73.83	1961-12-20	1987-05-30
+gujarat	Ahmedabad	23.02	72.57	1960-05-01	1970-02-11
+gujarat	Gandhinagar	23.22	72.65	1970-02-11	
+haryana	Chandigarh	30.73	76.78	1966-11-01	
+himachal-pradesh	Shimla	31.1	77.17	1948-04-15	
+jammu-and-kashmir	Srinagar	34.08	74.8	1947-08-15	
+jharkhand	Ranchi	23.34	85.31	2000-11-15	
+karnataka	Bengaluru	12.97	77.59	1956-11-01	
+kerala	Thiruvananthapuram	8.52	76.94	1956-11-01	
+madhya-pradesh	Nagpur	21.15	79.09	1947-08-15	1956-11-01
+madhya-pradesh	Bhopal	23.26	77.41	1956-11-01	
+maharashtra	Mumbai	19.08	72.88	1960-05-01	
+manipur	Imphal	24.82	93.94	1947-08-15	
+meghalaya	Shillong	25.58	91.89	1970-04-02	
+mizoram	Aizawl	23.73	92.72	1972-01-21	
+nagaland	Kohima	25.67	94.11	1963-12-01	
+odisha	Cuttack	20.46	85.88	1947-08-15	1948-04-13
+odisha	Bhubaneswar	20.3	85.82	1948-04-13	
+punjab	Shimla	31.1	77.17	1947-08-15	1953-09-21
+punjab	Chandigarh	30.73	76.78	1953-09-21	
+rajasthan	Jaipur	26.91	75.79	1949-03-30	
+sikkim	Gangtok	27.33	88.61	1975-05-16	
+tamil-nadu	Chennai	13.08	80.27	1956-11-01	
+telangana	Hyderabad	17.385	78.487	2014-06-02	
+tripura	Agartala	23.83	91.28	1949-10-15	
+uttar-pradesh	Lucknow	26.85	80.95	1947-08-15	
+uttarakhand	Dehradun	30.32	78.03	2000-11-09	
+west-bengal	Kolkata	22.57	88.36	1947-08-15	
+andaman-and-nicobar-islands	Sri Vijaya Puram (Port Blair)	11.67	92.74	1947-08-15	
+chandigarh	Chandigarh	30.73	76.78	1966-11-01	
+dadra-and-nagar-haveli-and-daman-and-diu	Daman	20.41	72.83	2020-01-26	
+dadra-and-nagar-haveli	Silvassa	20.27	73.01	1961-08-11	2020-01-26
+daman-and-diu	Daman	20.41	72.83	1987-05-30	2020-01-26
+delhi	New Delhi	28.61	77.21	1947-08-15	
+ladakh	Leh	34.15	77.58	2019-10-31	
+lakshadweep	Kavaratti	10.57	72.64	1964-01-01	
+lakshadweep	Kozhikode	11.25	75.77	1956-11-01	1964-01-01
+puducherry	Puducherry	11.93	79.83	1954-11-01	
+ajmer	Ajmer	26.45	74.64	1950-01-26	1956-11-01
+bhopal	Bhopal	23.26	77.41	1949-06-01	1956-11-01
+bilaspur	Bilaspur	31.33	76.76	1948-10-12	1954-07-01
+bombay-state	Bombay	19.08	72.88	1947-08-15	1960-05-01
+coorg	Mercara	12.42	75.74	1947-08-15	1956-11-01
+hyderabad-state	Hyderabad	17.385	78.487	1950-01-26	1956-11-01
+kutch	Bhuj	23.24	69.67	1950-01-26	1956-11-01
+madhya-bharat	Gwalior and Indore	26.22	78.18	1950-01-26	1956-11-01
+madras-state	Madras	13.08	80.27	1947-08-15	1956-11-01
+mysore-state	Bangalore	12.97	77.59	1950-01-26	1956-11-01
+pepsu	Patiala	30.34	76.39	1950-01-26	1956-11-01
+saurashtra	Rajkot	22.3	70.8	1950-01-26	1956-11-01
+travancore-cochin	Trivandrum	8.52	76.94	1950-01-26	1956-11-01
+vindhya-pradesh	Rewa	24.53	81.3	1950-01-26	1956-11-01

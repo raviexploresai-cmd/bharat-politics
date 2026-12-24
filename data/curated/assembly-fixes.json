@@ -1,0 +1,436 @@
+[
+ {
+  "u": "andhra-pradesh",
+  "key": "1983",
+  "move": [
+   [
+    "ind",
+    "tdp",
+    201
+   ]
+  ],
+  "wiki": "1983 Andhra Pradesh Legislative Assembly election",
+  "note": "The Telugu Desam Party was nine months old and not yet recognised, so the Election Commission's report lists its candidates as independents. The party total here comes from the article listed below. The constituency table still shows them as independents."
+ },
+ {
+  "u": "assam",
+  "key": "1985",
+  "note": "The Asom Gana Parishad had been formed two months before the vote. Its candidates, like those of the new United Minorities Front, are counted as independents in the Election Commission's report. The Parishad formed the government.",
+  "wiki": "1985 Assam Legislative Assembly election"
+ },
+ {
+  "u": "mizoram",
+  "key": "1987",
+  "move": [
+   [
+    "ind",
+    "mnf",
+    24
+   ]
+  ],
+  "relabel": {
+   "*": "mnf"
+  },
+  "wiki": "1987 Mizoram Legislative Assembly election",
+  "note": "The Mizo National Front had just given up arms and was not yet a registered party, so the Election Commission's report lists its winners as independents. They are shown here under the Front."
+ },
+ {
+  "u": "mizoram",
+  "key": "2018",
+  "move": [
+   [
+    "ind",
+    "zpm",
+    8
+   ]
+  ],
+  "relabel": {
+   "*": "zpm"
+  },
+  "wiki": "2018 Mizoram Legislative Assembly election",
+  "note": "The Zoram People's Movement was not yet registered, so its candidates stood as independents. Its eight winners are shown here under the Movement."
+ },
+ {
+  "u": "jammu-and-kashmir",
+  "key": "1987",
+  "move": [
+   [
+    "ind",
+    "muf",
+    4
+   ]
+  ],
+  "relabel": {
+   "Sopore": "muf",
+   "Kulgam": "muf",
+   "Homshalibug": "muf",
+   "Anantnag": "muf"
+  },
+  "wiki": "1987 Jammu and Kashmir Legislative Assembly election",
+  "note": "Candidates of the Muslim United Front stood as independents. Its four winners are shown here under the Front. The election was widely alleged to have been rigged in favour of the governing alliance."
+ },
+ {
+  "u": "kerala",
+  "key": "1982",
+  "wiki": "1982 Kerala Legislative Assembly election",
+  "note": "The Election Commission's report counts 33 winners as independents. Most belonged to parties in the two fronts, among them Congress (A), the Indian Congress (Socialist) and factions of the Kerala Congress. Counted by front, the United Democratic Front won 77 seats and the Left Democratic Front 63."
+ },
+ {
+  "u": "bihar",
+  "key": "2015",
+  "seats": 243,
+  "add": [
+   [
+    "rjd",
+    1
+   ],
+   [
+    "jdu",
+    2
+   ]
+  ],
+  "wiki": "2015 Bihar Legislative Assembly election",
+  "note": "Three seats that are missing from the constituency data have been added to the party totals from the article listed below."
+ },
+ {
+  "u": "arunachal-pradesh",
+  "key": "2024",
+  "seats": 60,
+  "add": [
+   [
+    "bjp",
+    10
+   ]
+  ],
+  "wiki": "2024 Arunachal Pradesh Legislative Assembly election",
+  "note": "Ten Bharatiya Janata Party candidates, including the Chief Minister, were elected without a contest. They are in the party totals but not in the constituency table."
+ },
+ {
+  "u": "arunachal-pradesh",
+  "key": "2004",
+  "seats": 60,
+  "add": [
+   [
+    "inc",
+    3
+   ]
+  ],
+  "wiki": "2004 Arunachal Pradesh Legislative Assembly election",
+  "note": "Three Congress candidates were elected without a contest. They are in the party totals but not in the constituency table."
+ },
+ {
+  "u": "himachal-pradesh",
+  "key": "1990",
+  "seats": 68,
+  "add": [
+   [
+    "bjp",
+    1
+   ]
+  ],
+  "wiki": "1990 Himachal Pradesh Legislative Assembly election",
+  "note": "One seat that is missing from the constituency data has been added to the party totals from the article listed below."
+ },
+ {
+  "u": "nagaland",
+  "key": "2018",
+  "seats": 60,
+  "add": [
+   [
+    "ndpp",
+    1
+   ]
+  ],
+  "wiki": "2018 Nagaland Legislative Assembly election",
+  "note": "Neiphiu Rio was elected without a contest. The seat is in the party totals but not in the constituency table."
+ },
+ {
+  "u": "karnataka",
+  "key": "2018",
+  "seats": 224,
+  "add": [
+   [
+    "inc",
+    1
+   ]
+  ],
+  "wiki": "2018 Karnataka Legislative Assembly election",
+  "note": "Polling in Jayanagar was held a month later. The Congress won it, and the seat has been added to the party totals."
+ },
+ {
+  "u": "uttar-pradesh",
+  "key": "1951",
+  "seats": 430,
+  "won": {
+   "inc": 388,
+   "socialist": 20,
+   "bjs": 2,
+   "kmpp": 1,
+   "ind": 15,
+   "x-uppp": 1,
+   "x-uprsp": 1,
+   "hms": 1,
+   "rrp": 1
+  },
+  "wiki": "1952 Uttar Pradesh Legislative Assembly election",
+  "note": "The constituency table names 402 of the 430 members. The seats in the party table come from the article listed below."
+ },
+ {
+  "u": "manipur",
+  "key": "1990",
+  "note": "The house has 60 seats. The results of six are missing from the Election Commission's report and from this table."
+ },
+ {
+  "u": "assam",
+  "key": "1983",
+  "note": "The house has 126 seats. Most of the movement against foreigners boycotted this election, and voting could not be held in 17 seats."
+ },
+ {
+  "u": "andhra-pradesh",
+  "key": "1957",
+  "note": "Only the Telangana region voted. Members elected in Andhra State in 1955 kept their seats in the joint assembly until 1962."
+ },
+ {
+  "u": "andhra-pradesh",
+  "key": "2014",
+  "note": "The election was held for the whole of the undivided state shortly before Telangana was separated. These are the 175 seats that remained in Andhra Pradesh."
+ },
+ {
+  "u": "telangana",
+  "key": "2014",
+  "note": "The election was held while Telangana was still part of Andhra Pradesh. These are the 119 seats that formed the new state's first assembly."
+ },
+ {
+  "u": "bihar",
+  "key": "2000",
+  "note": "The assembly still included the 81 seats that became the first assembly of Jharkhand in November 2000."
+ },
+ {
+  "u": "goa",
+  "key": "1967",
+  "note": "Goa, Daman and Diu was then a single Union Territory."
+ },
+ {
+  "u": "bihar",
+  "key": "1951",
+  "seats": 330,
+  "won": {
+   "inc": 239,
+   "socialist": 23,
+   "ind": 14
+  },
+  "wiki": "1952 Bihar Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "hyderabad-state",
+  "key": "1951",
+  "seats": 175,
+  "won": {
+   "inc": 93,
+   "ind": 14,
+   "rpi": 0
+  },
+  "wiki": "1952 Hyderabad State Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "uttar-pradesh",
+  "key": "1957",
+  "seats": 430,
+  "won": {
+   "inc": 286,
+   "psp": 44,
+   "rrp": 0
+  },
+  "wiki": "1957 Uttar Pradesh Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "madhya-pradesh",
+  "key": "1957",
+  "seats": 288,
+  "won": {
+   "inc": 232,
+   "ind": 20,
+   "psp": 12,
+   "bjs": 10
+  },
+  "wiki": "1957 Madhya Pradesh Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "rajasthan",
+  "key": "1951",
+  "seats": 160,
+  "won": {
+   "inc": 82,
+   "ind": 35,
+   "rrp": 24,
+   "bjs": 8
+  },
+  "wiki": "1952 Rajasthan Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "rajasthan",
+  "key": "1957",
+  "seats": 176,
+  "won": {
+   "inc": 119,
+   "ind": 32,
+   "bjs": 6,
+   "cpi": 1
+  },
+  "wiki": "1957 Rajasthan Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "karnataka",
+  "key": "1957",
+  "seats": 208,
+  "won": {
+   "inc": 150,
+   "ind": 35,
+   "psp": 18
+  },
+  "wiki": "1957 Mysore State Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "tamil-nadu",
+  "key": "1957",
+  "seats": 205,
+  "won": {
+   "inc": 151,
+   "ind": 48
+  },
+  "wiki": "1957 Madras State Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "odisha",
+  "key": "1951",
+  "seats": 140,
+  "won": {
+   "inc": 67,
+   "gp": 31,
+   "ind": 24,
+   "socialist": 10
+  },
+  "wiki": "1952 Orissa Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "pepsu",
+  "key": "1951",
+  "seats": 60,
+  "won": {
+   "inc": 26,
+   "akali-pepsu": 19,
+   "ind": 8
+  },
+  "wiki": "1952 Patiala and East Punjab States Union Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "madhya-bharat",
+  "key": "1951",
+  "seats": 99,
+  "won": {
+   "inc": 75,
+   "hms": 11
+  },
+  "wiki": "1952 Madhya Bharat Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "madhya-pradesh",
+  "key": "1951",
+  "seats": 232,
+  "won": {
+   "inc": 194,
+   "kmpp": 8
+  },
+  "wiki": "1952 Madhya Pradesh Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "punjab",
+  "key": "1951",
+  "seats": 126,
+  "won": {
+   "sad": 13,
+   "cpi": 4
+  },
+  "wiki": "1952 Punjab Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "punjab",
+  "key": "1957",
+  "seats": 154,
+  "won": {
+   "inc": 120,
+   "scf": 5
+  },
+  "wiki": "1957 Punjab Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "travancore-cochin",
+  "key": "1951",
+  "seats": 108,
+  "won": {
+   "inc": 44,
+   "socialist": 11
+  },
+  "wiki": "1952 Travancore-Cochin Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "madras-state",
+  "key": "1951",
+  "seats": 375,
+  "won": {
+   "inc": 152,
+   "ind": 62,
+   "cpi": 62,
+   "kmpp": 35,
+   "ttp": 19,
+   "socialist": 13,
+   "klp": 15,
+   "cwp": 6,
+   "scf": 2
+  },
+  "wiki": "1952 Madras State Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "west-bengal",
+  "key": "1951",
+  "seats": 238,
+  "won": {
+   "cpi": 28,
+   "ind": 19,
+   "kmpp": 15
+  },
+  "wiki": "1952 West Bengal Legislative Assembly election",
+  "note": "In seats that elected two members, the constituency data does not always show who won the second, reserved seat. The seats in the party table follow the article listed below."
+ },
+ {
+  "u": "bombay-state",
+  "key": "1951",
+  "note": "The house had 315 members. Five are missing from the data, so the party totals are slightly low."
+ },
+ {
+  "u": "west-bengal",
+  "key": "1991",
+  "note": "Candidates of some small Left Front partners stood on the symbol of the Communist Party of India (Marxist) and are counted with it."
+ },
+ {
+  "u": "west-bengal",
+  "key": "1996",
+  "note": "Candidates of some small Left Front partners stood on the symbol of the Communist Party of India (Marxist) and are counted with it."
+ }
+]

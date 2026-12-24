@@ -1,0 +1,48 @@
+---
+/** Static map of one state or territory: its districts (2011), capital and place in India. */
+import { districts, capitalsOf, country, outlines, administered, drawDate, eras } from '@/lib/geo';
+import { unit } from '@/lib/data';
+interface Props { id: string; locator?: boolean }
+const { id, locator = true } = Astro.props;
+const u = unit(id);
+const all = districts(id);
+const ds = all.filter((d) => !d.name.startsWith('Administered'));
+const caps = capitalsOf(id);
+const [x, y, w, h] = outlines(drawDate(id)).get(id)!.box;
+const pad = Math.max(w, h) * 0.04 + 0.4;
+const vb = [x - pad, y - pad, w + 2 * pad, h + 2 * pad];
+// draw in a 640-unit wide frame so that strokes and text keep one size
+const k = 640 / Math.max(vb[2], vb[3] * 0.92);
+const fs = 12.5 / k;
+const capBox = caps.map((c) => { const right = c.x > x + w * 0.72; const len = (c.name.length * 8.6) / k; return [right ? c.x - 9 / k - len : c.x - 7 / k, c.y - 23 / k, right ? c.x + 7 / k : c.x + 9 / k + len, c.y + 7 / k]; });
+const clash = (d: (typeof ds)[number]) => { const l = (d.name.length * fs * 0.5) / 2; return capBox.some(([a, b, c, e]) => d.c[0] + l > a && d.c[0] - l < c && d.c[1] + fs * 0.6 > b && d.c[1] - fs * 0.6 < e); };
+const fits = (d: (typeof ds)[number]) => d.name.length * fs * 0.5 < d.box[2] * 0.92 && d.box[3] > fs * 1.7 && !clash(d);
+// parts of the unit that India claims and another country administers
+const adm = all.filter((d) => d.name.startsWith('Administered')).map((d) => ({ k: 'pakistan', d: d.d })).concat(id === 'ladakh' ? administered.filter((a: any) => a.k === 'china').map((a: any) => ({ k: 'china', d: a.d })) : []);
+const hid = `h-${id}`;
+---
+<div class:list={['sm', { solo: !locator }]}>
+  <figure>
+    <svg viewBox={vb.map((n) => n.toFixed(2)).join(' ')} style={`max-height:38rem;aspect-ratio:${(vb[2] / vb[3]).toFixed(3)}`} role="img" aria-label={`Map of ${u.name} with its districts of 2011${caps.length ? ` and its capital, ${caps.map((c) => c.name).join(' and ')}` : ''}`}>
+      <defs><pattern id={hid} width={6 / k} height={6 / k} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width={2.2 / k} height={6 / k} fill="var(--ink-3)" opacity=".45" /></pattern></defs>
+      <g fill="var(--parchment)" stroke="var(--card)" stroke-width={1.4 / k} stroke-linejoin="round">{all.map((d) => <path d={d.d}><title>{d.name}</title></path>)}</g>
+      {adm.map((a) => <path class="adm" d={a.d} fill={`url(#${hid})`}><title>{a.k === 'pakistan' ? 'Administered by Pakistan, claimed by India' : 'Administered by China, claimed by India'}</title></path>)}
+      <g class="names" font-size={fs} text-anchor="middle" aria-hidden="true">{ds.filter(fits).map((d) => <text x={d.c[0].toFixed(2)} y={(d.c[1] + fs * 0.35).toFixed(2)}>{d.name}</text>)}</g>
+      {caps.map((c) => <g><circle cx={c.x} cy={c.y} r={5 / k} fill="var(--maroon)" stroke="var(--card)" stroke-width={2 / k} /><text class="cap" x={c.x + (c.x > x + w * 0.72 ? -9 : 9) / k} y={c.y - 7 / k} font-size={16 / k} text-anchor={c.x > x + w * 0.72 ? 'end' : 'start'} stroke-width={4 / k}>{c.name}</text></g>)}
+    </svg>
+    <figcaption class="label">{ds.length === 1 ? 'One district' : `${ds.length} districts`} as in the 2011 census. {adm.length > 0 && 'Hatched areas are claimed by India and administered by Pakistan or China. '}District boundaries: DataMeet, CC BY 2.5 IN, simplified. Not for legal use.</figcaption>
+  </figure>
+  {locator && <svg class="loc" viewBox={`-6 -6 ${eras.width + 12} ${eras.height + 12}`} role="img" aria-label={`Position of ${u.name} in India`}><path d={country.d} fill="var(--parchment-deep)" /><path d={outlines(drawDate(id)).get(id)!.d} fill="var(--maroon)" stroke="var(--maroon)" stroke-width="5" /></svg>}
+</div>
+<style>
+  .sm { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; gap: 2rem 3rem; align-items: start; margin-top: 1.4rem; }
+  .sm.solo { grid-template-columns: 1fr; }
+  figure { margin: 0; min-width: 0; }
+  figure svg { width: 100%; display: block; }
+  figcaption { margin-top: .8rem; max-width: 40rem; }
+  .names text { fill: var(--ink-2); font-family: var(--cond); font-weight: 500; }
+  .cap { fill: var(--maroon); font-family: var(--cond); font-weight: 700; paint-order: stroke; stroke: var(--ivory); stroke-linejoin: round; }
+  figure path:not(.adm):hover { fill: var(--gold-light); }
+  .loc { width: 100%; }
+  @media (max-width: 44rem) { .sm { grid-template-columns: 1fr; } .loc { max-width: 11rem; } }
+</style>

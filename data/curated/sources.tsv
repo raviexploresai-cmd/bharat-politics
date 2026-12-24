@@ -1,2 +1,6 @@
 id	kind	title	author	publisher	date	url	accessed	note
 kothari-1964	paper	The Congress “System” in India	Rajni Kothari	Asian Survey 4(12), pp. 1161–1173	1964-12	https://econbiz.de/Record/the-congress-%CA%BAsystem%CA%BA-in-india-kothari-rajni/10002234955	2026-12-24	Library record checked. The argument is summarised here from later literature.
+india-election-data	data	India election results database: Lok Sabha 1951–2024 and state assemblies 1951–2026	Sameer Umralkar	GitHub (MIT licence)	2026	https://github.com/sameerumralkar/india-lok-sabha-results	2026-12-24	Transcribed from the Election Commission's statistical reports. Source of the election tables on this site.
+eci-results	data	Indian election results after TCPD	Gaurav Sood	in-rolls, GitHub (MIT licence)	2026	https://github.com/in-rolls/eci_results	2026-12-24	Used to check elections from November 2023 onwards.
+datameet-maps	data	DataMeet community maps: districts of the 2011 census	DataMeet	GitHub (CC BY 2.5 IN)	2011	https://github.com/datameet/maps	2026-12-24	District boundaries behind every map of states and territories.
+constituency-maps	data	India constituency maps	Karthik Shashidhar	GitHub (MIT licence)	2024	https://github.com/skthewimp/india-constituency-maps	2026-12-24	Lok Sabha and assembly constituency boundaries before and after the 2008 delimitation.

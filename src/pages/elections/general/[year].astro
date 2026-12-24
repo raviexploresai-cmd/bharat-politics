@@ -8,6 +8,7 @@ import Portrait from '@/components/ui/Portrait.astro';
 import PartyTag from '@/components/ui/PartyTag.astro';
 import Hemicycle from '@/components/ui/Hemicycle.astro';
 import ElectionExplorer from '@/islands/ElectionExplorer';
+import ResultsMap from '@/islands/ResultsMap';
 import { general, party, person, unit, hasPerson, hasParty } from '@/lib/data';
 import { chamber, groups, GE_META, primeMinisters, ALLIANCES } from '@/lib/ge';
 import { geLabel, crore, num, pct, fmtDate } from '@/lib/format';
@@ -72,6 +73,11 @@ for (const c of [`eci-ge-${g.year}`, 'w:Lok Sabha']) if (!cites.includes(c)) cit
           <td class="bar" aria-hidden="true"><i style={`width:${(100 * p[2]) / g.seats}%;background:${party(p[0]).color}`}></i><i class="v" style={`width:${p[4]}%`}></i></td>
           <td class="r">{num(p[3])}</td><td class="r">{pct(p[4], 2)}</td><td class="r">{ch == null ? '' : ch > 0 ? `+${ch}` : ch === 0 ? '0' : `−${-ch}`}</td></tr>); })}</tbody></table></div>
     <p class="label">Upper bar: share of seats. Lower bar: share of votes. {g.parties.length - shown.length + (g.others || 0)} smaller parties that won nothing and polled under 1 per cent are not listed.</p>
+  </section>
+
+  <section class="wrap sec" id="map">
+    <h2>Map of results</h2>
+    {file.map ? <ResultsMap client:visible src={`/data/ge/${g.year}.json`} title={d.title} /> : <p class="intro">No open data set has the constituency boundaries used in {lab}, and this site does not draw boundaries it cannot source. The <a href={`/atlas/?date=${g.year}-06-01&layer=ls`}>political atlas</a> shows the result state by state instead.</p>}
   </section>
 
   <section class="wrap sec" id="states">

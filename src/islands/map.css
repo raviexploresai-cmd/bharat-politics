@@ -1,0 +1,31 @@
+.mapwait { min-height: 24rem; }
+.seg { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: end; }
+.seg legend { font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-2); padding: 0 0 .25rem; }
+.filters .seg label { display: block; flex: none; max-width: none; }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.seg span { display: flex; align-items: center; min-height: 2.75rem; padding: 0 .95rem; background: var(--card); border: 1.5px solid var(--rule-strong); margin-right: -1.5px; font-family: var(--cond); font-weight: 600; font-size: 1.02rem; color: var(--ink); cursor: pointer; }
+.seg label:first-of-type span { border-radius: 3px 0 0 3px; }
+.seg label:last-of-type span { border-radius: 0 3px 3px 0; }
+.seg input:checked + span { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+.seg input:focus-visible + span { outline: 3px solid var(--saffron); outline-offset: 2px; z-index: 1; }
+.rmap .body { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 1.5rem 3rem; align-items: start; }
+.canvas { position: relative; min-width: 0; }
+.canvas svg { width: 100%; max-height: min(46rem, 86vh); display: block; }
+.canvas path[data-i] { cursor: pointer; }
+.tip { position: absolute; pointer-events: none; margin: 0; background: var(--midnight); color: var(--on-dark); padding: .4rem .7rem .3rem; font-size: .98rem; line-height: 1.35; max-width: 15rem; border-radius: 3px; z-index: 5; }
+.tip b { display: block; font-family: var(--cond); }
+.lg { list-style: none; margin: 0 0 1.4rem; padding: 0; font-size: 1rem; line-height: 1.35; }
+.lg li { display: grid; grid-template-columns: 1.3rem 1fr auto; padding: .24rem 0; align-items: baseline; }
+.lg i { width: .8rem; height: .8rem; border-radius: 2px; }
+.lg b { font-family: var(--cond); font-variant-numeric: tabular-nums lining-nums; }
+.lg .more { display: block; color: var(--ink-3); padding-left: 1.3rem; }
+.ramp p { margin: 0 0 .5rem; font-size: 1rem; line-height: 1.4; }
+.ramp ol { list-style: none; margin: 0 0 1.4rem; padding: 0; font-family: var(--cond); }
+.ramp li { display: flex; align-items: center; gap: .6rem; }
+.ramp i { width: 1.6rem; height: 1.05rem; }
+.seat { border-top: 3px double var(--gold); padding-top: .7rem; min-height: 9rem; }
+.seat p { margin: 0 0 .35rem; font-size: 1.02rem; line-height: 1.45; }
+.seat .nm { font-family: var(--serif); font-size: 1.35rem; }
+.seat .hint { color: var(--ink-3); }
+@media (max-width: 56rem) { .rmap .body { grid-template-columns: minmax(0, 1fr); } .seat { min-height: 0; } .lg { columns: 2; column-gap: 1.6rem; } }
+@media (max-width: 30rem) { .lg { columns: 1; } }

@@ -1,0 +1,110 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Hemicycle from '@/components/ui/Hemicycle.astro';
+import ElectionExplorer from '@/islands/ElectionExplorer';
+import ResultsMap from '@/islands/ResultsMap';
+import fs from 'node:fs';
+import { assembly, unit, party, person, electionsIn, nameOn, general, VERIFIED } from '@/lib/data';
+import { aeKey, aeHref, aeLabel, leader, majority } from '@/lib/ae';
+import { strip, chiefAfter } from '@/lib/states';
+import { partyColor, span } from '@/lib/people';
+import { num, pct, crore, fmtDate } from '@/lib/format';
+import { sources } from '@/lib/sources';
+import type { Link } from '@/lib/links';
+
+export const getStaticPaths = () => assembly.map((a) => ({ params: { unit: a.u, key: aeKey(a) }, props: { a } }));
+const { a } = Astro.props;
+const u = unit(a.u);
+const line = electionsIn(a.u);
+const i = line.findIndex((x) => aeKey(x) === aeKey(a));
+const prev = line[i - 1], next = line[i + 1];
+const name = nameOn(a.u, `${a.year}-06-01`).replace(' State', '');
+const yr = a.label ?? (a.year === 1951 ? '1951–52' : String(a.year));
+const l = leader(a);
+const half = majority(a.seats);
+const hung = l[2] < half;
+const cm = chiefAfter(a);
+const path = `public/data/ae/${a.u}-${aeKey(a)}.json`;
+const file = fs.existsSync(path) ? JSON.parse(fs.readFileSync(path, 'utf8')) : undefined;
+const G = strip(a, 8);
+const before = new Map((prev?.parties ?? []).map((p) => [p[0], p]));
+const shown = a.parties.filter((p) => p[2] > 0 || p[4] >= 1);
+const second = a.parties.filter((p) => p[0] !== 'ind' && p[0] !== 'oth').sort((x, y) => y[2] - x[2])[1];
+const title = `${name} Legislative Assembly election, ${yr}`;
+const lp = party(l[0]);
+const lead = `${lp.name === 'Independents' ? 'Independents' : `The ${lp.name}`} won ${l[2]} of ${a.seats} seats${hung ? ', fewer than half' : ''}${l[4] ? `, with ${pct(l[4])} of the vote` : ''}.${second && second[2] > 0 ? ` The ${party(second[0]).name} came second with ${second[2]}.` : ''}${cm ? ` ${person(cm.person).name} was Chief Minister after the election.` : ''}`;
+const cites = [...new Set([...(a.source ? [`eci-ae-${a.u}-${aeKey(a)}`] : []), ...(a.wiki ? [`w:${a.wiki}`] : []), ...u.cites.slice(0, 1)])].filter((c) => sources.some((s) => s.id === c));
+const ge = general.filter((g) => Math.abs(g.year - a.year) <= 1).map((g): Link => ({ id: `ge-${g.year}`, href: `/elections/general/${g.year}/`, title: `General election, ${g.year === 1951 ? '1951–52' : g.year}`, kind: 'General election' }));
+const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'State', summary: 'Governments, Chief Ministers, central rule and timeline.' }, ...ge];
+---
+<Base title={title} description={lead} kind="State election" aliases={[`${u.name} election ${a.year}`, `${name} assembly ${a.year}`, `${name} Vidhan Sabha ${a.year}`]} weight={1}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'Dataset', name: title, description: lead, temporalCoverage: String(a.year), spatialCoverage: { '@type': 'Place', name: `${u.name}, India` }, creator: { '@type': 'Organization', name: 'Bharat Politics' }, license: 'https://creativecommons.org/licenses/by-sa/4.0/' }}>
+  <PageHead tone="dark" title={title} lead={lead} mark={yr.length > 9 ? String(a.year) : yr} crumbs={[{ title: 'Elections' }, { title: 'State elections', href: '/elections/states/' }, { title: u.name, href: `/states/${a.u}/#elections` }, { title: yr }]}>
+    <div slot="side"><Hemicycle groups={G.map((x) => ({ label: x.name, color: x.color, seats: x.seats }))} title={`Assembly after the election: ${G.map((x) => `${x.name} ${x.seats}`).join(', ')}`} centre={String(a.seats)} sub={`seats, ${half} for a majority`} />
+      <ul class="leg">{G.map((x) => <li><i class="swatch" style={`--c:${x.color}`}></i>{x.name} <b class="num">{x.seats}</b></li>)}</ul></div>
+  </PageHead>
+  <dl class="wrap key">
+    {a.electors ? <div><dt>Electors</dt><dd>{crore(a.electors)}</dd></div> : null}
+    <div><dt>Turnout</dt><dd>{a.turnout ? pct(a.turnout) : 'not in the data'}</dd></div>
+    {a.candidates ? <div><dt>Candidates</dt><dd>{num(a.candidates)}</dd></div> : null}
+    <div><dt>Result</dt><dd>{hung ? 'No party had a majority' : `${lp.abbr || lp.name} majority`}</dd></div>
+    {cm && <div class="cm"><a href={`/people/${cm.person}/`}><Portrait id={cm.person} size="s" /><span><dt>Chief Minister after the election</dt><dd>{person(cm.person).name}<span class="label blk"><i class="swatch" style={`--c:${partyColor(cm)}`}></i>{cm.party?.map((p) => party(p).abbr).join(', ')}, {fmtDate(cm.start)} to {cm.end ? fmtDate(cm.end) : 'present'} ({span(cm)})</span></dd></span></a></div>}
+  </dl>
+  {(a.note || a.year <= 1957 || a.notes) && <p class="wrap note"><span>{a.note} {Array.isArray(a.notes) && <Fragment>Note on the source: {a.notes.map((n: string) => n.replace(/\bAC no\./g, 'constituency no.')).join('; ')}. </Fragment>}{a.year <= 1957 && !a.extra && 'Some constituencies elected two or three members in this election, so voters had more than one vote and party vote shares are not exact.'}</span></p>}
+
+  <section class="wrap sec" id="parties">
+    <h2>Party results</h2>
+    <p class="intro">Every party that won a seat or polled at least 1 per cent. {prev && <Fragment>The last column compares with <a href={aeHref(prev)}>{aeLabel(prev)}</a>{prev.seats !== a.seats && `, when the house had ${prev.seats} seats`}.</Fragment>}</p>
+    <div class="tbl-scroll"><table class="data"><caption class="sr">Party results</caption>
+      <thead><tr><th scope="col">Party</th><th scope="col" class="r">Contested</th><th scope="col" class="r">Won</th><th scope="col"><span class="sr">Seats and votes</span></th><th scope="col" class="r">Votes</th><th scope="col" class="r">Share</th><th scope="col" class="r">Change</th></tr></thead>
+      <tbody>{shown.map((p) => { const b = before.get(p[0]); const ch = b ? p[2] - b[2] : null; return (
+        <tr class:list={{ win: p === l }}><th scope="row"><PartyTag id={p[0]} full /></th><td class="r">{p[1] ? num(p[1]) : '–'}</td><td class="r">{p[2]}</td>
+          <td class="bar" aria-hidden="true"><i style={`width:${(100 * p[2]) / a.seats}%;background:${party(p[0]).color}`}></i>{p[4] ? <i class="v" style={`width:${p[4]}%`}></i> : null}</td>
+          <td class="r">{p[3] ? num(p[3]) : '–'}</td><td class="r">{p[4] ? pct(p[4], 2) : '–'}</td><td class="r">{ch == null ? '' : ch > 0 ? `+${ch}` : ch === 0 ? '0' : `−${-ch}`}</td></tr>); })}</tbody></table></div>
+    <p class="label">Upper bar: share of seats. Lower bar: share of votes. Votes for “none of the above” are left out.</p>
+  </section>
+
+  {file?.map && <section class="wrap sec" id="map"><h2>Map of results</h2><ResultsMap client:visible src={`/data/ae/${a.u}-${aeKey(a)}.json`} title={title} unit="" /></section>}
+  {file?.acs?.length ? (
+    <section class="wrap sec" id="constituencies">
+      <h2>Constituency results</h2>
+      <p class="intro">Names are spelled as in the Election Commission's report. {!file.map && 'No open data set has the constituency boundaries used in this election, so there is no map.'}</p>
+      <ElectionExplorer client:visible src={`/data/ae/${a.u}-${aeKey(a)}.json`} kind="ae" title={title} />
+      <p class="label dl"><a href={`/data/ae/${a.u}-${aeKey(a)}.json`} download>Download this election as JSON</a></p>
+    </section>
+  ) : <section class="wrap sec"><h2>Constituency results</h2><p class="intro">Seat-by-seat results for this election are not in the open data used here. Party totals come from the source listed below.</p></section>}
+
+  <div class="wrap">
+    <Sources cites={cites} verified={VERIFIED} />
+    <Related links={rel} />
+    <nav class="pn" aria-label={`Other elections in ${u.name}`}>{prev ? <a href={aeHref(prev)}><span class="label">Previous</span><b class="year">{aeLabel(prev)}</b></a> : <span></span>}{next && <a class="n" href={aeHref(next)}><span class="label">Next</span><b class="year">{aeLabel(next)}</b></a>}</nav>
+  </div>
+</Base>
+<style>
+  .leg { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; font-size: 1rem; }
+  .leg b { font-family: var(--cond); margin-left: .25rem; }
+  .key { position: relative; display: flex; flex-wrap: wrap; gap: 1rem 3rem; padding-block: 1.6rem; margin-block: 0; border-bottom: 1px solid var(--rule); align-items: center; }
+  dt { font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); display: block; }
+  dd { margin: .1rem 0 0; font-size: 1.125rem; line-height: 1.35; display: block; }
+  .cm a { display: grid; grid-template-columns: 3.8rem 1fr; gap: 1rem; align-items: center; text-decoration: none; color: inherit; }
+  .cm a:hover dd { color: var(--terracotta); }
+  .blk { display: block; }
+  .note { padding-top: 1.2rem; }
+  .note span { display: block; max-width: 44rem; }
+  .sec { padding-top: var(--sec); }
+  .intro { max-width: 42rem; margin: .7rem 0 1.4rem; }
+  .bar { width: 26%; min-width: 7rem; }
+  .bar i { display: block; height: .5rem; border-radius: 0 3px 3px 0; min-width: 1px; margin-top: .18rem; }
+  .bar .v { background: var(--ink-3); height: .2rem; margin-top: 2px; }
+  .win th { font-weight: 600; }
+  .dl { margin-top: 1.2rem; }
+  .pn { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
+  .pn a { text-decoration: none; }
+  .pn b { font-size: 1.9rem; display: block; line-height: 1.1; }
+  .pn .n { text-align: right; }
+</style>

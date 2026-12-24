@@ -1,0 +1,235 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Crumbs from '@/components/ui/Crumbs.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import PartyLegend from '@/components/ui/PartyLegend.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import SeatStrip from '@/components/charts/SeatStrip.astro';
+import StateMap from '@/components/charts/StateMap.astro';
+import EventList from '@/components/ui/EventList.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import { units, terms, holder, person, party, rulesIn, electionsIn, VERIFIED, TODAY, officeName, ruleName, electionFor } from '@/lib/data';
+import { lineage, successors, rowsOf, lokSabhaIn, strip, chiefAfter } from '@/lib/states';
+import { aeHref, leader, majority } from '@/lib/ae';
+import { partyColor, span } from '@/lib/people';
+import { fmtDate, yearOf, num, pct, geLabel } from '@/lib/format';
+import { eventsFor } from '@/lib/events';
+import { mentions } from '@/lib/mentions';
+import { resolve } from '@/lib/links';
+
+export async function getStaticPaths() {
+  const docs = new Map((await getCollection('states')).map((e) => [e.id, e]));
+  return units.map((u) => ({ params: { id: u.id }, props: { u, entry: docs.get(u.id) } }));
+}
+const { u, entry } = Astro.props;
+const R = entry ? await render(entry) : null;
+const line = lineage(u.id);
+const succ = successors(u.id);
+const cms = terms('chief-minister', u.id);
+const govs = terms('governor', u.id);
+const prs = rulesIn(u.id);
+const aes = electionsIn(u.id);
+const ls = lokSabhaIn(u.id);
+const rows = rowsOf(u.id);
+const cm = holder('chief-minister', u.id);
+const gov = holder('governor', u.id);
+const events = eventsFor(u.id);
+const past = u.kind === 'former';
+const kind = past ? 'Former state or territory' : u.kind === 'state' ? 'State' : 'Union Territory';
+const status = past ? `${fmtDate(u.formed)} – ${fmtDate(u.ended)}` : '';
+const summary = entry?.data.summary ?? `${u.name}. ${u.formedNote}`;
+const ribbonUnits = [...line, u].filter((x) => terms('chief-minister', x.id).length);
+const y0 = Math.min(1947, ...ribbonUnits.flatMap((x) => terms('chief-minister', x.id).map((t) => yearOf(t.start))));
+const bars = (id: string) =>
+  rowsOf(id).map((r) =>
+    r.kind === 'term'
+      ? { start: r.t.start < '1947-08-15' ? '1947-08-15' : r.t.start, end: r.t.end, color: partyColor(r.t), title: `${person(r.t.person).name} (${(r.t.party ?? []).map((p) => party(p).abbr).join(', ') || 'no party'})`, text: person(r.t.person).name.split(' ').slice(-1)[0], href: `/people/${r.t.person}/` }
+      : { start: r.r.start, end: r.r.end, hatch: true, title: ruleName(r.r) });
+const used = [...new Set(ribbonUnits.flatMap((x) => terms('chief-minister', x.id).flatMap((t) => (t.party ?? []).slice(0, 1))))];
+const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? [])];
+for (const c of u.cites) if (!cites.includes(c)) cites.push(c);
+const seen = await mentions('units', u.id);
+const rel = [...(entry ? await resolve(entry.data.related) : []), ...seen].filter((l, i, a) => a.findIndex((x) => x.id === l.id) === i).slice(0, 12);
+const cmTitle = u.id === 'jammu-and-kashmir' ? 'Prime Ministers and Chief Ministers' : 'Chief Ministers';
+const govTitle = u.kind === 'ut' ? 'Lieutenant Governors and administrators' : 'Governors';
+const nav = ([['story', 'Story', !!R], ['rule', 'Who governed', cms.length > 0], ['cms', cmTitle, cms.length > 0], ['elections', 'Elections', aes.length > 0 || ls.length > 0], ['timeline', 'Timeline', events.length > 0], ['map', 'Map', !past], ['governors', govTitle, govs.length > 0]] as [string, string, boolean][]).filter((x) => x[2]);
+const facts = ([
+  ['Capital', u.capital],
+  [past ? 'Existed' : 'Formed', past ? status : fmtDate(u.formed)],
+  ['Lok Sabha seats', u.ls && String(u.ls)],
+  ['Rajya Sabha seats', u.rs && String(u.rs)],
+  ['Assembly seats', u.assembly && String(u.assembly)],
+  ['Council seats', u.council ? String(u.council) : !past && u.kind === 'state' ? 'none' : undefined],
+  ['Districts', u.districts && String(u.districts)],
+  ['Area', u.area && `${num(u.area)} sq km`],
+  ['Population, 2011', u.pop && num(u.pop)],
+  ['Official languages', u.languages],
+  ['High Court', u.highCourt],
+] as [string, string | undefined][]).filter((x) => x[1]);
+const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', 'six times', 'seven times', 'eight times', 'nine times', 'ten times', 'eleven times'];
+---
+<Base title={past ? `${u.name}: politics and governments` : `${u.name}: political history`} description={summary.slice(0, 300)} kind="State" aliases={[u.name, u.native ?? '', ...u.alias, ...(entry?.data.aliases ?? [])].filter(Boolean)} weight={4}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'AdministrativeArea', name: u.name, alternateName: u.alias, description: summary, containedInPlace: { '@type': 'Country', name: 'India' }, url: new URL(Astro.url.pathname, Astro.site).href }}>
+  <header class="hd">
+    <div class="wrap">
+      <Crumbs items={[{ title: 'States', href: '/states/' }, { title: u.name }]} />
+      <div class="g">
+        <div>
+          {u.native && <p class="native" lang={u.lang} aria-hidden="true">{u.native}</p>}
+          <h1 data-pagefind-meta="title">{u.name}</h1>
+          <p class="kind label">{kind}{!past && u.kind === 'ut' && (u.assembly ? ' with an elected assembly' : ' without an assembly')}{past && `, ${status}`}</p>
+          <p class="sum">{summary}</p>
+        </div>
+        {!past && (cm || gov) && (
+          <div class="now">
+            <p class="label">In office on {fmtDate(TODAY)}</p>
+            {cm && <a href={`/people/${cm.person}/`}><Portrait id={cm.person} size="s" eager /><span><b>{person(cm.person).name}</b><span class="label">Chief Minister, {cm.party?.map((p) => party(p).abbr).join(', ')}<br />since {fmtDate(cm.start)}</span></span></a>}
+            {gov && <a href={`/people/${gov.person}/`}><Portrait id={gov.person} size="s" eager /><span><b>{person(gov.person).name}</b><span class="label">{officeName(gov)}<br />since {fmtDate(gov.start)}</span></span></a>}
+          </div>
+        )}
+      </div>
+    </div>
+  </header>
+  <nav class="sub" aria-label={`Sections on ${u.name}`} data-pagefind-ignore><div class="wrap"><ul>{nav.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ul></div></nav>
+
+  <div class="wrap body">
+    <div class="main">
+      <p class="formed"><b>{past ? 'What it was' : 'How it was formed'}.</b> {u.formedNote}{line.length > 0 && <Fragment>{' '}Earlier units: {line.map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/states/${x.id}/`}>{x.name}</a></Fragment>)}.</Fragment>}{succ.length > 0 && <Fragment>{past ? ' Its territory passed to ' : ' Also gave rise to '}{succ.map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/states/${x.id}/`}>{x.name}</a></Fragment>)}.</Fragment>}</p>
+      {R && <div class="prose" id="story"><R.Content /></div>}
+    </div>
+    <aside><dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>{!past && <p class="label">Seat numbers are those in force on {fmtDate(TODAY)}.</p>}</aside>
+  </div>
+
+  {cms.length > 0 && (
+    <section class="wrap sec" id="rule">
+      <h2>Who has governed</h2>
+      <p class="intro">One bar for each term, coloured by the Chief Minister's party. Hatched stretches are central rule. {ribbonUnits.length > 1 && 'Units that existed before this one have their own rows, because they were different states.'}</p>
+      <Ribbon from={y0} rows={ribbonUnits.map((x) => ({ label: ribbonUnits.length > 1 ? x.name : undefined, href: x.id === u.id ? undefined : `/states/${x.id}/`, bars: bars(x.id) }))} height="2.5rem" min={3.4} />
+      <PartyLegend ids={used} rule={ribbonUnits.some((x) => rulesIn(x.id).length > 0)} />
+    </section>
+  )}
+
+  {cms.length > 0 && (
+    <section class="wrap sec" id="cms">
+      <h2>{cmTitle}</h2>
+      <p class="intro">{new Set(cms.map((t) => t.person)).size} {cms.length === 1 ? 'person' : 'people'} in {cms.length} {cms.length === 1 ? 'term' : 'terms'}. {prs.length > 0 && `Central rule was imposed ${times[prs.length] ?? `${prs.length} times`}.`}</p>
+      <ol class="cms">
+        {rows.map((r) => r.kind === 'rule' ? (
+          <li class="hatchy"><span></span><div><p class="when year">{fmtDate(r.r.start)} – {fmtDate(r.r.end)}</p><h3><a href={`/centre-state/presidents-rule/#${r.r.id}`}>{ruleName(r.r)}</a></h3><p>{r.r.reason}</p></div></li>
+        ) : (
+          <li id={`t-${r.t.start}`}>
+            <a class="pic" href={`/people/${r.t.person}/`} tabindex="-1" aria-hidden="true"><Portrait id={r.t.person} size="s" /></a>
+            <div>
+              <p class="when year">{fmtDate(r.t.start)} – {r.t.end ? fmtDate(r.t.end) : 'present'}</p>
+              <h3><a href={`/people/${r.t.person}/`}>{person(r.t.person).name}</a></h3>
+              <p class="m">{r.t.party?.map((p) => <PartyTag id={p} />)}<span>{span(r.t)}</span>{(r.t.asm?.length ?? 0) > 0 && <span>elected {r.t.asm!.map((y, i) => { const a = electionFor(u.id, y); return <Fragment>{i > 0 && ', '}{a ? <a href={aeHref(a)}>{y}</a> : y}</Fragment>; })}</span>}{r.t.acting && <span>caretaker or acting</span>}{officeName(r.t) !== 'Chief Minister' && <span>as {officeName(r.t)}</span>}</p>
+              {r.t.note && <p class="n">{r.t.note}</p>}
+              {r.t.exit && <p class="n x">{r.t.exit}</p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+
+  {aes.length > 0 && (
+    <section class="wrap sec" id="elections">
+      <h2>Assembly elections</h2>
+      <p class="intro">Seats won, largest party first. The dashed line marks half the house.</p>
+      <ol class="aes">
+        {[...aes].reverse().map((a) => { const l = leader(a); const c = chiefAfter(a); return (
+          <li>
+            <a class="yr year" href={aeHref(a)}>{a.year}</a>
+            <div><p class="t"><PartyTag id={l[0]} full link={false} /> <b class="num">{l[2]}</b> of {a.seats}{l[4] != null && `, ${pct(l[4])} of the vote`}{l[2] < majority(a.seats) && <span class="hung">no single-party majority</span>}{a.label && <span class="lab label">{a.label}</span>}</p><SeatStrip groups={strip(a)} total={a.seats} /></div>
+            <p class="c">{a.turnout ? <span>{pct(a.turnout)} turnout</span> : null}{c && <span>Then: <a href={`/people/${c.person}/`}>{person(c.person).name}</a></span>}</p>
+          </li>); })}
+      </ol>
+    </section>
+  )}
+
+  {ls.length > 0 && (
+    <section class="wrap sec" id={aes.length ? 'lok-sabha' : 'elections'}>
+      <h2>Lok Sabha results in {u.name}</h2>
+      <ol class="aes ls">
+        {[...ls].reverse().map((s) => (
+          <li><a class="yr year" href={`/elections/general/${s.year}/`}>{geLabel(s.year)}</a><div><SeatStrip groups={strip({ parties: s.p })} total={s.seats} /></div><p class="c"><span>{s.seats} {s.seats === 1 ? 'seat' : 'seats'}{s.to ? `, ${pct(s.to)} turnout` : ''}</span></p></li>
+        ))}
+      </ol>
+    </section>
+  )}
+
+  {events.length > 0 && (
+    <section class="wrap sec" id="timeline">
+      <h2>Timeline</h2>
+      <p class="intro">Main events in order. The <a href={`/timeline/?state=${u.id}`}>national timeline</a> has the same events with filters.</p>
+      <EventList events={events} />
+    </section>
+  )}
+
+  {!past && <section class="wrap sec" id="map"><h2>Map</h2><StateMap id={u.id} /></section>}
+
+  {govs.length > 0 && (
+    <section class="wrap sec" id="governors">
+      <h2>{govTitle}</h2>
+      <details open={govs.length < 14}><summary>{govs.length} terms since {yearOf(govs[0].start)}</summary>
+        <div class="tbl-scroll"><table class="data"><caption class="sr">{govTitle} of {u.name}</caption><thead><tr><th scope="col">Name</th><th scope="col">Office</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Time in office</th></tr></thead>
+          <tbody>{govs.map((t) => <tr><th scope="row"><a href={`/people/${t.person}/`}>{person(t.person).name}</a>{t.acting && ' (additional charge)'}</th><td>{officeName(t)}</td><td>{fmtDate(t.start)}</td><td>{t.end ? fmtDate(t.end) : 'present'}</td><td>{span(t)}</td></tr>)}</tbody></table></div></details>
+    </section>
+  )}
+  <div class="wrap"><Sources cites={cites} further={entry?.data.further} verified={entry?.data.verified ?? VERIFIED} /><Related links={rel} title={`More on ${u.name}`} /></div>
+</Base>
+<style>
+  .hd { background: var(--parchment); padding-block: 1.1rem clamp(1.8rem, 3.5vw, 2.8rem); }
+  .g { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2rem 4rem; padding-top: clamp(1.2rem, 3vw, 2.2rem); align-items: end; }
+  .native { font-family: 'Noto Sans', 'Anek Devanagari Variable', system-ui, sans-serif; font-size: clamp(1.9rem, 4.4vw, 3.3rem); line-height: 1.3; margin: 0 0 .1rem; color: color-mix(in srgb, var(--gold) 60%, var(--parchment)); font-weight: 600; }
+  h1 { font-size: clamp(2.3rem, 1.4rem + 3.8vw, 4.6rem); }
+  .kind { margin: .9rem 0 0; font-size: 1.05rem; color: var(--gold-text); }
+  .sum { font-size: 1.3rem; line-height: 1.5; max-width: 42rem; margin: .7rem 0 0; color: var(--ink-2); }
+  .now { display: grid; gap: .9rem; border-top: 3px double var(--gold); padding-top: .8rem; }
+  .now p { margin: 0; }
+  .now a { display: grid; grid-template-columns: 4.4rem 1fr; gap: 1rem; align-items: center; text-decoration: none; color: var(--ink); line-height: 1.25; }
+  .now b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; display: block; }
+  .now a:hover b { color: var(--terracotta); }
+  .sub { position: sticky; top: 0; z-index: 20; background: var(--midnight-2); }
+  .sub ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
+  .sub a { display: block; padding: .85rem 0 .7rem; color: var(--on-dark); text-decoration: none; font-family: var(--cond); font-weight: 550; white-space: nowrap; border-bottom: 3px solid transparent; }
+  .sub a:hover { border-color: var(--gold-light); color: var(--gold-light); }
+  .body { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 2.5rem 4.5rem; padding-top: 2.8rem; }
+  .main { min-width: 0; }
+  .formed { font-size: 1.125rem; max-width: 42rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--rule); }
+  .facts { margin: 0 0 1rem; border-top: 3px double var(--gold); font-size: 1rem; line-height: 1.4; }
+  .facts div { padding: .6rem 0; border-bottom: 1px solid var(--rule); }
+  dt { font-family: var(--cond); font-weight: 600; font-size: .9rem; color: var(--ink-3); }
+  dd { margin: .05rem 0 0; }
+  .sec { padding-top: var(--sec); scroll-margin-top: -1rem; }
+  .intro { max-width: 44rem; margin: .7rem 0 1.5rem; }
+  .cms { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr)); column-gap: 3.5rem; border-top: 3px double var(--gold); }
+  .cms li { display: grid; grid-template-columns: 4.8rem minmax(0, 1fr); gap: 1.2rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); align-content: start; }
+  .cms p { margin: 0; font-size: 1rem; line-height: 1.45; }
+  .cms .when { color: var(--indigo); font-size: 1.02rem; }
+  .cms h3 { font-size: 1.35rem; margin: .1rem 0 .2rem; }
+  .cms h3 a { color: var(--ink); text-decoration: none; }
+  .cms h3 a:hover { color: var(--terracotta); text-decoration: underline; }
+  .m { display: flex; flex-wrap: wrap; gap: 0 .9rem; color: var(--ink-2); }
+  .cms .n { margin-top: .4rem; }
+  .x { color: var(--ink-2); }
+  .hatchy > span { background: repeating-linear-gradient(135deg, #8d8a86 0 3px, #cfc7b5 3px 6px); width: 1rem; justify-self: end; }
+  .cms .hatchy h3 { font-size: 1.15rem; }
+  .aes { list-style: none; padding: 0; margin: 0; border-top: 3px double var(--gold); }
+  .aes li { display: grid; grid-template-columns: 6rem minmax(0, 1fr) 15rem; gap: .5rem 2rem; padding: .95rem 0; border-bottom: 1px solid var(--rule); align-items: center; }
+  .aes p { margin: 0; }
+  .yr { font-size: 2.1rem; line-height: 1; text-decoration: none; }
+  .aes .t { margin-bottom: .4rem; }
+  .aes .c { font-size: 1rem; line-height: 1.4; color: var(--ink-2); display: grid; }
+  .hung { font-family: var(--cond); font-weight: 600; font-size: .9rem; color: var(--maroon); margin-left: .8rem; }
+  .lab { margin-left: .8rem; }
+  .ls li { padding: .55rem 0; }
+  .ls .yr { font-size: 1.5rem; }
+  .ls { margin-top: 1.4rem; }
+  summary { cursor: pointer; font-family: var(--cond); font-weight: 600; font-size: 1.1rem; padding: .8rem 0; color: var(--indigo); }
+  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } .now { max-width: 26rem; } aside { order: -1; } .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0 1.5rem; } }
+  @media (max-width: 46rem) { .aes li { grid-template-columns: 4.2rem minmax(0, 1fr); } .aes .c { grid-column: 2; } .yr { font-size: 1.6rem; } .ls .yr { font-size: 1.25rem; } .cms li { grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; } }
+</style>

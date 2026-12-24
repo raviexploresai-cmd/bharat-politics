@@ -1,0 +1,110 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Crumbs from '@/components/ui/Crumbs.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import VotesSeats from '@/components/charts/VotesSeats.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import { parties, party, person, unit, hasPerson, hasParty, VERIFIED, TODAY } from '@/lib/data';
+import { lsRecord, stateRecord, chiefs, chiefStates, pms, lineageOf, lineage, FAMILY } from '@/lib/party';
+import { aeHref, aeLabel } from '@/lib/ae';
+import { fmtDate, geLabel, num, pct, yearOf } from '@/lib/format';
+import { resolve } from '@/lib/links';
+import { mentions } from '@/lib/mentions';
+
+export async function getStaticPaths() {
+  const docs = new Map((await getCollection('parties')).map((e) => [e.id, e]));
+  return parties.filter((p) => !p.auto && p.id !== 'ind' && p.id !== 'oth').map((p) => ({ params: { id: p.id }, props: { p, entry: docs.get(p.id) } }));
+}
+const { p, entry } = Astro.props;
+const R = entry ? await render(entry) : null;
+const d = entry?.data;
+const ls = lsRecord(p.id), st = stateRecord(p.id), cs = chiefStates(p.id), pm = pms(p.id), lin = lineageOf(p.id);
+const nowCM = chiefs(p.id).filter((t) => !t.end);
+const best = ls.length ? ls.reduce((m, x) => (x.won > m.won ? x : m)) : null;
+const founded = d?.founded ?? p.founded, ended = d?.ended ?? p.ended;
+const summary = d?.summary ?? [
+  `The ${p.name} ${ended ? `was a political party that existed from ${founded ? yearOf(String(founded)) : 'an unrecorded date'} to ${yearOf(String(ended))}` : `is a political party${founded ? ` founded in ${yearOf(String(founded))}` : ''}`}.`,
+  best && best.won ? `Its best Lok Sabha result was ${best.won} ${best.won === 1 ? 'seat' : 'seats'} in ${geLabel(best.year)}.` : '',
+  cs.length ? `Its members have been Chief Minister in ${cs.slice(0, 4).map((c) => c.u.name).join(', ')}.` : '',
+].filter(Boolean).join(' ');
+const STATUS: Record<string, string> = { national: 'National party', state: 'State party', registered: 'Registered party', dissolved: 'No longer exists', merged: 'Merged into another party' };
+const nm = (id: string) => lineage.parties.find((x) => x.id === id);
+const y0 = Math.min(1950, ...cs.flatMap((c) => c.ts.map((t) => yearOf(t.start))));
+const facts = ([
+  ['Short name', p.abbr], ['Status', d ? STATUS[d.status] : ended ? 'No longer exists' : undefined], ['Recognition', d?.eci], ['Founded', founded && fmtDate(String(founded))], [ended ? 'Ended' : '', ended && fmtDate(String(ended))], ['Symbol', d?.symbol], ['Headquarters', d?.headquarters], ['Alliances', d?.alliances],
+] as [string, string | undefined][]).filter((x) => x[0] && x[1]);
+const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? [])];
+if (ls.length || st.length) cites.push('india-election-data');
+const seen = await mentions('parties', p.id);
+const rel = [...(d ? await resolve(d.related) : []), ...seen].filter((l, i, a) => a.findIndex((x) => x.id === l.id) === i).slice(0, 9);
+const who = (ids: string[]) => ids.filter(hasPerson);
+const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, votes: x.share ?? 0, won: x.won }));
+---
+<Base title={`${p.name}${p.abbr && p.abbr !== p.name ? ` (${p.abbr})` : ''}`} description={summary.slice(0, 300)} kind="Party" aliases={[p.abbr, ...(d?.aliases ?? [])].filter(Boolean)} weight={entry ? 4 : 1}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'PoliticalParty', name: p.name, alternateName: p.abbr, foundingDate: founded, dissolutionDate: ended, description: summary, url: new URL(Astro.url.pathname, Astro.site).href }}>
+  <header class="hd" style={`--c:${p.color}`}>
+    <div class="wrap">
+      <Crumbs items={[{ title: 'Parties', href: '/parties/' }, { title: p.name }]} />
+      <div class="g"><div><p class="ab year" aria-hidden="true">{p.abbr}</p><h1 data-pagefind-meta="title">{p.name}</h1><p class="sum">{summary}</p></div>
+      <dl>{best && <div><dt>Best Lok Sabha result</dt><dd><b class="year">{best.won}</b> {best.won === 1 ? 'seat' : 'seats'}, <a href={`/elections/general/${best.year}/`}>{geLabel(best.year)}</a></dd></div>}{ls.length > 0 && !ended && <div><dt>Lok Sabha election of 2024</dt><dd><b class="year">{ls.find((x) => x.year === 2024)?.won ?? 0}</b> seats, {pct(ls.find((x) => x.year === 2024)?.share ?? 0)} of votes</dd></div>}{nowCM.length > 0 && <div><dt>Chief Ministers on {fmtDate(TODAY)}</dt><dd><b class="year">{nowCM.length}</b></dd></div>}</dl></div>
+    </div>
+  </header>
+  <div class="wrap body">
+    <div class="main">
+      {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>What the record shows</h2><p>{summary}</p>{nm(p.id)?.note && <p>{nm(p.id)!.note}</p>}<p class="label">This page is put together from election results, lists of office-holders and a register of splits and mergers. A written profile has not been added yet.</p></div>}
+      {d && <section class="ideas"><div><h2>How the party describes itself</h2><p>{d.selfDescribed}</p></div><div><h2>How scholars describe it</h2><p>{d.scholarly}</p></div></section>}
+    </div>
+    <aside>
+      <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}{d && who(d.founders).length > 0 && <div><dt>Founders</dt><dd>{who(d.founders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}{d && who(d.leaders).length > 0 && <div><dt>Leading figures</dt><dd>{who(d.leaders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}<div><dt>Family of parties</dt><dd><a href={`/parties/#${p.family}`}>{FAMILY[p.family ?? 'other']}</a></dd></div></dl>
+    </aside>
+  </div>
+
+  {lin.length > 0 && <section class="wrap sec" id="lineage"><h2>Splits, mergers and names</h2><ol class="lin">{lin.map((e) => <li><span class="year">{e.year}</span><div><p>{e.text}</p><p class="label">{[...new Set([...e.from, ...e.to])].filter((x) => x !== p.id).map((x) => hasParty(x) ? <PartyTag id={x} full /> : <span>{nm(x)?.name}</span>)}</p></div></li>)}</ol><p><a href="/parties/family-tree/">See the family tree of all parties</a></p></section>}
+
+  {ls.length > 0 && <section class="wrap sec" id="lok-sabha"><h2>Lok Sabha elections</h2><div class="two">{chart.filter((c) => c.votes || c.won).length > 2 ? <VotesSeats title="Votes and seats" color={p.color} data={chart} note="Shares of valid votes and of all seats, across India." /> : null}
+    <div class="tbl-scroll"><table class="data"><caption class="sr">Lok Sabha record</caption><thead><tr><th scope="col">Election</th><th scope="col" class="r">Contested</th><th scope="col" class="r">Won</th><th scope="col" class="r">Votes</th><th scope="col" class="r">Share</th></tr></thead><tbody>{ls.map((x) => <tr><th scope="row"><a href={`/elections/general/${x.year}/`}>{geLabel(x.year)}</a></th><td class="r">{num(x.contested)}</td><td class="r">{x.won}</td><td class="r">{num(x.votes)}</td><td class="r">{pct(x.share, 2)}</td></tr>)}</tbody></table></div></div></section>}
+
+  {cs.length > 0 && <section class="wrap sec" id="governments"><h2>State governments</h2><p class="intro">Each bar is a spell with a Chief Minister from this party. Coalition partners without the top post are not shown.</p>
+    <Ribbon from={y0} labels="11rem" rows={cs.map((c) => ({ label: c.u.name, href: `/states/${c.u.id}/`, bars: c.ts.map((t) => ({ start: t.start < '1947-08-15' ? '1947-08-15' : t.start, end: t.end, color: p.color, title: person(t.person).name, text: person(t.person).name.split(' ').slice(-1)[0], href: `/people/${t.person}/` })) }))} min={5} height="1.7rem" /></section>}
+
+  {(pm.length > 0 || nowCM.length > 0) && <section class="wrap sec"><h2>{pm.length ? 'Prime Ministers' : 'Chief Ministers in office'}</h2><ul class="ppl">{[...new Map((pm.length ? pm : nowCM).map((t) => [t.person, t])).values()].map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{t.unit ? unit(t.unit).name : (pm.filter((x) => x.person === t.person).map((x) => `${yearOf(x.start)}–${x.end ? yearOf(x.end) : ''}`).join(', '))}</span></span></a></li>)}</ul>{pm.length > 0 && nowCM.length > 0 && <Fragment><h3>Chief Ministers in office</h3><ul class="ppl">{nowCM.map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{unit(t.unit!).name}</span></span></a></li>)}</ul></Fragment>}</section>}
+
+  {st.length > 0 && <section class="wrap sec" id="states"><h2>State assemblies</h2><p class="intro">Best and most recent results in each state where the party has polled at least half a per cent.</p>
+    <div class="tbl-scroll"><table class="data"><caption class="sr">Assembly record by state</caption><thead><tr><th scope="col">State</th><th scope="col" class="r">Elections</th><th scope="col" class="r">Majorities</th><th scope="col">Best result</th><th scope="col">Latest election</th></tr></thead><tbody>{st.map((r) => <tr><th scope="row"><a href={`/states/${r.u}/`}>{unit(r.u).name}</a></th><td class="r">{r.runs}</td><td class="r">{r.majorities || ''}</td><td>{r.best.p[2]} of {r.best.a.seats} seats, <a href={aeHref(r.best.a)}>{aeLabel(r.best.a)}</a></td><td>{r.last.p ? `${r.last.p[2]} of ${r.last.a.seats} seats${r.last.p[4] ? `, ${pct(r.last.p[4])}` : ''}, ` : 'no seats, '}<a href={aeHref(r.last.a)}>{aeLabel(r.last.a)}</a></td></tr>)}</tbody></table></div></section>}
+  <div class="wrap"><Sources cites={[...new Set(cites)]} further={d?.further} verified={d?.verified ?? VERIFIED} /><Related links={rel} /></div>
+</Base>
+<style>
+  .hd { background: var(--parchment); border-top: .7rem solid var(--c); padding-block: 1rem clamp(1.8rem, 3.5vw, 2.8rem); }
+  .g { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 2rem 4rem; align-items: end; padding-top: clamp(1rem, 2.5vw, 2rem); }
+  .ab { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1; margin: 0 0 .5rem; color: color-mix(in srgb, var(--gold) 55%, var(--parchment)); }
+  h1 { font-size: clamp(2.1rem, 1.4rem + 2.8vw, 3.7rem); }
+  .sum { font-size: 1.25rem; line-height: 1.5; max-width: 42rem; margin: 1rem 0 0; color: var(--ink-2); }
+  .g dl { margin: 0; border-top: 3px double var(--gold); }
+  .g dl div { padding: .6rem 0; border-bottom: 1px solid var(--rule-strong); }
+  dt { font-family: var(--cond); font-weight: 600; font-size: .92rem; color: var(--ink-3); }
+  dd { margin: 0; line-height: 1.4; }
+  dd b.year { font-size: 1.7rem; margin-right: .15rem; }
+  .body { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 2.5rem 4.5rem; padding-top: 1rem; }
+  aside { padding-top: 2.2rem; }
+  .facts { margin: 0; border-top: 3px double var(--gold); font-size: 1rem; }
+  .facts div { padding: .55rem 0; border-bottom: 1px solid var(--rule); }
+  .ideas { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; margin-top: 2.8rem; padding: 1.4rem 0 .4rem; border-block: 1.5px solid var(--rule-strong); }
+  .ideas h2 { font-size: 1.4rem; margin-bottom: .6rem; }
+  .sec { padding-top: var(--sec); }
+  .intro { max-width: 44rem; margin: .7rem 0 1.3rem; }
+  .lin { list-style: none; padding: 0; margin: 1.2rem 0 1.4rem; max-width: 52rem; border-top: 1.5px solid var(--rule-strong); }
+  .lin li { display: grid; grid-template-columns: 5rem 1fr; gap: 1.2rem; padding: .7rem 0; border-bottom: 1px solid var(--rule); }
+  .lin .year { font-size: 1.6rem; line-height: 1.1; color: var(--maroon); }
+  .lin p { margin: 0; }
+  .lin .label { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-top: .15rem; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); gap: 2rem 4rem; margin-top: 1.4rem; align-items: start; }
+  .ppl { list-style: none; padding: 0; margin: 1.3rem 0 1.6rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.2rem 2rem; }
+  .ppl a { display: grid; grid-template-columns: 4.2rem 1fr; gap: .9rem; align-items: center; text-decoration: none; color: var(--ink); line-height: 1.25; }
+  .ppl b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; display: block; }
+  .ppl a:hover b { color: var(--terracotta); }
+  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } aside { padding-top: 0; } .ideas { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,68 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { units, current, former, electionsIn, assembly, party, VERIFIED } from '@/lib/data';
+import { aeHref, leader, majority, aeLabel } from '@/lib/ae';
+const y0 = 1950, y1 = 2027;
+const x = (y: number) => ((y - y0) / (y1 - y0)) * 100;
+const rows = [...current, ...former].map((u) => ({ u, list: electionsIn(u.id) })).filter((r) => r.list.length);
+const ticks = [1952, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
+const wins = new Map<string, number>();
+for (const a of assembly) { const l = leader(a); if (l[2] >= majority(a.seats)) wins.set(l[0], (wins.get(l[0]) ?? 0) + 1); }
+const top = [...wins].sort((a, b) => b[1] - a[1]).slice(0, 14);
+const recent = [...assembly].sort((a, b) => b.year - a.year).filter((a) => a.year >= 2025);
+const hungs = assembly.filter((a) => leader(a)[2] < majority(a.seats)).length;
+---
+<Base title="State assembly elections, 1951 to 2026" description={`Results of ${assembly.length} elections to state assemblies since 1951, with party totals, turnout, constituency results and maps.`} kind="Elections" weight={4}>
+  <PageHead title="State assembly elections" lead={`Results of ${assembly.length} elections to state and territorial assemblies, from the first general election to ${Math.max(...assembly.map((a) => a.year))}.`} mark="1951–2026" crumbs={[{ title: 'Elections' }, { title: 'State elections' }]} />
+  <div class="wrap">
+    <section class="sec first">
+      <h2>Every assembly election since 1951</h2>
+      <p class="intro">Each block is one election, coloured by the party that won most seats. A block with a notch had no single-party majority. Choose a block to open its results.</p>
+      <div class="grid" tabindex="0" role="group" aria-label="Elections by state and year, scrolls sideways on small screens"><div class="in">
+        <div class="ax" aria-hidden="true">{ticks.map((t) => <span style={`left:${x(t)}%`}>{t}</span>)}</div>
+        {rows.map(({ u, list }, i) => (
+          <>
+          {i === current.filter((c) => electionsIn(c.id).length).length && <p class="part">States that no longer exist</p>}
+          <div class="row"><a class="lb" href={`/states/${u.id}/`}>{u.name}</a>
+            <div class="tr">{ticks.map((t) => <i style={`left:${x(t)}%`}></i>)}{list.map((a) => { const l = leader(a); const p = party(l[0]); return <a href={aeHref(a)} class:list={{ hung: l[2] < majority(a.seats) }} style={`left:${x(a.key === '2005-02' ? 2004.6 : a.year)}%;--c:${p.color}`} title={`${u.name} ${aeLabel(a)}: ${p.name} ${l[2]} of ${a.seats}`}><span class="sr">{u.name} {aeLabel(a)}: {p.name} {l[2]} of {a.seats}</span></a>; })}</div></div>
+          </>
+        ))}
+      </div></div>
+      <ul class="leg">{top.map(([id]) => <li><i class="swatch" style={`--c:${party(id).color}`}></i>{party(id).name}</li>)}</ul>
+    </section>
+    <section class="two">
+      <div><h2>Most recent</h2><ul class="rc">{recent.map((a) => { const l = leader(a); return <li><a href={aeHref(a)}>{units.find((u) => u.id === a.u)!.name}, {aeLabel(a)}</a><span><i class="swatch" style={`--c:${party(l[0]).color}`}></i>{party(l[0]).abbr || party(l[0]).name} {l[2]} of {a.seats}</span></li>; })}</ul></div>
+      <div><h2>Outright majorities</h2><p class="intro">In {assembly.length - hungs} of {assembly.length} elections one party won more than half the seats. These parties did so most often.</p>
+        <table class="data"><caption class="sr">Assembly majorities by party</caption><thead><tr><th scope="col">Party</th><th scope="col" class="r">Majorities</th></tr></thead><tbody>{top.slice(0, 10).map(([id, n]) => <tr><th scope="row"><a href={`/parties/${id}/`}>{party(id).name}</a></th><td class="r">{n}</td></tr>)}</tbody></table></div>
+    </section>
+    <section class="sec">
+      <h2>What the data covers</h2>
+      <p class="intro">Party totals and constituency results come from the Election Commission's statistical reports in an open transcription. Eleven elections missing there were added by hand from the articles listed on their pages, without constituency results. Elections in Puducherry before 1964 and those of the Sikkim council before 1979 are not included. <a href="/about/coverage/">See the coverage table</a> for each state.</p>
+    </section>
+    <Sources cites={['india-election-data', 'eci-results']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .sec { padding-top: var(--sec); }
+  .first { padding-top: 2.4rem; }
+  .intro { max-width: 44rem; margin: .7rem 0 1.4rem; }
+  .grid { overflow-x: auto; }
+  .in { min-width: 62rem; }
+  .ax { position: relative; height: 1.6rem; margin-left: 13rem; font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); }
+  .ax span { position: absolute; }
+  .row { display: grid; grid-template-columns: 13rem 1fr; align-items: center; border-top: 1px solid var(--rule); }
+  .lb { font-family: var(--cond); font-weight: 600; text-decoration: none; padding: .1rem 1rem .1rem 0; line-height: 1.15; font-size: 1.02rem; }
+  .part { margin: 1.4rem 0 .3rem; font-family: var(--serif); font-size: 1.2rem; }
+  .tr { position: relative; height: 1.75rem; }
+  .tr i { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--rule); }
+  .tr a { position: absolute; top: .22rem; height: 1.3rem; width: .92%; min-width: .6rem; background: var(--c); border-radius: 2px; }
+  .tr a.hung { clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%); }
+  .tr a:hover { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 2; }
+  .leg { list-style: none; padding: 0; margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; font-size: 1rem; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 5rem; padding-top: var(--sec); }
+  .rc { list-style: none; padding: 0; margin: 1.2rem 0 0; border-top: 1.5px solid var(--rule-strong); }
+  .rc li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--rule); }
+  @media (max-width: 52rem) { .two { grid-template-columns: 1fr; } }
+</style>

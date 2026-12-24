@@ -26,6 +26,12 @@
   "alias": [
    "AP",
    "Andhra"
+  ],
+  "cites": [
+   "w:Chief Minister of Andhra Pradesh",
+   "w:List of governors of Andhra Pradesh",
+   "w:Andhra Pradesh Legislative Assembly",
+   "w:Andhra Pradesh"
   ]
  },
  {
@@ -54,6 +60,12 @@
   "alias": [
    "NEFA",
    "Arunachal"
+  ],
+  "cites": [
+   "w:Chief Minister of Arunachal Pradesh",
+   "w:List of governors of Arunachal Pradesh",
+   "w:Arunachal Pradesh Legislative Assembly",
+   "w:Arunachal Pradesh"
   ]
  },
  {
@@ -79,7 +91,13 @@
   "alias": [
    "Asom"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Assam",
+   "w:List of governors of Assam",
+   "w:Assam Legislative Assembly",
+   "w:Assam"
+  ]
  },
  {
   "id": "bihar",
@@ -102,7 +120,13 @@
   "languages": "Hindi, Urdu",
   "highCourt": "Patna High Court",
   "from": [],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Bihar",
+   "w:List of governors of Bihar",
+   "w:Bihar Legislative Assembly",
+   "w:Bihar"
+  ]
  },
  {
   "id": "chhattisgarh",
@@ -129,6 +153,12 @@
   ],
   "alias": [
    "Chattisgarh"
+  ],
+  "cites": [
+   "w:Chief Minister of Chhattisgarh",
+   "w:List of governors of Chhattisgarh",
+   "w:Chhattisgarh Legislative Assembly",
+   "w:Chhattisgarh"
   ]
  },
  {
@@ -156,6 +186,12 @@
   ],
   "alias": [
    "Gomantak"
+  ],
+  "cites": [
+   "w:Chief Minister of Goa",
+   "w:List of governors of Goa",
+   "w:Goa Legislative Assembly",
+   "w:Goa"
   ]
  },
  {
@@ -181,7 +217,13 @@
   "from": [
    "bombay-state"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Gujarat",
+   "w:List of governors of Gujarat",
+   "w:Gujarat Legislative Assembly",
+   "w:Gujarat"
+  ]
  },
  {
   "id": "haryana",
@@ -206,7 +248,13 @@
   "from": [
    "punjab"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Haryana",
+   "w:List of governors of Haryana",
+   "w:Haryana Legislative Assembly",
+   "w:Haryana"
+  ]
  },
  {
   "id": "himachal-pradesh",
@@ -234,6 +282,12 @@
   "alias": [
    "HP",
    "Himachal"
+  ],
+  "cites": [
+   "w:Chief Minister of Himachal Pradesh",
+   "w:List of governors of Himachal Pradesh",
+   "w:Himachal Pradesh Legislative Assembly",
+   "w:Himachal Pradesh"
   ]
  },
  {
@@ -259,7 +313,13 @@
   "from": [
    "bihar"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Jharkhand",
+   "w:List of governors of Jharkhand",
+   "w:Jharkhand Legislative Assembly",
+   "w:Jharkhand"
+  ]
  },
  {
   "id": "karnataka",
@@ -291,6 +351,12 @@
   "alias": [
    "Mysore",
    "Bangalore"
+  ],
+  "cites": [
+   "w:Chief Minister of Karnataka",
+   "w:List of governors of Karnataka",
+   "w:Karnataka Legislative Assembly",
+   "w:Karnataka"
   ]
  },
  {
@@ -320,6 +386,12 @@
   "alias": [
    "Kerala",
    "Malabar"
+  ],
+  "cites": [
+   "w:Chief Minister of Kerala",
+   "w:List of governors of Kerala",
+   "w:Kerala Legislative Assembly",
+   "w:Kerala"
   ]
  },
  {
@@ -349,6 +421,12 @@
   ],
   "alias": [
    "MP"
+  ],
+  "cites": [
+   "w:Chief Minister of Madhya Pradesh",
+   "w:List of governors of Madhya Pradesh",
+   "w:Madhya Pradesh Legislative Assembly",
+   "w:Madhya Pradesh"
   ]
  },
  {
@@ -377,6 +455,12 @@
   "alias": [
    "Bombay",
    "Mumbai"
+  ],
+  "cites": [
+   "w:Chief Minister of Maharashtra",
+   "w:List of governors of Maharashtra",
+   "w:Maharashtra Legislative Assembly",
+   "w:Maharashtra"
   ]
  },
  {
@@ -400,7 +484,13 @@
   "languages": "Meitei (Manipuri), English",
   "highCourt": "Manipur High Court (Imphal)",
   "from": [],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Manipur",
+   "w:List of governors of Manipur",
+   "w:Manipur Legislative Assembly",
+   "w:Manipur"
+  ]
  },
  {
   "id": "meghalaya",
@@ -425,7 +515,13 @@
   "from": [
    "assam"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Meghalaya",
+   "w:List of governors of Meghalaya",
+   "w:Meghalaya Legislative Assembly",
+   "w:Meghalaya"
+  ]
  },
  {
   "id": "mizoram",
@@ -452,6 +548,12 @@
   ],
   "alias": [
    "Lushai Hills"
+  ],
+  "cites": [
+   "w:Chief Minister of Mizoram",
+   "w:List of governors of Mizoram",
+   "w:Mizoram Legislative Assembly",
+   "w:Mizoram"
   ]
  },
  {
@@ -479,6 +581,12 @@
   ],
   "alias": [
    "Naga Hills"
+  ],
+  "cites": [
+   "w:Chief Minister of Nagaland",
+   "w:List of governors of Nagaland",
+   "w:Nagaland Legislative Assembly",
+   "w:Nagaland"
   ]
  },
  {
@@ -504,7 +612,13 @@
   "alias": [
    "Orissa"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Odisha",
+   "w:List of governors of Odisha",
+   "w:Odisha Legislative Assembly",
+   "w:Odisha"
+  ]
  },
  {
   "id": "punjab",
@@ -531,6 +645,12 @@
   ],
   "alias": [
    "East Punjab"
+  ],
+  "cites": [
+   "w:Chief Minister of Punjab, India",
+   "w:List of governors of Punjab, India",
+   "w:Punjab Legislative Assembly",
+   "w:Punjab"
   ]
  },
  {
@@ -558,6 +678,12 @@
   ],
   "alias": [
    "Rajputana"
+  ],
+  "cites": [
+   "w:Chief Minister of Rajasthan",
+   "w:List of governors of Rajasthan",
+   "w:Rajasthan Legislative Assembly",
+   "w:Rajasthan"
   ]
  },
  {
@@ -581,7 +707,13 @@
   "languages": "English, Nepali, Sikkimese, Lepcha",
   "highCourt": "Sikkim High Court (Gangtok)",
   "from": [],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Sikkim",
+   "w:List of governors of Sikkim",
+   "w:Sikkim Legislative Assembly",
+   "w:Sikkim"
+  ]
  },
  {
   "id": "tamil-nadu",
@@ -609,6 +741,12 @@
   "alias": [
    "Madras",
    "TN"
+  ],
+  "cites": [
+   "w:Chief Minister of Tamil Nadu",
+   "w:List of governors of Tamil Nadu",
+   "w:Tamil Nadu Legislative Assembly",
+   "w:Tamil Nadu"
   ]
  },
  {
@@ -634,7 +772,13 @@
   "from": [
    "andhra-pradesh"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Telangana",
+   "w:List of governors of Telangana",
+   "w:Telangana Legislative Assembly",
+   "w:Telangana"
+  ]
  },
  {
   "id": "tripura",
@@ -657,7 +801,13 @@
   "languages": "Bengali, Kokborok, English",
   "highCourt": "Tripura High Court (Agartala)",
   "from": [],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:Chief Minister of Tripura",
+   "w:List of governors of Tripura",
+   "w:Tripura Legislative Assembly",
+   "w:Tripura"
+  ]
  },
  {
   "id": "uttar-pradesh",
@@ -683,7 +833,13 @@
    "UP",
    "United Provinces"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Uttar Pradesh",
+   "w:List of governors of Uttar Pradesh",
+   "w:Uttar Pradesh Legislative Assembly",
+   "w:Uttar Pradesh"
+  ]
  },
  {
   "id": "uttarakhand",
@@ -710,6 +866,12 @@
   ],
   "alias": [
    "Uttaranchal"
+  ],
+  "cites": [
+   "w:Chief Minister of Uttarakhand",
+   "w:List of governors of Uttarakhand",
+   "w:Uttarakhand Legislative Assembly",
+   "w:Uttarakhand"
   ]
  },
  {
@@ -736,7 +898,13 @@
    "Bengal",
    "Calcutta"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of West Bengal",
+   "w:List of governors of West Bengal",
+   "w:West Bengal Legislative Assembly",
+   "w:West Bengal"
+  ]
  },
  {
   "id": "andaman-and-nicobar-islands",
@@ -762,7 +930,11 @@
    "A&N",
    "Port Blair"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:List of lieutenant governors of the Andaman and Nicobar Islands",
+   "w:Andaman and Nicobar Islands"
+  ]
  },
  {
   "id": "chandigarh",
@@ -787,7 +959,11 @@
   "from": [
    "punjab"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:List of administrators of Chandigarh",
+   "w:Chandigarh"
+  ]
  },
  {
   "id": "dadra-and-nagar-haveli-and-daman-and-diu",
@@ -815,6 +991,10 @@
   ],
   "alias": [
    "DNHDD"
+  ],
+  "cites": [
+   "w:List of administrators of Dadra and Nagar Haveli and Daman and Diu",
+   "w:Dadra and Nagar Haveli and Daman and Diu"
   ]
  },
  {
@@ -841,7 +1021,13 @@
    "NCT",
    "New Delhi"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Delhi",
+   "w:List of lieutenant governors of Delhi",
+   "w:Delhi Legislative Assembly",
+   "w:Delhi"
+  ]
  },
  {
   "id": "jammu-and-kashmir",
@@ -867,7 +1053,15 @@
    "J&K",
    "Kashmir"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Jammu and Kashmir",
+   "w:List of governors of Jammu and Kashmir",
+   "w:Jammu and Kashmir (union territory)",
+   "w:Jammu and Kashmir (state)",
+   "w:Jammu and Kashmir Legislative Assembly",
+   "w:Jammu and Kashmir"
+  ]
  },
  {
   "id": "ladakh",
@@ -892,7 +1086,11 @@
   "from": [
    "jammu-and-kashmir"
   ],
-  "alias": []
+  "alias": [],
+  "cites": [
+   "w:List of lieutenant governors of Ladakh",
+   "w:Ladakh"
+  ]
  },
  {
   "id": "lakshadweep",
@@ -919,6 +1117,9 @@
   ],
   "alias": [
    "Laccadive Islands"
+  ],
+  "cites": [
+   "w:Lakshadweep"
   ]
  },
  {
@@ -944,7 +1145,14 @@
   "alias": [
    "Pondicherry"
   ],
-  "from": []
+  "from": [],
+  "cites": [
+   "w:Chief Minister of Puducherry",
+   "w:List of lieutenant governors of Puducherry",
+   "w:Puducherry (union territory)",
+   "w:Puducherry Legislative Assembly",
+   "w:Puducherry"
+  ]
  },
  {
   "id": "ajmer",
@@ -962,6 +1170,11 @@
   "ended": "1956-11-01",
   "into": [
    "rajasthan"
+  ],
+  "cites": [
+   "w:Chief Minister of Rajasthan",
+   "w:Ajmer State",
+   "w:Ajmer Legislative Assembly"
   ]
  },
  {
@@ -985,6 +1198,11 @@
   "ended": "1956-11-01",
   "into": [
    "andhra-pradesh"
+  ],
+  "cites": [
+   "w:Chief Minister of Andhra Pradesh",
+   "w:List of governors of Andhra Pradesh",
+   "w:Andhra State"
   ]
  },
  {
@@ -1003,6 +1221,11 @@
   "ended": "1956-11-01",
   "into": [
    "madhya-pradesh"
+  ],
+  "cites": [
+   "w:Chief Minister of Madhya Pradesh",
+   "w:Bhopal State (1949–1956)",
+   "w:Bhopal State"
   ]
  },
  {
@@ -1021,7 +1244,8 @@
   "ended": "1954-07-01",
   "into": [
    "himachal-pradesh"
-  ]
+  ],
+  "cites": []
  },
  {
   "id": "bombay-state",
@@ -1043,6 +1267,11 @@
    "maharashtra",
    "gujarat",
    "karnataka"
+  ],
+  "cites": [
+   "w:Chief Minister of Maharashtra",
+   "w:List of governors of Maharashtra",
+   "w:Bombay State"
   ]
  },
  {
@@ -1065,6 +1294,9 @@
   "ended": "1956-11-01",
   "into": [
    "karnataka"
+  ],
+  "cites": [
+   "w:Coorg State"
   ]
  },
  {
@@ -1090,6 +1322,10 @@
    "telangana",
    "karnataka",
    "maharashtra"
+  ],
+  "cites": [
+   "w:Chief Minister of Hyderabad State",
+   "w:Hyderabad State"
   ]
  },
  {
@@ -1112,6 +1348,9 @@
   "ended": "1956-11-01",
   "into": [
    "gujarat"
+  ],
+  "cites": [
+   "w:Kutch State"
   ]
  },
  {
@@ -1132,6 +1371,10 @@
   "ended": "1956-11-01",
   "into": [
    "madhya-pradesh"
+  ],
+  "cites": [
+   "w:Chief Minister of Madhya Pradesh",
+   "w:Madhya Bharat"
   ]
  },
  {
@@ -1157,6 +1400,10 @@
    "andhra-pradesh",
    "kerala",
    "karnataka"
+  ],
+  "cites": [
+   "w:Chief Minister of Tamil Nadu",
+   "w:Madras State"
   ]
  },
  {
@@ -1176,6 +1423,10 @@
   "ended": "1956-11-01",
   "into": [
    "karnataka"
+  ],
+  "cites": [
+   "w:Chief Minister of Karnataka",
+   "w:Mysore State"
   ]
  },
  {
@@ -1199,6 +1450,10 @@
   "into": [
    "punjab",
    "haryana"
+  ],
+  "cites": [
+   "w:Chief Minister of Punjab, India",
+   "w:Patiala and East Punjab States Union"
   ]
  },
  {
@@ -1221,6 +1476,11 @@
   "ended": "1956-11-01",
   "into": [
    "gujarat"
+  ],
+  "cites": [
+   "w:Chief Minister of Gujarat",
+   "w:Saurashtra (state)",
+   "w:Saurashtra"
   ]
  },
  {
@@ -1243,6 +1503,10 @@
   "into": [
    "kerala",
    "tamil-nadu"
+  ],
+  "cites": [
+   "w:Chief Minister of Kerala",
+   "w:Travancore–Cochin"
   ]
  },
  {
@@ -1263,6 +1527,10 @@
   "ended": "1956-11-01",
   "into": [
    "madhya-pradesh"
+  ],
+  "cites": [
+   "w:Chief Minister of Madhya Pradesh",
+   "w:Vindhya Pradesh"
   ]
  },
  {
@@ -1280,6 +1548,11 @@
   "ended": "1987-05-30",
   "into": [
    "goa"
+  ],
+  "cites": [
+   "w:Chief Minister of Goa",
+   "w:List of governors of Goa",
+   "w:Goa, Daman and Diu"
   ]
  },
  {
@@ -1301,6 +1574,10 @@
   "ended": "2020-01-26",
   "into": [
    "dadra-and-nagar-haveli-and-daman-and-diu"
+  ],
+  "cites": [
+   "w:List of administrators of Dadra and Nagar Haveli and Daman and Diu",
+   "w:Daman and Diu"
   ]
  },
  {
@@ -1320,6 +1597,9 @@
   "ended": "2020-01-26",
   "into": [
    "dadra-and-nagar-haveli-and-daman-and-diu"
+  ],
+  "cites": [
+   "w:List of administrators of Dadra and Nagar Haveli and Daman and Diu"
   ]
  }
 ]

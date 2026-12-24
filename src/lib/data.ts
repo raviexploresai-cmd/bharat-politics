@@ -14,7 +14,7 @@ export const VERIFIED = meta.verified;
 
 export interface Unit {
   id: string; name: string; native?: string; lang?: string; kind: 'state' | 'ut' | 'former'; code: string; region: string; capital: string; formed: string; formedNote: string;
-  ls?: number; rs?: number; assembly?: number; council?: number; districts?: number; area?: number; pop?: number; languages?: string; highCourt?: string; from: string[]; into?: string[]; ended?: string; alias: string[];
+  ls?: number; rs?: number; assembly?: number; council?: number; districts?: number; area?: number; pop?: number; languages?: string; highCourt?: string; from: string[]; into?: string[]; ended?: string; alias: string[]; cites: string[];
 }
 export interface Party { id: string; abbr: string; name: string; color: string; founded?: string; ended?: string; family?: string; auto?: boolean }
 export interface Person { id: string; name: string; born?: string; birthPlace?: string; died?: string; deathPlace?: string; edu?: string; awards?: string; desc?: string; article?: string; rev?: number; asof?: string; partyText?: string[]; img?: string; note?: string }
@@ -24,7 +24,7 @@ export interface Term {
 export interface Rule { id: string; unit: string; start: string; end: string; days: number; kind: string; reason: string }
 export type PartyRow = [id: string, contested: number, won: number, votes: number, share: number];
 export interface GE { year: number; ls: number; seats: number; constituencies: number; candidates: number; electors: number; valid: number; turnout: number | null; parties: PartyRow[]; others?: any; source: string }
-export interface AE { u: string; name: string; year: number; seats: number; candidates?: number; electors?: number; valid?: number; turnout?: number | null; parties: PartyRow[]; source?: string; notes?: string[] | string; label?: string }
+export interface AE { u: string; name: string; year: number; key?: string; seats: number; wiki?: string; extra?: 1; note?: string; candidates?: number; electors?: number; valid?: number; turnout?: number | null; parties: PartyRow[]; source?: string; notes?: string[] | string; label?: string }
 
 export const units = unitsJson as unknown as Unit[];
 export const parties = (Array.isArray(partiesJson) ? partiesJson : Object.values(partiesJson as any)) as Party[];
@@ -60,7 +60,7 @@ export const terms = (office: string, u?: string) => tenures.filter((t) => t.off
 export const holder = (office: string, u?: string) => terms(office, u).find((t) => !t.end);
 export const termsOf = (id: string) => tenures.filter((t) => t.person === id);
 export const rulesIn = (u: string) => rules.filter((r) => r.unit === u);
-export const electionsIn = (u: string) => assembly.filter((a) => a.u === u).sort((a, b) => a.year - b.year);
+export const electionsIn = (u: string) => assembly.filter((a) => a.u === u).sort((a, b) => a.year - b.year || (a.key ?? '~').localeCompare(b.key ?? '~'));
 export const ge = (y: number) => general.find((g) => g.year === y)!;
 
 export const OFFICE: Record<string, string> = {
@@ -94,3 +94,18 @@ export const unitUrl = (id: string) => `/states/${id}/`;
 export const geUrl = (y: number) => `/elections/general/${y}/`;
 export const aeUrl = (u: string, y: number) => `/elections/states/${u}/${y}/`;
 export const label = (p: Party) => p.abbr || p.name;
+
+/** What central rule was called: J&K had its own Governor's Rule until 2019, and Article 356 does not cover Union Territories. */
+export function ruleName(r: Rule): string {
+  if (r.unit === 'jammu-and-kashmir' && r.start < '2019-10-31') return /then President|followed by President|and President/.test(r.reason) ? 'Governor’s Rule, then President’s Rule' : 'Governor’s Rule';
+  return /Union Territor/.test(r.reason) && r.start !== '1969-10-16' ? 'Central rule' : 'President’s Rule';
+}
+export const RULE_KIND: Record<string, string> = {
+  majority: 'Majority lost or none found', 'centre-change': 'After a change of government at the Centre', 'law-order': 'Law and order', defections: 'Defections', instability: 'Party factions', reorganisation: 'Reorganisation of the state', ayodhya: 'After the Babri Masjid demolition', administrative: 'Administrative', 'new-state': 'New state or territory', dismissal: 'Ministry dismissed on the Governor’s report', vacancy: 'No Chief Minister in office',
+};
+/** The assembly election that produced a house, given the year printed in a list of ministries. */
+export const electionFor = (u: string, y: number): AE | undefined => {
+  const line = [u, ...unit(u).from];
+  for (const x of line) { const a = assembly.find((e) => e.u === x && (e.year === y || (y === 1952 && e.year === 1951))); if (a) return a; }
+  return undefined;
+};

@@ -31,7 +31,7 @@ def cited():
                 x = (x[0] or x[1]).strip()
                 if x: ids.setdefault(x, os.path.relpath(f, ROOT))
         if f.endswith('.json'):
-            for m in re.finditer(r'"cites": ?\[(.*?)\]', t):
+            for m in re.finditer(r'"cites":\s*\[(.*?)\]', t, re.S):
                 for x in re.findall(r'"([^"]+)"', m[1]): ids.setdefault(x, os.path.relpath(f, ROOT))
         if f.endswith('.astro'):
             for m in re.finditer(r"cites=\{\[(.*?)\]\}|const cites[^=]*=(.*)|'(w:[^']+)'", t):
@@ -45,9 +45,17 @@ def main():
         y = g['year']; lab = '1951–52' if y == 1951 else str(y)
         S[f'eci-ge-{y}'] = dict(id=f'eci-ge-{y}', kind='eci', title=f'Statistical Report on the General Election, {lab}', publisher='Election Commission of India', date=str(y), url=g['source'], accessed=VERIFIED,
                                 note='Read in the constituency-level transcription india-lok-sabha-results (MIT licence). Totals on this site are added up from its rows.')
+    names = {u['id']: u['name'] for u in json.load(open(ROOT + '/src/data/units.json'))}
+    for a in json.load(open(ROOT + '/src/data/elections/assembly.json')):
+        if not a.get('source'): continue
+        k = f"{a['u']}-{a.get('key') or a['year']}"; lab = a.get('label') or a['year']
+        S[f'eci-ae-{k}'] = dict(id=f'eci-ae-{k}', kind='eci', title=f"Statistical Report on the election to the Legislative Assembly of {names[a['u']]}, {lab}", publisher='Election Commission of India', date=str(a['year']), url=a['source'], accessed=VERIFIED,
+                                note='Read in the open transcription india-lok-sabha-results (MIT licence).')
     extra = {r['title']: r for r in tsv(ROOT + '/data/curated/wiki-extra.tsv')}
     titles = pickle.load(open(SNAP, 'rb')) if os.path.exists(SNAP) else {}
     bad = []; ids = cited(); low = None
+    for a in json.load(open(ROOT + '/src/data/elections/assembly.json')):
+        if a.get('wiki'): ids.setdefault('w:' + a['wiki'], 'assembly.json')
     for p in json.load(open(ROOT + '/src/data/people.json')):
         if p.get('article'): ids.setdefault('w:' + p['article'], 'people.json')
     for i, where in sorted(ids.items()):
