@@ -5,7 +5,7 @@ kind: event
 start: "2018-01-02"
 end: "2024-03-21"
 era: "since-2014"
-people: [arun-jaitley, narendra-modi, d-y-chandrachud]
+people: [arun-jaitley, narendra-modi, dhananjaya-y-chandrachud]
 parties: [bjp, inc, aitc, brs, bjd, dmk]
 related: [cases/electoral-bonds-verdict, constitution/elections, policies/election-finance, history/since-2014]
 verified: "2026-12-24"

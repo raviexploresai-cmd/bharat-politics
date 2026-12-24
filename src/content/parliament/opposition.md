@@ -2,7 +2,7 @@
 title: "The opposition and its leader"
 summary: "The Leader of the Opposition has had legal standing since 1977. For much of the time since 1947 no party has been large enough to claim the post."
 group: "How it works"
-people: [ram-subhag-singh, y-b-chavan, l-k-advani, sushma-swaraj, rahul-gandhi, mallikarjun-kharge]
+people: [ram-subhag-singh, yashwantrao-chavan, l-k-advani, sushma-swaraj, rahul-gandhi, mallikarjun-kharge]
 related: [parliament/officers, parliament/confidence, history/coalition-era]
 order: 7
 verified: "2026-12-24"

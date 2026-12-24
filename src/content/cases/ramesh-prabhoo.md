@@ -9,7 +9,7 @@ topic: "Elections"
 judgment: "https://indiankanoon.org/doc/925631/"
 standing: "The description of Hindutva has never been reconsidered; the rule on religious appeals was tightened in 2017"
 people: [bal-thackeray]
-parties: [shiv-sena, bjp]
+parties: [shs, bjp]
 units: [maharashtra]
 related: [ideologies/hindu-nationalism, ideologies/secularism, constitution/elections]
 verified: "2026-12-24"

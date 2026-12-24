@@ -8,6 +8,14 @@ const PATHS: [CollectionKey, string, string][] = [
 ];
 /** Pages that are not collection entries but can be named in "related" lists and events. */
 const PAGES: [string, string, string, string, string][] = [
+  ['timeline', '/timeline/', 'India’s political timeline', 'Timeline', 'Hundreds of dated events from 1947 to today, year by year.'],
+  ['elections/general', '/elections/general/', 'General elections', 'Elections', 'Every Lok Sabha election since 1951, with results by party and by seat.'],
+  ['elections/states', '/elections/states/', 'State elections', 'Elections', 'Assembly elections in every state and Union Territory with a legislature.'],
+  ['prime-ministers', '/prime-ministers/', 'Prime Ministers', 'People', 'Everyone who has led the Union government, with dates and biographies.'],
+  ['presidents', '/presidents/', 'Presidents and Vice-Presidents', 'People', 'The heads of state since 1950 and the elections that chose them.'],
+  ['chief-ministers', '/chief-ministers/', 'Chief Ministers', 'People', 'Every Chief Minister of every state, with terms and parties.'],
+  ['judiciary', '/judiciary/', 'Judiciary', 'Constitution', 'The courts, the Chief Justices and the judgments that shaped politics.'],
+  ['atlas', '/atlas/', 'Political atlas', 'Atlas', 'Who governed where, and which party won which seat, on maps for any date since 1947.'],
   ['centre-state/presidents-rule', '/centre-state/presidents-rule/', 'President’s Rule', 'Register', 'Every spell of central rule since 1951, with dates, length and the reason recorded for it.'],
   ['constitution/amendments', '/constitution/amendments/', 'Constitutional amendments', 'Register', 'Every amendment to the Constitution since 1951, what it changed and why.'],
   ['constitution/election-commission', '/constitution/election-commission/', 'Election Commission of India', 'Constitution', 'The body that runs national and state elections, and everyone who has headed it.'],
@@ -23,7 +31,7 @@ export function registry() {
     for (const p of people) m.set(`people/${p.id}`, { id: `people/${p.id}`, href: `/people/${p.id}/`, title: p.name, kind: 'Person' });
     for (const p of parties) if (!p.auto) m.set(`parties/${p.id}`, { id: `parties/${p.id}`, href: `/parties/${p.id}/`, title: p.name, kind: 'Party' });
     for (const [c, path, kind] of PATHS)
-      for (const e of await getCollection(c as 'history')) m.set(`${c}/${e.id}`, { id: `${c}/${e.id}`, href: `${path}${e.id}/`, title: e.data.title, kind, summary: e.data.summary });
+      for (const e of await getCollection(c as 'history')) m.set(`${c}/${e.id}`, { id: `${c}/${e.id}`, href: `${path}${e.id === 'election-commission-of-india' ? 'election-commission' : e.id}/`, title: e.data.title, kind, summary: e.data.summary });
     for (const [id, href, title, kind, summary] of PAGES) m.set(id, { id, href, title, kind, summary });
     return m;
   })();

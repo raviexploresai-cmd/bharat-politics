@@ -5,7 +5,7 @@ kind: event
 start: "1991-05-21"
 era: "coalition-era"
 people: [rajiv-gandhi, p-v-narasimha-rao, m-karunanidhi]
-parties: [inc, dmk, jd]
+parties: [inc, dmk, janata-dal]
 units: [tamil-nadu]
 related: [history/ipkf, elections/1991, people/rajiv-gandhi]
 verified: "2026-12-24"

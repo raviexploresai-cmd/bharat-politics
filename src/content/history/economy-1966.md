@@ -4,7 +4,7 @@ summary: "Two failed monsoons, a war and the suspension of aid left the new Prim
 kind: event
 start: "1966-06-06"
 era: "indira-gandhi-years"
-people: [indira-gandhi, c-subramaniam]
+people: [indira-gandhi, chidambaram-subramaniam]
 parties: [inc]
 related: [policies/green-revolution, history/bank-nationalisation, history/indira-gandhi-years]
 verified: "2026-12-24"

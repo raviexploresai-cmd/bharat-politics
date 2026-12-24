@@ -1,0 +1,58 @@
+---
+import Base from '@/layouts/Base.astro';
+import Crumbs from '@/components/ui/Crumbs.astro';
+import { photos, creditLine } from '@/lib/archive';
+import { maker } from '@/lib/credit';
+import { registry } from '@/lib/links';
+import { fmtDate, yearOf } from '@/lib/format';
+export function getStaticPaths() { return photos.map((p, i) => ({ params: { id: p.id }, props: { p, prev: photos[i - 1], next: photos[i + 1] } })); }
+const { p, prev, next } = Astro.props;
+const rel = p.related ? (await registry()).get(p.related) : undefined;
+const near = photos.filter((x) => x.id !== p.id && x.theme === p.theme).slice(0, 6);
+const who = maker(p.artist);
+const src = p.credit && !/^own work$/i.test(p.credit) ? p.credit.replace(/https?:\/\/\S+/g, (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }).slice(0, 200) : '';
+const rows: [string, string][] = [
+  ['Asset ID', p.id], ['Subject', p.subject], ['Date', p.date.length === 4 ? `${p.date}` : fmtDate(p.date)], ['Place', p.place || 'Not recorded'], ['Photographer or issuer', who || 'Not recorded'],
+  ['Collection', 'Wikimedia Commons'], ...(src ? [['Original source, as recorded', src] as [string, string]] : []), ['Original size', `${p.original.w} × ${p.original.h} pixels`],
+  ['Checked', `Licence read from the file’s record on 24 December 2026.${p.note ? ` ${p.note}` : ''}`],
+];
+const ld = { '@context': 'https://schema.org', '@type': 'ImageObject', name: p.subject, contentUrl: new URL(p.src, Astro.site).href, description: `${p.subject}. ${p.context}`, license: p.licenceUrl || p.page, acquireLicensePage: p.page, creditText: creditLine(p), creator: { '@type': who ? 'Person' : 'Organization', name: who || 'Not recorded' }, copyrightNotice: p.licence };
+---
+<Base title={p.subject} description={`${p.subject}. ${p.context}`.slice(0, 300)} kind="Photograph" aliases={[p.place ?? '', p.theme]} image={p.src} jsonld={ld}>
+  <div class="stage">
+    <div class="wrap">
+      <Crumbs items={[{ title: 'Archive', href: '/archive/' }, { title: 'Photographs', href: '/archive/#photographs' }, { title: p.subject }]} />
+      <img src={p.src} alt={p.alt} width={p.w} height={p.h} style={`--w:${p.w}px;--r:${p.w / p.h}`} />
+    </div>
+  </div>
+  <div class="wrap g">
+    <div>
+      <p class="y">{yearOf(p.date)}</p>
+      <h1 data-pagefind-meta="title">{p.subject}</h1>
+      <p class="cx">{p.context}</p>
+      {rel && <p class="more">Read more: <a href={rel.href}>{rel.title}</a></p>}
+      <h2>Reuse</h2>
+      <p>Licence: {p.licenceUrl ? <a href={p.licenceUrl}>{p.licence}</a> : <b>{p.licence}</b>}. If you use the picture, credit it like this:</p>
+      <p class="cr">{creditLine(p)}</p>
+      <p><a href={p.page}>File record on Wikimedia Commons</a></p>
+    </div>
+    <dl>{rows.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+  </div>
+  <nav class="wrap pn" aria-label="Other pictures">
+    {prev ? <a href={`/archive/${prev.id}/`}><span class="label">Earlier</span>{prev.subject}</a> : <span />}
+    {next && <a href={`/archive/${next.id}/`} class="n"><span class="label">Later</span>{next.subject}</a>}
+  </nav>
+  {near.length > 0 && <section class="wrap near" data-pagefind-ignore><h2>More on {p.theme.toLowerCase()}</h2><ul>{near.map((x) => <li><a href={`/archive/${x.id}/`}><img src={x.small} alt="" width="320" height="220" loading="lazy" /><span><b>{yearOf(x.date)}</b> {x.subject}</span></a></li>)}</ul></section>}
+</Base>
+<style>
+  .stage { background: var(--midnight); color: var(--on-dark); padding-block: 1.1rem clamp(1.6rem, 4vw, 3rem); }
+  .stage img { margin: 1.8rem auto 0; width: min(100%, var(--w), calc(72vh * var(--r))); height: auto; background: var(--midnight-3); }
+  .g { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem 4.5rem; padding-block: clamp(2rem, 4vw, 3.5rem); }
+  .y { font-family: var(--cond); font-stretch: 75%; font-weight: 700; font-size: clamp(3rem, 7vw, 5rem); line-height: .8; letter-spacing: -.03em; color: color-mix(in srgb, var(--gold) 55%, var(--ivory)); margin: 0 0 .9rem; font-variant-numeric: lining-nums; }
+  h1 { font-size: var(--step-4); } .cx { font-size: 1.25rem; line-height: 1.55; margin-top: 1.1rem; } .more { font-weight: 600; }
+  h2 { font-size: 1.6rem; margin: 2rem 0 .6rem; } .cr { font-family: var(--cond); font-size: 1.1rem; background: var(--parchment); padding: .7rem 1rem; }
+  dl { margin: 0; border-top: 3px double var(--gold); font-size: 1rem; } dl div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--rule); line-height: 1.45; } dt { font-family: var(--cond); font-weight: 600; color: var(--ink-3); } dd { margin: 0; overflow-wrap: anywhere; }
+  .pn { display: flex; justify-content: space-between; gap: 2rem; border-top: 1px solid var(--rule); padding-block: 1.3rem; } .pn a { text-decoration: none; max-width: 24rem; line-height: 1.35; font-weight: 600; } .pn .label { display: block; font-weight: 400; } .n { text-align: right; margin-left: auto; }
+  .near ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.4rem 1rem; } .near img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; } .near a { text-decoration: none; color: var(--ink); line-height: 1.35; } .near span { display: block; margin-top: .45rem; font-size: .98rem; } .near b { font-family: var(--cond); color: var(--maroon); }
+  @media (max-width: 56rem) { .g { grid-template-columns: minmax(0, 1fr); } dl div { grid-template-columns: 1fr; gap: .1rem; } }
+</style>

@@ -4,7 +4,7 @@ summary: "Farming and artisan castes between the upper castes and Dalits became 
 type: "Backward classes"
 start: "1953-01-29"
 region: "Bihar, Uttar Pradesh, Tamil Nadu, Karnataka and other states"
-people: [ram-manohar-lohia, karpoori-thakur, b-p-mandal, v-p-singh, lalu-prasad-yadav, mulayam-singh-yadav, devaraj-urs]
+people: [ram-manohar-lohia, karpoori-thakur, b-p-mandal, v-p-singh, lalu-prasad-yadav, mulayam-singh-yadav, d-devaraj-urs]
 units: [bihar, uttar-pradesh, tamil-nadu, karnataka, gujarat, maharashtra]
 related: [history/mandal-commission, policies/reservations, contemporary/caste-census, ideologies/social-justice]
 order: 11

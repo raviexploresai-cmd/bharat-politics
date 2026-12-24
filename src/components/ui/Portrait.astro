@@ -1,6 +1,7 @@
 ---
 /** A licensed portrait, or the person's initials when no freely licensed photograph was found. */
 import { person, hasImage, image } from '@/lib/data';
+import { maker } from '@/lib/credit';
 interface Props { id: string; size?: 's' | 'm' | 'l'; credit?: boolean; eager?: boolean }
 const { id, size = 'm', credit = false, eager = false } = Astro.props;
 const p = person(id);
@@ -10,7 +11,7 @@ const initials = p.name.replace(/\(.*\)/, '').split(/[\s.]+/).filter(Boolean).ma
 <figure class:list={['po', size]}>
   {im ? <img src={im.src} alt={`Portrait of ${p.name}`} width="400" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <span class="mono" role="img" aria-label={`${p.name}. No freely licensed photograph found`}>{initials}</span>}
   {credit && (im
-    ? <figcaption class="label">{/stamp/i.test(im.file) ? 'Portrait on a postage stamp' : 'Photograph'}: {im.artist || 'author not recorded'}{im.date ? `, ${im.date.replace(/^\s*(\d{4}-\d\d-\d\d).*$/, '$1')}` : ''}. <a href={im.page}>{im.licence}</a></figcaption>
+    ? <figcaption class="label">{/stamp/i.test(im.file) ? 'Portrait on a postage stamp' : 'Photograph'}: {maker(im.artist) || 'author not recorded'}{im.date ? `, ${im.date.replace(/^\s*(\d{4}-\d\d-\d\d).*$/, '$1')}` : ''}. <a href={im.page}>{im.licence}</a></figcaption>
     : <figcaption class="label">No freely licensed photograph found.</figcaption>)}
 </figure>
 <style>

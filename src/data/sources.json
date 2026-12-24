@@ -28,6 +28,24 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "aj-iwt-2026",
+"kind": "news",
+"title": "Pakistan wins Indus waters battle at The Hague, but India threat remains",
+"publisher": "Al Jazeera",
+"date": "2026-09-01",
+"url": "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains",
+"accessed": "2026-12-24"
+},
+{
+"id": "aj-trade-2026",
+"kind": "news",
+"title": "India to buy $500bn of US goods under trade deal: how did they get here?",
+"publisher": "Al Jazeera",
+"date": "2026-12-15",
+"url": "https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+"accessed": "2026-12-24"
+},
+{
 "id": "armscontrol-2001",
 "kind": "magazine",
 "title": "Bush Waives Nuclear-Related Sanctions on India, Pakistan",
@@ -46,12 +64,49 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "asianet-130-defer",
+"kind": "news",
+"title": "Report on Bill to bar jailed PM, CMs from office deferred by panel",
+"publisher": "Asianet Newsable",
+"date": "2026-07-17",
+"url": "https://newsable.asianetnews.com/india/reportonbilltobarjailedpmcmsfromofficedeferredbypanel-articleshow-9y4fu1r",
+"accessed": "2026-12-24"
+},
+{
 "id": "barbench-jafri-2022",
 "kind": "law-report",
 "title": "Supreme Court upholds SIT clean chit to PM Narendra Modi; rejects plea by Zakia Jafri",
 "publisher": "Bar and Bench",
 "date": "2022-06-24",
 "url": "https://www.barandbench.com/news/litigation/gujarat-riots-supreme-court-upholds-sit-clean-chit-pm-narendra-modi-rejects-plea-zakia-jafri",
+"accessed": "2026-12-24"
+},
+{
+"id": "bnb-tmc-dec",
+"kind": "news",
+"title": "Supreme Court directs that plea for rebel TMC MPs’ disqualification not be deleted from December 14 hearing list",
+"author": "Debayan Roy",
+"publisher": "Bar and Bench",
+"date": "2026-12-04",
+"url": "https://www.barandbench.com/news/litigation/supreme-court-directs-that-plea-for-rebel-tmc-mps-disqualification-not-be-deleted-from-december-14-hearing-list",
+"accessed": "2026-12-24"
+},
+{
+"id": "bnb-umeed",
+"kind": "news",
+"title": "UMEED portal and the crisis of trust: why only 27% of India’s waqf properties got registered",
+"publisher": "Bar and Bench (opinion column)",
+"date": "2026-07-24",
+"url": "https://www.barandbench.com/columns/the-umeed-portal-and-the-crisis-of-trust-why-only-27-of-indias-waqf-properties-got-registered-and-what-that-tells-us-about-the-amendment",
+"accessed": "2026-12-24"
+},
+{
+"id": "bnb-waqf-stay",
+"kind": "news",
+"title": "Supreme Court stays key provisions of Waqf Amendment Act but no stay on registration of waqfs",
+"publisher": "Bar and Bench",
+"date": "2025-09-15",
+"url": "https://www.barandbench.com/news/litigation/supreme-court-stays-key-provisions-of-waqf-amendment-act-but-no-stay-on-registration-of-waqfs",
 "accessed": "2026-12-24"
 },
 {
@@ -64,12 +119,31 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bs-cec-removal",
+"kind": "news",
+"title": "Gyanesh Kumar removal row: how can a Chief Election Commissioner be removed?",
+"publisher": "Business Standard",
+"date": "2026-09-25",
+"url": "https://www.business-standard.com/india-news/gyanesh-kumar-removal-row-how-can-chief-election-commissioner-be-removed-126092500227_1.html",
+"accessed": "2026-12-24"
+},
+{
 "id": "bs-ladakh-2025",
 "kind": "news",
 "title": "Ladakh in 2025: unrest, governance concerns and economic setbacks",
 "publisher": "Business Standard",
 "date": "2025-12-30",
 "url": "https://www.business-standard.com/india-news/ladakh-in-2025-unrest-governance-concerns-and-economic-setbacks-125123000192_1.html",
+"accessed": "2026-12-24"
+},
+{
+"id": "bs-sir-states",
+"kind": "news",
+"title": "How much did India’s voter rolls shrink after SIR? State-wise analysis",
+"author": "Anjaly Raj",
+"publisher": "Business Standard",
+"date": "2026-07-20",
+"url": "https://www.business-standard.com/india-news/how-much-did-india-s-voter-rolls-shrink-after-sir-state-wise-analysis-126072000267_1.html",
 "accessed": "2026-12-24"
 },
 {
@@ -81,6 +155,15 @@
 "url": "https://www.businesstoday.in/amp/india/story/electoral-bonds-worth-rs-16000-cr-sold-since-its-inception-bjp-gets-the-lions-share-417640-2024-02-15",
 "accessed": "2026-12-24",
 "note": "Figures from the Association for Democratic Reforms and the Election Commission."
+},
+{
+"id": "bt-census-2026",
+"kind": "news",
+"title": "Census 2027: phase 2 to begin Sept 1 in Ladakh, snow-bound areas",
+"publisher": "Business Today",
+"date": "2026-08-14",
+"url": "https://www.businesstoday.in/india/story/census-2027-phase-2-to-begin-sept-1-in-ladakh-snow-bound-areas-as-centre-releases-rs4102-crore-549234-2026-08-14",
+"accessed": "2026-12-24"
 },
 {
 "id": "bt-labour-2026",
@@ -107,6 +190,15 @@
 "publisher": "Business Today",
 "date": "2009-07-03",
 "url": "https://www.businesstoday.in/magazine/trends/story/a-chronology-of-income-tax-since-1950s-245045-2009-07-03",
+"accessed": "2026-12-24"
+},
+{
+"id": "bt-tmc-symbol",
+"kind": "news",
+"title": "EC temporarily freezes TMC’s “Jora Phool” symbol, allots separate symbols, names to Mamata, Ritabrata factions",
+"publisher": "Business Today",
+"date": "2026-09-18",
+"url": "https://www.businesstoday.in/india/story/ec-temporarily-freezes-tmcs-jora-phool-symbol-allots-separate-symbols-names-to-mamata-ritabrata-factions-556446-2026-09-18",
 "accessed": "2026-12-24"
 },
 {
@@ -149,6 +241,116 @@
 "url": "https://github.com/datameet/maps",
 "accessed": "2026-12-24",
 "note": "District boundaries behind every map of states and territories."
+},
+{
+"id": "dc-tn-funds",
+"kind": "news",
+"title": "Tamil Nadu: Centre denies withholding Samagra Shiksha funds in full",
+"publisher": "Deccan Chronicle",
+"date": "2026-07-20",
+"url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/tamil-nadu-centre-denies-withholding-samagra-shiksha-funds-in-full-1972514",
+"accessed": "2026-12-24"
+},
+{
+"id": "dh-sir-draft",
+"kind": "news",
+"title": "SIR 3.0 draft voter lists see over 6.15 crore deletions in 17 states, UTs",
+"publisher": "Deccan Herald",
+"date": "2026-09",
+"url": "https://www.deccanherald.com/india/sir-30-draft-voter-lists-see-over-615-crore-deletions-in-17-states-uts-4130859",
+"accessed": "2026-12-24"
+},
+{
+"id": "dh-tmc-dec",
+"kind": "news",
+"title": "Trinamool submits petitions seeking disqualification of 20 rebel MPs, Kirti Azad for defying whip on delimitation Bills",
+"publisher": "Deccan Herald",
+"date": "2026-12-16",
+"url": "https://deccanherald.com/india/trinamool-submits-petitions-seeking-disqualification-of-20-rebel-mps-kirti-azad-for-defying-whip-on-delimitation-bills-4256429",
+"accessed": "2026-12-24"
+},
+{
+"id": "doc-ambedkar-speech",
+"kind": "document",
+"title": "Closing speech in the Constituent Assembly, 25 November 1949",
+"author": "B. R. Ambedkar",
+"publisher": "Supreme Court of India",
+"date": "1949-11-25",
+"url": "https://main.sci.gov.in/AMB/pdf/Closing%20speech%2025%20Nov%201949.pdf",
+"accessed": "2026-12-24"
+},
+{
+"id": "doc-budget-1991",
+"kind": "document",
+"title": "Budget 1991–92: speech of Manmohan Singh, Minister of Finance",
+"author": "Manmohan Singh",
+"publisher": "Ministry of Finance",
+"date": "1991-07-24",
+"url": "https://www.indiabudget.gov.in/doc/bspeech/bs199192.pdf",
+"accessed": "2026-12-24"
+},
+{
+"id": "doc-emergency",
+"kind": "document",
+"title": "Papers laid on the Table, Lok Sabha, 21 July 1975",
+"author": "Lok Sabha",
+"publisher": "Parliament Digital Library",
+"date": "1975-07-21",
+"url": "https://eparlib.sansad.in/bitstream/123456789/842332/1/05_XIV_21-07-1975_p26_p28_PII.pdf",
+"accessed": "2026-12-24",
+"note": "Lists the proclamation; does not print its text."
+},
+{
+"id": "doc-first-election",
+"kind": "report",
+"title": "Report on the First General Elections in India, 1951–52, Volume I",
+"author": "Election Commission of India",
+"publisher": "Government of India Press",
+"date": "1955",
+"url": "https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf",
+"accessed": "2026-12-24",
+"note": "Scan in the library of the Centre for Science and Environment."
+},
+{
+"id": "doc-independence-act",
+"kind": "law",
+"title": "Indian Independence Act 1947",
+"author": "Parliament of the United Kingdom",
+"publisher": "legislation.gov.uk",
+"date": "1947-07-18",
+"url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30",
+"accessed": "2026-12-24"
+},
+{
+"id": "doc-ncmp",
+"kind": "document",
+"title": "National Common Minimum Programme, May 2004: full text",
+"author": "United Progressive Alliance",
+"publisher": "Outlook",
+"date": "2004-05-27",
+"url": "https://www.outlookindia.com/national/consensus-made-possible-news-224023",
+"accessed": "2026-12-24"
+},
+{
+"id": "doc-objectives",
+"kind": "document",
+"title": "Constituent Assembly of India Debates, Volume I, 13 December 1946",
+"author": "Constituent Assembly of India",
+"publisher": "Parliament of India",
+"date": "1946-12-13",
+"url": "https://sansad.in/uploads/const_Assmbly_Debates_Volume1_13_December1946_bc6b8c0756.pdf?updated_at=2022-09-15T05%3A56%3A18.785Z",
+"accessed": "2026-12-24",
+"note": "Text of the resolution also read at constitutionofindia.net."
+},
+{
+"id": "doc-punjab-1985",
+"kind": "document",
+"title": "Memorandum of Settlement on Punjab, 24 July 1985",
+"author": "Rajiv Gandhi and Harchand Singh Longowal",
+"publisher": "United Nations Peacemaker",
+"date": "1985-07-24",
+"url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850724mousettlementpunjab.pdf",
+"accessed": "2026-12-24"
 },
 {
 "id": "drishti-punchhi",
@@ -4508,6 +4710,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "gk-ladakh-dec",
+"kind": "news",
+"title": "Centre likely to resume Ladakh HPC talks on Dec 17",
+"publisher": "Greater Kashmir",
+"date": "2026-12-09",
+"url": "https://www.greaterkashmir.com/ladakh/centre-likely-to-resume-ladakh-hpc-talks-on-dec-17-12878917",
+"accessed": "2026-12-24"
+},
+{
 "id": "governancenow-132",
 "kind": "news",
 "title": "Parliament clears delimitation bill, opening the way for the women’s quota",
@@ -4524,6 +4735,15 @@
 "url": "https://www.historytoday.com/print/pdf/node/49094/debug",
 "accessed": "2026-12-24",
 "note": "Used for the Indian count of dead, missing and captured in 1962."
+},
+{
+"id": "hrw-manipur-2026",
+"kind": "report",
+"title": "India: Renewed ethnic violence in Manipur",
+"publisher": "Human Rights Watch",
+"date": "2026-09-03",
+"url": "https://www.hrw.org/news/2026/09/03/india-renewed-ethnic-violence-in-manipur",
+"accessed": "2026-12-24"
 },
 {
 "id": "hrw-punjab-2007",
@@ -5107,6 +5327,16 @@
 "note": "Transcribed from the Election Commission's statistical reports. Source of the election tables on this site."
 },
 {
+"id": "isas-eci-2026",
+"kind": "paper",
+"title": "India’s Election Commission Under Fire",
+"author": "Ronojoy Sen",
+"publisher": "Institute of South Asian Studies, National University of Singapore",
+"date": "2026-10-02",
+"url": "https://www.isas.nus.edu.sg/papers/indias-election-commission-under-fire/",
+"accessed": "2026-12-24"
+},
+{
 "id": "kothari-1964",
 "kind": "paper",
 "title": "The Congress “System” in India",
@@ -5118,12 +5348,30 @@
 "note": "Library record checked. The argument is summarised here from later literature."
 },
 {
+"id": "leaflet-waqf",
+"kind": "law-report",
+"title": "Supreme Court refuses to stay Waqf Amendment Act in entirety, puts on hold key provisions",
+"publisher": "The Leaflet",
+"date": "2025-09-15",
+"url": "https://theleaflet.in/amp/story/leaflet-reports/supreme-court-refuses-to-stay-waqf-amendment-act-in-entirety-puts-on-hold-key-provisions-including-five-year-practising-muslim-requirement-to-create-waqf",
+"accessed": "2026-12-24"
+},
+{
 "id": "livelaw-106",
 "kind": "news",
 "title": "Centre brings 2023 women’s reservation law into force from April 16",
 "publisher": "LiveLaw",
 "date": "2026-04-17",
 "url": "https://www.livelaw.in/top-stories/centre-brings-2023-womens-reservation-law-into-force-from-april-16-while-parliament-debates-new-amendments-530608",
+"accessed": "2026-12-24"
+},
+{
+"id": "livelaw-jk-2025",
+"kind": "news",
+"title": "“Jammu & Kashmir has progressed, people are happy”: Union tells Supreme Court, gets 4 weeks to respond to plea for statehood",
+"publisher": "LiveLaw",
+"date": "2025-10-10",
+"url": "https://www.livelaw.in/top-stories/jammu-kashmir-has-progressed-people-are-happy-union-tells-supreme-court-gets-4-weeks-to-respond-to-plea-for-statehood-306505",
 "accessed": "2026-12-24"
 },
 {
@@ -5151,6 +5399,15 @@
 "publisher": "LiveLaw",
 "date": "2025-12-18",
 "url": "https://livelaw.in/news-updates/parliament-passes-shanti-bill-to-overhaul-nuclear-law-open-sector-to-private-participation-513876",
+"accessed": "2026-12-24"
+},
+{
+"id": "livelaw-tmc-sept",
+"kind": "news",
+"title": "Speaker expected to expeditiously decide disqualification petitions against Trinamool rebel MPs: Supreme Court",
+"publisher": "LiveLaw",
+"date": "2026-09-23",
+"url": "https://www.livelaw.in/top-stories/speaker-expected-to-expediously-decide-disqualification-petitions-against-trinamool-rebel-mps-supreme-court-551401",
 "accessed": "2026-12-24"
 },
 {
@@ -5190,6 +5447,33 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-exams-2026",
+"kind": "news",
+"title": "Parliament passes Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+"publisher": "All India Radio News",
+"date": "2026-07-31",
+"url": "https://newsonair.gov.in/parliament-passes-public-examinations-prevention-of-unfair-means-amendment-bill-2026/",
+"accessed": "2026-12-24"
+},
+{
+"id": "newsonair-jadhav",
+"kind": "news",
+"title": "Narendra Jadhav Committee presents three-language policy report for schools in Maharashtra",
+"publisher": "All India Radio News",
+"date": "2026-02-09",
+"url": "https://www.newsonair.gov.in/narendra-jadhav-committee-presents-three-language-policy-for-schools-in-maharashtra",
+"accessed": "2026-12-24"
+},
+{
+"id": "newsonair-mh-language",
+"kind": "news",
+"title": "Maharashtra govt withdraws its three-language policy for schools",
+"publisher": "All India Radio News",
+"date": "2025-06-30",
+"url": "https://www.newsonair.gov.in/maharashtra-govt-withdraws-its-3-language-policy-for-schools",
+"accessed": "2026-12-24"
+},
+{
 "id": "newsonair-sir",
 "kind": "news",
 "title": "Supreme Court upholds legality of ECI’s Special Intensive Revision of electoral rolls",
@@ -5226,6 +5510,78 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "oneindia-onoe-2026",
+"kind": "news",
+"title": "After delimitation Bills, is One Nation One Election next? JPC report explained",
+"publisher": "Oneindia",
+"date": "2026-12-04",
+"url": "https://www.oneindia.com/india/after-delimitation-bills-is-one-nation-one-election-bjps-next-move-2029-target-jpc-report-explai-8279165.html",
+"accessed": "2026-12-24"
+},
+{
+"id": "onmanorama-neet",
+"kind": "news",
+"title": "Union Education Minister Dharmendra Pradhan resigns",
+"publisher": "Onmanorama",
+"date": "2026-07-25",
+"url": "https://www.onmanorama.com/news/india/2026/07/25/union-education-minister-dharmendra-pradhan-resigns-cjp-student-protests-live.html",
+"accessed": "2026-12-24"
+},
+{
+"id": "open-census-2026",
+"kind": "magazine",
+"title": "Census 2027: India is finally counting caste. Ladakh will go first",
+"publisher": "Open",
+"date": "2026-08-10",
+"url": "https://openthemagazine.com/india/census-2027-india-is-finally-counting-caste-ladakh-will-go-first",
+"accessed": "2026-12-24"
+},
+{
+"id": "outlook-130-ext",
+"kind": "news",
+"title": "Joint panel examining Bill to remove PM, CMs gets extension of deadline to submit report",
+"publisher": "Outlook",
+"date": "2026-07-31",
+"url": "https://www.outlookindia.com/national/joint-panel-examining-bill-to-remove-pm-cms-gets-extension-of-deadline-to-submit-report-2",
+"accessed": "2026-12-24"
+},
+{
+"id": "outlook-onoe-2026",
+"kind": "news",
+"title": "After delimitation Bills, Centre sets sights on One Nation, One Election: panel report may take a month",
+"publisher": "Outlook",
+"date": "2026-12-06",
+"url": "https://www.outlookindia.com/national/one-nation-one-election-report-month-delimitation-bills-jpc-update-narendra-modi",
+"accessed": "2026-12-24"
+},
+{
+"id": "outlook-speaker-july",
+"kind": "news",
+"title": "Speaker Om Birla approves Shiv Sena UBT merger, allots seats to rebel TMC MPs",
+"publisher": "Outlook",
+"date": "2026-07-19",
+"url": "https://www.outlookindia.com/national/speaker-om-birla-approves-shiv-sena-ubt-merger-allots-seats-to-rebel-tmc-mps-2",
+"accessed": "2026-12-24"
+},
+{
+"id": "outlook-tmc-july",
+"kind": "news",
+"title": "When does a political split become official? The battle over 20 rebel TMC MPs in Parliament",
+"publisher": "Outlook",
+"date": "2026-07-15",
+"url": "https://www.outlookindia.com/national/when-does-a-political-split-become-official-the-battle-over-20-rebel-tmc-mps-in-parliament",
+"accessed": "2026-12-24"
+},
+{
+"id": "outlook-tmc-lop",
+"kind": "news",
+"title": "Trinamool splits as expelled MLA Ritabrata Banerjee emerges as Bengal Assembly LoP",
+"publisher": "Outlook",
+"date": "2026-06-03",
+"url": "https://www.outlookindia.com/national/trinamool-splits-as-expelled-mla-ritabrata-banerjee-emerges-as-bengal-assembly-lop",
+"accessed": "2026-12-24"
+},
+{
 "id": "outlook-ucc-gujarat",
 "kind": "news",
 "title": "Gujarat gets President Murmu's nod for UCC implementation",
@@ -5244,6 +5600,25 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "pie-neet-2026",
+"kind": "news",
+"title": "India reforms exams after protests force minister’s resignation",
+"publisher": "The PIE News",
+"date": "2026-07-27",
+"url": "https://thepienews.com/india-reforms-exams-after-protests-force-ministers-resignation/",
+"accessed": "2026-12-24"
+},
+{
+"id": "pioneer-xi-2026",
+"kind": "news",
+"title": "Xi’s India return signals thaw in ties",
+"author": "Ashoke Raj",
+"publisher": "The Pioneer",
+"date": "2026-09-13",
+"url": "https://dailypioneer.com/page1/xis-india-return-signals-thaw-in-ties",
+"accessed": "2026-12-24"
+},
+{
 "id": "prs-16fc",
 "kind": "report",
 "title": "Report of the 16th Finance Commission for 2026–31: summary",
@@ -5258,6 +5633,15 @@
 "title": "Importance of parliamentary committees",
 "publisher": "PRS Legislative Research",
 "url": "https://prsindia.org/theprsblog/importance-parliamentary-committees",
+"accessed": "2026-12-24"
+},
+{
+"id": "prs-delim-2026",
+"kind": "report",
+"title": "Bill summary: the Delimitation (Second) Bill, 2026",
+"publisher": "PRS Legislative Research",
+"date": "2026-11-30",
+"url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-1796023145",
 "accessed": "2026-12-24"
 },
 {
@@ -5333,6 +5717,33 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "scobserver-waqf-dec",
+"kind": "law-report",
+"title": "Supreme Court refuses blanket extension for Waqf property registration",
+"publisher": "Supreme Court Observer",
+"date": "2025-12-01",
+"url": "https://www.scobserver.in/reports/supreme-court-refuses-blanket-extension-for-waqf-property-registration/",
+"accessed": "2026-12-24"
+},
+{
+"id": "scobserver-waqf-interim",
+"kind": "law-report",
+"title": "Balance of inconvenience: the Waqf interim judgement",
+"publisher": "Supreme Court Observer",
+"date": "2025-09",
+"url": "https://www.scobserver.in/journal/balance-of-inconvenience-waqf-interim-judgement/amp/",
+"accessed": "2026-12-24"
+},
+{
+"id": "scobserver-waqf-summary",
+"kind": "law-report",
+"title": "Constitutionality of the Waqf Amendment Act, 2025: interim plea judgement summary",
+"publisher": "Supreme Court Observer",
+"date": "2025-09",
+"url": "https://www.scobserver.in/?p=17194",
+"accessed": "2026-12-24"
+},
+{
 "id": "theprint-belagavi-2026",
 "kind": "news",
 "title": "Karnataka turns 70, so does its border dispute with Maharashtra",
@@ -5352,12 +5763,30 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "theprint-census-40",
+"kind": "news",
+"title": "Census 2027: question on caste among 40 notified by Centre for enumeration",
+"publisher": "ThePrint",
+"date": "2026-08-14",
+"url": "https://theprint.in/india/census-2027-question-on-caste-among-40-notified-by-centre-for-enumeration/3014569/",
+"accessed": "2026-12-24"
+},
+{
 "id": "theprint-isc-2022",
 "kind": "news",
 "title": "PM-headed Inter-State Council reconstituted",
 "publisher": "ThePrint (PTI)",
 "date": "2022-05-23",
 "url": "https://theprint.in/india/pm-headed-inter-state-council-reconstituted-amit-shah-chairman-of-standing-committee/967669",
+"accessed": "2026-12-24"
+},
+{
+"id": "theprint-jk-2026",
+"kind": "news",
+"title": "CM Abdullah seeks immediate restoration of statehood to Jammu and Kashmir",
+"publisher": "Press Trust of India, in ThePrint",
+"date": "2026-09-28",
+"url": "https://theprint.in/india/cm-abdullah-seeks-immediate-restoration-of-statehood-to-jammu-and-kashmir/3055714/",
 "accessed": "2026-12-24"
 },
 {
@@ -5370,12 +5799,39 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "theprint-ladakh-may",
+"kind": "news",
+"title": "Breakthrough in Ladakh talks: Centre, local groups agree on elected representative body, safeguards",
+"publisher": "ThePrint",
+"date": "2026-05-23",
+"url": "https://theprint.in/india/breakthrough-in-ladakh-talks-centre-local-groups-agree-on-elected-representative-body-safeguards/2939234/",
+"accessed": "2026-12-24"
+},
+{
+"id": "theprint-manipur-dec",
+"kind": "news",
+"title": "Interactions with different communities led to gradual return of peace in Manipur: CM Khemchand",
+"publisher": "Press Trust of India, in ThePrint",
+"date": "2026-12-10",
+"url": "https://theprint.in/india/interactions-with-different-communities-led-to-gradual-return-of-peace-in-manipur-cm-khemchand/3123114/",
+"accessed": "2026-12-24"
+},
+{
 "id": "theprint-naxal-2026",
 "kind": "news",
 "title": "In Lok Sabha, Amit Shah declares India has become free from Naxals",
 "publisher": "ThePrint",
 "date": "2026-03-30",
 "url": "https://theprint.in/india/in-lok-sabha-amit-shah-declares-india-has-become-free-from-naxals/2892529",
+"accessed": "2026-12-24"
+},
+{
+"id": "theprint-onoe-2026",
+"kind": "news",
+"title": "One Nation, One Election in 2029 possible if Constitution amended, states agree: panel chief",
+"publisher": "Press Trust of India, in ThePrint",
+"date": "2026-08-24",
+"url": "https://theprint.in/india/one-nation-one-election-in-2029-possible-if-constitution-amended-states-agree-panel-chief/3023750/",
 "accessed": "2026-12-24"
 },
 {
@@ -5406,6 +5862,24 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "tnm-cec-2026",
+"kind": "news",
+"title": "A one-man Election Commission? Inside the allegations against CEC Gyanesh Kumar",
+"publisher": "The News Minute",
+"date": "2026-10-09",
+"url": "https://www.thenewsminute.com/amp/story/news/a-one-man-election-commission-inside-the-allegations-against-cec-gyanesh-kumar",
+"accessed": "2026-12-24"
+},
+{
+"id": "tnm-sir-karnataka",
+"kind": "news",
+"title": "Nearly one crore less: Karnataka final voter roll lists 4.55 crore electors after SIR",
+"publisher": "The News Minute",
+"date": "2026-10",
+"url": "https://www.thenewsminute.com/karnataka/nearly-one-crore-less-karnataka-final-voter-roll-lists-455-crore-electors-after-sir",
+"accessed": "2026-12-24"
+},
+{
 "id": "tribune-dpdp",
 "kind": "news",
 "title": "Govt notifies Digital Personal Data Protection Rules; rollout in phases",
@@ -5430,6 +5904,24 @@
 "publisher": "The Tribune",
 "date": "2025-06-30",
 "url": "https://www.tribuneindia.com/news/madhya-pradesh/all-337-tonnes-of-waste-of-union-carbide-factory-burnt-to-ashes-at-disposal-unit-in-mp",
+"accessed": "2026-12-24"
+},
+{
+"id": "tt-130-july",
+"kind": "news",
+"title": "Parliamentary panel suggests suspension instead of removal of ministers",
+"publisher": "Press Trust of India, in Telangana Today",
+"date": "2026-07-12",
+"url": "https://telanganatoday.com/parliamentary-panel-suggests-suspension-instead-of-removal-of-ministers",
+"accessed": "2026-12-24"
+},
+{
+"id": "tt-sir-june",
+"kind": "news",
+"title": "EC’s electoral roll revision drives 10 per cent voter base reduction across states",
+"publisher": "Press Trust of India, in Telangana Today",
+"date": "2026-06-26",
+"url": "https://telanganatoday.com/ecs-electoral-roll-revision-drives-10-per-cent-voter-base-reduction-across-states",
 "accessed": "2026-12-24"
 },
 {
@@ -6153,6 +6645,15 @@
 "note": "Revision 1352015545 of 2026-05-01."
 },
 {
+"id": "w:2011 Socio Economic and Caste Census",
+"kind": "encyclopedia",
+"title": "2011 Socio Economic and Caste Census",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2011_Socio_Economic_and_Caste_Census&oldid=1324035765",
+"accessed": "2026-12-24",
+"note": "Revision 1324035765 of 2025-11-25."
+},
+{
 "id": "w:2011 West Bengal Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "2011 West Bengal Legislative Assembly election",
@@ -6477,6 +6978,15 @@
 "note": "Revision 1345355984 of 2026-03-25."
 },
 {
+"id": "w:2022 Bihar Caste-Based Survey",
+"kind": "encyclopedia",
+"title": "2022 Bihar Caste-Based Survey",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2022_Bihar_Caste-Based_Survey&oldid=1348096140",
+"accessed": "2026-12-24",
+"note": "Revision 1348096140 of 2026-04-10."
+},
+{
 "id": "w:2022 Delhi liquor policy case",
 "kind": "encyclopedia",
 "title": "2022 Delhi liquor policy case",
@@ -6612,6 +7122,15 @@
 "note": "Revision 1353847162 of 2026-05-12."
 },
 {
+"id": "w:2025 India–Pakistan crisis",
+"kind": "encyclopedia",
+"title": "2025 India–Pakistan crisis",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2025_India%E2%80%93Pakistan_crisis&oldid=1351292183",
+"accessed": "2026-12-24",
+"note": "Revision 1351292183 of 2026-04-27."
+},
+{
 "id": "w:2025 Pahalgam attack",
 "kind": "encyclopedia",
 "title": "2025 Pahalgam attack",
@@ -6630,6 +7149,15 @@
 "note": "Revision 1344943525 of 2026-03-23."
 },
 {
+"id": "w:2025 United States–India diplomatic and trade crisis",
+"kind": "encyclopedia",
+"title": "2025 United States–India diplomatic and trade crisis",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2025_United_States%E2%80%93India_diplomatic_and_trade_crisis&oldid=1349513910",
+"accessed": "2026-12-24",
+"note": "Revision 1349513910 of 2026-04-17."
+},
+{
 "id": "w:2026 Kerala Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "2026 Kerala Legislative Assembly election",
@@ -6646,6 +7174,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2026_Tamil_Nadu_Legislative_Assembly_election&oldid=1353858719",
 "accessed": "2026-12-24",
 "note": "Revision 1353858719 of 2026-05-12."
+},
+{
+"id": "w:2026 West Bengal Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "2026 West Bengal Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2026_West_Bengal_Legislative_Assembly_election&oldid=1353864740",
+"accessed": "2026-12-24",
+"note": "Revision 1353864740 of 2026-05-12."
+},
+{
+"id": "w:2026 elections in India",
+"kind": "encyclopedia",
+"title": "2026 elections in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2026_elections_in_India&oldid=1353851717",
+"accessed": "2026-12-24",
+"note": "Revision 1353851717 of 2026-05-12."
 },
 {
 "id": "w:2026 in India",
@@ -6720,6 +7266,15 @@
 "note": "Revision 1353041932 of 2026-05-07."
 },
 {
+"id": "w:A. K. Gopalan",
+"kind": "encyclopedia",
+"title": "A. K. Gopalan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=A._K._Gopalan&oldid=1353505779",
+"accessed": "2026-12-24",
+"note": "Revision 1353505779 of 2026-05-10."
+},
+{
 "id": "w:A. K. Gopalan v. State of Madras",
 "kind": "encyclopedia",
 "title": "A. K. Gopalan v. State of Madras",
@@ -6783,6 +7338,15 @@
 "note": "Revision 1346482267 of 2026-04-01."
 },
 {
+"id": "w:A. Raja",
+"kind": "encyclopedia",
+"title": "A. Raja",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=A._Raja&oldid=1349748617",
+"accessed": "2026-12-24",
+"note": "Revision 1349748617 of 2026-04-18."
+},
+{
 "id": "w:ADM Jabalpur v. Shivkant Shukla",
 "kind": "encyclopedia",
 "title": "ADM Jabalpur v. Shivkant Shukla",
@@ -6844,6 +7408,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Abdul_Ghafoor_%28politician%2C_born_1918%29&oldid=1347334768",
 "accessed": "2026-12-24",
 "note": "Revision 1347334768 of 2026-04-06."
+},
+{
+"id": "w:Abhishek Banerjee (politician)",
+"kind": "encyclopedia",
+"title": "Abhishek Banerjee (politician)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Abhishek_Banerjee_%28politician%29&oldid=1353843155",
+"accessed": "2026-12-24",
+"note": "Revision 1353843155 of 2026-05-12."
 },
 {
 "id": "w:Accredited Social Health Activist",
@@ -7170,6 +7743,15 @@
 "note": "Revision 1352182977 of 2026-05-02."
 },
 {
+"id": "w:Alladi Krishnaswamy Iyer",
+"kind": "encyclopedia",
+"title": "Alladi Krishnaswamy Iyer",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Alladi_Krishnaswamy_Iyer&oldid=1350911328",
+"accessed": "2026-12-24",
+"note": "Revision 1350911328 of 2026-04-24."
+},
+{
 "id": "w:Altamas Kabir",
 "kind": "encyclopedia",
 "title": "Altamas Kabir",
@@ -7186,6 +7768,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Amal_Kumar_Sarkar&oldid=1345778732",
 "accessed": "2026-12-24",
 "note": "Revision 1345778732 of 2026-03-28."
+},
+{
+"id": "w:Amar Singh (Uttar Pradesh politician)",
+"kind": "encyclopedia",
+"title": "Amar Singh (Uttar Pradesh politician)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Amar_Singh_%28Uttar_Pradesh_politician%29&oldid=1347285896",
+"accessed": "2026-12-24",
+"note": "Revision 1347285896 of 2026-04-05."
 },
 {
 "id": "w:Amaravati",
@@ -7312,6 +7903,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Anant_Sharma&oldid=1351557470",
 "accessed": "2026-12-24",
 "note": "Revision 1351557470 of 2026-04-28."
+},
+{
+"id": "w:Anbumani Ramadoss",
+"kind": "encyclopedia",
+"title": "Anbumani Ramadoss",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Anbumani_Ramadoss&oldid=1352945105",
+"accessed": "2026-12-24",
+"note": "Revision 1352945105 of 2026-05-07."
 },
 {
 "id": "w:Andaman and Nicobar Islands",
@@ -7530,6 +8130,15 @@
 "note": "Revision 1347240394 of 2026-04-05."
 },
 {
+"id": "w:Arjun Ram Meghwal",
+"kind": "encyclopedia",
+"title": "Arjun Ram Meghwal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Arjun_Ram_Meghwal&oldid=1349779768",
+"accessed": "2026-12-24",
+"note": "Revision 1349779768 of 2026-04-18."
+},
+{
 "id": "w:Arjun Singh (Congress politician)",
 "kind": "encyclopedia",
 "title": "Arjun Singh (Congress politician)",
@@ -7656,6 +8265,15 @@
 "note": "Revision 1352193891 of 2026-05-02."
 },
 {
+"id": "w:Asaduddin Owaisi",
+"kind": "encyclopedia",
+"title": "Asaduddin Owaisi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Asaduddin_Owaisi&oldid=1349783014",
+"accessed": "2026-12-24",
+"note": "Revision 1349783014 of 2026-04-18."
+},
+{
 "id": "w:Asaf Ali",
 "kind": "encyclopedia",
 "title": "Asaf Ali",
@@ -7719,6 +8337,15 @@
 "note": "Revision 1352431619 of 2026-05-04."
 },
 {
+"id": "w:Ashok Singhal",
+"kind": "encyclopedia",
+"title": "Ashok Singhal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ashok_Singhal&oldid=1336342647",
+"accessed": "2026-12-24",
+"note": "Revision 1336342647 of 2026-02-03."
+},
+{
 "id": "w:Ashoka Kumar Thakur v. Union of India",
 "kind": "encyclopedia",
 "title": "Ashoka Kumar Thakur v. Union of India",
@@ -7744,6 +8371,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Ashwani_Kumar_%28police_officer%29&oldid=1349592684",
 "accessed": "2026-12-24",
 "note": "Revision 1349592684 of 2026-04-18."
+},
+{
+"id": "w:Ashwini Vaishnaw",
+"kind": "encyclopedia",
+"title": "Ashwini Vaishnaw",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ashwini_Vaishnaw&oldid=1349592704",
+"accessed": "2026-12-24",
+"note": "Revision 1349592704 of 2026-04-18."
+},
+{
+"id": "w:Asoka Mehta",
+"kind": "encyclopedia",
+"title": "Asoka Mehta",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Asoka_Mehta&oldid=1353639845",
+"accessed": "2026-12-24",
+"note": "Revision 1353639845 of 2026-05-11."
 },
 {
 "id": "w:Asom Gana Parishad",
@@ -8439,6 +9084,15 @@
 "note": "Revision 1351249248 of 2026-04-26."
 },
 {
+"id": "w:Begum Aizaz Rasul",
+"kind": "encyclopedia",
+"title": "Begum Aizaz Rasul",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Begum_Aizaz_Rasul&oldid=1347495408",
+"accessed": "2026-12-24",
+"note": "Revision 1347495408 of 2026-04-07."
+},
+{
 "id": "w:Bellikoth Raghunath Shenoy",
 "kind": "encyclopedia",
 "title": "Bellikoth Raghunath Shenoy",
@@ -9078,6 +9732,15 @@
 "note": "Revision 1299923634 of 2025-07-11."
 },
 {
+"id": "w:Brajesh Mishra",
+"kind": "encyclopedia",
+"title": "Brajesh Mishra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Brajesh_Mishra&oldid=1349313962",
+"accessed": "2026-12-24",
+"note": "Revision 1349313962 of 2026-04-16."
+},
+{
 "id": "w:Brish Bhan",
 "kind": "encyclopedia",
 "title": "Brish Bhan",
@@ -9391,6 +10054,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Chandeshwar_Prasad_Narayan_Singh&oldid=1344730561",
 "accessed": "2026-12-24",
 "note": "Revision 1344730561 of 2026-03-22."
+},
+{
+"id": "w:Chandi Prasad Bhatt",
+"kind": "encyclopedia",
+"title": "Chandi Prasad Bhatt",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Chandi_Prasad_Bhatt&oldid=1345468914",
+"accessed": "2026-12-24",
+"note": "Revision 1345468914 of 2026-03-26."
 },
 {
 "id": "w:Chandigarh",
@@ -9906,6 +10578,15 @@
 "note": "Revision 1349108802 of 2026-04-15."
 },
 {
+"id": "w:Chirag Paswan",
+"kind": "encyclopedia",
+"title": "Chirag Paswan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Chirag_Paswan&oldid=1353561539",
+"accessed": "2026-12-24",
+"note": "Revision 1353561539 of 2026-05-11."
+},
+{
 "id": "w:Chittatosh Mookerjee",
 "kind": "encyclopedia",
 "title": "Chittatosh Mookerjee",
@@ -9994,6 +10675,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Committee_on_Public_Undertakings&oldid=1307002424",
 "accessed": "2026-12-24",
 "note": "Revision 1307002424 of 2025-08-20."
+},
+{
+"id": "w:Common minimum programme",
+"kind": "encyclopedia",
+"title": "Common minimum programme",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Common_minimum_programme&oldid=1311424702",
+"accessed": "2026-12-24",
+"note": "Revision 1311424702 of 2025-09-15."
 },
 {
 "id": "w:Communist Party of India",
@@ -10194,6 +10884,15 @@
 "note": "Revision 1348578305 of 2026-04-13."
 },
 {
+"id": "w:D. Raja",
+"kind": "encyclopedia",
+"title": "D. Raja",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=D._Raja&oldid=1350435918",
+"accessed": "2026-12-24",
+"note": "Revision 1350435918 of 2026-04-21."
+},
+{
 "id": "w:D. Y. Patil",
 "kind": "encyclopedia",
 "title": "D. Y. Patil",
@@ -10210,6 +10909,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Dadra_and_Nagar_Haveli_and_Daman_and_Diu&oldid=1343789057",
 "accessed": "2026-12-24",
 "note": "Revision 1343789057 of 2026-03-16."
+},
+{
+"id": "w:Dakshayani Velayudhan",
+"kind": "encyclopedia",
+"title": "Dakshayani Velayudhan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Dakshayani_Velayudhan&oldid=1350938913",
+"accessed": "2026-12-24",
+"note": "Revision 1350938913 of 2026-04-24."
 },
 {
 "id": "w:Dalit Buddhist movement",
@@ -10293,6 +11001,24 @@
 "note": "Revision 1353796903 of 2026-05-12."
 },
 {
+"id": "w:Dattopant Thengadi",
+"kind": "encyclopedia",
+"title": "Dattopant Thengadi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Dattopant_Thengadi&oldid=1336880753",
+"accessed": "2026-12-24",
+"note": "Revision 1336880753 of 2026-02-06."
+},
+{
+"id": "w:Daulat Singh Kothari",
+"kind": "encyclopedia",
+"title": "Daulat Singh Kothari",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Daulat_Singh_Kothari&oldid=1337128229",
+"accessed": "2026-12-24",
+"note": "Revision 1337128229 of 2026-02-07."
+},
+{
 "id": "w:Dayanand Bandodkar",
 "kind": "encyclopedia",
 "title": "Dayanand Bandodkar",
@@ -10318,6 +11044,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Deen_Dayal_Upadhyaya_Gram_Jyoti_Yojana&oldid=1346694876",
 "accessed": "2026-12-24",
 "note": "Revision 1346694876 of 2026-04-02."
+},
+{
+"id": "w:Deendayal Upadhyaya",
+"kind": "encyclopedia",
+"title": "Deendayal Upadhyaya",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Deendayal_Upadhyaya&oldid=1350868264",
+"accessed": "2026-12-24",
+"note": "Revision 1350868264 of 2026-04-24."
 },
 {
 "id": "w:Deep Narayan Singh",
@@ -10473,6 +11208,15 @@
 "note": "Revision 1349853618 of 2026-04-19."
 },
 {
+"id": "w:Dhananjay Ramchandra Gadgil",
+"kind": "encyclopedia",
+"title": "Dhananjay Ramchandra Gadgil",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Dhananjay_Ramchandra_Gadgil&oldid=1345266012",
+"accessed": "2026-12-24",
+"note": "Revision 1345266012 of 2026-03-25."
+},
+{
 "id": "w:Dhananjaya Y. Chandrachud",
 "kind": "encyclopedia",
 "title": "Dhananjaya Y. Chandrachud",
@@ -10516,6 +11260,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Dharma_Vira&oldid=1347315159",
 "accessed": "2026-12-24",
 "note": "Revision 1347315159 of 2026-04-06."
+},
+{
+"id": "w:Dharmendra Pradhan",
+"kind": "encyclopedia",
+"title": "Dharmendra Pradhan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Dharmendra_Pradhan&oldid=1353821066",
+"accessed": "2026-12-24",
+"note": "Revision 1353821066 of 2026-05-12."
 },
 {
 "id": "w:Digambar Kamat",
@@ -10707,6 +11460,15 @@
 "note": "Revision 1350393606 of 2026-04-21."
 },
 {
+"id": "w:Durgabai Deshmukh",
+"kind": "encyclopedia",
+"title": "Durgabai Deshmukh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Durgabai_Deshmukh&oldid=1353605819",
+"accessed": "2026-12-24",
+"note": "Revision 1353605819 of 2026-05-11."
+},
+{
 "id": "w:Dushyant Kumar Gautam",
 "kind": "encyclopedia",
 "title": "Dushyant Kumar Gautam",
@@ -10860,6 +11622,15 @@
 "note": "Revision 1353473438 of 2026-05-10."
 },
 {
+"id": "w:Ela Bhatt",
+"kind": "encyclopedia",
+"title": "Ela Bhatt",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ela_Bhatt&oldid=1350892817",
+"accessed": "2026-12-24",
+"note": "Revision 1350892817 of 2026-04-24."
+},
+{
 "id": "w:Election Commission of India",
 "kind": "encyclopedia",
 "title": "Election Commission of India",
@@ -11011,6 +11782,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Farooq_Abdullah&oldid=1347062377",
 "accessed": "2026-12-24",
 "note": "Revision 1347062377 of 2026-04-04."
+},
+{
+"id": "w:Fateh Singh (Sikh leader)",
+"kind": "encyclopedia",
+"title": "Fateh Singh (Sikh leader)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Fateh_Singh_%28Sikh_leader%29&oldid=1346620170",
+"accessed": "2026-12-24",
+"note": "Revision 1346620170 of 2026-04-01."
 },
 {
 "id": "w:Fathima Beevi",
@@ -11220,6 +12000,15 @@
 "note": "Revision 1349877163 of 2026-04-19."
 },
 {
+"id": "w:Frank Anthony",
+"kind": "encyclopedia",
+"title": "Frank Anthony",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Frank_Anthony&oldid=1337143070",
+"accessed": "2026-12-24",
+"note": "Revision 1337143070 of 2026-02-07."
+},
+{
 "id": "w:Fundamental Rights, Directive Principles and Fundamental Duties of India",
 "kind": "encyclopedia",
 "title": "Fundamental Rights, Directive Principles and Fundamental Duties of India",
@@ -11362,6 +12151,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Gati_Krushna_Misra&oldid=1350158916",
 "accessed": "2026-12-24",
 "note": "Revision 1350158916 of 2026-04-20."
+},
+{
+"id": "w:Gaura Devi",
+"kind": "encyclopedia",
+"title": "Gaura Devi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Gaura_Devi&oldid=1337145181",
+"accessed": "2026-12-24",
+"note": "Revision 1337145181 of 2026-02-07."
+},
+{
+"id": "w:Geeta Mukherjee",
+"kind": "encyclopedia",
+"title": "Geeta Mukherjee",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Geeta_Mukherjee&oldid=1351631181",
+"accessed": "2026-12-24",
+"note": "Revision 1351631181 of 2026-04-29."
 },
 {
 "id": "w:Gegong Apang",
@@ -11886,6 +12693,15 @@
 "note": "Revision 1347573980 of 2026-04-07."
 },
 {
+"id": "w:H. N. Kunzru",
+"kind": "encyclopedia",
+"title": "H. N. Kunzru",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=H._N._Kunzru&oldid=1349895599",
+"accessed": "2026-12-24",
+"note": "Revision 1349895599 of 2026-04-19."
+},
+{
 "id": "w:H. R. Bhardwaj",
 "kind": "encyclopedia",
 "title": "H. R. Bhardwaj",
@@ -11976,6 +12792,15 @@
 "note": "Revision 1347066973 of 2026-04-04."
 },
 {
+"id": "w:Hari Singh",
+"kind": "encyclopedia",
+"title": "Hari Singh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Hari_Singh&oldid=1345307020",
+"accessed": "2026-12-24",
+"note": "Revision 1345307020 of 2026-03-25."
+},
+{
 "id": "w:Hari Vinayak Pataskar",
 "kind": "encyclopedia",
 "title": "Hari Vinayak Pataskar",
@@ -12048,6 +12873,33 @@
 "note": "Revision 1351341201 of 2026-04-27."
 },
 {
+"id": "w:Harkishan Singh Surjeet",
+"kind": "encyclopedia",
+"title": "Harkishan Singh Surjeet",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Harkishan_Singh_Surjeet&oldid=1350667801",
+"accessed": "2026-12-24",
+"note": "Revision 1350667801 of 2026-04-23."
+},
+{
+"id": "w:Harsh Vardhan (Delhi politician)",
+"kind": "encyclopedia",
+"title": "Harsh Vardhan (Delhi politician)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Harsh_Vardhan_%28Delhi_politician%29&oldid=1350001164",
+"accessed": "2026-12-24",
+"note": "Revision 1350001164 of 2026-04-19."
+},
+{
+"id": "w:Harsimrat Kaur Badal",
+"kind": "encyclopedia",
+"title": "Harsimrat Kaur Badal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Harsimrat_Kaur_Badal&oldid=1353359557",
+"accessed": "2026-12-24",
+"note": "Revision 1353359557 of 2026-05-09."
+},
+{
 "id": "w:Haryana",
 "kind": "encyclopedia",
 "title": "Haryana",
@@ -12073,6 +12925,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Hasdeo_Arand&oldid=1325600439",
 "accessed": "2026-12-24",
 "note": "Revision 1325600439 of 2025-12-04."
+},
+{
+"id": "w:Hasrat Mohani",
+"kind": "encyclopedia",
+"title": "Hasrat Mohani",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Hasrat_Mohani&oldid=1352220689",
+"accessed": "2026-12-24",
+"note": "Revision 1352220689 of 2026-05-02."
 },
 {
 "id": "w:Hawala scandal",
@@ -12255,6 +13116,15 @@
 "note": "Revision 1349904864 of 2026-04-19."
 },
 {
+"id": "w:Hirendranath Mukherjee",
+"kind": "encyclopedia",
+"title": "Hirendranath Mukherjee",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Hirendranath_Mukherjee&oldid=1351744373",
+"accessed": "2026-12-24",
+"note": "Revision 1351744373 of 2026-04-29."
+},
+{
 "id": "w:Hirubhai M. Patel",
 "kind": "encyclopedia",
 "title": "Hirubhai M. Patel",
@@ -12289,6 +13159,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Hokishe_Sema&oldid=1353426148",
 "accessed": "2026-12-24",
 "note": "Revision 1353426148 of 2026-05-10."
+},
+{
+"id": "w:Homi J. Bhabha",
+"kind": "encyclopedia",
+"title": "Homi J. Bhabha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Homi_J._Bhabha&oldid=1353101147",
+"accessed": "2026-12-24",
+"note": "Revision 1353101147 of 2026-05-08."
 },
 {
 "id": "w:Homi J. H. Taleyarkhan",
@@ -12750,6 +13629,15 @@
 "note": "Revision 1351191079 of 2026-04-26."
 },
 {
+"id": "w:Indulal Yagnik",
+"kind": "encyclopedia",
+"title": "Indulal Yagnik",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Indulal_Yagnik&oldid=1330418753",
+"accessed": "2026-12-24",
+"note": "Revision 1330418753 of 2025-12-31."
+},
+{
 "id": "w:Indus Waters Treaty",
 "kind": "encyclopedia",
 "title": "Indus Waters Treaty",
@@ -12966,6 +13854,24 @@
 "note": "Revision 1350817262 of 2026-04-24."
 },
 {
+"id": "w:Isak Chishi Swu",
+"kind": "encyclopedia",
+"title": "Isak Chishi Swu",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Isak_Chishi_Swu&oldid=1352154575",
+"accessed": "2026-12-24",
+"note": "Revision 1352154575 of 2026-05-02."
+},
+{
+"id": "w:J. B. Kripalani",
+"kind": "encyclopedia",
+"title": "J. B. Kripalani",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=J._B._Kripalani&oldid=1350735337",
+"accessed": "2026-12-24",
+"note": "Revision 1350735337 of 2026-04-23."
+},
+{
 "id": "w:J. C. Kumarappa",
 "kind": "encyclopedia",
 "title": "J. C. Kumarappa",
@@ -13144,6 +14050,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Jaipal_Singh_Munda&oldid=1349154773",
 "accessed": "2026-12-24",
 "note": "Revision 1349154773 of 2026-04-16."
+},
+{
+"id": "w:Jairam Ramesh",
+"kind": "encyclopedia",
+"title": "Jairam Ramesh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jairam_Ramesh&oldid=1348625211",
+"accessed": "2026-12-24",
+"note": "Revision 1348625211 of 2026-04-13."
 },
 {
 "id": "w:Jairamdas Daulatram",
@@ -13659,6 +14574,15 @@
 "note": "Revision 1352127090 of 2026-05-02."
 },
 {
+"id": "w:K. G. Kannabiran",
+"kind": "encyclopedia",
+"title": "K. G. Kannabiran",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=K._G._Kannabiran&oldid=1337762865",
+"accessed": "2026-12-24",
+"note": "Revision 1337762865 of 2026-02-11."
+},
+{
 "id": "w:K. K. Venugopal",
 "kind": "encyclopedia",
 "title": "K. K. Venugopal",
@@ -13711,6 +14635,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=K._M._Chandy&oldid=1353569232",
 "accessed": "2026-12-24",
 "note": "Revision 1353569232 of 2026-05-11."
+},
+{
+"id": "w:K. M. Panikkar",
+"kind": "encyclopedia",
+"title": "K. M. Panikkar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=K._M._Panikkar&oldid=1345052050",
+"accessed": "2026-12-24",
+"note": "Revision 1345052050 of 2026-03-24."
 },
 {
 "id": "w:K. Parasaran",
@@ -13774,6 +14707,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=K._Sankaranarayanan&oldid=1346312174",
 "accessed": "2026-12-24",
 "note": "Revision 1346312174 of 2026-03-31."
+},
+{
+"id": "w:K. T. Shah",
+"kind": "encyclopedia",
+"title": "K. T. Shah",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=K._T._Shah&oldid=1344460680",
+"accessed": "2026-12-24",
+"note": "Revision 1344460680 of 2026-03-20."
 },
 {
 "id": "w:K. V. Krishna Rao",
@@ -13920,6 +14862,15 @@
 "note": "Revision 1352269360 of 2026-05-03."
 },
 {
+"id": "w:Kamaladevi Chattopadhyay",
+"kind": "encyclopedia",
+"title": "Kamaladevi Chattopadhyay",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kamaladevi_Chattopadhyay&oldid=1351492640",
+"accessed": "2026-12-24",
+"note": "Revision 1351492640 of 2026-04-28."
+},
+{
 "id": "w:Kamalapati Tripathi",
 "kind": "encyclopedia",
 "title": "Kamalapati Tripathi",
@@ -13963,6 +14914,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Kanshi_Ram&oldid=1353502977",
 "accessed": "2026-12-24",
 "note": "Revision 1353502977 of 2026-05-10."
+},
+{
+"id": "w:Kanu Sanyal",
+"kind": "encyclopedia",
+"title": "Kanu Sanyal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kanu_Sanyal&oldid=1347348509",
+"accessed": "2026-12-24",
+"note": "Revision 1347348509 of 2026-04-06."
+},
+{
+"id": "w:Kapil Sibal",
+"kind": "encyclopedia",
+"title": "Kapil Sibal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kapil_Sibal&oldid=1353027519",
+"accessed": "2026-12-24",
+"note": "Revision 1353027519 of 2026-05-07."
 },
 {
 "id": "w:Kaptan Singh Solanki",
@@ -14154,6 +15123,15 @@
 "note": "Revision 1350022413 of 2026-04-19."
 },
 {
+"id": "w:Kesavananda Bharati",
+"kind": "encyclopedia",
+"title": "Kesavananda Bharati",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kesavananda_Bharati&oldid=1327349131",
+"accessed": "2026-12-24",
+"note": "Revision 1327349131 of 2025-12-13."
+},
+{
 "id": "w:Kesavananda Bharati v. State of Kerala",
 "kind": "encyclopedia",
 "title": "Kesavananda Bharati v. State of Kerala",
@@ -14262,6 +15240,15 @@
 "note": "Revision 1350208039 of 2026-04-20."
 },
 {
+"id": "w:Kiren Rijiju",
+"kind": "encyclopedia",
+"title": "Kiren Rijiju",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kiren_Rijiju&oldid=1352857563",
+"accessed": "2026-12-24",
+"note": "Revision 1352857563 of 2026-05-06."
+},
+{
 "id": "w:Kisan Long March",
 "kind": "encyclopedia",
 "title": "Kisan Long March",
@@ -14305,6 +15292,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Konda_Madhava_Reddy&oldid=1346120103",
 "accessed": "2026-12-24",
 "note": "Revision 1346120103 of 2026-03-30."
+},
+{
+"id": "w:Kondapalli Seetharamaiah",
+"kind": "encyclopedia",
+"title": "Kondapalli Seetharamaiah",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kondapalli_Seetharamaiah&oldid=1337184636",
+"accessed": "2026-12-24",
+"note": "Revision 1337184636 of 2026-02-07."
 },
 {
 "id": "w:Kongka Pass",
@@ -14568,6 +15564,15 @@
 "note": "Revision 1353457071 of 2026-05-10."
 },
 {
+"id": "w:Lala Lajpat Rai",
+"kind": "encyclopedia",
+"title": "Lala Lajpat Rai",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lala_Lajpat_Rai&oldid=1352271795",
+"accessed": "2026-12-24",
+"note": "Revision 1352271795 of 2026-05-03."
+},
+{
 "id": "w:Laldenga",
 "kind": "encyclopedia",
 "title": "Laldenga",
@@ -14593,6 +15598,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Lalit_Mohan_Sharma&oldid=1352962919",
 "accessed": "2026-12-24",
 "note": "Revision 1352962919 of 2026-05-07."
+},
+{
+"id": "w:Lalit Narayan Mishra",
+"kind": "encyclopedia",
+"title": "Lalit Narayan Mishra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lalit_Narayan_Mishra&oldid=1351303493",
+"accessed": "2026-12-24",
+"note": "Revision 1351303493 of 2026-04-27."
 },
 {
 "id": "w:Lalji Tandon",
@@ -14764,6 +15778,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Lily_Thomas&oldid=1337251073",
 "accessed": "2026-12-24",
 "note": "Revision 1337251073 of 2026-02-08."
+},
+{
+"id": "w:Line of Actual Control",
+"kind": "encyclopedia",
+"title": "Line of Actual Control",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Line_of_Actual_Control&oldid=1344161251",
+"accessed": "2026-12-24",
+"note": "Revision 1344161251 of 2026-03-18."
 },
 {
 "id": "w:List of Indian National Congress breakaway parties",
@@ -15288,6 +16311,15 @@
 "note": "Revision 1353799655 of 2026-05-12."
 },
 {
+"id": "w:M. A. Baby",
+"kind": "encyclopedia",
+"title": "M. A. Baby",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=M._A._Baby&oldid=1350048633",
+"accessed": "2026-12-24",
+"note": "Revision 1350048633 of 2026-04-20."
+},
+{
 "id": "w:M. Bhaktavatsalam",
 "kind": "encyclopedia",
 "title": "M. Bhaktavatsalam",
@@ -15594,6 +16626,15 @@
 "note": "Revision 1350050720 of 2026-04-20."
 },
 {
+"id": "w:Madhu Limaye",
+"kind": "encyclopedia",
+"title": "Madhu Limaye",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Madhu_Limaye&oldid=1353785844",
+"accessed": "2026-12-24",
+"note": "Revision 1353785844 of 2026-05-12."
+},
+{
 "id": "w:Madhukar Dattatraya Deoras",
 "kind": "encyclopedia",
 "title": "Madhukar Dattatraya Deoras",
@@ -15855,6 +16896,15 @@
 "note": "Revision 1352962150 of 2026-05-07."
 },
 {
+"id": "w:Maneka Gandhi",
+"kind": "encyclopedia",
+"title": "Maneka Gandhi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Maneka_Gandhi&oldid=1348037234",
+"accessed": "2026-12-24",
+"note": "Revision 1348037234 of 2026-04-10."
+},
+{
 "id": "w:Maneka Gandhi v. Union of India",
 "kind": "encyclopedia",
 "title": "Maneka Gandhi v. Union of India",
@@ -15970,6 +17020,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Manoj_Sinha&oldid=1352271931",
 "accessed": "2026-12-24",
 "note": "Revision 1352271931 of 2026-05-03."
+},
+{
+"id": "w:Mansukh Mandaviya",
+"kind": "encyclopedia",
+"title": "Mansukh Mandaviya",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mansukh_Mandaviya&oldid=1350055717",
+"accessed": "2026-12-24",
+"note": "Revision 1350055717 of 2026-04-20."
 },
 {
 "id": "w:Manual scavenging",
@@ -16260,6 +17319,15 @@
 "note": "Revision 1340677617 of 2026-02-27."
 },
 {
+"id": "w:Minoo Masani",
+"kind": "encyclopedia",
+"title": "Minoo Masani",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Minoo_Masani&oldid=1350166258",
+"accessed": "2026-12-24",
+"note": "Revision 1350166258 of 2026-04-20."
+},
+{
 "id": "w:Mirza Hameedullah Beg",
 "kind": "encyclopedia",
 "title": "Mirza Hameedullah Beg",
@@ -16276,6 +17344,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Mishrilal_Gangwal&oldid=1350466962",
 "accessed": "2026-12-24",
 "note": "Revision 1350466962 of 2026-04-22."
+},
+{
+"id": "w:Mizo National Front",
+"kind": "encyclopedia",
+"title": "Mizo National Front",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mizo_National_Front&oldid=1338457661",
+"accessed": "2026-12-24",
+"note": "Revision 1338457661 of 2026-02-15."
 },
 {
 "id": "w:Mizo National Front uprising",
@@ -16818,6 +17895,24 @@
 "note": "Revision 1349193385 of 2026-04-16."
 },
 {
+"id": "w:Namdeo Dhasal",
+"kind": "encyclopedia",
+"title": "Namdeo Dhasal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Namdeo_Dhasal&oldid=1349986978",
+"accessed": "2026-12-24",
+"note": "Revision 1349986978 of 2026-04-19."
+},
+{
+"id": "w:Nanaji Deshmukh",
+"kind": "encyclopedia",
+"title": "Nanaji Deshmukh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nanaji_Deshmukh&oldid=1348208447",
+"accessed": "2026-12-24",
+"note": "Revision 1348208447 of 2026-04-11."
+},
+{
 "id": "w:Nanavati Commission",
 "kind": "encyclopedia",
 "title": "Nanavati Commission",
@@ -16836,6 +17931,15 @@
 "note": "Revision 1353270958 of 2026-05-09."
 },
 {
+"id": "w:Nandan Nilekani",
+"kind": "encyclopedia",
+"title": "Nandan Nilekani",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nandan_Nilekani&oldid=1352810497",
+"accessed": "2026-12-24",
+"note": "Revision 1352810497 of 2026-05-06."
+},
+{
 "id": "w:Nandigram violence",
 "kind": "encyclopedia",
 "title": "Nandigram violence",
@@ -16852,6 +17956,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Nandini_Satpathy&oldid=1351276432",
 "accessed": "2026-12-24",
 "note": "Revision 1351276432 of 2026-04-27."
+},
+{
+"id": "w:Nani Palkhivala",
+"kind": "encyclopedia",
+"title": "Nani Palkhivala",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nani_Palkhivala&oldid=1336665868",
+"accessed": "2026-12-24",
+"note": "Revision 1336665868 of 2026-02-05."
 },
 {
 "id": "w:Nar Bahadur Bhandari",
@@ -16881,6 +17994,15 @@
 "note": "Revision 1347333816 of 2026-04-06."
 },
 {
+"id": "w:Narendra Deva",
+"kind": "encyclopedia",
+"title": "Narendra Deva",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Narendra_Deva&oldid=1350663407",
+"accessed": "2026-12-24",
+"note": "Revision 1350663407 of 2026-04-23."
+},
+{
 "id": "w:Narendra Kumar (politician)",
 "kind": "encyclopedia",
 "title": "Narendra Kumar (politician)",
@@ -16897,6 +18019,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Narendra_Modi&oldid=1353168053",
 "accessed": "2026-12-24",
 "note": "Revision 1353168053 of 2026-05-08."
+},
+{
+"id": "w:Narendra Singh Tomar",
+"kind": "encyclopedia",
+"title": "Narendra Singh Tomar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Narendra_Singh_Tomar&oldid=1350096837",
+"accessed": "2026-12-24",
+"note": "Revision 1350096837 of 2026-04-20."
 },
 {
 "id": "w:Naresh Chandra",
@@ -17313,6 +18444,15 @@
 "note": "Revision 1324049103 of 2025-11-25."
 },
 {
+"id": "w:Nikhil Dey",
+"kind": "encyclopedia",
+"title": "Nikhil Dey",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nikhil_Dey&oldid=1284394608",
+"accessed": "2026-12-24",
+"note": "Revision 1284394608 of 2025-04-07."
+},
+{
 "id": "w:Nikhil Kumar (governor)",
 "kind": "encyclopedia",
 "title": "Nikhil Kumar (governor)",
@@ -17374,6 +18514,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Nirmala_Sitharaman&oldid=1350269032",
 "accessed": "2026-12-24",
 "note": "Revision 1350269032 of 2026-04-21."
+},
+{
+"id": "w:Nitin Gadkari",
+"kind": "encyclopedia",
+"title": "Nitin Gadkari",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nitin_Gadkari&oldid=1352137796",
+"accessed": "2026-12-24",
+"note": "Revision 1352137796 of 2026-05-02."
+},
+{
+"id": "w:Nitin Nabin",
+"kind": "encyclopedia",
+"title": "Nitin Nabin",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nitin_Nabin&oldid=1353461186",
+"accessed": "2026-12-24",
+"note": "Revision 1353461186 of 2026-05-10."
 },
 {
 "id": "w:Nitish Kumar",
@@ -18015,6 +19173,15 @@
 "note": "Revision 1353160128 of 2026-05-08."
 },
 {
+"id": "w:Pakistani Instrument of Surrender",
+"kind": "encyclopedia",
+"title": "Pakistani Instrument of Surrender",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Pakistani_Instrument_of_Surrender&oldid=1352692045",
+"accessed": "2026-12-24",
+"note": "Revision 1352692045 of 2026-05-05."
+},
+{
 "id": "w:Panampilly Govinda Menon",
 "kind": "encyclopedia",
 "title": "Panampilly Govinda Menon",
@@ -18474,6 +19641,15 @@
 "note": "Revision 1349169016 of 2026-04-16."
 },
 {
+"id": "w:Prakash Karat",
+"kind": "encyclopedia",
+"title": "Prakash Karat",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prakash_Karat&oldid=1353790459",
+"accessed": "2026-12-24",
+"note": "Revision 1353790459 of 2026-05-12."
+},
+{
 "id": "w:Prakash Mehrotra",
 "kind": "encyclopedia",
 "title": "Prakash Mehrotra",
@@ -18508,6 +19684,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Pranab_Mukherjee&oldid=1350219104",
 "accessed": "2026-12-24",
 "note": "Revision 1350219104 of 2026-04-20."
+},
+{
+"id": "w:Prasanta Chandra Mahalanobis",
+"kind": "encyclopedia",
+"title": "Prasanta Chandra Mahalanobis",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prasanta_Chandra_Mahalanobis&oldid=1353302081",
+"accessed": "2026-12-24",
+"note": "Revision 1353302081 of 2026-05-09."
 },
 {
 "id": "w:Pratapsingh Rane",
@@ -18672,6 +19857,15 @@
 "note": "Revision 1345138037 of 2026-03-24."
 },
 {
+"id": "w:Priyanka Gandhi",
+"kind": "encyclopedia",
+"title": "Priyanka Gandhi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Priyanka_Gandhi&oldid=1349786022",
+"accessed": "2026-12-24",
+"note": "Revision 1349786022 of 2026-04-18."
+},
+{
 "id": "w:Production Linked Incentive schemes in India",
 "kind": "encyclopedia",
 "title": "Production Linked Incentive schemes in India",
@@ -18760,6 +19954,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Public_service_commissions_in_India&oldid=1346823685",
 "accessed": "2026-12-24",
 "note": "Revision 1346823685 of 2026-04-03."
+},
+{
+"id": "w:Puchalapalli Sundarayya",
+"kind": "encyclopedia",
+"title": "Puchalapalli Sundarayya",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Puchalapalli_Sundarayya&oldid=1349202785",
+"accessed": "2026-12-24",
+"note": "Revision 1349202785 of 2026-04-16."
 },
 {
 "id": "w:Puducherry",
@@ -19086,6 +20289,15 @@
 "note": "Revision 1348285829 of 2026-04-11."
 },
 {
+"id": "w:Raghuvansh Prasad Singh",
+"kind": "encyclopedia",
+"title": "Raghuvansh Prasad Singh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raghuvansh_Prasad_Singh&oldid=1352267844",
+"accessed": "2026-12-24",
+"note": "Revision 1352267844 of 2026-05-03."
+},
+{
 "id": "w:Rahul Gandhi",
 "kind": "encyclopedia",
 "title": "Rahul Gandhi",
@@ -19102,6 +20314,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Railway_budget_of_India&oldid=1341788575",
 "accessed": "2026-12-24",
 "note": "Revision 1341788575 of 2026-03-05."
+},
+{
+"id": "w:Raj Narain",
+"kind": "encyclopedia",
+"title": "Raj Narain",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raj_Narain&oldid=1347132327",
+"accessed": "2026-12-24",
+"note": "Revision 1347132327 of 2026-04-04."
+},
+{
+"id": "w:Raj Thackeray",
+"kind": "encyclopedia",
+"title": "Raj Thackeray",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raj_Thackeray&oldid=1352970743",
+"accessed": "2026-12-24",
+"note": "Revision 1352970743 of 2026-05-07."
 },
 {
 "id": "w:Raja Maharaj Singh",
@@ -19275,6 +20505,15 @@
 "note": "Revision 1353844357 of 2026-05-12."
 },
 {
+"id": "w:Rakesh Tikait",
+"kind": "encyclopedia",
+"title": "Rakesh Tikait",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Rakesh_Tikait&oldid=1320941689",
+"accessed": "2026-12-24",
+"note": "Revision 1320941689 of 2025-11-07."
+},
+{
 "id": "w:Ram Dulari Sinha",
 "kind": "encyclopedia",
 "title": "Ram Dulari Sinha",
@@ -19408,6 +20647,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Ram_Sundar_Das&oldid=1353800341",
 "accessed": "2026-12-24",
 "note": "Revision 1353800341 of 2026-05-12."
+},
+{
+"id": "w:Ram Vilas Paswan",
+"kind": "encyclopedia",
+"title": "Ram Vilas Paswan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ram_Vilas_Paswan&oldid=1347313170",
+"accessed": "2026-12-24",
+"note": "Revision 1347313170 of 2026-04-05."
 },
 {
 "id": "w:Ramachandra Guha",
@@ -19570,6 +20818,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Ranjit_Singh_Narula&oldid=1311541396",
 "accessed": "2026-12-24",
 "note": "Revision 1311541396 of 2025-09-15."
+},
+{
+"id": "w:Ranjit Singh Sarkaria",
+"kind": "encyclopedia",
+"title": "Ranjit Singh Sarkaria",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ranjit_Singh_Sarkaria&oldid=1347268527",
+"accessed": "2026-12-24",
+"note": "Revision 1347268527 of 2026-04-05."
 },
 {
 "id": "w:Rape in India",
@@ -20067,6 +21324,15 @@
 "note": "Revision 1353360600 of 2026-05-09."
 },
 {
+"id": "w:Sahajanand Saraswati",
+"kind": "encyclopedia",
+"title": "Sahajanand Saraswati",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sahajanand_Saraswati&oldid=1330627703",
+"accessed": "2026-12-24",
+"note": "Revision 1330627703 of 2026-01-01."
+},
+{
 "id": "w:Sahib Singh Verma",
 "kind": "encyclopedia",
 "title": "Sahib Singh Verma",
@@ -20272,6 +21538,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sarnaism&oldid=1351307578",
 "accessed": "2026-12-24",
 "note": "Revision 1351307578 of 2026-04-27."
+},
+{
+"id": "w:Sarojini Naidu",
+"kind": "encyclopedia",
+"title": "Sarojini Naidu",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sarojini_Naidu&oldid=1353600679",
+"accessed": "2026-12-24",
+"note": "Revision 1353600679 of 2026-05-11."
 },
 {
 "id": "w:Sarup Singh",
@@ -20787,6 +22062,15 @@
 "note": "Revision 1350349106 of 2026-04-21."
 },
 {
+"id": "w:Shripad Amrit Dange",
+"kind": "encyclopedia",
+"title": "Shripad Amrit Dange",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Shripad_Amrit_Dange&oldid=1353002215",
+"accessed": "2026-12-24",
+"note": "Revision 1353002215 of 2026-05-07."
+},
+{
 "id": "w:Shyam Lal Yadav",
 "kind": "encyclopedia",
 "title": "Shyam Lal Yadav",
@@ -20958,6 +22242,24 @@
 "note": "Revision 1338927206 of 2026-02-18."
 },
 {
+"id": "w:Sitaram Kesri",
+"kind": "encyclopedia",
+"title": "Sitaram Kesri",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sitaram_Kesri&oldid=1350351347",
+"accessed": "2026-12-24",
+"note": "Revision 1350351347 of 2026-04-21."
+},
+{
+"id": "w:Sitaram Yechury",
+"kind": "encyclopedia",
+"title": "Sitaram Yechury",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sitaram_Yechury&oldid=1352646929",
+"accessed": "2026-12-24",
+"note": "Revision 1352646929 of 2026-05-05."
+},
+{
 "id": "w:Sixteenth Finance Commission",
 "kind": "encyclopedia",
 "title": "Sixteenth Finance Commission",
@@ -21073,6 +22375,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Speaker_of_the_Lok_Sabha&oldid=1350978883",
 "accessed": "2026-12-24",
 "note": "Revision 1350978883 of 2026-04-25."
+},
+{
+"id": "w:Special Intensive Revision",
+"kind": "encyclopedia",
+"title": "Special Intensive Revision",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Special_Intensive_Revision&oldid=1352799832",
+"accessed": "2026-12-24",
+"note": "Revision 1352799832 of 2026-05-06."
 },
 {
 "id": "w:Special Investigation Team (India)",
@@ -21244,6 +22555,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Students%27_Federation_of_India&oldid=1353092144",
 "accessed": "2026-12-24",
 "note": "Revision 1353092144 of 2026-05-08."
+},
+{
+"id": "w:Subhash Ghisingh",
+"kind": "encyclopedia",
+"title": "Subhash Ghisingh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Subhash_Ghisingh&oldid=1346128683",
+"accessed": "2026-12-24",
+"note": "Revision 1346128683 of 2026-03-30."
 },
 {
 "id": "w:Sucheta Kripalani",
@@ -21622,6 +22942,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Syed_Ahmed_%28politician%29&oldid=1347558050",
 "accessed": "2026-12-24",
 "note": "Revision 1347558050 of 2026-04-07."
+},
+{
+"id": "w:Syed Ali Shah Geelani",
+"kind": "encyclopedia",
+"title": "Syed Ali Shah Geelani",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Syed_Ali_Shah_Geelani&oldid=1351806105",
+"accessed": "2026-12-24",
+"note": "Revision 1351806105 of 2026-04-30."
 },
 {
 "id": "w:Syed Ata Hasnain",
@@ -22083,6 +23412,15 @@
 "note": "Revision 1337414529 of 2026-02-09."
 },
 {
+"id": "w:Thuingaleng Muivah",
+"kind": "encyclopedia",
+"title": "Thuingaleng Muivah",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Thuingaleng_Muivah&oldid=1352154437",
+"accessed": "2026-12-24",
+"note": "Revision 1352154437 of 2026-05-02."
+},
+{
 "id": "w:Tika Ram Paliwal",
 "kind": "encyclopedia",
 "title": "Tika Ram Paliwal",
@@ -22191,6 +23529,15 @@
 "note": "Revision 1353360805 of 2026-05-09."
 },
 {
+"id": "w:Tribhuvandas Kishibhai Patel",
+"kind": "encyclopedia",
+"title": "Tribhuvandas Kishibhai Patel",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Tribhuvandas_Kishibhai_Patel&oldid=1318506167",
+"accessed": "2026-12-24",
+"note": "Revision 1318506167 of 2025-10-24."
+},
+{
 "id": "w:Trinamool Congress",
 "kind": "encyclopedia",
 "title": "Trinamool Congress",
@@ -22234,6 +23581,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Trivendra_Singh_Rawat&oldid=1348489601",
 "accessed": "2026-12-24",
 "note": "Revision 1348489601 of 2026-04-13."
+},
+{
+"id": "w:Tryst with Destiny",
+"kind": "encyclopedia",
+"title": "Tryst with Destiny",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Tryst_with_Destiny&oldid=1345791800",
+"accessed": "2026-12-24",
+"note": "Revision 1345791800 of 2026-03-28."
 },
 {
 "id": "w:Turkman gate demolition and rioting",
@@ -22443,6 +23799,15 @@
 "note": "Revision 1345925057 of 2026-03-29."
 },
 {
+"id": "w:Urjit Patel",
+"kind": "encyclopedia",
+"title": "Urjit Patel",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Urjit_Patel&oldid=1352135387",
+"accessed": "2026-12-24",
+"note": "Revision 1352135387 of 2026-05-02."
+},
+{
 "id": "w:Urmila Singh",
 "kind": "encyclopedia",
 "title": "Urmila Singh",
@@ -22540,6 +23905,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=V._K._Singh&oldid=1351807360",
 "accessed": "2026-12-24",
 "note": "Revision 1351807360 of 2026-04-30."
+},
+{
+"id": "w:V. M. Tarkunde",
+"kind": "encyclopedia",
+"title": "V. M. Tarkunde",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=V._M._Tarkunde&oldid=1348494028",
+"accessed": "2026-12-24",
+"note": "Revision 1348494028 of 2026-04-13."
 },
 {
 "id": "w:V. N. Janaki",
@@ -22965,6 +24339,15 @@
 "note": "Revision 1341149276 of 2026-03-01."
 },
 {
+"id": "w:Vinoba Bhave",
+"kind": "encyclopedia",
+"title": "Vinoba Bhave",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Vinoba_Bhave&oldid=1353013070",
+"accessed": "2026-12-24",
+"note": "Revision 1353013070 of 2026-05-07."
+},
+{
 "id": "w:Vinod Kumar Duggal",
 "kind": "encyclopedia",
 "title": "Vinod Kumar Duggal",
@@ -23307,6 +24690,15 @@
 "note": "Revision 1347319139 of 2026-04-06."
 },
 {
+"id": "w:Yasin Malik",
+"kind": "encyclopedia",
+"title": "Yasin Malik",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Yasin_Malik&oldid=1347928084",
+"accessed": "2026-12-24",
+"note": "Revision 1347928084 of 2026-04-09."
+},
+{
 "id": "w:Yogesh Kumar Sabharwal",
 "kind": "encyclopedia",
 "title": "Yogesh Kumar Sabharwal",
@@ -23361,6 +24753,15 @@
 "note": "Revision 1347278554 of 2026-04-05."
 },
 {
+"id": "w:Zapu Phizo",
+"kind": "encyclopedia",
+"title": "Zapu Phizo",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Zapu_Phizo&oldid=1353839267",
+"accessed": "2026-12-24",
+"note": "Revision 1353839267 of 2026-05-12."
+},
+{
 "id": "w:Zoramthanga",
 "kind": "encyclopedia",
 "title": "Zoramthanga",
@@ -23389,12 +24790,57 @@
 "note": "Votes by party and dates of ratification by states."
 },
 {
+"id": "wiki-census-2027",
+"kind": "encyclopedia",
+"title": "2027 census of India (read online, December 2026)",
+"publisher": "Wikipedia",
+"date": "2026-12",
+"url": "https://en.wikipedia.org/wiki/2027_census_of_India",
+"accessed": "2026-12-24"
+},
+{
 "id": "wiki-sir",
 "kind": "encyclopedia",
 "title": "Special Intensive Revision",
 "publisher": "Wikipedia",
 "date": "2026-12",
 "url": "https://en.wikipedia.org/wiki/Special_Intensive_Revision",
+"accessed": "2026-12-24"
+},
+{
+"id": "wire-cec-73",
+"kind": "news",
+"title": "With nine charges, 73 opposition MPs move fresh notice in Rajya Sabha to remove CEC Gyanesh Kumar",
+"publisher": "The Wire",
+"date": "2026-04-24",
+"url": "https://thewire.in/politics/with-nine-charges-73-opposition-mps-move-fresh-notice-in-rajya-sabha-to-remove-cec-gyanesh-kumar",
+"accessed": "2026-12-24"
+},
+{
+"id": "wire-ladakh-oct",
+"kind": "news",
+"title": "Ladakh bodies reject Union govt’s draft, say it breaks May 22 agreement",
+"publisher": "The Wire",
+"date": "2026-10-18",
+"url": "https://thewire.in/politics/ladakh-bodies-reject-union-govts-draft-say-it-breaks-may-22-agreement",
+"accessed": "2026-12-24"
+},
+{
+"id": "wire-sr-2026",
+"kind": "news",
+"title": "Special Representatives talks: India, China drop “early harvest” route",
+"publisher": "The Wire",
+"date": "2026-08-25",
+"url": "https://thewire.in/diplomacy/special-representatives-talks-india-china-drop-early-harvest-route",
+"accessed": "2026-12-24"
+},
+{
+"id": "wire-tn-funds",
+"kind": "news",
+"title": "Union govt stalls Rs 3,500 crore for two years but Tamil Nadu holds firm on two-language policy",
+"publisher": "The Wire",
+"date": "2026-05-20",
+"url": "https://thewire.in/education/union-govt-stalls-rs-3500-crore-for-two-years-but-tamil-nadu-holds-firm-on-two-language-policy",
 "accessed": "2026-12-24"
 },
 {

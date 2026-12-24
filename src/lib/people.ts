@@ -20,6 +20,7 @@ export const career = (id: string) => [...termsOf(id)].sort((a, b) => a.start.lo
 
 /** The offices that define a person, most senior first, e.g. "Prime Minister (1996, 1998–2004)". */
 export function headline(id: string, max = 3): string {
+  if (!termsOf(id).length) return person(id).known ?? person(id).desc ?? '';
   const by = new Map<string, Term[]>();
   for (const t of [...termsOf(id)].sort((a, b) => rank(a) - rank(b) || a.start.localeCompare(b.start))) {
     const k = t.unit ? `${OFFICE[t.office]} of ${unit(t.unit).name}` : OFFICE[t.office];
@@ -59,6 +60,7 @@ export function record(id: string): string[] {
     return `${k} ${v.length === 2 ? 'twice' : `${['', '', '', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][v.length] ?? v.length} times`} between ${fmtDate(v[0].start)} and ${v[v.length - 1].end ? fmtDate(v[v.length - 1].end) : 'the present'}, for about ${Math.max(1, Math.round(total / 30.4)) >= 24 ? `${(total / 365.25).toFixed(1)} years` : `${Math.max(1, Math.round(total / 30.4))} months`} in all`;
   });
   if (parts.length) out.push(`${p.name} ${past ? 'was' : 'has been'} ${parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join('; ')}; and ${parts[parts.length - 1]}`}.`);
+  else if (p.known) out.push(`${p.known}.`.replace('..', '.'));
   const born = p.born || p.birthPlace;
   if (born) out.push(`Born ${p.born ? (p.born.length > 4 ? `on ${fmtDate(p.born)}`.replace('on ' + p.born.slice(0, 4), 'in ' + p.born.slice(0, 4)) : `in ${p.born}`) : ''}${p.birthPlace ? ` ${p.born ? 'in' : 'in'} ${p.birthPlace}` : ''}.${p.died ? ` Died ${p.died.length > 7 ? 'on' : 'in'} ${fmtDate(p.died)}${p.deathPlace ? ` in ${p.deathPlace}` : ''}.` : ''}`.replace(/\s+/g, ' '));
   return out;

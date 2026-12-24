@@ -5,7 +5,7 @@ kind: event
 start: "2009-11-29"
 end: "2014-06-02"
 era: "upa-years"
-people: [k-chandrashekar-rao, sonia-gandhi, p-chidambaram, n-kiran-kumar-reddy]
+people: [k-chandrashekar-rao, sonia-gandhi, p-chidambaram, kiran-kumar-reddy]
 parties: [brs, inc, tdp, bjp, ysrcp]
 units: [telangana, andhra-pradesh]
 related: [history/states-reorganisation, centre-state/creating-states, movements/statehood-movements, states/telangana]

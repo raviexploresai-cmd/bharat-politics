@@ -6,8 +6,8 @@ start: "1996-06-01"
 end: "1998-03-19"
 era: "coalition-era"
 people: [h-d-deve-gowda, inder-kumar-gujral, atal-bihari-vajpayee, jyoti-basu, p-chidambaram, sitaram-kesri]
-parties: [jd, cpi, cpim, dmk, tdp, tmc-m, sp, agp, inc]
-related: [elections/1996, elections/1998, people/h-d-deve-gowda, people/i-k-gujral, ideologies/regionalism]
+parties: [janata-dal, cpi, cpim, dmk, tdp, tmc-m, sp, agp, inc]
+related: [elections/1996, elections/1998, people/h-d-deve-gowda, people/inder-kumar-gujral, ideologies/regionalism]
 verified: "2026-12-24"
 ---
 

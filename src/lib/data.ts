@@ -17,7 +17,8 @@ export interface Unit {
   ls?: number; rs?: number; assembly?: number; council?: number; districts?: number; area?: number; pop?: number; languages?: string; highCourt?: string; from: string[]; into?: string[]; ended?: string; alias: string[]; cites: string[];
 }
 export interface Party { id: string; abbr: string; name: string; color: string; founded?: string; ended?: string; family?: string; auto?: boolean }
-export interface Person { id: string; name: string; born?: string; birthPlace?: string; died?: string; deathPlace?: string; edu?: string; awards?: string; desc?: string; article?: string; rev?: number; asof?: string; partyText?: string[]; img?: string; note?: string }
+export interface Person { id: string; name: string; born?: string; birthPlace?: string; died?: string; deathPlace?: string; edu?: string; awards?: string; desc?: string; article?: string; rev?: number; asof?: string; partyText?: string[]; img?: string; note?: string;
+  /** One line on why a person without a tabulated office is here. */ known?: string }
 export interface Term {
   office: string; unit?: string; person: string; title?: string; start: string; end?: string; party?: string[]; asm?: number[]; con?: string[]; home?: string; by?: string; acting?: boolean; exit?: string; note?: string;
   /** Changes of party during the term: [date, party]. */ shift?: [string, string][];

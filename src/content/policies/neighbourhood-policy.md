@@ -6,7 +6,7 @@ government: "All governments"
 announced: "1985-12-08"
 ministry: "External Affairs"
 status: "Continuing"
-people: [i-k-gujral, narendra-modi, indira-gandhi, rajiv-gandhi]
+people: [inder-kumar-gujral, narendra-modi, indira-gandhi, rajiv-gandhi]
 related: [history/ipkf, history/bangladesh-war, policies/non-alignment, contemporary/operation-sindoor, contemporary/india-china-border]
 order: 151
 verified: "2026-12-24"

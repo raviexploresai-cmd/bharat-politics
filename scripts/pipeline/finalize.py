@@ -19,7 +19,7 @@ people = []
 for k, p in F.items():
     p = {**p, **over.get(k, {})}
     o = dict(id=k, name=p['name'])
-    for a in ('born', 'birthPlace', 'died', 'deathPlace', 'edu', 'awards', 'desc', 'article', 'rev', 'asof', 'partyText', 'sort', 'note'):
+    for a in ('born', 'birthPlace', 'died', 'deathPlace', 'edu', 'awards', 'desc', 'article', 'rev', 'asof', 'partyText', 'sort', 'note', 'known'):
         if p.get(a): o[a] = p[a]
     for a in ('birthPlace', 'deathPlace'):
         if o.get(a):

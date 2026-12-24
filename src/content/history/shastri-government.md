@@ -5,7 +5,7 @@ kind: event
 start: "1964-06-09"
 end: "1966-01-11"
 era: "indira-gandhi-years"
-people: [lal-bahadur-shastri, k-kamaraj, c-subramaniam, gulzarilal-nanda]
+people: [lal-bahadur-shastri, k-kamaraj, chidambaram-subramaniam, gulzarilal-nanda]
 parties: [inc, dmk]
 related: [people/lal-bahadur-shastri, history/war-of-1965, movements/anti-hindi-agitations, policies/green-revolution]
 verified: "2026-12-24"

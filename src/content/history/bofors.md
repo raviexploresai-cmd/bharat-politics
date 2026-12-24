@@ -6,7 +6,7 @@ start: "1987-04-16"
 end: "2005-05-31"
 era: "rajiv-gandhi-years"
 people: [rajiv-gandhi, v-p-singh]
-parties: [inc, jd]
+parties: [inc, janata-dal]
 related: [elections/1989, history/rajiv-gandhi-years, history/anti-corruption-movement]
 verified: "2026-12-24"
 ---

@@ -2,7 +2,7 @@
 
 Writes data/curated/people-facts.json. Editorial biographies live in src/content/people.
 """
-import json, os, re, sys
+import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wiki as w
 from partymap import ROOT, registry
@@ -57,10 +57,15 @@ def facts(article):
 
 if __name__ == '__main__':
     people = json.load(open(ROOT + '/data/curated/people-raw.json'))
+    # People who never held one of the tabulated offices but matter to the articles.
+    with open(ROOT + '/data/curated/people-extra.tsv', encoding='utf-8') as f:
+        for r in csv.DictReader(f, delimiter='\t'):
+            if r['id'] in people: sys.exit('people-extra.tsv repeats ' + r['id'])
+            people[r['id']] = dict(id=r['id'], name=r['name'], article=r['article'], known=r['known'])
     out = {}
     for k, p in people.items():
         f = facts(p['article']) if p['article'] else None
-        out[k] = dict(id=k, name=p['name'], **({kk: vv for kk, vv in (f or {}).items()}))
+        out[k] = dict(id=k, name=p['name'], **({'known': p['known']} if p.get('known') else {}), **({kk: vv for kk, vv in (f or {}).items()}))
     json.dump(out, open(ROOT + '/data/curated/people-facts.json', 'w'), ensure_ascii=False, indent=0)
     n = len(out)
     print(n, 'people;', *(f"{k}: {sum(1 for o in out.values() if o.get(k))};" for k in ('article', 'born', 'birthPlace', 'died', 'image', 'edu', 'partyText')))

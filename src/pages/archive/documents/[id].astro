@@ -1,0 +1,17 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import { fmtDate, yearOf } from '@/lib/format';
+export async function getStaticPaths() { return (await getCollection('documents')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const d = e.data;
+const host = new URL(d.url).hostname.replace(/^www\./, '');
+const facts: [string, string][] = [['Date', fmtDate(d.date)], ['Kind of document', d.type], ['Held by', d.holder], ['Last verified', fmtDate(d.verified)]];
+---
+<Article data={d} kind="Document" headings={headings} cites={fm.cites ?? []} facts={facts} mark={String(yearOf(d.date))} crumbs={[{ title: 'Archive', href: '/archive/' }, { title: 'Documents', href: '/archive/#documents' }, { title: d.title }]}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: d.title, description: d.summary, dateCreated: d.date, url: d.url, inLanguage: 'en' }}>
+  <p slot="head-extra" class="op"><a href={d.url}>Open the document</a><span class="label">at {host}</span></p>
+  <Content />
+</Article>
+<style>.op { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin: 1.6rem 0 0; } .op a { background: var(--indigo); color: var(--on-dark); font-weight: 600; text-decoration: none; padding: .65rem 1.2rem; border-radius: 3px; } .op a:hover { background: var(--maroon); }</style>

@@ -6,6 +6,7 @@ import Related from '@/components/ui/Related.astro';
 import Figure from '@/components/ui/Figure.astro';
 import { resolve } from '@/lib/links';
 import { hasImage, hasPerson, hasParty } from '@/lib/data';
+import { photosFor } from '@/lib/archive';
 import type { MarkdownHeading } from 'astro';
 
 interface Props {
@@ -13,6 +14,9 @@ interface Props {
   crumbs: { title: string; href?: string }[]; mark?: string; markLang?: string; kind: string; headings: MarkdownHeading[]; cites: string[]; facts?: [string, string][]; meta?: string; jsonld?: Record<string, unknown>; tone?: 'light' | 'dark';
 }
 const { data, crumbs, mark, markLang, kind, headings, cites, facts = [], meta, jsonld, tone } = Astro.props;
+const shots = await photosFor(Astro.url.pathname);
+const lead = data.image && hasImage(data.image) ? data.image : shots[0]?.id;
+const more = shots.filter((s) => s.id !== lead);
 const h2 = headings.filter((h) => h.depth === 2);
 const rel = await resolve(data.related);
 const ppl = await resolve(data.people.filter(hasPerson).map((i) => 'people/' + i));
@@ -26,8 +30,9 @@ const plain = data.summary.replace(/<[^>]+>/g, '');
   <div class="wrap art">
     <div class="main">
       <slot name="before" />
-      {data.image && hasImage(data.image) && <div class="lead-fig"><Figure id={data.image} eager /></div>}
+      {lead && <div class="lead-fig"><Figure id={lead} eager /></div>}
       <div class="prose"><slot /></div>
+      {more.length > 0 && <div class="more-fig">{more.map((s) => <Figure id={s.id} />)}</div>}
       <slot name="after" />
       <Sources cites={cites} further={data.further} verified={data.verified} />
     </div>
@@ -46,6 +51,8 @@ const plain = data.summary.replace(/<[^>]+>/g, '');
   .art { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 2.5rem 4.5rem; padding-top: clamp(2rem, 4vw, 3.5rem); }
   .main { min-width: 0; }
   .lead-fig { margin-bottom: 2.4rem; max-width: 46rem; }
+  .lead-fig :global(img) { width: auto; max-height: 34rem; max-width: 100%; }
+  .more-fig { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.8rem; margin-top: 2.6rem; max-width: 46rem; align-items: start; }
   aside { font-size: 1rem; line-height: 1.45; }
   .facts { margin: 0 0 2rem; border-top: 3px double var(--gold); }
   .facts div { padding: .7rem 0; border-bottom: 1px solid var(--rule); }

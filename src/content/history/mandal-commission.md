@@ -7,7 +7,7 @@ end: "1992-11-16"
 era: "coalition-era"
 turning: true
 people: [b-p-mandal, v-p-singh, morarji-desai, lalu-prasad-yadav, mulayam-singh-yadav]
-parties: [janata, jd, sp, rjd]
+parties: [janata, janata-dal, sp, rjd]
 related: [policies/reservations, cases/indra-sawhney, contemporary/caste-census, ideologies/social-justice, movements/dalit-movement]
 verified: "2026-12-24"
 ---

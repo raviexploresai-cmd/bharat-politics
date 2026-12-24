@@ -7,7 +7,7 @@ end: "2024-01-22"
 era: "coalition-era"
 turning: true
 people: [l-k-advani, rajiv-gandhi, v-p-singh, p-v-narasimha-rao, kalyan-singh, narendra-modi]
-parties: [bjp, inc, jd, sp]
+parties: [bjp, inc, janata-dal, sp]
 units: [uttar-pradesh]
 related: [history/babri-demolition, cases/ayodhya-verdict, movements/ram-janmabhoomi, ideologies/secularism, ideologies/hindu-nationalism]
 verified: "2026-12-24"

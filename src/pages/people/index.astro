@@ -9,8 +9,8 @@ import { headline } from '@/lib/people';
 import { yearOf } from '@/lib/format';
 const docs = await getCollection('people');
 const has = new Set(docs.map((d) => d.id));
-const office = [...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string]);
-const list = [...people].filter((p) => has.has(p.id) || termsOf(p.id).length).sort((a, b) => a.name.localeCompare(b.name));
+const office: [string, string][] = [['figure', 'Other public figures'], ...[...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string])];
+const list = [...people].filter((p) => has.has(p.id) || p.known || termsOf(p.id).length).sort((a, b) => a.name.localeCompare(b.name));
 const letters = [...new Set(list.map((p) => p.name[0].toUpperCase()))].sort();
 const life = (p: (typeof people)[number]) => (p.born || p.died ? `${p.born ? yearOf(p.born) : ''}–${p.died ? yearOf(p.died) : ''}` : '');
 const feature = docs.filter((d) => person(d.id).img).sort((a, b) => a.data.order - b.data.order || a.id.localeCompare(b.id)).slice(0, 12);
@@ -22,7 +22,7 @@ const feature = docs.filter((d) => person(d.id).img).sort((a, b) => a.data.order
     <ul class="feat">{feature.map((d) => <li><a href={`/people/${d.id}/`}><Portrait id={d.id} size="s" /><b>{person(d.id).name}</b></a></li>)}</ul>
     <ListFilter target="#ppl" label="Find a person" placeholder="Name, party or state" groups={office} groupLabel="Office" noun={['person', 'people']} />
     <nav class="az" aria-label="By letter">{letters.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
-    <div id="ppl">{letters.map((l) => <section data-block id={`l-${l}`}><h2>{l}</h2><ul>{list.filter((p) => p.name[0].toUpperCase() === l).map((p) => { const ts = termsOf(p.id); return <li data-f={`${p.name} ${[...new Set(ts.flatMap((t) => [t.unit ? unit(t.unit).name : '', ...(t.party ?? []).flatMap((x) => [party(x).abbr, party(x).name])]))].join(' ')}`} data-g={[...new Set(ts.map((t) => t.office))].join(' ')}><a href={`/people/${p.id}/`} class:list={{ w: has.has(p.id) }}>{p.name}</a> <span class="label">{life(p)}</span><p>{headline(p.id, 2) || p.desc}</p></li>; })}</ul></section>)}</div>
+    <div id="ppl">{letters.map((l) => <section data-block id={`l-${l}`}><h2>{l}</h2><ul>{list.filter((p) => p.name[0].toUpperCase() === l).map((p) => { const ts = termsOf(p.id); return <li data-f={`${p.name} ${[...new Set(ts.flatMap((t) => [t.unit ? unit(t.unit).name : '', ...(t.party ?? []).flatMap((x) => [party(x).abbr, party(x).name])]))].join(' ')}`} data-g={[...new Set(ts.map((t) => t.office))].join(' ') || 'figure'}><a href={`/people/${p.id}/`} class:list={{ w: has.has(p.id) }}>{p.name}</a> <span class="label">{life(p)}</span><p>{headline(p.id, 2)}</p></li>; })}</ul></section>)}</div>
   </div>
 </Base>
 <style>

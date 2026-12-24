@@ -2838,6 +2838,20 @@
 ]
 },
 {
+"id": "2026-02-27-court-discharges-arvind-kejriwal-in-the-liquor-policy-case",
+"date": "2026-02-27",
+"title": "Court discharges Arvind Kejriwal in the liquor policy case",
+"type": "court",
+"text": "A Delhi court found that there was not enough material to put the former Chief Minister and 22 others on trial. The CBI appealed to the High Court.",
+"units": [
+"delhi"
+],
+"link": "contemporary/arrested-ministers-bill",
+"cites": [
+"w:2026 in India"
+]
+},
+{
 "id": "2026-03-11-motion-to-remove-speaker-om-birla-defeated",
 "date": "2026-03-11",
 "title": "Motion to remove Speaker Om Birla defeated",
@@ -2864,6 +2878,28 @@
 "link": "movements/naxalism",
 "cites": [
 "w:2026 in India"
+]
+},
+{
+"id": "2026-04-06-notices-to-remove-the-chief-election-commissioner-are-reject",
+"date": "2026-04-06",
+"title": "Notices to remove the Chief Election Commissioner are rejected",
+"type": "election",
+"text": "The presiding officers of both Houses turned down notices that opposition members had signed in March. A fresh notice was given later that month.",
+"link": "contemporary/election-commission-dispute",
+"cites": [
+"newsonair-cec"
+]
+},
+{
+"id": "2026-04-16-women-s-reservation-amendment-is-brought-into-force",
+"date": "2026-04-16",
+"title": "Women’s reservation amendment is brought into force",
+"type": "constitution",
+"text": "The government notified the commencement of the 106th Amendment. Seats can be reserved only after the next delimitation.",
+"link": "constitution/womens-reservation",
+"cites": [
+"livelaw-106"
 ]
 },
 {
@@ -2931,6 +2967,20 @@
 ]
 },
 {
+"id": "2026-06-03-trinamool-congress-splits-in-the-west-bengal-assembly",
+"date": "2026-06-03",
+"title": "Trinamool Congress splits in the West Bengal assembly",
+"type": "party",
+"text": "Ritabrata Banerjee, an expelled member, was recognised as Leader of the Opposition with the backing of most of the party’s legislators.",
+"units": [
+"west-bengal"
+],
+"link": "contemporary/trinamool-split",
+"cites": [
+"outlook-tmc-lop"
+]
+},
+{
 "id": "2026-07-01-new-rural-employment-law-replaces-the-guarantee-of-2005",
 "date": "2026-07-01",
 "title": "New rural employment law replaces the guarantee of 2005",
@@ -2939,6 +2989,17 @@
 "link": "policies/mgnrega",
 "cites": [
 "w:2026 in India"
+]
+},
+{
+"id": "2026-07-25-education-minister-dharmendra-pradhan-resigns",
+"date": "2026-07-25",
+"title": "Education Minister Dharmendra Pradhan resigns",
+"type": "government",
+"text": "The resignation followed weeks of protest over the cancelled medical entrance examination.",
+"link": "contemporary/exam-protests-2026",
+"cites": [
+"onmanorama-neet"
 ]
 },
 {
@@ -2953,6 +3014,53 @@
 "link": "states/kerala",
 "cites": [
 "w:2026 in India"
+]
+},
+{
+"id": "2026-09-17-election-commission-freezes-the-trinamool-congress-symbol",
+"date": "2026-09-17",
+"title": "Election Commission freezes the Trinamool Congress symbol",
+"type": "party",
+"text": "Two factions claimed to be the party. Each was given a separate name and symbol until the dispute is decided.",
+"units": [
+"west-bengal"
+],
+"link": "contemporary/trinamool-split",
+"cites": [
+"bt-tmc-symbol"
+]
+},
+{
+"id": "2026-12-01-lok-sabha-passes-a-second-delimitation-amendment",
+"date": "2026-12-01",
+"title": "Lok Sabha passes a second delimitation amendment",
+"type": "constitution",
+"text": "The bill was passed by 363 votes to 166, more than the two-thirds majority it needed. The Rajya Sabha followed two days later.",
+"link": "contemporary/delimitation",
+"cites": [
+"newslaundry-132"
+]
+},
+{
+"id": "2026-12-12-constitution-107th-amendment-act-comes-into-force",
+"date": "2026-12-12",
+"title": "Constitution (107th Amendment) Act comes into force",
+"type": "constitution",
+"text": "It raises the limit on the size of the Lok Sabha to 850 and lets the 2011 census be used to redraw constituencies.",
+"link": "contemporary/delimitation",
+"cites": [
+"act-107-2026"
+]
+},
+{
+"id": "2026-12-14-india-and-the-united-states-announce-an-interim-trade-agreem",
+"date": "2026-12-14",
+"title": "India and the United States announce an interim trade agreement",
+"type": "foreign",
+"text": "The two governments published the terms of a first agreement after a year and a half of tariff disputes.",
+"link": "contemporary/us-tariffs",
+"cites": [
+"aj-trade-2026"
 ]
 }
 ]

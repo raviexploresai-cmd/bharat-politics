@@ -44,6 +44,24 @@
 "img": "/img/people/a-k-antony.webp"
 },
 {
+"id": "a-k-gopalan",
+"name": "A. K. Gopalan",
+"born": "1904-10-01",
+"birthPlace": "Kannur, Malabar district, Madras Presidency, British India",
+"died": "1977-03-22",
+"deathPlace": "Thiruvananthapuram, Kerala, India",
+"desc": "Indian politician (1904–1977)",
+"article": "A. K. Gopalan",
+"rev": 1353505779,
+"asof": "2026-05-10",
+"partyText": [
+"Communist Party of India",
+"Communist Party of India (Marxist)"
+],
+"known": "Communist leader in Kerala and leader of the opposition benches in the first Lok Sabhas",
+"img": "/img/people/a-k-gopalan.webp"
+},
+{
 "id": "a-k-singh",
 "name": "A. K. Singh",
 "born": "1953-01-11",
@@ -118,6 +136,21 @@
 "asof": "2026-04-01"
 },
 {
+"id": "a-raja",
+"name": "A. Raja",
+"born": "1963-10-26",
+"birthPlace": "Andimadam, Madras State, India (now Ariyalur, Tamil Nadu)",
+"desc": "Indian politician (born 1963)",
+"article": "A. Raja",
+"rev": 1349748617,
+"asof": "2026-04-18",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "DMK politician and telecom minister at the centre of the 2G case, in which he was acquitted",
+"img": "/img/people/a-raja.webp"
+},
+{
 "id": "abdul-ghafoor",
 "name": "Abdul Ghafoor",
 "born": "1918",
@@ -129,6 +162,39 @@
 "rev": 1347334768,
 "asof": "2026-04-06",
 "img": "/img/people/abdul-ghafoor.webp"
+},
+{
+"id": "abhishek-banerjee",
+"name": "Abhishek Banerjee",
+"born": "1987-11-07",
+"birthPlace": "Calcutta, West Bengal, India",
+"edu": "Indian Institute of Planning and Management (B.BA, M.BA)",
+"desc": "Indian politician (born 1987)",
+"article": "Abhishek Banerjee (politician)",
+"rev": 1353843155,
+"asof": "2026-05-12",
+"partyText": [
+"All India Trinamool Congress"
+],
+"known": "General secretary of the Trinamool Congress"
+},
+{
+"id": "abul-kalam-azad",
+"name": "Abul Kalam Azad",
+"born": "1888-11-11",
+"birthPlace": "Mecca, Hejaz, Ottoman Empire (now Saudi Arabia)",
+"died": "1958-02-22",
+"deathPlace": "Delhi, India",
+"awards": "Bharat Ratna (posthumously in 1992)",
+"desc": "Indian politician and writer (1888–1958)",
+"article": "Maulana Azad",
+"rev": 1347743437,
+"asof": "2026-04-08",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress president in the 1940s and India’s first Education Minister",
+"img": "/img/people/abul-kalam-azad.webp"
 },
 {
 "id": "achal-kumar-jyoti",
@@ -223,6 +289,23 @@
 "Indian National Congress (till 2016)"
 ],
 "img": "/img/people/ajit-jogi.webp"
+},
+{
+"id": "ajit-pawar",
+"name": "Ajit Pawar",
+"born": "1959-07-22",
+"birthPlace": "Deolali Pravara, Bombay State, India",
+"died": "2026-01-28",
+"deathPlace": "Baramati, Maharashtra, India",
+"desc": "Indian politician (1959–2026)",
+"article": "Ajit Pawar",
+"rev": 1353796518,
+"asof": "2026-05-12",
+"partyText": [
+"Nationalist Congress Party",
+"National Democratic Alliance (2023–2026) United Progressive Alliance (2004–2022)"
+],
+"known": "Deputy Chief Minister of Maharashtra several times and leader of the recognised Nationalist Congress Party"
 },
 {
 "id": "ajit-prasad-jain",
@@ -333,6 +416,20 @@
 "asof": "2026-04-07"
 },
 {
+"id": "alladi-krishnaswamy-ayyar",
+"name": "Alladi Krishnaswamy Ayyar",
+"born": "1883-05-14",
+"birthPlace": "Pudur town, Madras Presidency, British Raj (now Nellore district, Andhra Pradesh)",
+"died": "1953-10-03",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"desc": "Indian politician",
+"article": "Alladi Krishnaswamy Iyer",
+"rev": 1350911328,
+"asof": "2026-04-24",
+"known": "Lawyer on the committee that drafted the Constitution",
+"img": "/img/people/alladi-krishnaswamy-ayyar.webp"
+},
+{
 "id": "altamas-kabir",
 "name": "Altamas Kabir",
 "born": "1948-07-19",
@@ -361,6 +458,25 @@
 {
 "id": "amar-nath",
 "name": "Amar Nath"
+},
+{
+"id": "amar-singh",
+"name": "Amar Singh",
+"born": "1956-01-27",
+"birthPlace": "Azamgarh, Uttar Pradesh, India",
+"died": "2020-08-01",
+"deathPlace": "Singapore",
+"edu": "University of Calcutta",
+"desc": "Indian politician (1956–2020)",
+"article": "Amar Singh (Uttar Pradesh politician)",
+"rev": 1347285896,
+"asof": "2026-04-05",
+"partyText": [
+"Independent",
+"Samajwadi Party Rashtriya Lok Dal"
+],
+"known": "General secretary of the Samajwadi Party",
+"img": "/img/people/amar-singh.webp"
 },
 {
 "id": "amarinder-singh",
@@ -427,6 +543,23 @@
 "img": "/img/people/amolak-rattan-kohli.webp"
 },
 {
+"id": "amrit-kaur",
+"name": "Amrit Kaur",
+"born": "1887-02-02",
+"birthPlace": "Lucknow, North-Western Provinces, British India (now Uttar Pradesh, India)",
+"died": "1964-02-06",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1889–1964)",
+"article": "Amrit Kaur",
+"rev": 1349006849,
+"asof": "2026-04-15",
+"partyText": [
+"Indian National Congress"
+],
+"known": "India’s first Health Minister and a member of the Constituent Assembly",
+"img": "/img/people/amrit-kaur.webp"
+},
+{
 "id": "anandiben-patel",
 "name": "Anandiben Patel",
 "born": "1941-11-21",
@@ -451,6 +584,35 @@
 "asof": "2026-04-28"
 },
 {
+"id": "anbumani-ramadoss",
+"name": "Anbumani Ramadoss",
+"born": "1968-10-09",
+"birthPlace": "Puducherry, India",
+"edu": "Madras Medical College (MBBS)",
+"desc": "Indian politician (born 1968)",
+"article": "Anbumani Ramadoss",
+"rev": 1352945105,
+"asof": "2026-05-07",
+"partyText": [
+"Pattali Makkal Katchi"
+],
+"known": "PMK leader and Union Health Minister, 2004–09",
+"img": "/img/people/anbumani-ramadoss.webp"
+},
+{
+"id": "angami-zapu-phizo",
+"name": "Angami Zapu Phizo",
+"born": "1904-05-16",
+"birthPlace": "Khonoma, Naga Hills District, Assam Province, British India",
+"died": "1990-04-30",
+"deathPlace": "Bromley, London, United Kingdom",
+"desc": "Naga nationalist leader and president of the Naga National Council",
+"article": "Zapu Phizo",
+"rev": 1353839267,
+"asof": "2026-05-12",
+"known": "Leader of the Naga National Council"
+},
+{
 "id": "anil-baijal",
 "name": "Anil Baijal",
 "born": "1946-11-01",
@@ -468,6 +630,19 @@
 "article": "Anisetti Raghuvir",
 "rev": 1350934391,
 "asof": "2026-04-24"
+},
+{
+"id": "anna-hazare",
+"name": "Anna Hazare",
+"born": "1937-06-15",
+"birthPlace": "Bhingar, Bombay Presidency, British India (now Maharashtra, India)",
+"awards": "Padma Shri (1990) Padma Bhushan (1992)",
+"desc": "Indian activist (born 1937)",
+"article": "Anna Hazare",
+"rev": 1353345989,
+"asof": "2026-05-09",
+"known": "Social activist who led the 2011 campaign for a Lokpal",
+"img": "/img/people/anna-hazare.webp"
 },
 {
 "id": "anthony-lancelot-dias",
@@ -592,6 +767,19 @@
 "img": "/img/people/arjun-munda.webp"
 },
 {
+"id": "arjun-ram-meghwal",
+"name": "Arjun Ram Meghwal",
+"born": "1953-12-20",
+"birthPlace": "Bikaner, Rajasthan, India",
+"edu": "MA, LLB, MBA",
+"desc": "Indian politician (born 1953)",
+"article": "Arjun Ram Meghwal",
+"rev": 1349779768,
+"asof": "2026-04-18",
+"known": "Union law minister since 2023",
+"img": "/img/people/arjun-ram-meghwal.webp"
+},
+{
 "id": "arjun-singh",
 "name": "Arjun Singh",
 "born": "1930-11-05",
@@ -635,6 +823,37 @@
 "asof": "2024-08-13"
 },
 {
+"id": "arun-shourie",
+"name": "Arun Shourie",
+"born": "1941-11-02",
+"birthPlace": "Jalandhar, Punjab, British India (now in Punjab, India)",
+"edu": "University of Delhi (BA) Syracuse University (PhD)",
+"awards": "Padma Bhushan (1990) Ramon Magsaysay Award (1982)",
+"desc": "Indian economist, journalist and politician (born 1941)",
+"article": "Arun Shourie",
+"rev": 1347240732,
+"asof": "2026-04-05",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Journalist, author and disinvestment minister",
+"img": "/img/people/arun-shourie.webp"
+},
+{
+"id": "aruna-roy",
+"name": "Aruna Roy",
+"born": "1946-05-26",
+"birthPlace": "Madras, British Raj",
+"edu": "Indraprastha College (B.A.) Delhi University (M.A.) National Academy of Administration (M.P.Adm.)",
+"awards": "Ramon Magsaysay Award, 2000 Lal Bahadur Shastri National Award, 2010",
+"desc": "Indian activist",
+"article": "Aruna Roy",
+"rev": 1347280281,
+"asof": "2026-04-05",
+"known": "Activist whose campaign led to the right to information law",
+"img": "/img/people/aruna-roy.webp"
+},
+{
 "id": "arvind-dave",
 "name": "Arvind Dave",
 "born": "1940-05-01",
@@ -659,6 +878,23 @@
 "Aam Aadmi Party"
 ],
 "img": "/img/people/arvind-kejriwal.webp"
+},
+{
+"id": "asaduddin-owaisi",
+"name": "Asaduddin Owaisi",
+"born": "1969-05-13",
+"birthPlace": "Hyderabad, Telangana, India",
+"edu": "Osmania University (BA) Lincoln's Inn (Barrister-at-Law)",
+"awards": "Sansad Ratna 2014",
+"desc": "Indian politician (born 1969)",
+"article": "Asaduddin Owaisi",
+"rev": 1349783014,
+"asof": "2026-04-18",
+"partyText": [
+"All India Majlis-e-Ittehadul Muslimeen"
+],
+"known": "President of the AIMIM and MP for Hyderabad",
+"img": "/img/people/asaduddin-owaisi.webp"
 },
 {
 "id": "asaf-ali",
@@ -747,6 +983,21 @@
 "img": "/img/people/ashok-gehlot.webp"
 },
 {
+"id": "ashok-singhal",
+"name": "Ashok Singhal",
+"born": "1926-09-27",
+"birthPlace": "Agra, United Provinces of Agra and Oudh, British India (now Uttar Pradesh, India)",
+"died": "2015-11-17",
+"deathPlace": "Gurgaon, Haryana, India",
+"edu": "(B.Tech.) IIT BHU",
+"awards": "Dharmashree Award",
+"desc": "Indian activist (1926–2015)",
+"article": "Ashok Singhal",
+"rev": 1336342647,
+"asof": "2026-02-03",
+"known": "President of the Vishva Hindu Parishad during the Ayodhya campaign"
+},
+{
 "id": "ashoknath-banerji",
 "name": "Ashoknath Banerji",
 "born": "1929-10-07",
@@ -772,6 +1023,39 @@
 "Independent"
 ],
 "img": "/img/people/ashwani-kumar-police-officer.webp"
+},
+{
+"id": "ashwini-vaishnaw",
+"name": "Ashwini Vaishnaw",
+"born": "1970-07-18",
+"birthPlace": "Jodhpur, Rajasthan, India",
+"edu": "B.E ECE, M.Tech ECE, MBA",
+"desc": "Indian politician and civil servant (born 1971)",
+"article": "Ashwini Vaishnaw",
+"rev": 1349592704,
+"asof": "2026-04-18",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister for railways and information technology",
+"img": "/img/people/ashwini-vaishnaw.webp"
+},
+{
+"id": "asoka-mehta",
+"name": "Asoka Mehta",
+"born": "1911-10-24",
+"birthPlace": "Bhavnagar, Bhavnagar State, British Raj",
+"died": "1984-12-10",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "Asoka Mehta",
+"rev": 1353639845,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Socialist leader and chair of the 1978 committee on panchayats",
+"img": "/img/people/asoka-mehta.webp"
 },
 {
 "id": "atal-bihari-vajpayee",
@@ -892,6 +1176,7 @@
 "name": "B. C. Khanduri",
 "born": "1934-10-01",
 "birthPlace": "Dehradun, United Provinces, British India (now in Uttarakhand, India)",
+"died": "2026-05-19",
 "edu": "B.Sc. B.E. (Civil) M.I.E. (India) PG Diploma in Management, Administrative Behavior and Leadership Course Long Defence Management Course",
 "awards": "Ati Vishisht Seva Medal (1982) Mother Teresa International Award (2013)",
 "desc": "4th Chief Minister of Uttarakhand",
@@ -1015,6 +1300,20 @@
 "asof": "2025-03-01"
 },
 {
+"id": "b-n-rau",
+"name": "B. N. Rau",
+"born": "1887-02-26",
+"birthPlace": "Mangalore, British India (now Mangaluru, Karnataka, India)",
+"died": "1953-11-30",
+"deathPlace": "Zürich, Switzerland",
+"desc": "Indian civil servant and jurist (1887–1953)",
+"article": "B. N. Rau",
+"rev": 1340753222,
+"asof": "2026-02-27",
+"known": "Constitutional adviser who prepared the first draft of the Constitution",
+"img": "/img/people/b-n-rau.webp"
+},
+{
 "id": "b-p-bagchi",
 "name": "B. P. Bagchi"
 },
@@ -1028,6 +1327,26 @@
 "rev": 1347240938,
 "asof": "2026-04-05",
 "img": "/img/people/b-p-mandal.webp"
+},
+{
+"id": "b-r-ambedkar",
+"name": "B. R. Ambedkar",
+"born": "1891-04-14",
+"birthPlace": "Mhow, Central India Agency, British India",
+"died": "1956-12-06",
+"deathPlace": "New Delhi, India",
+"edu": "University of Mumbai (BA, MA) Columbia University (MA, PhD) London School of Economics (MSc, DSc)",
+"awards": "Bharat Ratna (1990, posthumous)",
+"desc": "Indian jurist, economist, politician and social reformer (1891–1956)",
+"article": "B. R. Ambedkar",
+"rev": 1351258213,
+"asof": "2026-04-26",
+"partyText": [
+"Independent Labour Party Scheduled Castes Federation",
+"Republican Party of India"
+],
+"known": "Chair of the committee that drafted the Constitution and first Law Minister",
+"img": "/img/people/b-r-ambedkar.webp"
 },
 {
 "id": "b-r-gavai",
@@ -1215,6 +1534,24 @@
 "partyText": [
 "Jammu & Kashmir National Conference"
 ]
+},
+{
+"id": "bal-thackeray",
+"name": "Bal Thackeray",
+"born": "1926-01-23",
+"birthPlace": "Poona, Bombay Presidency, British India (now Pune, Maharashtra, India)",
+"died": "2012-11-17",
+"deathPlace": "Mumbai, Maharashtra, India",
+"desc": "Indian cartoonist and politician (1926-2012)",
+"article": "Bal Thackeray",
+"rev": 1352481989,
+"asof": "2026-05-04",
+"partyText": [
+"Shiv Sena",
+"National Democratic Alliance (from 1998)"
+],
+"known": "Founder of the Shiv Sena",
+"img": "/img/people/bal-thackeray.webp"
 },
 {
 "id": "baldev-singh",
@@ -1440,6 +1777,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/beant-singh.webp"
+},
+{
+"id": "begum-aizaz-rasul",
+"name": "Begum Aizaz Rasul",
+"born": "1909-04-02",
+"birthPlace": "Lahore, Punjab, British India",
+"died": "2001-08-01",
+"deathPlace": "Lucknow, Uttar Pradesh, India",
+"awards": "Padma Bhushan (2000)",
+"desc": "Indian politician (1909 – 2001)",
+"article": "Begum Aizaz Rasul",
+"rev": 1347495408,
+"asof": "2026-04-07",
+"known": "The only Muslim woman in the Constituent Assembly",
+"img": "/img/people/begum-aizaz-rasul.webp"
 },
 {
 "id": "bezawada-gopala-reddy",
@@ -1980,6 +2332,20 @@
 "img": "/img/people/birendra-narayan-chakraborty.webp"
 },
 {
+"id": "birsa-munda",
+"name": "Birsa Munda",
+"born": "1875-11-15",
+"birthPlace": "Ulihatu, Ranchi district, Bengal Presidency (now in Khunti district, Jharkhand)",
+"died": "1900-06-09",
+"deathPlace": "Ranchi, Bengal Presidency (now in Jharkhand)",
+"desc": "Indian tribal freedom fighter and religious leader (1875–1900)",
+"article": "Birsa Munda",
+"rev": 1348626989,
+"asof": "2026-04-13",
+"known": "Leader of the Munda uprising of 1899–1900",
+"img": "/img/people/birsa-munda.webp"
+},
+{
 "id": "bishambhar-nath-pande",
 "name": "Bishambhar Nath Pande",
 "born": "1906-12-23",
@@ -2072,6 +2438,23 @@
 "article": "Braj Mohan Ram",
 "rev": 1299923634,
 "asof": "2025-07-11"
+},
+{
+"id": "brajesh-mishra",
+"name": "Brajesh Mishra",
+"born": "1928-09-29",
+"died": "2012-09-28",
+"deathPlace": "New Delhi, India",
+"awards": "Padma Vibhushan",
+"desc": "Indian Diplomat and First National Security Advisor of India",
+"article": "Brajesh Mishra",
+"rev": 1349313962,
+"asof": "2026-04-16",
+"partyText": [
+"Bharatiya Janata Party (1991–98)"
+],
+"known": "India’s first National Security Adviser",
+"img": "/img/people/brajesh-mishra.webp"
 },
 {
 "id": "brij-mohan-lal",
@@ -2446,6 +2829,18 @@
 "img": "/img/people/chandeshwar-prasad-narayan-singh.webp"
 },
 {
+"id": "chandi-prasad-bhatt",
+"name": "Chandi Prasad Bhatt",
+"born": "1934-06-23",
+"birthPlace": "Gopeshwar, Chamoli, Uttarakhand, India",
+"awards": "Ramon Magsaysay Award (1982) Padma Bhushan (2005) Gandhi Peace Prize (2013)",
+"desc": "Indian environmentalist",
+"article": "Chandi Prasad Bhatt",
+"rev": 1345468914,
+"asof": "2026-03-26",
+"known": "Gandhian who organised the first Chipko protests"
+},
+{
 "id": "chandra-bhanu-gupta",
 "name": "Chandra Bhanu Gupta",
 "born": "1902-07-14",
@@ -2582,6 +2977,24 @@
 "img": "/img/people/charanjit-singh-channi.webp"
 },
 {
+"id": "charu-majumdar",
+"name": "Charu Majumdar",
+"born": "1918-05-15",
+"birthPlace": "Siliguri, Bengal Presidency, British India",
+"died": "1972-07-28",
+"deathPlace": "Calcutta, West Bengal, India",
+"edu": "University of Calcutta Siliguri College Pabna Edward College",
+"desc": "Indian Naxalite politician (1918–1972)",
+"article": "Charu Majumdar",
+"rev": 1351532770,
+"asof": "2026-04-28",
+"partyText": [
+"Communist Party of India (Marxist-Leninist)"
+],
+"known": "Founder of the CPI (Marxist–Leninist)",
+"img": "/img/people/charu-majumdar.webp"
+},
+{
 "id": "chaudhary-randhir-singh",
 "name": "Chaudhary Randhir Singh",
 "desc": "Indian freedom fighter and politician",
@@ -2658,6 +3071,22 @@
 "Indian National Congress",
 "Communist Party of India"
 ]
+},
+{
+"id": "chirag-paswan",
+"name": "Chirag Paswan",
+"born": "1982-10-31",
+"birthPlace": "Delhi, India",
+"desc": "Indian politician (born 1982)",
+"article": "Chirag Paswan",
+"rev": 1353561539,
+"asof": "2026-05-11",
+"partyText": [
+"Lok Janshakti Party (Ram Vilas)",
+"Lok Janshakti Party (till 2021)"
+],
+"known": "Leader of the Lok Janshakti Party (Ram Vilas) and Union minister",
+"img": "/img/people/chirag-paswan.webp"
 },
 {
 "id": "chittatosh-mookerjee",
@@ -2789,8 +3218,53 @@
 "name": "D. P. Gupta"
 },
 {
+"id": "d-r-gadgil",
+"name": "D. R. Gadgil",
+"born": "1901-04-10",
+"birthPlace": "Nasik, Maharashtra, British India",
+"died": "1971-05-03",
+"deathPlace": "India",
+"desc": "Indian economist and institution builder (1901–1971)",
+"article": "Dhananjay Ramchandra Gadgil",
+"rev": 1345266012,
+"asof": "2026-03-25",
+"known": "Economist whose formula shared plan money among the states",
+"img": "/img/people/d-r-gadgil.webp"
+},
+{
 "id": "d-r-kohli",
 "name": "D. R. Kohli"
+},
+{
+"id": "d-raja",
+"name": "D. Raja",
+"born": "1949-06-03",
+"birthPlace": "Chithathoor, North Arcot district, Madras Province, Dominion of India (now Vellore District, Tamil Nadu, India)",
+"edu": "Bachelor of Science",
+"desc": "General secretary of the Communist party of India",
+"article": "D. Raja",
+"rev": 1350435918,
+"asof": "2026-04-21",
+"partyText": [
+"Communist Party of India"
+],
+"known": "General secretary of the CPI since 2019",
+"img": "/img/people/d-raja.webp"
+},
+{
+"id": "d-s-kothari",
+"name": "D. S. Kothari",
+"born": "1906-07-06",
+"birthPlace": "Udaipur, Rajasthan, India",
+"died": "1993-02-04",
+"deathPlace": "Delhi, India",
+"awards": "Padma Bhushan (1962) Padma Vibhushan (1973)",
+"desc": "Indian physicist (1906–1993)",
+"article": "Daulat Singh Kothari",
+"rev": 1337128229,
+"asof": "2026-02-07",
+"known": "Scientist who chaired the education commission of 1964–66",
+"img": "/img/people/d-s-kothari.webp"
 },
 {
 "id": "d-y-patil",
@@ -2807,6 +3281,19 @@
 "Nationalist Congress Party (2018–present) Indian National Congress (until 2018)"
 ],
 "img": "/img/people/d-y-patil.webp"
+},
+{
+"id": "dakshayani-velayudhan",
+"name": "Dakshayani Velayudhan",
+"born": "1912-07-04",
+"birthPlace": "Mulavukad, Kingdom of Cochin, British Raj (now Eranakulam district, Kerala)",
+"died": "1978-07-20",
+"edu": "Teachers' training course, Madras University",
+"desc": "Indian politician",
+"article": "Dakshayani Velayudhan",
+"rev": 1350938913,
+"asof": "2026-04-24",
+"known": "The only Dalit woman in the Constituent Assembly"
 },
 {
 "id": "damodar-das",
@@ -2891,6 +3378,38 @@
 ]
 },
 {
+"id": "datta-samant",
+"name": "Datta Samant",
+"born": "1932-11-21",
+"birthPlace": "Devbag, Sindhudurg district, Maharashtra",
+"died": "1997-01-16",
+"deathPlace": "Mumbai",
+"desc": "Indian politician and trade union leader",
+"article": "Dutta Samant",
+"rev": 1348951989,
+"asof": "2026-04-15",
+"partyText": [
+"Independent"
+],
+"known": "Trade union leader of the Bombay textile strike of 1982"
+},
+{
+"id": "dattopant-thengadi",
+"name": "Dattopant Thengadi",
+"born": "1920-11-10",
+"birthPlace": "Arvi town, Wardha District, Maharashtra, British India",
+"died": "2004-10-14",
+"deathPlace": "Pune, Maharashtra, Republic of India",
+"edu": "Morris College",
+"awards": "Awarded the Padma Bhushan, but he declined to accept it.",
+"desc": "Indian Social Activist",
+"article": "Dattopant Thengadi",
+"rev": 1336880753,
+"asof": "2026-02-06",
+"known": "Founder of the Bharatiya Mazdoor Sangh",
+"img": "/img/people/dattopant-thengadi.webp"
+},
+{
 "id": "dayanand-bandodkar",
 "name": "Dayanand Bandodkar",
 "born": "1911-03-12",
@@ -2904,6 +3423,23 @@
 "partyText": [
 "Maharashtrawadi Gomantak Party (1963–1973)"
 ]
+},
+{
+"id": "deendayal-upadhyaya",
+"name": "Deendayal Upadhyaya",
+"born": "1916-09-25",
+"died": "1968-02-11",
+"deathPlace": "Mughalsarai, Uttar Pradesh, India",
+"edu": "Sanatan Dharma College, Kanpur, Agra University (BA)",
+"desc": "Indian thinker and former leader of the political party Bharatiya Jana Sangh",
+"article": "Deendayal Upadhyaya",
+"rev": 1350868264,
+"asof": "2026-04-24",
+"partyText": [
+"Bharatiya Jana Sangh"
+],
+"known": "Jana Sangh leader who set out integral humanism",
+"img": "/img/people/deendayal-upadhyaya.webp"
 },
 {
 "id": "deep-narayan-singh",
@@ -3078,6 +3614,22 @@
 "img": "/img/people/dharma-vira.webp"
 },
 {
+"id": "dharmendra-pradhan",
+"name": "Dharmendra Pradhan",
+"born": "1969-06-26",
+"birthPlace": "Talcher, Odisha, India",
+"edu": "Utkal University (MA)",
+"desc": "Indian politician (born 1969)",
+"article": "Dharmendra Pradhan",
+"rev": 1353821066,
+"asof": "2026-05-12",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Education Minister from 2021 until he resigned in July 2026",
+"img": "/img/people/dharmendra-pradhan.webp"
+},
+{
 "id": "digambar-kamat",
 "name": "Digambar Kamat",
 "born": "1954-03-08",
@@ -3249,6 +3801,22 @@
 "img": "/img/people/droupadi-murmu.webp"
 },
 {
+"id": "durgabai-deshmukh",
+"name": "Durgabai Deshmukh",
+"born": "1909-07-15",
+"birthPlace": "Rajahmundry, Madras Presidency, British India (now Andhra Pradesh, India)",
+"died": "1981-05-09",
+"deathPlace": "Narasannapeta, Andhra Pradesh, India",
+"edu": "Madras University",
+"awards": "Padma Vibhushan",
+"desc": "Indian freedom fighter, lawyer, and politician",
+"article": "Durgabai Deshmukh",
+"rev": 1353605819,
+"asof": "2026-05-11",
+"known": "Member of the Constituent Assembly and first chair of the Central Social Welfare Board",
+"img": "/img/people/durgabai-deshmukh.webp"
+},
+{
 "id": "dushyant-kumar-gautam",
 "name": "Dushyant Kumar Gautam",
 "born": "1957-12-29",
@@ -3396,6 +3964,22 @@
 "img": "/img/people/eknath-shinde.webp"
 },
 {
+"id": "ela-bhatt",
+"name": "Ela Bhatt",
+"born": "1933-09-07",
+"birthPlace": "Ahmedabad, Bombay Presidency, British India",
+"died": "2022-11-02",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "B.A., LL.B.; Diploma of Labor and Cooperatives",
+"awards": "Padma Shri, Padma Bhushan, Ramon Magsaysay Award, Right Livelihood Award, Niwano Peace Prize, Indira Gandhi Prize for Peace, Disarmament and Development",
+"desc": "Indian cooperative organiser (1933–2022)",
+"article": "Ela Bhatt",
+"rev": 1350892817,
+"asof": "2026-04-24",
+"known": "Founder of the Self-Employed Women’s Association",
+"img": "/img/people/ela-bhatt.webp"
+},
+{
 "id": "fakhruddin-ali-ahmed",
 "name": "Fakhruddin Ali Ahmed",
 "born": "1905-05-13",
@@ -3432,6 +4016,22 @@
 "name": "Farooq Khan"
 },
 {
+"id": "fateh-singh",
+"name": "Fateh Singh",
+"born": "1911-10-27",
+"birthPlace": "Badiala, Punjab (British India)",
+"died": "1972-10-30",
+"deathPlace": "Amritsar, Punjab (India)",
+"desc": "Sikh leader (1911–1972)",
+"article": "Fateh Singh (Sikh leader)",
+"rev": 1346620170,
+"asof": "2026-04-01",
+"partyText": [
+"Shiromani Akali Dal"
+],
+"known": "Akali leader of the campaign for a Punjabi-speaking state"
+},
+{
 "id": "fathima-beevi",
 "name": "Fathima Beevi",
 "born": "1927-04-30",
@@ -3443,6 +4043,24 @@
 "article": "Fathima Beevi",
 "rev": 1352126888,
 "asof": "2026-05-02"
+},
+{
+"id": "feroze-gandhi",
+"name": "Feroze Gandhi",
+"born": "1912-09-12",
+"birthPlace": "Bombay, Bombay Presidency, British India (now Mumbai, Maharashtra, India)",
+"died": "1960-09-08",
+"deathPlace": "New Delhi, India",
+"edu": "Ewing Christian College (dropped out)",
+"desc": "Indian independence activist, politician and journalist (1912 – 1960)",
+"article": "Feroze Gandhi",
+"rev": 1351764257,
+"asof": "2026-04-30",
+"partyText": [
+"Indian National Congress"
+],
+"known": "MP whose questions exposed the Mundhra affair",
+"img": "/img/people/feroze-gandhi.webp"
 },
 {
 "id": "flinder-anderson-khonglam",
@@ -3473,6 +4091,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/francisco-sardinha.webp"
+},
+{
+"id": "frank-anthony",
+"name": "Frank Anthony",
+"born": "1908-09-25",
+"birthPlace": "Jubblepore, Central Provinces and Berar, British India (Present-day Jabalpur, Madhya Pradesh, India)",
+"died": "1993-12-03",
+"deathPlace": "New Delhi, NCT of Delhi, India",
+"edu": "Nagpur University",
+"desc": "Indian politician (1908–1993)",
+"article": "Frank Anthony",
+"rev": 1337143070,
+"asof": "2026-02-07",
+"known": "Spokesman for the Anglo-Indian community in Parliament for four decades",
+"img": "/img/people/frank-anthony.webp"
 },
 {
 "id": "g-c-murmu",
@@ -3617,6 +4250,36 @@
 "article": "Gati Krushna Misra",
 "rev": 1350158916,
 "asof": "2026-04-20"
+},
+{
+"id": "gaura-devi",
+"name": "Gaura Devi",
+"born": "1925",
+"birthPlace": "Lata, Chamoli, Uttarakhand, India",
+"died": "1991-07-04",
+"deathPlace": "Aged 66",
+"desc": "Indian activist (1925–1991)",
+"article": "Gaura Devi",
+"rev": 1337145181,
+"asof": "2026-02-07",
+"known": "Village leader who stopped the felling at Reni in 1974"
+},
+{
+"id": "geeta-mukherjee",
+"name": "Geeta Mukherjee",
+"born": "1924-01-08",
+"birthPlace": "Calcutta, Bengal Presidency, British India",
+"died": "2000-03-04",
+"deathPlace": "New Delhi, India",
+"edu": "University of Calcutta Ashutosh College (B.A.)",
+"desc": "Indian politician",
+"article": "Geeta Mukherjee",
+"rev": 1351631181,
+"asof": "2026-04-29",
+"partyText": [
+"Communist Party of India"
+],
+"known": "CPI member who led the committee on women’s reservation in 1996"
 },
 {
 "id": "gegong-apang",
@@ -4217,6 +4880,24 @@
 ]
 },
 {
+"id": "h-n-kunzru",
+"name": "H. N. Kunzru",
+"born": "1887-10-01",
+"birthPlace": "Allahabad",
+"edu": "Agra College, London School of Economics",
+"awards": "Bharat Ratna (1968) refused to accept",
+"desc": "Indian politician (1887–1978)",
+"article": "H. N. Kunzru",
+"rev": 1349895599,
+"asof": "2026-04-19",
+"partyText": [
+"Independent",
+"National Liberal Federation"
+],
+"known": "Member of the States Reorganisation Commission",
+"img": "/img/people/h-n-kunzru.webp"
+},
+{
 "id": "h-r-bhardwaj",
 "name": "H. R. Bhardwaj",
 "born": "1939-05-16",
@@ -4231,6 +4912,20 @@
 "Indian National Congress"
 ],
 "img": "/img/people/h-r-bhardwaj.webp"
+},
+{
+"id": "h-r-khanna",
+"name": "H. R. Khanna",
+"born": "1912-07-03",
+"birthPlace": "Amritsar, Punjab, British India",
+"died": "2008-02-25",
+"deathPlace": "New Delhi, India",
+"edu": "Panjab University",
+"desc": "Indian judge (1912–2008)",
+"article": "Hans Raj Khanna",
+"rev": 1350649689,
+"asof": "2026-04-23",
+"known": "The judge who dissented in the Emergency detention case"
 },
 {
 "id": "h-rajesh-prasad",
@@ -4250,8 +4945,27 @@
 "img": "/img/people/hafiz-mohamad-ibrahim.webp"
 },
 {
+"id": "hansa-mehta",
+"name": "Hansa Mehta",
+"known": "Member of the Constituent Assembly who worked on the Universal Declaration of Human Rights"
+},
+{
 "id": "har-swarup-singh",
 "name": "Har Swarup Singh"
+},
+{
+"id": "harchand-singh-longowal",
+"name": "Harchand Singh Longowal",
+"born": "1932-01-02",
+"birthPlace": "Gidariani, Patiala State, British India",
+"died": "1985-08-20",
+"deathPlace": "Sherpur, Punjab, India",
+"desc": "Indian politician (1932–1985)",
+"article": "Harchand Singh Longowal",
+"rev": 1337147904,
+"asof": "2026-02-07",
+"known": "Akali president who signed the Punjab accord of 1985",
+"img": "/img/people/harchand-singh-longowal.webp"
 },
 {
 "id": "harcharan-singh-brar",
@@ -4338,6 +5052,19 @@
 "article": "Hari Sharma",
 "rev": 1347066973,
 "asof": "2026-04-04"
+},
+{
+"id": "hari-singh",
+"name": "Hari Singh",
+"born": "1895-09",
+"birthPlace": "Jammu, Jammu and Kashmir, British India (now Jammu and Kashmir, India)",
+"died": "1961-04-26",
+"deathPlace": "Bombay, Maharashtra, India (now Mumbai)",
+"desc": "Maharaja of Jammu and Kashmir from 1925 to 1952",
+"article": "Hari Singh",
+"rev": 1345307020,
+"asof": "2026-03-25",
+"known": "Last ruling Maharaja of Jammu and Kashmir"
 },
 {
 "id": "hari-vinayak-pataskar",
@@ -4446,6 +5173,73 @@
 "img": "/img/people/harivansh-narayan-singh.webp"
 },
 {
+"id": "harkishan-singh-surjeet",
+"name": "Harkishan Singh Surjeet",
+"born": "1916-03-23",
+"birthPlace": "Bundala, Punjab, British India",
+"died": "2008-08-01",
+"deathPlace": "Noida, Uttar Pradesh, India",
+"desc": "Indian Communist politician (1916-2008)",
+"article": "Harkishan Singh Surjeet",
+"rev": 1350667801,
+"asof": "2026-04-23",
+"partyText": [
+"Communist Party of India (Marxist)"
+],
+"known": "General secretary of the CPI(M), 1992–2005",
+"img": "/img/people/harkishan-singh-surjeet.webp"
+},
+{
+"id": "harsh-vardhan",
+"name": "Harsh Vardhan",
+"born": "1954-12-13",
+"birthPlace": "Delhi, India",
+"edu": "Zakir Husain College, Delhi Ganesh Shankar Vidyarthi Memorial Medical College (MBBS) and (MS)",
+"desc": "Indian politician (born 1954)",
+"article": "Harsh Vardhan (Delhi politician)",
+"rev": 1350001164,
+"asof": "2026-04-19",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union Health Minister in the first year of Covid-19",
+"img": "/img/people/harsh-vardhan.webp"
+},
+{
+"id": "harsimrat-kaur-badal",
+"name": "Harsimrat Kaur Badal",
+"born": "1966-07-25",
+"birthPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician (born 1966)",
+"article": "Harsimrat Kaur Badal",
+"rev": 1353359557,
+"asof": "2026-05-09",
+"partyText": [
+"Shiromani Akali Dal",
+"National Democratic Alliance (1998-2020)"
+],
+"known": "Union minister who resigned over the farm Bills in 2020",
+"img": "/img/people/harsimrat-kaur-badal.webp"
+},
+{
+"id": "hasrat-mohani",
+"name": "Hasrat Mohani",
+"born": "1875-01-01",
+"birthPlace": "Mohan, North-Western Provinces, British India (Present-day Uttar Pradesh, India)",
+"died": "1951-05-13",
+"deathPlace": "Lucknow, Uttar Pradesh, India",
+"edu": "Muhammadan Anglo-Oriental College (BA) in 1903",
+"desc": "Indian freedom fighter and poet of the Urdu language",
+"article": "Hasrat Mohani",
+"rev": 1352220689,
+"asof": "2026-05-02",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Poet and member of the Constituent Assembly who refused to sign the Constitution",
+"img": "/img/people/hasrat-mohani.webp"
+},
+{
 "id": "hemananda-biswal",
 "name": "Hemananda Biswal",
 "born": "1939-12-01",
@@ -4547,6 +5341,22 @@
 ]
 },
 {
+"id": "hiren-mukerjee",
+"name": "Hiren Mukerjee",
+"born": "1907-11-23",
+"birthPlace": "Kolkata, Bengal Presidency British India",
+"died": "2004-07-30",
+"desc": "Indian politician (1907–2004)",
+"article": "Hirendranath Mukherjee",
+"rev": 1351744373,
+"asof": "2026-04-29",
+"partyText": [
+"Communist Party of India"
+],
+"known": "CPI member and orator in the Lok Sabha from 1952 to 1977",
+"img": "/img/people/hiren-mukerjee.webp"
+},
+{
 "id": "hirubhai-m-patel",
 "name": "Hirubhai M. Patel",
 "born": "1904-08-27",
@@ -4609,6 +5419,22 @@
 "partyText": [
 "Naga Nationalist Organization Indian National Congress (until 1994) Bharatiya Janata Party (from 1999)"
 ]
+},
+{
+"id": "homi-j-bhabha",
+"name": "Homi J. Bhabha",
+"born": "1909-10-30",
+"birthPlace": "Bombay, Bombay Presidency, British India (Present-day Mumbai, Maharashtra, India)",
+"died": "1966-01-24",
+"deathPlace": "Mont Blanc massif, France",
+"edu": "University of Cambridge (BA, PhD)",
+"awards": "Adams Prize (1942) Padma Bhushan (1954) Fellow of the Royal Society",
+"desc": "Indian nuclear physicist (1909–1966)",
+"article": "Homi J. Bhabha",
+"rev": 1353101147,
+"asof": "2026-05-08",
+"known": "Physicist who founded India’s atomic energy programme",
+"img": "/img/people/homi-j-bhabha.webp"
 },
 {
 "id": "homi-j-h-taleyarkhan",
@@ -4712,6 +5538,21 @@
 "img": "/img/people/indrajit-gupta.webp"
 },
 {
+"id": "indulal-yagnik",
+"name": "Indulal Yagnik",
+"born": "1892-02-22",
+"birthPlace": "Nadiad, Bombay Presidency, British India",
+"died": "1972-07-17",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "B.A., LL.B.",
+"desc": "Indian activist and Member of Parliament (1892-1972)",
+"article": "Indulal Yagnik",
+"rev": 1330418753,
+"asof": "2025-12-31",
+"known": "Leader of the Mahagujarat movement",
+"img": "/img/people/indulal-yagnik.webp"
+},
+{
 "id": "iqbal-singh",
 "name": "Iqbal Singh",
 "born": "1945-06-04",
@@ -4725,8 +5566,52 @@
 ]
 },
 {
+"id": "irom-chanu-sharmila",
+"name": "Irom Chanu Sharmila",
+"born": "1972-03-14",
+"birthPlace": "Kongpal, Imphal, Manipur, India",
+"awards": "Gwangju Prize for Human Rights",
+"desc": "Indian civil rights activist",
+"article": "Irom Sharmila Chanu",
+"rev": 1350817262,
+"asof": "2026-04-24",
+"known": "Activist who fasted for sixteen years against the AFSPA",
+"img": "/img/people/irom-chanu-sharmila.webp"
+},
+{
+"id": "isak-chishi-swu",
+"name": "Isak Chishi Swu",
+"born": "1929-11-11",
+"birthPlace": "Chishilimi village, Zunheboto District, Nagaland, India",
+"died": "2016-06-28",
+"deathPlace": "New Delhi, India",
+"desc": "Indian militant and political leader (1929–2016)",
+"article": "Isak Chishi Swu",
+"rev": 1352154575,
+"asof": "2026-05-02",
+"known": "Chairman of the NSCN (I-M)"
+},
+{
 "id": "ishwari-prasad-gupta",
 "name": "Ishwari Prasad Gupta"
+},
+{
+"id": "j-b-kripalani",
+"name": "J. B. Kripalani",
+"born": "1888-11-11",
+"birthPlace": "Hyderabad, Bombay Presidency, British India (now Sindh, Pakistan)",
+"died": "1982-03-19",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "Wilson College, Fergusson College, Bombay University",
+"desc": "Indian politician (1888-1982)",
+"article": "J. B. Kripalani",
+"rev": 1350735337,
+"asof": "2026-04-23",
+"partyText": [
+"Indian National Congress, Praja Socialist Party Kisan Mazdoor Praja Party Swatantra Party"
+],
+"known": "Congress president in 1947 and later an opposition leader",
+"img": "/img/people/j-b-kripalani.webp"
 },
 {
 "id": "j-c-agrawal",
@@ -5009,6 +5894,40 @@
 "img": "/img/people/jaipal-reddy.webp"
 },
 {
+"id": "jaipal-singh-munda",
+"name": "Jaipal Singh Munda",
+"born": "1903-01-03",
+"birthPlace": "Takra Pahantoli, Ranchi, Bengal presidency, British India (now Khunti district, Jharkhand)",
+"died": "1970-03-20",
+"deathPlace": "New Delhi, India",
+"edu": "Bachelor of Economics",
+"desc": "Indian politician, writer, and sportsman (1903–1970)",
+"article": "Jaipal Singh Munda",
+"rev": 1349154773,
+"asof": "2026-04-16",
+"partyText": [
+"Indian National Congress (1963–1970) Jharkhand Party (1949/1950–1963)",
+"Adivasi Mahasabha (1939–1949/1950)"
+],
+"known": "Hockey captain, member of the Constituent Assembly and founder of the Jharkhand Party"
+},
+{
+"id": "jairam-ramesh",
+"name": "Jairam Ramesh",
+"born": "1954-04-09",
+"birthPlace": "Chikmagalur, Mysore State, India (now in Karnataka, India)",
+"edu": "IIT Bombay (B.Tech.) Carnegie Mellon University (M.S.)",
+"desc": "Indian politician",
+"article": "Jairam Ramesh",
+"rev": 1348625211,
+"asof": "2026-04-13",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister for environment and rural development",
+"img": "/img/people/jairam-ramesh.webp"
+},
+{
 "id": "jairamdas-daulatram",
 "name": "Jairamdas Daulatram",
 "born": "1891-07-21",
@@ -5095,6 +6014,19 @@
 "img": "/img/people/jarbom-gamlin.webp"
 },
 {
+"id": "jarnail-singh-bhindranwale",
+"name": "Jarnail Singh Bhindranwale",
+"born": "1947-06-02",
+"birthPlace": "Rode, Moga, Punjab Province, British India (now Punjab, India)",
+"died": "1984-06-06",
+"deathPlace": "Akal Takht, Amritsar, Punjab, India",
+"desc": "Figure in the Sikh Khalistan movement (1947–1984)",
+"article": "Jarnail Singh Bhindranwale",
+"rev": 1326600586,
+"asof": "2025-12-09",
+"known": "Leader of the Damdami Taksal, killed at the Golden Temple in 1984"
+},
+{
 "id": "jaswant-singh",
 "name": "Jaswant Singh",
 "born": "1938-01-03",
@@ -5162,6 +6094,37 @@
 "asof": "2026-03-14"
 },
 {
+"id": "jayaprakash-narayan",
+"name": "Jayaprakash Narayan",
+"born": "1902-10-11",
+"birthPlace": "Sitab Diara, Chhapra district, Bengal Presidency, British India (now in Ballia district, Uttar Pradesh, India)",
+"died": "1979-10-08",
+"deathPlace": "Patna, Bihar, India",
+"edu": "University of Wisconsin (M.A., sociology) Ohio State University (B. A., behavioural science) University of Iowa (CHE, discontinued) U.C. Berkeley (chemistry, discontinued)",
+"awards": "Ramon Magsaysay Award (1965)",
+"desc": "Indian independence activist (1902–1979)",
+"article": "Jayaprakash Narayan",
+"rev": 1353500409,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress Janata Party"
+],
+"known": "Socialist leader whose movement opposed Indira Gandhi in 1974–75",
+"img": "/img/people/jayaprakash-narayan.webp"
+},
+{
+"id": "jean-dreze",
+"name": "Jean Drèze",
+"born": "1959-01-22",
+"birthPlace": "Leuven, Brabant, Belgian Empire (now in Flemish Brabant, Belgium)",
+"edu": "University of Essex (BA) Indian Statistical Institute (PhD)",
+"desc": "Belgian-Indian economist (born 1959)",
+"article": "Jean Drèze",
+"rev": 1338989274,
+"asof": "2026-02-18",
+"known": "Economist who helped draft the employment guarantee law"
+},
+{
 "id": "jishnu-dev-varma",
 "name": "Jishnu Dev Varma",
 "born": "1957-08-15",
@@ -5190,6 +6153,11 @@
 "JD(U) (2005—2015) RJD (1996—2004) JD (1990—1996) INC (1980—1990)"
 ],
 "img": "/img/people/jitan-ram-manjhi.webp"
+},
+{
+"id": "jitendra-singh",
+"name": "Jitendra Singh",
+"known": "Minister of state in the Prime Minister’s Office"
 },
 {
 "id": "jivraj-narayan-mehta",
@@ -5424,6 +6392,19 @@
 "img": "/img/people/k-g-balakrishnan.webp"
 },
 {
+"id": "k-g-kannabiran",
+"name": "K. G. Kannabiran",
+"born": "1929-11-09",
+"birthPlace": "Madura, Madras Presidency, British India (now Madurai, Tamil Nadu, India)",
+"died": "2010-12-30",
+"deathPlace": "Hyderabad, Andhra Pradesh (now in Telangana), India",
+"desc": "Indian human rights activist and lawyer",
+"article": "K. G. Kannabiran",
+"rev": 1337762865,
+"asof": "2026-02-11",
+"known": "Civil liberties lawyer"
+},
+{
 "id": "k-k-venugopal",
 "name": "K. K. Venugopal",
 "born": "1931-09-06",
@@ -5511,6 +6492,20 @@
 "Indian National Congress"
 ],
 "img": "/img/people/k-m-chandy.webp"
+},
+{
+"id": "k-m-panikkar",
+"name": "K. M. Panikkar",
+"born": "1895-06-03",
+"birthPlace": "Travancore (Modern day Kerala, India)",
+"died": "1963-12-10",
+"deathPlace": "Mysore, Karnataka, India",
+"edu": "Madras Christian College University of Oxford",
+"desc": "Indian author and diplomat (1895-1963)",
+"article": "K. M. Panikkar",
+"rev": 1345052050,
+"asof": "2026-03-24",
+"known": "Historian, diplomat and member of the States Reorganisation Commission"
 },
 {
 "id": "k-parasaran",
@@ -5610,6 +6605,16 @@
 "Indian National Congress"
 ],
 "img": "/img/people/k-sankaranarayanan.webp"
+},
+{
+"id": "k-t-shah",
+"name": "K. T. Shah",
+"desc": "Indian economist, advocate and socialist (1888–1953)",
+"article": "K. T. Shah",
+"rev": 1344460680,
+"asof": "2026-03-20",
+"known": "Economist who asked the Constituent Assembly to add the word “socialist”",
+"img": "/img/people/k-t-shah.webp"
 },
 {
 "id": "k-v-krishna-rao",
@@ -5816,6 +6821,22 @@
 "img": "/img/people/kamal-nath.webp"
 },
 {
+"id": "kamaladevi-chattopadhyay",
+"name": "Kamaladevi Chattopadhyay",
+"born": "1903-04-03",
+"birthPlace": "Mangalore, Madras Presidency (now Karnataka), British India",
+"died": "1988-10-29",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "Queen Mary's College, Bedford College (London)",
+"awards": "Ramon Magsaysay Award (1966) Padma Bhushan (1955) Padma Vibhushan (1987)",
+"desc": "Indian freedom fighter (1903–1988)",
+"article": "Kamaladevi Chattopadhyay",
+"rev": 1351492640,
+"asof": "2026-04-28",
+"known": "Socialist and founder of cooperative and craft institutions",
+"img": "/img/people/kamaladevi-chattopadhyay.webp"
+},
+{
 "id": "kamalapati-tripathi",
 "name": "Kamalapati Tripathi",
 "born": "1905-09-03",
@@ -5878,6 +6899,52 @@
 "Swaraj Party, Indian National Congress, Swatantra Party, Jan Sangh"
 ],
 "img": "/img/people/kanaiyalal-maneklal-munshi.webp"
+},
+{
+"id": "kanshi-ram",
+"name": "Kanshi Ram",
+"born": "1934-03-15",
+"birthPlace": "Rupnagar, Punjab, British India",
+"died": "2006-10-09",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician and social reformer (1934-2006)",
+"article": "Kanshi Ram",
+"rev": 1353502977,
+"asof": "2026-05-10",
+"partyText": [
+"Bahujan Samaj Party"
+],
+"known": "Founder of the Bahujan Samaj Party"
+},
+{
+"id": "kanu-sanyal",
+"name": "Kanu Sanyal",
+"born": "1932",
+"died": "2010-03-23",
+"desc": "Indian communist politician (1932-2010)",
+"article": "Kanu Sanyal",
+"rev": 1347348509,
+"asof": "2026-04-06",
+"partyText": [
+"Class Struggle Group Communist Party of India (Marxist-Leninist) (1969–1972)"
+],
+"known": "A leader of the Naxalbari uprising"
+},
+{
+"id": "kapil-sibal",
+"name": "Kapil Sibal",
+"born": "1948-08-08",
+"birthPlace": "Jalandhar, East Punjab, India",
+"edu": "St. Stephen's College, Delhi (B.A., M.A.) Faculty of Law, University of Delhi (LL.B.) Harvard Law School (LL.M.)",
+"desc": "Indian lawyer and politician (born 1948)",
+"article": "Kapil Sibal",
+"rev": 1353027519,
+"asof": "2026-05-07",
+"partyText": [
+"Independent (2022–present)",
+"Indian National Congress (2003–2022)"
+],
+"known": "Lawyer and former Union minister"
 },
 {
 "id": "kaptan-singh-solanki",
@@ -6049,6 +7116,18 @@
 ]
 },
 {
+"id": "kesavananda-bharati",
+"name": "Kesavananda Bharati",
+"born": "1940-12-09",
+"died": "2020-09-06",
+"deathPlace": "Kasaragod, Kerala, India",
+"desc": "Indian Shankaracharya (1940–2020)",
+"article": "Kesavananda Bharati",
+"rev": 1327349131,
+"asof": "2025-12-13",
+"known": "Head of the Edneer monastery, whose case produced the basic structure doctrine"
+},
+{
 "id": "keshari-nath-tripathi",
 "name": "Keshari Nath Tripathi",
 "born": "1934-11-10",
@@ -6179,6 +7258,22 @@
 "img": "/img/people/kiran-kumar-reddy.webp"
 },
 {
+"id": "kiren-rijiju",
+"name": "Kiren Rijiju",
+"born": "1971-11-19",
+"birthPlace": "Nafra, Arunachal Pradesh, India",
+"edu": "B.A., LL.B",
+"desc": "Indian politician (born 1971)",
+"article": "Kiren Rijiju",
+"rev": 1352857563,
+"asof": "2026-05-06",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister for parliamentary affairs",
+"img": "/img/people/kiren-rijiju.webp"
+},
+{
 "id": "kishinchand-gobindram-badlani",
 "name": "Kishinchand Gobindram Badlani"
 },
@@ -6229,6 +7324,19 @@
 "article": "Konda Madhava Reddy",
 "rev": 1346120103,
 "asof": "2026-03-30"
+},
+{
+"id": "kondapalli-seetharamaiah",
+"name": "Kondapalli Seetharamaiah",
+"born": "1914",
+"birthPlace": "Lingavaram, Andhra Pradesh, India",
+"died": "2002-04-12",
+"deathPlace": "Vijayawada",
+"desc": "Founder of CPI (ML) People's war",
+"article": "Kondapalli Seetharamaiah",
+"rev": 1337184636,
+"asof": "2026-02-07",
+"known": "Founder of the People’s War Group"
 },
 {
 "id": "konijeti-rosaiah",
@@ -6440,6 +7548,25 @@
 "img": "/img/people/l-k-advani.webp"
 },
 {
+"id": "l-m-singhvi",
+"name": "L. M. Singhvi",
+"born": "1931-11-09",
+"birthPlace": "Jodhpur, Jodhpur State, British India",
+"died": "2007-10-06",
+"deathPlace": "New Delhi, India",
+"edu": "Allahabad University (BA) Jaipur University (LLB, MA) Harvard University (LLM) Cornell University (LL.D)",
+"desc": "Indian jurist, parliamentarian, scholar, writer and diplomat",
+"article": "Laxmi Mall Singhvi",
+"rev": 1349560222,
+"asof": "2026-04-17",
+"partyText": [
+"Bharatiya Janata Party",
+"Indian National Congress"
+],
+"known": "Jurist who coined the word Lokpal and chaired the 1986 committee on panchayats",
+"img": "/img/people/l-m-singhvi.webp"
+},
+{
 "id": "la-ganesan",
 "name": "La. Ganesan",
 "born": "1945-02-16",
@@ -6540,6 +7667,23 @@
 "img": "/img/people/lal-thanhawla.webp"
 },
 {
+"id": "lala-lajpat-rai",
+"name": "Lala Lajpat Rai",
+"born": "1865-01-28",
+"birthPlace": "Dhudike, Punjab, British India (now Punjab, India)",
+"died": "1928-11-17",
+"deathPlace": "Lahore, Punjab, British India (now Punjab, Pakistan)",
+"desc": "Indian nationalist politician and independence activist (1865–1928)",
+"article": "Lala Lajpat Rai",
+"rev": 1352271795,
+"asof": "2026-05-03",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress leader and first president of the AITUC",
+"img": "/img/people/lala-lajpat-rai.webp"
+},
+{
 "id": "laldenga",
 "name": "Laldenga",
 "born": "1927-06-11",
@@ -6580,6 +7724,24 @@
 "article": "Lalit Mohan Sharma",
 "rev": 1352962919,
 "asof": "2026-05-07"
+},
+{
+"id": "lalit-narayan-mishra",
+"name": "Lalit Narayan Mishra",
+"born": "1923-02-02",
+"birthPlace": "Basanpatti, Supaul District, Bihar and Orissa, British India",
+"died": "1975-01-03",
+"deathPlace": "Samastipur, Bihar, India",
+"edu": "Master of Arts",
+"desc": "Indian politician (1923–1975)",
+"article": "Lalit Narayan Mishra",
+"rev": 1351303493,
+"asof": "2026-04-27",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Railway Minister killed by a bomb in January 1975",
+"img": "/img/people/lalit-narayan-mishra.webp"
 },
 {
 "id": "lalji-tandon",
@@ -6740,6 +7902,20 @@
 "Indian National Congress"
 ],
 "img": "/img/people/m-a-ayyangar.webp"
+},
+{
+"id": "m-a-baby",
+"name": "M. A. Baby",
+"born": "1954-04-05",
+"desc": "Indian politician",
+"article": "M. A. Baby",
+"rev": 1350048633,
+"asof": "2026-04-20",
+"partyText": [
+"Communist Party of India (Marxist)"
+],
+"known": "General secretary of the CPI(M) since 2025",
+"img": "/img/people/m-a-baby.webp"
 },
 {
 "id": "m-bhaktavatsalam",
@@ -6944,6 +8120,24 @@
 "asof": "2026-02-08"
 },
 {
+"id": "m-n-roy",
+"name": "M. N. Roy",
+"born": "1887-03-21",
+"birthPlace": "Arbelia, Bengal Presidency, British India (now West Bengal, India)",
+"died": "1954-01-25",
+"deathPlace": "Dehradun, Uttar Pradesh, India",
+"edu": "Jadavpur University, Communist University of the Toilers of the East",
+"desc": "Indian revolutionary and political theorist (1887–1954)",
+"article": "M. N. Roy",
+"rev": 1351744387,
+"asof": "2026-04-29",
+"partyText": [
+"Jugantar, Communist Party of India, Mexican Communist Party, Radical Democratic Party"
+],
+"known": "Revolutionary and founder of radical humanism",
+"img": "/img/people/m-n-roy.webp"
+},
+{
 "id": "m-n-venkatachaliah",
 "name": "M. N. Venkatachaliah",
 "born": "1929-10-25",
@@ -7018,6 +8212,21 @@
 "img": "/img/people/m-s-gill.webp"
 },
 {
+"id": "m-s-golwalkar",
+"name": "M. S. Golwalkar",
+"born": "1906-02-19",
+"birthPlace": "Ramtek, Central Provinces and Berar, British India",
+"died": "1973-06-05",
+"deathPlace": "Nagpur, Maharashtra, India",
+"edu": "BSc, MSc, LL.B.",
+"desc": "2nd head of Rashtriya Swayamsevak Sangh (1906–1973)",
+"article": "M. S. Golwalkar",
+"rev": 1351893685,
+"asof": "2026-04-30",
+"known": "Head of the RSS from 1940 to 1973",
+"img": "/img/people/m-s-golwalkar.webp"
+},
+{
 "id": "m-s-gurupadaswamy",
 "name": "M. S. Gurupadaswamy",
 "born": "1924-08-07",
@@ -7033,6 +8242,22 @@
 "Janata Dal",
 "Janata Party Indian National Congress Kisan Mazdoor Praja Party"
 ]
+},
+{
+"id": "m-s-swaminathan",
+"name": "M. S. Swaminathan",
+"born": "1925-08-07",
+"birthPlace": "Kumbakonam, Tanjore District, Madras Presidency, British India (now Thanjavur, Tamil Nadu, India)",
+"died": "2023-09-28",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"edu": "University of Kerala (BSc)",
+"awards": "Padma Shri (1967)",
+"desc": "Indian agronomist (1925–2023)",
+"article": "M. S. Swaminathan",
+"rev": 1347260527,
+"asof": "2026-04-05",
+"known": "Plant scientist of the Green Revolution",
+"img": "/img/people/m-s-swaminathan.webp"
 },
 {
 "id": "m-thambidurai",
@@ -7156,6 +8381,16 @@
 "img": "/img/people/madhu-koda.webp"
 },
 {
+"id": "madhu-limaye",
+"name": "Madhu Limaye",
+"desc": "Indian socialist essayist and activist (1922-1995)",
+"article": "Madhu Limaye",
+"rev": 1353785844,
+"asof": "2026-05-12",
+"known": "Socialist parliamentarian",
+"img": "/img/people/madhu-limaye.webp"
+},
+{
 "id": "madhukar-dighe",
 "name": "Madhukar Dighe",
 "born": "1920-10-26",
@@ -7187,6 +8422,24 @@
 "img": "/img/people/mahamaya-prasad-sinha.webp"
 },
 {
+"id": "mahatma-gandhi",
+"name": "Mahatma Gandhi",
+"born": "1869-10-02",
+"birthPlace": "Porbandar, Kathiawar Agency, British Raj",
+"died": "1948-01-30",
+"deathPlace": "New Delhi, India",
+"edu": "Samaldas Arts College",
+"desc": "Indian independence activist (1869–1948)",
+"article": "Mahatma Gandhi",
+"rev": 1353176209,
+"asof": "2026-05-08",
+"partyText": [
+"Indian National Congress (1920–1934)"
+],
+"known": "Leader of the movement for independence",
+"img": "/img/people/mahatma-gandhi.webp"
+},
+{
 "id": "mahaveer-prasad",
 "name": "Mahaveer Prasad",
 "born": "1939-11-11",
@@ -7214,6 +8467,20 @@
 "rev": 1349293876,
 "asof": "2026-04-16",
 "img": "/img/people/mahendra-mohan-choudhry.webp"
+},
+{
+"id": "mahendra-singh-tikait",
+"name": "Mahendra Singh Tikait",
+"born": "1935-10-06",
+"birthPlace": "Sisauli, Uttar Pradesh, British India",
+"died": "2011-05-15",
+"deathPlace": "Muzaffarnagar, Uttar Pradesh, India",
+"desc": "Indian farmer rights activist (1935 –2011)",
+"article": "Mahendra Singh Tikait",
+"rev": 1337266811,
+"asof": "2026-02-08",
+"known": "Farmers’ leader from western Uttar Pradesh",
+"img": "/img/people/mahendra-singh-tikait.webp"
 },
 {
 "id": "mahipal-shastri",
@@ -7286,6 +8553,23 @@
 "rev": 1353877130,
 "asof": "2026-05-12",
 "img": "/img/people/man-singh-ii.webp"
+},
+{
+"id": "maneka-gandhi",
+"name": "Maneka Gandhi",
+"born": "1956-08-26",
+"birthPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician (born 1956)",
+"article": "Maneka Gandhi",
+"rev": 1348037234,
+"asof": "2026-04-10",
+"partyText": [
+"Bharatiya Janata Party (since 2004)",
+"Rashtriya Sanjay Manch (1983 – 1988)",
+"Janata Dal (1988 – 1998)"
+],
+"known": "Union minister whose passport case widened the right to liberty",
+"img": "/img/people/maneka-gandhi.webp"
 },
 {
 "id": "mangubhai-c-patel",
@@ -7440,6 +8724,22 @@
 "img": "/img/people/manoj-sinha.webp"
 },
 {
+"id": "mansukh-mandaviya",
+"name": "Mansukh Mandaviya",
+"born": "1972-06-01",
+"birthPlace": "Hanol, Gujarat, India",
+"edu": "M.A., Ph.D.",
+"desc": "Indian politician (born 1972)",
+"article": "Mansukh Mandaviya",
+"rev": 1350055717,
+"asof": "2026-04-20",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister for health and later for labour",
+"img": "/img/people/mansukh-mandaviya.webp"
+},
+{
 "id": "margaret-alva",
 "name": "Margaret Alva",
 "born": "1942-04-14",
@@ -7524,6 +8824,20 @@
 "Bahujan Samaj Party"
 ],
 "img": "/img/people/mayawati.webp"
+},
+{
+"id": "medha-patkar",
+"name": "Medha Patkar",
+"born": "1954-12-01",
+"birthPlace": "Bombay, Bombay State (now Maharashtra), India",
+"edu": "MA in Social work",
+"awards": "Right Livelihood Award",
+"desc": "Indian social activist",
+"article": "Medha Patkar",
+"rev": 1353363012,
+"asof": "2026-05-09",
+"known": "Leader of the Narmada Bachao Andolan",
+"img": "/img/people/medha-patkar.webp"
 },
 {
 "id": "mehar-singh-commodore",
@@ -7620,6 +8934,23 @@
 "article": "Milon K. Banerji",
 "rev": 1353012998,
 "asof": "2026-05-07"
+},
+{
+"id": "minoo-masani",
+"name": "Minoo Masani",
+"born": "1905-11-20",
+"birthPlace": "Mumbai, Maharashtra, India",
+"died": "1998-05-27",
+"deathPlace": "Mumbai, Maharashtra, India",
+"desc": "Indian politician (1905–1998)",
+"article": "Minoo Masani",
+"rev": 1350166258,
+"asof": "2026-04-20",
+"partyText": [
+"Swatantra Party",
+"Indian National Congress"
+],
+"known": "Liberal politician and a founder of the Swatantra Party"
 },
 {
 "id": "mirza-hameedullah-beg",
@@ -8242,6 +9573,38 @@
 "name": "Nakul Sen"
 },
 {
+"id": "namdeo-dhasal",
+"name": "Namdeo Dhasal",
+"born": "1949-02-15",
+"birthPlace": "Poona, Bombay Presidency, India",
+"died": "2014-01-15",
+"deathPlace": "Mumbai, India",
+"desc": "Indian writer",
+"article": "Namdeo Dhasal",
+"rev": 1349986978,
+"asof": "2026-04-19",
+"known": "Poet and a founder of the Dalit Panthers"
+},
+{
+"id": "nanaji-deshmukh",
+"name": "Nanaji Deshmukh",
+"born": "1916-10-11",
+"birthPlace": "Kadoli, Hyderabad State, British India (now Maharashtra, India)",
+"died": "2010-02-27",
+"deathPlace": "Chitrakoot, Madhya Pradesh, India",
+"edu": "Birla Institute of Technology and Science, Pilani",
+"awards": "Bharat Ratna (January 2019) Padma Vibhushan (1999)",
+"desc": "Indian social reformer (1916–2010)",
+"article": "Nanaji Deshmukh",
+"rev": 1348208447,
+"asof": "2026-04-11",
+"partyText": [
+"Bharatiya Jana Sangh"
+],
+"known": "Jana Sangh organiser and rural development worker",
+"img": "/img/people/nanaji-deshmukh.webp"
+},
+{
 "id": "nand-kishore-yadav",
 "name": "Nand Kishore Yadav",
 "born": "1953-08-26",
@@ -8251,6 +9614,23 @@
 "article": "Nand Kishore Yadav",
 "rev": 1353270958,
 "asof": "2026-05-09"
+},
+{
+"id": "nandan-nilekani",
+"name": "Nandan Nilekani",
+"born": "1955-06-02",
+"birthPlace": "Bangalore, Mysore State (now Karnataka), India",
+"edu": "Bachelor of Technology",
+"awards": "Padma Bhushan (2006)",
+"desc": "Indian businessman",
+"article": "Nandan Nilekani",
+"rev": 1352810497,
+"asof": "2026-05-06",
+"partyText": [
+"Indian National Congress"
+],
+"known": "First chair of the authority that issues Aadhaar",
+"img": "/img/people/nandan-nilekani.webp"
 },
 {
 "id": "nandini-satpathy",
@@ -8267,6 +9647,20 @@
 "Indian National Congress"
 ],
 "img": "/img/people/nandini-satpathy.webp"
+},
+{
+"id": "nani-palkhivala",
+"name": "Nani Palkhivala",
+"born": "1920-01-16",
+"birthPlace": "Bombay, Bombay Presidency, British India",
+"died": "2002-12-11",
+"deathPlace": "Mumbai, India",
+"desc": "Indian jurist and economist",
+"article": "Nani Palkhivala",
+"rev": 1336665868,
+"asof": "2026-02-05",
+"known": "Lawyer who argued the basic structure case",
+"img": "/img/people/nani-palkhivala.webp"
 },
 {
 "id": "nar-bahadur-bhandari",
@@ -8309,6 +9703,24 @@
 "img": "/img/people/narayan-rane.webp"
 },
 {
+"id": "narendra-deva",
+"name": "Narendra Deva",
+"born": "1889-10-30",
+"birthPlace": "Sitapur, North-Western Provinces, British India",
+"died": "1956-02-19",
+"deathPlace": "Erode, Coimbatore district, Madras State, India",
+"edu": "University of Allahabad",
+"desc": "Indian Socialist",
+"article": "Narendra Deva",
+"rev": 1350663407,
+"asof": "2026-04-23",
+"partyText": [
+"Indian National Congress Congress Socialist Party Socialist Party Praja Socialist Party"
+],
+"known": "Marxist scholar and a founder of the Congress Socialist Party",
+"img": "/img/people/narendra-deva.webp"
+},
+{
 "id": "narendra-kumar",
 "name": "Narendra Kumar",
 "born": "1960-06-29",
@@ -8335,6 +9747,22 @@
 "Bharatiya Janata Party (since 1985)"
 ],
 "img": "/img/people/narendra-modi.webp"
+},
+{
+"id": "narendra-singh-tomar",
+"name": "Narendra Singh Tomar",
+"born": "1957-06-12",
+"birthPlace": "Morar, Madhya Pradesh, India",
+"edu": "Jiwaji University",
+"desc": "Indian politician",
+"article": "Narendra Singh Tomar",
+"rev": 1350096837,
+"asof": "2026-04-20",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Agriculture minister during the farm laws",
+"img": "/img/people/narendra-singh-tomar.webp"
 },
 {
 "id": "naresh-chandra",
@@ -8514,6 +9942,17 @@
 "img": "/img/people/neiphiu-rio.webp"
 },
 {
+"id": "nikhil-dey",
+"name": "Nikhil Dey",
+"born": "1963",
+"desc": "Indian Social Activist",
+"article": "Nikhil Dey",
+"rev": 1284394608,
+"asof": "2025-04-07",
+"known": "Activist for the right to information",
+"img": "/img/people/nikhil-dey.webp"
+},
+{
 "id": "nikhil-kumar-governor",
 "name": "Nikhil Kumar",
 "born": "1941-07-15",
@@ -8614,6 +10053,36 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/nirmala-sitharaman.webp"
+},
+{
+"id": "nitin-gadkari",
+"name": "Nitin Gadkari",
+"born": "1957-05-27",
+"birthPlace": "Nagpur, Bombay State, India (now Maharashtra)",
+"edu": "Master of Commerce",
+"desc": "Indian politician (born 1957)",
+"article": "Nitin Gadkari",
+"rev": 1352137796,
+"asof": "2026-05-02",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Minister for road transport since 2014 and former BJP president",
+"img": "/img/people/nitin-gadkari.webp"
+},
+{
+"id": "nitin-nabin",
+"name": "Nitin Nabin",
+"born": "1980-05-23",
+"birthPlace": "Ranchi, Bihar, India (now Jharkhand)",
+"desc": "Indian politician (born 1980)",
+"article": "Nitin Nabin",
+"rev": 1353461186,
+"asof": "2026-05-10",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "BJP president since January 2026"
 },
 {
 "id": "nitish-kumar",
@@ -8941,6 +10410,22 @@
 "img": "/img/people/p-c-alexander.webp"
 },
 {
+"id": "p-c-mahalanobis",
+"name": "P. C. Mahalanobis",
+"born": "1893-06-29",
+"birthPlace": "Calcutta, Bengal Presidency, British India",
+"died": "1972-06-28",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "University of Calcutta (BSc) King's College, Cambridge (BA)",
+"awards": "Padma Vibhushan (1968) Officer of the Order of the British Empire (OBE, 1942) Fellow of the Royal Society (FRS) Weldon Memorial Prize (1944)",
+"desc": "Indian scientist and statistician (1893 –1972)",
+"article": "Prasanta Chandra Mahalanobis",
+"rev": 1353302081,
+"asof": "2026-05-09",
+"known": "Statistician who designed the Second Five-Year Plan",
+"img": "/img/people/p-c-mahalanobis.webp"
+},
+{
 "id": "p-chandra-reddy",
 "name": "P. Chandra Reddy",
 "born": "1904-07-01",
@@ -9200,6 +10685,23 @@
 "img": "/img/people/p-subbarayan.webp"
 },
 {
+"id": "p-sundarayya",
+"name": "P. Sundarayya",
+"born": "1913-05-01",
+"birthPlace": "Nellore, Madras Presidency, British India (now Andhra Pradesh, India)",
+"died": "1985-05-19",
+"desc": "Indian politician (1913–1985)",
+"article": "Puchalapalli Sundarayya",
+"rev": 1349202785,
+"asof": "2026-04-16",
+"partyText": [
+"Communist Party of India (Marxist) (1964-1978)",
+"Communist Party of India (before 1964)"
+],
+"known": "Leader of the Telangana struggle and first general secretary of the CPI(M)",
+"img": "/img/people/p-sundarayya.webp"
+},
+{
 "id": "p-v-cherian",
 "name": "P. V. Cherian",
 "born": "1893-07-09",
@@ -9437,6 +10939,25 @@
 ]
 },
 {
+"id": "periyar-e-v-ramasamy",
+"name": "E. V. Ramasamy (Periyar)",
+"born": "1879-09-17",
+"birthPlace": "Erode, Coimbatore District, Madras Presidency, British India",
+"died": "1973-12-24",
+"deathPlace": "Vellore, Tamil Nadu, India",
+"desc": "Indian social activist and politician (1879–1973)",
+"article": "Periyar",
+"rev": 1353683404,
+"asof": "2026-05-11",
+"partyText": [
+"Dravidar Kazhagam (from 1944)",
+"Indian National Congress (1919–1925)",
+"Justice Party (1925–1944)"
+],
+"known": "Founder of the Self-Respect Movement and the Dravidar Kazhagam",
+"img": "/img/people/periyar-e-v-ramasamy.webp"
+},
+{
 "id": "phagu-chauhan",
 "name": "Phagu Chauhan",
 "born": "1948-01-01",
@@ -9491,6 +11012,21 @@
 "National Democratic Alliance"
 ],
 "img": "/img/people/piyush-goyal.webp"
+},
+{
+"id": "potti-sreeramulu",
+"name": "Potti Sreeramulu",
+"born": "1901-03-16",
+"birthPlace": "Padamatipalli, Madras Presidency, British India (Now Nellore District, Andhra Pradesh, India)",
+"died": "1952-12-15",
+"deathPlace": "Madras, Madras State, India (now Chennai, Tamil Nadu, India)",
+"edu": "Sanitary Engineering",
+"desc": "Indian activist",
+"article": "Potti Sreeramulu",
+"rev": 1337398759,
+"asof": "2026-02-09",
+"known": "Died on a fast for a separate Andhra State in 1952",
+"img": "/img/people/potti-sreeramulu.webp"
 },
 {
 "id": "prabha-rau",
@@ -9633,6 +11169,22 @@
 "Indian National Congress"
 ],
 "img": "/img/people/prakash-chandra-sethi.webp"
+},
+{
+"id": "prakash-karat",
+"name": "Prakash Karat",
+"born": "1948-02-07",
+"birthPlace": "Letpandan, Kachin State, Burma",
+"edu": "University of Madras University of Edinburgh Jawaharlal Nehru University",
+"desc": "Indian politician (born 1948)",
+"article": "Prakash Karat",
+"rev": 1353790459,
+"asof": "2026-05-12",
+"partyText": [
+"Communist Party of India (Marxist)"
+],
+"known": "General secretary of the CPI(M), 2005–15",
+"img": "/img/people/prakash-karat.webp"
 },
 {
 "id": "prakash-mehrotra",
@@ -9784,6 +11336,22 @@
 "img": "/img/people/prithviraj-chavan.webp"
 },
 {
+"id": "priyanka-gandhi-vadra",
+"name": "Priyanka Gandhi Vadra",
+"born": "1972-01-12",
+"birthPlace": "New Delhi, Delhi, India",
+"edu": "University of Delhi (B.A, M.A)",
+"desc": "Indian politician (born 1972)",
+"article": "Priyanka Gandhi",
+"rev": 1349786022,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress general secretary and MP for Wayanad",
+"img": "/img/people/priyanka-gandhi-vadra.webp"
+},
+{
 "id": "pushkar-singh-dhami",
 "name": "Pushkar Singh Dhami",
 "born": "1975-09-16",
@@ -9926,6 +11494,17 @@
 {
 "id": "r-s-pathak",
 "name": "R. S. Pathak"
+},
+{
+"id": "r-s-sarkaria",
+"name": "R. S. Sarkaria",
+"born": "1916-01-16",
+"birthPlace": "Patiala",
+"died": "2007-10-12",
+"article": "Ranjit Singh Sarkaria",
+"rev": 1347268527,
+"asof": "2026-04-05",
+"known": "Judge who chaired the commission on Centre–state relations"
 },
 {
 "id": "r-sankar",
@@ -10096,6 +11675,23 @@
 "img": "/img/people/raghunath-keshav-khadilkar.webp"
 },
 {
+"id": "raghuvansh-prasad-singh",
+"name": "Raghuvansh Prasad Singh",
+"born": "1946-06-06",
+"birthPlace": "Vaishali, Bihar, British India",
+"died": "2020-09-13",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1946–2020)",
+"article": "Raghuvansh Prasad Singh",
+"rev": 1352267844,
+"asof": "2026-05-03",
+"partyText": [
+"Rashtriya Janata Dal"
+],
+"known": "Rural development minister who launched the employment guarantee",
+"img": "/img/people/raghuvansh-prasad-singh.webp"
+},
+{
 "id": "rahul-gandhi",
 "name": "Rahul Gandhi",
 "born": "1970-06-19",
@@ -10109,6 +11705,37 @@
 "Indian National Congress"
 ],
 "img": "/img/people/rahul-gandhi.webp"
+},
+{
+"id": "raj-narain",
+"name": "Raj Narain",
+"born": "1917-11-23",
+"birthPlace": "Motikot, Benares State, British India (now Uttar Pradesh, India)",
+"died": "1986-12-31",
+"deathPlace": "New Delhi, Delhi, India",
+"edu": "M.A.",
+"desc": "Indian freedom fighter and politician (1917–1986)",
+"article": "Raj Narain",
+"rev": 1347132327,
+"asof": "2026-04-04",
+"known": "Socialist whose case unseated Indira Gandhi in 1975",
+"img": "/img/people/raj-narain.webp"
+},
+{
+"id": "raj-thackeray",
+"name": "Raj Thackeray",
+"born": "1968-06-14",
+"birthPlace": "Mumbai, Maharashtra, India",
+"desc": "Indian politician (born 1968)",
+"article": "Raj Thackeray",
+"rev": 1352970743,
+"asof": "2026-05-07",
+"partyText": [
+"Maharashtra Navnirman Sena (2006–present)",
+"Shiv Sena (before 2006)"
+],
+"known": "Founder of the Maharashtra Navnirman Sena",
+"img": "/img/people/raj-thackeray.webp"
 },
 {
 "id": "raja-maharaj-singh",
@@ -10315,6 +11942,19 @@
 "img": "/img/people/rajnath-singh.webp"
 },
 {
+"id": "rakesh-tikait",
+"name": "Rakesh Tikait",
+"born": "1969-06-04",
+"birthPlace": "Sisauli, Uttar Pradesh, India",
+"edu": "Meerut University (MA, LLB)",
+"desc": "Farmer rights activist",
+"article": "Rakesh Tikait",
+"rev": 1320941689,
+"asof": "2025-11-07",
+"known": "Farmers’ union leader in the protest of 2020–21",
+"img": "/img/people/rakesh-tikait.webp"
+},
+{
 "id": "ram-dulari-sinha",
 "name": "Ram Dulari Sinha",
 "born": "1922-12-08",
@@ -10368,6 +12008,26 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "ram-manohar-lohia",
+"name": "Ram Manohar Lohia",
+"born": "1910-03-23",
+"birthPlace": "Akbarpur, United Provinces of Agra and Oudh, British India",
+"died": "1967-10-12",
+"deathPlace": "New Delhi, India",
+"edu": "University of Calcutta (BA)",
+"desc": "Indian socialist (1910–1967)",
+"article": "Ram Manohar Lohia",
+"rev": 1353758619,
+"asof": "2026-05-12",
+"partyText": [
+"Congress Socialist Party",
+"Indian National Congress",
+"Praja Socialist Party"
+],
+"known": "Socialist thinker and opponent of Congress dominance",
+"img": "/img/people/ram-manohar-lohia.webp"
 },
 {
 "id": "ram-naik",
@@ -10484,6 +12144,27 @@
 "Janata Dal (United)",
 "Janata Dal, Janata Party"
 ]
+},
+{
+"id": "ram-vilas-paswan",
+"name": "Ram Vilas Paswan",
+"born": "1946-07-05",
+"birthPlace": "Khagaria, Bihar, British India",
+"died": "2020-10-08",
+"deathPlace": "New Delhi, Delhi, India",
+"edu": "Patna University (M.A, LL.B)",
+"awards": "Padma Bhushan (2021; posthumously)",
+"desc": "Indian politician (1946–2020)",
+"article": "Ram Vilas Paswan",
+"rev": 1347313170,
+"asof": "2026-04-05",
+"partyText": [
+"Lok Janshakti Party",
+"Janata Dal",
+"Janata Party"
+],
+"known": "Dalit leader and minister under six Prime Ministers",
+"img": "/img/people/ram-vilas-paswan.webp"
 },
 {
 "id": "ramakrishna-hegde",
@@ -10828,6 +12509,24 @@
 "rev": 1350840102,
 "asof": "2026-04-24",
 "img": "/img/people/rustom-k-s-ghandhi.webp"
+},
+{
+"id": "s-a-dange",
+"name": "S. A. Dange",
+"born": "1899-10-10",
+"birthPlace": "Karanjgaon, Bombay Presidency, British India",
+"died": "1991-05-22",
+"deathPlace": "Bombay, Maharashtra, India",
+"awards": "Order of Lenin",
+"desc": "Indian communist politician(10 October 1899 – 22 May 1991)",
+"article": "Shripad Amrit Dange",
+"rev": 1353002215,
+"asof": "2026-05-07",
+"partyText": [
+"Communist Party of India"
+],
+"known": "A founder of the Communist Party of India",
+"img": "/img/people/s-a-dange.webp"
 },
 {
 "id": "s-c-jamir",
@@ -11231,6 +12930,20 @@
 ]
 },
 {
+"id": "sahajanand-saraswati",
+"name": "Sahajanand Saraswati",
+"born": "1889-02-22",
+"birthPlace": "Deva, North-Western Provinces, British India",
+"died": "1950-06-26",
+"deathPlace": "Muzaffarpur, Bihar, India",
+"desc": "Peasant leader and Indian independence activist",
+"article": "Sahajanand Saraswati",
+"rev": 1330627703,
+"asof": "2026-01-01",
+"known": "Founder of the All India Kisan Sabha",
+"img": "/img/people/sahajanand-saraswati.webp"
+},
+{
 "id": "sahib-singh-verma",
 "name": "Sahib Singh Verma",
 "born": "1943-03-15",
@@ -11336,6 +13049,23 @@
 "name": "Sanchaman Limboo"
 },
 {
+"id": "sanjay-gandhi",
+"name": "Sanjay Gandhi",
+"born": "1946-12-14",
+"birthPlace": "Delhi, British India (now New Delhi, Delhi, India)",
+"died": "1980-06-23",
+"deathPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician (1946–1980)",
+"article": "Sanjay Gandhi",
+"rev": 1347337331,
+"asof": "2026-04-06",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Younger son of Indira Gandhi, powerful during the Emergency",
+"img": "/img/people/sanjay-gandhi.webp"
+},
+{
 "id": "sanjiv-khanna",
 "name": "Sanjiv Khanna",
 "born": "1960-05-14",
@@ -11423,6 +13153,24 @@
 "article": "Sarla Grewal",
 "rev": 1348320658,
 "asof": "2026-04-12"
+},
+{
+"id": "sarojini-naidu",
+"name": "Sarojini Naidu",
+"born": "1879-02-13",
+"birthPlace": "Hyderabad, Hyderabad State, British Raj (now Telangana, India)",
+"died": "1949-03-02",
+"deathPlace": "Lucknow, United Provinces, India (now Uttar Pradesh, India)",
+"edu": "King's College, London",
+"desc": "Indian political activist and poet (1879–1949)",
+"article": "Sarojini Naidu",
+"rev": 1353600679,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Poet and first woman Governor of an Indian state",
+"img": "/img/people/sarojini-naidu.webp"
 },
 {
 "id": "sarup-singh",
@@ -11644,6 +13392,18 @@
 "rev": 1348388464,
 "asof": "2026-04-12",
 "img": "/img/people/sharad-bobde.webp"
+},
+{
+"id": "sharad-joshi",
+"name": "Sharad Joshi",
+"born": "1935-09-03",
+"birthPlace": "Satara, India",
+"died": "2015-12-12",
+"desc": "Indian politician",
+"article": "Sharad Anantrao Joshi",
+"rev": 1351190475,
+"asof": "2026-04-26",
+"known": "Founder of the farmers’ organisation Shetkari Sanghatana"
 },
 {
 "id": "sharad-pawar",
@@ -12084,6 +13844,41 @@
 "img": "/img/people/sikander-bakht.webp"
 },
 {
+"id": "sitaram-kesri",
+"name": "Sitaram Kesri",
+"born": "1919-11-15",
+"birthPlace": "Danapur, Bihar and Orissa Province, British India",
+"died": "2000-10-24",
+"deathPlace": "New Delhi, India",
+"edu": "Patna University",
+"desc": "Indian politician",
+"article": "Sitaram Kesri",
+"rev": 1350351347,
+"asof": "2026-04-21",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress president, 1996–98"
+},
+{
+"id": "sitaram-yechury",
+"name": "Sitaram Yechury",
+"born": "1952-08-12",
+"birthPlace": "Madras, Madras State, India (now Chennai, Tamil Nadu, India)",
+"died": "2024-09-12",
+"deathPlace": "New Delhi, India",
+"edu": "Jawaharlal Nehru University (MA) St. Stephen's College (BA)",
+"desc": "Indian politician (1952–2024)",
+"article": "Sitaram Yechury",
+"rev": 1352646929,
+"asof": "2026-05-05",
+"partyText": [
+"Communist Party of India (Marxist)"
+],
+"known": "General secretary of the CPI(M), 2015–24",
+"img": "/img/people/sitaram-yechury.webp"
+},
+{
 "id": "soli-sorabjee",
 "name": "Soli Sorabjee",
 "born": "1930-03-09",
@@ -12182,6 +13977,19 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "subhash-ghisingh",
+"name": "Subhash Ghisingh",
+"born": "1936-06-22",
+"birthPlace": "Manju Tea Estate, Mirik, Darjeeling, British India",
+"died": "2015-01-29",
+"deathPlace": "New Delhi",
+"desc": "Indian politician (1936–2015)",
+"article": "Subhash Ghisingh",
+"rev": 1346128683,
+"asof": "2026-03-30",
+"known": "Leader of the Gorkhaland movement of the 1980s"
 },
 {
 "id": "sucheta-kripalani",
@@ -12334,6 +14142,19 @@
 "img": "/img/people/sukhvinder-singh-sukhu.webp"
 },
 {
+"id": "sukumar-sen",
+"name": "Sukumar Sen",
+"born": "1898-01-02",
+"died": "1963-05-13",
+"edu": "Presidency College, Calcutta University of London",
+"awards": "Padma Bhushan",
+"desc": "Indian civil servant",
+"article": "Sukumar Sen (civil servant)",
+"rev": 1351808389,
+"asof": "2026-04-30",
+"known": "First Chief Election Commissioner"
+},
+{
 "id": "sukumar-sen-civil-servant",
 "name": "Sukumar Sen",
 "born": "1898-01-02",
@@ -12412,6 +14233,20 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/sunder-singh-bhandari.webp"
+},
+{
+"id": "sunderlal-bahuguna",
+"name": "Sunderlal Bahuguna",
+"born": "1927-01-09",
+"birthPlace": "Maroda, Tehri Garhwal, Uttarakhand, British India",
+"died": "2021-05-21",
+"deathPlace": "Rishikesh, Uttarakhand, India",
+"desc": "Indian environmental activist (1927–2021)",
+"article": "Sunderlal Bahuguna",
+"rev": 1332552049,
+"asof": "2026-01-12",
+"known": "Voice of the Chipko and Tehri dam protests",
+"img": "/img/people/sunderlal-bahuguna.webp"
 },
 {
 "id": "sunil-arora",
@@ -12627,6 +14462,25 @@
 "img": "/img/people/swaran-singh.webp"
 },
 {
+"id": "syama-prasad-mookerjee",
+"name": "Syama Prasad Mookerjee",
+"born": "1901-07-06",
+"birthPlace": "Calcutta, Bengal Presidency, British India (now Kolkata, West Bengal, India)",
+"died": "1953-06-23",
+"deathPlace": "Srinagar, Jammu and Kashmir, India",
+"edu": "Presidency College (BA, MA, LLB, D.Litt.) Lincoln's Inn",
+"desc": "Indian politician, nationalist, barrister and academician (1901–1953)",
+"article": "Shyama Prasad Mukherjee",
+"rev": 1353307183,
+"asof": "2026-05-09",
+"partyText": [
+"Bharatiya Jana Sangh",
+"Indian National Congress (1929–1930) Hindu Mahasabha (till 1948)"
+],
+"known": "Founder of the Bharatiya Jana Sangh",
+"img": "/img/people/syama-prasad-mookerjee.webp"
+},
+{
 "id": "syed-abdul-nazeer",
 "name": "S. Abdul Nazeer",
 "born": "1958-01-05",
@@ -12654,6 +14508,25 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "syed-ali-shah-geelani",
+"name": "Syed Ali Shah Geelani",
+"born": "1929-09-29",
+"birthPlace": "Zoori Munz, Jammu and Kashmir, British India",
+"died": "2021-09-01",
+"deathPlace": "Srinagar, Jammu and Kashmir",
+"edu": "Adib 'Alim; Adib-i-Fazil; Munshi Fazil",
+"awards": "Nishan-e-Pakistan (2020)",
+"desc": "Kashmiri separatist leader (1929–2021)",
+"article": "Syed Ali Shah Geelani",
+"rev": 1351806105,
+"asof": "2026-04-30",
+"partyText": [
+"JKNC (until c. 1952) JIJK (1953–2010) Hurriyat (2004–2018)"
+],
+"known": "Separatist leader in Kashmir",
+"img": "/img/people/syed-ali-shah-geelani.webp"
 },
 {
 "id": "syed-ata-hasnain",
@@ -12993,6 +14866,17 @@
 ]
 },
 {
+"id": "thuingaleng-muivah",
+"name": "Thuingaleng Muivah",
+"born": "1934-03-03",
+"birthPlace": "Somdal (Shongran), Manipur, British India",
+"desc": "Indian politician",
+"article": "Thuingaleng Muivah",
+"rev": 1352154437,
+"asof": "2026-05-02",
+"known": "General secretary of the NSCN (I-M)"
+},
+{
 "id": "tika-ram-paliwal",
 "name": "Tika Ram Paliwal",
 "born": "1909-04-24",
@@ -13070,6 +14954,23 @@
 {
 "id": "tribhuvan-prasad-tewary",
 "name": "Tribhuvan Prasad Tewary"
+},
+{
+"id": "tribhuvandas-kishibhai-patel",
+"name": "Tribhuvandas Kishibhai Patel",
+"born": "1903-10-22",
+"birthPlace": "Anand, Bombay Presidency, British India (now in Gujarat, India)",
+"died": "1994-06-03",
+"deathPlace": "Gujarat, India",
+"awards": "Padma Bhushan (1964) Ramon Magsaysay Award (1963)",
+"desc": "Indian independence activist, lawyer and politician",
+"article": "Tribhuvandas Kishibhai Patel",
+"rev": 1318506167,
+"asof": "2025-10-24",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Founder of the Kaira milk cooperative"
 },
 {
 "id": "trivendra-singh-rawat",
@@ -13194,6 +15095,19 @@
 "img": "/img/people/uma-shankar-dikshit.webp"
 },
 {
+"id": "urjit-patel",
+"name": "Urjit Patel",
+"born": "1963-10-28",
+"birthPlace": "Nairobi, British Kenya",
+"edu": "London School of Economics (BSc) Oxford University (M.Phil.) Yale University (Ph.D.)",
+"desc": "24th Governor of Reserve Bank of India",
+"article": "Urjit Patel",
+"rev": 1352135387,
+"asof": "2026-05-02",
+"known": "Governor of the Reserve Bank during demonetisation",
+"img": "/img/people/urjit-patel.webp"
+},
+{
 "id": "urmila-singh",
 "name": "Urmila Singh",
 "born": "1946-08-06",
@@ -13279,6 +15193,21 @@
 "partyText": [
 "Bharatiya Janata Party"
 ]
+},
+{
+"id": "v-m-tarkunde",
+"name": "V. M. Tarkunde",
+"born": "1909-07-03",
+"birthPlace": "Saswad, Pune, Maharashtra, British India",
+"died": "2004-03-22",
+"deathPlace": "Delhi, India",
+"edu": "Fergusson College Lincoln's Inn London School of Economics",
+"awards": "Padma Bhushan (1998) International Humanist Award (1978)",
+"desc": "Indian lawyer, activist and humanist (1909–2004)",
+"article": "V. M. Tarkunde",
+"rev": 1348494028,
+"asof": "2026-04-13",
+"known": "Judge and civil liberties leader"
 },
 {
 "id": "v-n-janaki",
@@ -13686,6 +15615,38 @@
 "img": "/img/people/venkaiah-naidu.webp"
 },
 {
+"id": "verghese-kurien",
+"name": "Verghese Kurien",
+"born": "1921-11-26",
+"birthPlace": "Calicut (now Kozhikode, Kerala, India)",
+"died": "2012-09-09",
+"deathPlace": "Nadiad, Gujarat, India",
+"edu": "University of Madras",
+"awards": "Ramon Magsaysay Award (1964) Padma Shri (1965) Padma Bhushan (1966) World Food Prize (1989) Order of Agricultural Merit (1997) Padma Vibhushan (1999)",
+"desc": "Indian entrepreneur (1921–2012)",
+"article": "Verghese Kurien",
+"rev": 1353273894,
+"asof": "2026-05-09",
+"known": "Architect of Operation Flood",
+"img": "/img/people/verghese-kurien.webp"
+},
+{
+"id": "verrier-elwin",
+"name": "Verrier Elwin",
+"born": "1902-08-29",
+"birthPlace": "Dover, England, United Kingdom of Great Britain and Ireland",
+"died": "1964-02-22",
+"deathPlace": "Delhi, NCT of Delhi, India",
+"edu": "Merton College, Oxford",
+"awards": "Padma Bhushan (1961)",
+"desc": "British-Indian anthropologist (1902–1964)",
+"article": "Verrier Elwin",
+"rev": 1345804053,
+"asof": "2026-03-28",
+"known": "Anthropologist and adviser on the North-East",
+"img": "/img/people/verrier-elwin.webp"
+},
+{
 "id": "vidya-charan-shukla",
 "name": "Vidya Charan Shukla",
 "born": "1929-08-02",
@@ -13762,6 +15723,22 @@
 "name": "Vikram Dev Dutt"
 },
 {
+"id": "vikram-sarabhai",
+"name": "Vikram Sarabhai",
+"born": "1919-08-12",
+"birthPlace": "Ahmedabad, Bombay Presidency, British India (now in Gujarat, India)",
+"died": "1971-12-30",
+"deathPlace": "Halcyon Castle, Trivandrum (now Thiruvananthapuram), Kerala, India",
+"edu": "University of Cambridge (BA, PhD)",
+"awards": "Padma Bhushan (1966) Padma Vibhushan (posthumously) (1972)",
+"desc": "Indian physicist and astronomer",
+"article": "Vikram Sarabhai",
+"rev": 1348426136,
+"asof": "2026-04-12",
+"known": "Founder of India’s space programme",
+"img": "/img/people/vikram-sarabhai.webp"
+},
+{
 "id": "vilasrao-deshmukh",
 "name": "Vilasrao Deshmukh",
 "born": "1945-05-26",
@@ -13791,6 +15768,38 @@
 "partyText": [
 "Independent"
 ]
+},
+{
+"id": "vinayak-damodar-savarkar",
+"name": "Vinayak Damodar Savarkar",
+"born": "1883-05-28",
+"birthPlace": "Bhagur, Bombay Presidency, British India",
+"died": "1966-02-26",
+"deathPlace": "Bombay, Maharashtra, India",
+"desc": "Indian politician and ideologue (1883–1966)",
+"article": "Vinayak Damodar Savarkar",
+"rev": 1353432774,
+"asof": "2026-05-10",
+"partyText": [
+"Hindu Mahasabha"
+],
+"known": "Author of the idea of Hindutva and president of the Hindu Mahasabha",
+"img": "/img/people/vinayak-damodar-savarkar.webp"
+},
+{
+"id": "vinoba-bhave",
+"name": "Vinoba Bhave",
+"born": "1895-09-11",
+"birthPlace": "Gagode, Pen, Bombay Presidency, British India (now Maharashtra, India)",
+"died": "1982-11-15",
+"deathPlace": "Pavnar, Wardha, Maharashtra, India",
+"edu": "Maharaja Sayajirao University of Baroda",
+"desc": "Advocate of non-violence and human rights",
+"article": "Vinoba Bhave",
+"rev": 1353013070,
+"asof": "2026-05-07",
+"known": "Leader of the land-gift movement",
+"img": "/img/people/vinoba-bhave.webp"
 },
 {
 "id": "vinod-kumar-duggal",
@@ -14169,6 +16178,19 @@
 "Indian National Congress (Urs) (1977) Indian National Congress (Socialist) (1978–1981)"
 ],
 "img": "/img/people/yashwantrao-chavan.webp"
+},
+{
+"id": "yasin-malik",
+"name": "Yasin Malik",
+"born": "1966-04-03",
+"birthPlace": "Srinagar, Jammu and Kashmir, India",
+"edu": "Sri Pratap College",
+"desc": "Kashmiri separatist leader (born 1966)",
+"article": "Yasin Malik",
+"rev": 1347928084,
+"asof": "2026-04-09",
+"known": "Leader of the Jammu Kashmir Liberation Front",
+"img": "/img/people/yasin-malik.webp"
 },
 {
 "id": "yogesh-kumar-sabharwal",

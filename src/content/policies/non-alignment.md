@@ -6,7 +6,7 @@ government: "All governments"
 announced: "1946-09-07"
 ministry: "External Affairs"
 status: "Continuing"
-people: [jawaharlal-nehru, indira-gandhi, i-k-gujral, atal-bihari-vajpayee, manmohan-singh, s-jaishankar]
+people: [jawaharlal-nehru, indira-gandhi, inder-kumar-gujral, atal-bihari-vajpayee, manmohan-singh, s-jaishankar]
 related: [history/sino-indian-war, history/bangladesh-war, history/indo-us-nuclear-deal, policies/neighbourhood-policy, contemporary/us-tariffs]
 order: 150
 verified: "2026-12-24"

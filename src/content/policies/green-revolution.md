@@ -6,7 +6,7 @@ government: "Shastri and Indira Gandhi (Congress)"
 announced: "1965-01-01"
 ministry: "Agriculture"
 status: "Implemented; its costs are now a policy question"
-people: [c-subramaniam, m-s-swaminathan, lal-bahadur-shastri, indira-gandhi]
+people: [chidambaram-subramaniam, m-s-swaminathan, lal-bahadur-shastri, indira-gandhi]
 units: [punjab, haryana, uttar-pradesh]
 related: [history/economy-1966, policies/farm-support, policies/food-security, movements/farmers-movements]
 order: 11

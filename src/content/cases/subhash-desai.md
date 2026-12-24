@@ -10,7 +10,7 @@ topic: "Parties and defection"
 judgment: "https://indiankanoon.org/doc/12168609/"
 standing: "Some questions referred to seven judges"
 people: [uddhav-thackeray, eknath-shinde]
-parties: [shiv-sena, ss-ubt]
+parties: [shs, shsubt]
 units: [maharashtra]
 related: [cases/kihoto-hollohan, cases/nabam-rebia, history/anti-defection-law, states/maharashtra]
 verified: "2026-12-24"

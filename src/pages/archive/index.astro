@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import { photos } from '@/lib/archive';
+import { maker } from '@/lib/credit';
+import { yearOf } from '@/lib/format';
+const docs = (await getCollection('documents')).sort((a, b) => a.data.date.localeCompare(b.data.date));
+const themes = [...new Set(photos.map((p) => p.theme))].sort().map((t) => [t.toLowerCase().replace(/\W+/g, '-'), t] as [string, string]);
+---
+<Base title="Historical documents and photographs" description={`${photos.length} freely licensed photographs and ${docs.length} founding texts, treaties, reports and speeches from India’s political history, each with its source and terms of reuse.`} kind="Archive" aliases={['archive', 'photographs', 'pictures', 'speeches', 'treaties', 'reports']} weight={4}>
+  <PageHead title="Historical documents and photographs" lead={`${docs.length} texts that changed the country’s politics, with a link to an official copy of each, and ${photos.length} pictures whose terms allow anyone to reuse them.`} crumbs={[{ title: 'History', href: '/history/' }, { title: 'Archive' }]}>
+    <p class="go"><a href="#documents">Documents</a><a href="#photographs">Photographs</a><a href="#terms">How the pictures were chosen</a></p>
+  </PageHead>
+
+  <section class="wrap docs" id="documents">
+    <h2>Documents</h2>
+    <ol>
+      {docs.map((d) => (
+        <li><a href={`/archive/documents/${d.id}/`}><span class="y">{yearOf(d.data.date)}</span><span class="t"><b>{d.data.title}</b><span class="s">{d.data.summary}</span></span><span class="k label">{d.data.type}</span></a></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="ph dark" id="photographs">
+    <div class="wrap">
+      <h2>Photographs</h2>
+      <p class="in">Arranged by date. Open a picture for its context, photographer, original source and licence.</p>
+      <ListFilter target="#wall" label="Find a picture" placeholder="Person, place or event" groups={themes} groupLabel="Subject" noun={['picture', 'pictures']} />
+      <ul id="wall" class="wall">
+        {photos.map((p, i) => (
+          <li style={`--r:${(p.w / p.h).toFixed(3)}`} data-f={`${p.subject} ${p.place} ${p.date.slice(0, 4)} ${p.context} ${maker(p.artist)}`} data-g={p.theme.toLowerCase().replace(/\W+/g, '-')}>
+            <a href={`/archive/${p.id}/`}>
+              <img src={p.small} alt={p.alt} width={Math.min(640, p.w)} height={Math.round((Math.min(640, p.w) * p.h) / p.w)} loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
+              <span class="c"><b>{yearOf(p.date)}</b> {p.subject}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap terms prose" id="terms">
+    <h2>How the pictures were chosen</h2>
+    <p>Every picture comes from Wikimedia Commons, and its licence was read from the file’s own record there. Only pictures in the public domain, under the Government Open Data Licence – India, or under a Creative Commons licence that allows reuse were kept. A government photograph was not assumed to be free: many official pictures are not.</p>
+    <p>That rule leaves gaps. There is no free photograph here of several important events and leaders, among them the Emergency rallies of 1975 to 1977 and the Mandal protests of 1990. No picture on this site was made or altered by an image generator. Pictures have been resized but not cropped or retouched on their own pages.</p>
+    <p>Captions say what the source records, and note where a date or place is uncertain. Credits for the portraits are on the <a href="/about/licences/">licences page</a>.</p>
+  </section>
+</Base>
+<style>
+  .go { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: 1.4rem 0 0; font-weight: 600; }
+  .docs { padding-block: var(--sec); }
+  .docs h2, .ph h2 { font-size: var(--step-4); }
+  .docs ol { list-style: none; padding: 0; margin: 1.6rem 0 0; border-top: 3px double var(--gold); }
+  .docs li { border-bottom: 1px solid var(--rule); }
+  .docs a { display: grid; grid-template-columns: 7rem minmax(0, 1fr) 13rem; gap: .2rem 1.8rem; padding: 1.05rem 0; text-decoration: none; color: var(--ink); align-items: baseline; }
+  .y { font-family: var(--cond); font-stretch: 78%; font-weight: 700; font-size: 2.5rem; line-height: .9; letter-spacing: -.02em; color: var(--maroon); font-variant-numeric: lining-nums; }
+  .t b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.35rem; line-height: 1.2; } .docs a:hover b { color: var(--terracotta); }
+  .s { display: block; color: var(--ink-2); margin-top: .25rem; line-height: 1.45; max-width: 44rem; }
+  .ph { background: var(--midnight); color: var(--on-dark); padding-block: var(--sec); }
+  .in { color: var(--on-dark-2); font-size: 1.15rem; margin: .8rem 0 0; }
+  .ph :global(.lf span), .ph :global(.lf p) { color: var(--on-dark-2); }
+  .wall { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: 1.5rem .8rem; }
+  .wall::after { content: ''; flex: 20 1 0; }
+  .wall li { flex: var(--r) 1 calc(var(--r) * 12.5rem); min-width: 8.5rem; max-width: 34rem; } .wall li[hidden] { display: none; }
+  .wall a { text-decoration: none; color: var(--on-dark); display: block; }
+  .wall img { width: 100%; aspect-ratio: var(--r); object-fit: cover; background: var(--midnight-3); outline: 1px solid rgb(255 255 255 / .12); outline-offset: -1px; transition: filter .2s; }
+  .wall a:hover img { filter: brightness(1.12); }
+  .c { display: block; font-size: .98rem; line-height: 1.35; margin-top: .5rem; color: var(--on-dark-2); } .c b { font-family: var(--cond); color: var(--gold-light); margin-right: .25rem; } .wall a:hover .c { color: var(--on-dark); }
+  .terms { padding-block: var(--sec); }
+  @media (max-width: 52rem) { .docs a { grid-template-columns: 4.6rem minmax(0, 1fr); gap: .2rem 1rem; } .y { font-size: 1.9rem; } .k { grid-column: 2; } .wall li { flex-basis: calc(var(--r) * 9.5rem); } }
+</style>

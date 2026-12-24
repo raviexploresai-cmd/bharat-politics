@@ -47,7 +47,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, 
           <h1 data-pagefind-meta="title">{p.name}</h1>
           {life && <p class="life">{life}</p>}
           <p class="sum">{summary}</p>
-          <ul class="offs">{head.split('; ').filter(Boolean).map((h) => <li>{h}</li>)}</ul>
+          {ts.length ? <ul class="offs">{head.split('; ').filter(Boolean).map((h) => <li>{h}</li>)}</ul> : entry && p.known && <ul class="offs"><li>{p.known}</li></ul>}
           {parties.length > 0 && <p class="pts">{parties.map((x) => <PartyTag id={x} full />)}</p>}
         </div>
       </div>
@@ -55,7 +55,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, 
   </header>
   <div class="wrap body">
     <div class="main">
-      {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>What the record shows</h2>{record(p.id).map((s) => <p>{s}</p>)}{p.note && <p>{p.note}</p>}<p class="label">This page is put together from the records of offices held. A written biography has not been added yet.</p></div>}
+      {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>{ts.length ? 'What the record shows' : 'In brief'}</h2>{record(p.id).map((s) => <p>{s}</p>)}{p.note && <p>{p.note}</p>}<p class="label">{ts.length ? 'This page is put together from the records of offices held.' : 'This page is put together from the records behind this site.'} A written biography has not been added yet.</p></div>}
 
       {ts.length > 0 && (
         <section class="off" id="offices">
