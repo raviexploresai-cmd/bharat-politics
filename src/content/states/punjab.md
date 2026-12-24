@@ -18,7 +18,7 @@ The Akali Dal then asked for a Punjabi-speaking state, the *Punjabi Suba*. Its l
 
 Partap Singh Kairon, Chief Minister from 1956 to 1964, pressed ahead with land consolidation, irrigation and new towns. He resigned in 1964 after an inquiry into misuse of office by his family, which cleared him of most of the charges. He was murdered in February 1965 [@w:Partap Singh Kairon].
 
-From 1967 the Akali Dal led short coalitions with the Jana Sangh and others. The party grew out of the campaign of the 1920s to take Sikh shrines back from hereditary managers. It draws strength from the elected committee that runs them, the Shiromani Gurdwara Parbandhak Committee [@w:Shiromani Akali Dal; @w:Shiromani Gurdwara Parbandhak Committee]. In 1973 it adopted the [Anandpur Sahib Resolution](/history/documents/anandpur-sahib-resolution/), which asked for wide powers for the states [@w:Anandpur Sahib Resolution].
+From 1967 the Akali Dal led short coalitions with the Jana Sangh and others. The party grew out of the campaign of the 1920s to take Sikh shrines back from hereditary managers. It draws strength from the elected committee that runs them, the Shiromani Gurdwara Parbandhak Committee [@w:Shiromani Akali Dal; @w:Shiromani Gurdwara Parbandhak Committee]. In 1973 it adopted the [Anandpur Sahib Resolution](/archive/documents/anandpur-sahib-resolution/), which asked for wide powers for the states [@w:Anandpur Sahib Resolution].
 
 ## The years of violence
 

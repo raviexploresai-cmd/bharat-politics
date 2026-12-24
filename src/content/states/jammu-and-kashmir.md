@@ -10,7 +10,7 @@ verified: "2026-12-24"
 
 ## Accession and war
 
-Jammu and Kashmir in 1947 was a princely state with a Hindu ruler, Hari Singh, and a mostly Muslim population. He put off joining either country. In October a rebellion in Poonch and an invasion by tribesmen from Pakistan led him to ask India for help, and he signed the [Instrument of Accession](/history/documents/instrument-of-accession/) on 26 October. The war that followed ended with a ceasefire on 1 January 1949 [@w:Instrument of Accession (Jammu and Kashmir); @w:India–Pakistan war of 1947–1948; @w:Hari Singh].
+Jammu and Kashmir in 1947 was a princely state with a Hindu ruler, Hari Singh, and a mostly Muslim population. He put off joining either country. In October a rebellion in Poonch and an invasion by tribesmen from Pakistan led him to ask India for help, and he signed the [Instrument of Accession](/archive/documents/instrument-of-accession/) on 26 October. The war that followed ended with a ceasefire on 1 January 1949 [@w:Instrument of Accession (Jammu and Kashmir); @w:India–Pakistan war of 1947–1948; @w:Hari Singh].
 
 The ceasefire line, now the Line of Control, left the Valley, Jammu and Ladakh with India, and Gilgit-Baltistan and a western strip with Pakistan. China has controlled Aksai Chin since the 1950s. India claims the whole of the former state [@w:Jammu and Kashmir (union territory); @w:Line of Control; @w:Aksai Chin].
 
