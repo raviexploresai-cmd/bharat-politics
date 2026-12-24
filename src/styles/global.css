@@ -106,7 +106,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
 .dark .btn.ghost:hover { border-color: #fff; background: rgb(255 255 255 / .08); color: #fff; }
 
 /* ------------------------------------------------------------------ tables */
-.tbl-scroll { overflow-x: auto; max-width: 100%; }
+.tbl-scroll { overflow-x: auto; max-width: 100%; position: relative; }
 table.data { border-collapse: collapse; width: 100%; font-size: .975rem; line-height: 1.35; }
 table.data caption { text-align: left; font-family: var(--serif); font-size: 1.15rem; padding-bottom: .6rem; }
 table.data th { font-family: var(--cond); font-stretch: 90%; font-weight: 600; font-size: .9rem; text-align: left; vertical-align: bottom; color: var(--ink-2); border-bottom: 1.5px solid var(--rule-strong); padding: .5rem .75rem .45rem 0; }

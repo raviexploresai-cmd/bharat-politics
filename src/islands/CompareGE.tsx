@@ -68,7 +68,7 @@ function Parties({ R, P, a, b }: { R: Results; P: PartyMap; a: number; b: number
   return (
     <section>
       <h2>Party by party</h2>
-      <p className="def">Share of valid votes and seats won. The open ring is {A[1]} and the filled dot {B[1]}. A party missing from one year did not contest it under that name, won no seat, or had less than 0.4% of the votes.</p>
+      <p className="def">Share of valid votes and seats won.<span className="wide-only"> The open ring is {A[1]} and the filled dot {B[1]}.</span> A party missing from one year did not contest it under that name, won no seat, or had less than 0.4% of the votes.</p>
       <div className="tbl-scroll"><table className="pt"><thead><tr><th scope="col">Party</th><th scope="col" className="plot"><span>0%</span><span>Share of votes</span><span>{max}%</span></th><th scope="col" className="r">Votes {A[1]}</th><th scope="col" className="r">Votes {B[1]}</th><th scope="col" className="r">Change, points</th><th scope="col" className="r">Seats {A[1]}</th><th scope="col" className="r">Seats {B[1]}</th><th scope="col" className="r">Change</th></tr></thead>
         <tbody>{list.map(({ id, x, y }) => { const c = P[id]?.[2] ?? '#888', X = (v: number) => 6 + (288 * v) / max; return (
           <tr key={id}><th scope="row">{P[id]?.[3] ? <a href={`/parties/${id}/`}>{P[id]?.[0] ?? id}</a> : P[id]?.[0] ?? id}<small>{P[id]?.[1]}</small></th>

@@ -14,6 +14,24 @@
 "img": "/img/people/a-a-rahim.webp"
 },
 {
+"id": "a-b-a-ghani-khan-choudhury",
+"name": "A. B. A. Ghani Khan Choudhury",
+"born": "1927-11-01",
+"birthPlace": "Malda, Bengal Presidency, British India",
+"died": "2006-04-14",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "University of Calcutta (B.A.)",
+"desc": "Indian politician (1927–2006)",
+"article": "A. B. A. Ghani Khan Choudhury",
+"rev": 1349747864,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Railway minister from Malda",
+"img": "/img/people/a-b-a-ghani-khan-choudhury.webp"
+},
+{
 "id": "a-j-john",
 "name": "A. J. John",
 "born": "1893-07-18",
@@ -60,6 +78,25 @@
 ],
 "known": "Communist leader in Kerala and leader of the opposition benches in the first Lok Sabhas",
 "img": "/img/people/a-k-gopalan.webp"
+},
+{
+"id": "a-k-roy",
+"name": "A. K. Roy",
+"born": "1935-06-15",
+"birthPlace": "Rajshahi, Bengal, British India",
+"died": "2019-07-21",
+"deathPlace": "Dhanbad, Jharkhand, India",
+"edu": "University of Calcutta",
+"desc": "Indian politician (1935–2019)",
+"article": "A. K. Roy",
+"rev": 1353104940,
+"asof": "2026-05-08",
+"partyText": [
+"Marxist Co-ordination Committee (1971–2019)",
+"Communist Party of India (Marxist) (1966–1971)"
+],
+"known": "Trade unionist and a founder of the Jharkhand Mukti Morcha",
+"img": "/img/people/a-k-roy.webp"
 },
 {
 "id": "a-k-singh",
@@ -176,7 +213,8 @@
 "partyText": [
 "All India Trinamool Congress"
 ],
-"known": "General secretary of the Trinamool Congress"
+"known": "General secretary of the Trinamool Congress",
+"img": "/img/people/abhishek-banerjee.webp"
 },
 {
 "id": "abul-kalam-azad",
@@ -235,6 +273,21 @@
 "asof": "2026-04-23"
 },
 {
+"id": "adhir-ranjan-chowdhury",
+"name": "Adhir Ranjan Chowdhury",
+"born": "1956-04-02",
+"birthPlace": "Berhampore, West Bengal, India",
+"desc": "Indian politician (born 1956)",
+"article": "Adhir Ranjan Chowdhury",
+"rev": 1353245127,
+"asof": "2026-05-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress leader in the Lok Sabha, 2019–24",
+"img": "/img/people/adhir-ranjan-chowdhury.webp"
+},
+{
 "id": "aditya-nath-jha",
 "name": "Aditya Nath Jha",
 "born": "1911-08-18",
@@ -245,6 +298,41 @@
 "article": "Aditya Nath Jha",
 "rev": 1338753752,
 "asof": "2026-02-17"
+},
+{
+"id": "agatha-sangma",
+"name": "Agatha Sangma",
+"born": "1980-07-24",
+"birthPlace": "New Delhi, India",
+"edu": "Savitribai Phule Pune University University of Nottingham",
+"desc": "Indian politician (born 1980)",
+"article": "Agatha Sangma",
+"rev": 1349260983,
+"asof": "2026-04-16",
+"partyText": [
+"National People's Party",
+"Nationalist Congress Party"
+],
+"known": "Member of Parliament for Tura and Union minister of state",
+"img": "/img/people/agatha-sangma.webp"
+},
+{
+"id": "ahmed-patel",
+"name": "Ahmed Patel",
+"born": "1949-08-21",
+"birthPlace": "Bharuch, Bombay State, India (now in Gujarat, India)",
+"died": "2020-11-25",
+"deathPlace": "Gurugram, Haryana, India",
+"edu": "South Gujarat University",
+"desc": "Indian politician (1949–2020)",
+"article": "Ahmed Patel",
+"rev": 1346668587,
+"asof": "2026-04-02",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Political secretary to Sonia Gandhi",
+"img": "/img/people/ahmed-patel.webp"
 },
 {
 "id": "ajai-singh",
@@ -305,7 +393,8 @@
 "Nationalist Congress Party",
 "National Democratic Alliance (2023–2026) United Progressive Alliance (2004–2022)"
 ],
-"known": "Deputy Chief Minister of Maharashtra several times and leader of the recognised Nationalist Congress Party"
+"known": "Deputy Chief Minister of Maharashtra several times and leader of the recognised Nationalist Congress Party",
+"img": "/img/people/ajit-pawar.webp"
 },
 {
 "id": "ajit-prasad-jain",
@@ -322,6 +411,26 @@
 "Indian National Congress"
 ],
 "img": "/img/people/ajit-prasad-jain.webp"
+},
+{
+"id": "ajit-singh",
+"name": "Ajit Singh",
+"born": "1939-02-12",
+"birthPlace": "Bhadola, United Provinces, British India",
+"died": "2021-05-06",
+"deathPlace": "Gurugram, Haryana, India",
+"edu": "University of Lucknow",
+"desc": "Indian politician (1939–2021)",
+"article": "Ajit Singh (politician, born 1939)",
+"rev": 1351037630,
+"asof": "2026-04-25",
+"partyText": [
+"Rashtriya Lok Dal",
+"Indian National Congress",
+"Janata Dal"
+],
+"known": "Founder of the Rashtriya Lok Dal",
+"img": "/img/people/ajit-singh.webp"
 },
 {
 "id": "ajoy-mukherjee",
@@ -371,6 +480,19 @@
 "Indian National Congress"
 ],
 "img": "/img/people/akbar-ali-khan.webp"
+},
+{
+"id": "akhil-gogoi",
+"name": "Akhil Gogoi",
+"desc": "Indian activist",
+"article": "Akhil Gogoi",
+"rev": 1353530076,
+"asof": "2026-05-10",
+"partyText": [
+"Raijor Dal, Gana Mukti Sangram Asom"
+],
+"known": "Farmers’ leader and founder of Raijor Dal",
+"img": "/img/people/akhil-gogoi.webp"
 },
 {
 "id": "akhilesh-yadav",
@@ -441,6 +563,20 @@
 "article": "Altamas Kabir",
 "rev": 1351310992,
 "asof": "2026-04-27"
+},
+{
+"id": "aluru-venkata-rao",
+"name": "Aluru Venkata Rao",
+"born": "1880-07-12",
+"birthPlace": "Bijapur, Bombay Presidency, British India",
+"died": "1964-02-25",
+"deathPlace": "in-present Dharwad, Karnataka, India",
+"edu": "B.A L.L.B",
+"desc": "Indian historian",
+"article": "Aluru Venkata Rao",
+"rev": 1340885549,
+"asof": "2026-02-28",
+"known": "Writer and campaigner for the unification of Karnataka"
 },
 {
 "id": "amal-kumar-sarkar",
@@ -560,6 +696,21 @@
 "img": "/img/people/amrit-kaur.webp"
 },
 {
+"id": "amritpal-singh",
+"name": "Amritpal Singh",
+"born": "1993-01-17",
+"birthPlace": "Jallupur Khera, Punjab, India",
+"desc": "Indian Sikh leader (born 1993)",
+"article": "Amritpal Singh",
+"rev": 1353023150,
+"asof": "2026-05-07",
+"partyText": [
+"Akali Dal (Waris Punjab De)"
+],
+"known": "Preacher elected to the Lok Sabha from jail in 2024",
+"img": "/img/people/amritpal-singh.webp"
+},
+{
 "id": "anandiben-patel",
 "name": "Anandiben Patel",
 "born": "1941-11-21",
@@ -662,6 +813,41 @@
 "name": "Antoni Furtado"
 },
 {
+"id": "anugrah-narayan-sinha",
+"name": "Anugrah Narayan Sinha",
+"born": "1887-06-18",
+"birthPlace": "Poiwan, Bengal Presidency, British India",
+"died": "1957-07-05",
+"deathPlace": "Patna, Bihar, India",
+"edu": "University of Patna",
+"desc": "Indian politician (1887–1957)",
+"article": "Anugrah Narayan Sinha",
+"rev": 1349778113,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "First deputy Chief Minister and finance minister of Bihar",
+"img": "/img/people/anugrah-narayan-sinha.webp"
+},
+{
+"id": "anupriya-patel",
+"name": "Anupriya Patel",
+"born": "1981-04-28",
+"birthPlace": "Kanpur, Uttar Pradesh, India",
+"edu": "MBA",
+"desc": "Indian politician (born 1981)",
+"article": "Anupriya Patel",
+"rev": 1349778191,
+"asof": "2026-04-18",
+"partyText": [
+"Apna Dal (Soneylal)",
+"National Democratic Alliance (2014–present)"
+],
+"known": "Leader of the Apna Dal (Soneylal) and Union minister",
+"img": "/img/people/anupriya-patel.webp"
+},
+{
 "id": "anusuiya-uikey",
 "name": "Anusuiya Uikey",
 "born": "1957-04-10",
@@ -698,6 +884,18 @@
 {
 "id": "appasaheb-karmalkar",
 "name": "Appasaheb Karmalkar"
+},
+{
+"id": "arabinda-rajkhowa",
+"name": "Arabinda Rajkhowa",
+"born": "1956",
+"birthPlace": "Ujoni Konwargaon, Lakwa Sibsagar, Assam",
+"desc": "ULFA rebel leader",
+"article": "Arabinda Rajkhowa",
+"rev": 1353409654,
+"asof": "2026-05-10",
+"known": "Chairman of ULFA, who signed a peace accord in 2023",
+"img": "/img/people/arabinda-rajkhowa.webp"
 },
 {
 "id": "archibald-nye",
@@ -1091,6 +1289,23 @@
 "Aam Aadmi Party"
 ],
 "img": "/img/people/atishi-marlena.webp"
+},
+{
+"id": "azam-khan",
+"name": "Azam Khan",
+"born": "1948-08-14",
+"birthPlace": "Rampur, United Provinces, India (now in Uttar Pradesh, India)",
+"edu": "Aligarh Muslim University",
+"desc": "Indian politician (born 1948)",
+"article": "Azam Khan (politician)",
+"rev": 1347240924,
+"asof": "2026-04-05",
+"partyText": [
+"Samajwadi Party",
+"Janata Party Janata Dal Lok Dal Janata Party (Secular)"
+],
+"known": "A founder of the Samajwadi Party",
+"img": "/img/people/azam-khan.webp"
 },
 {
 "id": "aziz-mushabber-ahmadi",
@@ -1508,6 +1723,22 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/baby-rani-maurya.webp"
+},
+{
+"id": "badruddin-ajmal",
+"name": "Badruddin Ajmal",
+"born": "1950-02-12",
+"birthPlace": "Hojai, Assam, India",
+"edu": "Darul Uloom Deoband",
+"desc": "Indian politician (born 1950)",
+"article": "Badruddin Ajmal",
+"rev": 1352929906,
+"asof": "2026-05-07",
+"partyText": [
+"All India United Democratic Front (2005 to present)"
+],
+"known": "Founder of the All India United Democratic Front",
+"img": "/img/people/badruddin-ajmal.webp"
 },
 {
 "id": "bajrang-bahadur-singh",
@@ -2000,6 +2231,24 @@
 "img": "/img/people/bhim-sen-sachar.webp"
 },
 {
+"id": "bhim-singh",
+"name": "Bhim Singh",
+"born": "1941-08-17",
+"birthPlace": "Bhugterian, Jammu and Kashmir, British India",
+"died": "2022-05-31",
+"deathPlace": "Jammu, Jammu and Kashmir, India",
+"edu": "GGM Science College, Jammu Aligarh Muslim University University of London Inns of Court School of Law",
+"desc": "Indian politician, activist, lawyer, and author (1941–2022)",
+"article": "Bhim Singh (politician)",
+"rev": 1351818803,
+"asof": "2026-04-30",
+"partyText": [
+"Jammu and Kashmir National Panthers Party (1982–2022)",
+"Indian National Congress (1966–1982)"
+],
+"known": "Founder of the Jammu and Kashmir National Panthers Party"
+},
+{
 "id": "bhim-singh-ii-of-kota",
 "name": "Bhim Singh II of Kota"
 },
@@ -2054,6 +2303,24 @@
 {
 "id": "bhopinder-singh",
 "name": "Bhopinder Singh"
+},
+{
+"id": "bhrigu-phukan",
+"name": "Bhrigu Phukan",
+"born": "1956-04-07",
+"birthPlace": "Sibsagar, Assam",
+"died": "2006-03-20",
+"deathPlace": "All India Institute of Medical Sciences, New Delhi",
+"edu": "Dibrugarh University Gauhati University",
+"desc": "Indian politician",
+"article": "Bhrigu Phukan",
+"rev": 1347542388,
+"asof": "2026-04-07",
+"partyText": [
+"Asom Gana Parishad (1985–1991, 1994–1996, 2001–2006)",
+"Natun Asom Gana Parishad (1991–1994) Nationalist Congress Party (1996–2001)"
+],
+"known": "Student leader and home minister in the first AGP government"
 },
 {
 "id": "bhumidhar-barman",
@@ -2192,6 +2459,22 @@
 "img": "/img/people/bijan-kumar-mukherjea.webp"
 },
 {
+"id": "bijoy-kumar-hrangkhawl",
+"name": "Bijoy Kumar Hrangkhawl",
+"born": "1946-01-25",
+"birthPlace": "Tripura, India",
+"desc": "Indian politician",
+"article": "Bijoy Kumar Hrangkhawl",
+"rev": 1353771671,
+"asof": "2026-05-12",
+"partyText": [
+"Tipra Motha Party",
+"Indigenous Nationalist Party of Twipra (2002–2021)"
+],
+"known": "Leader of the Tripura National Volunteers",
+"img": "/img/people/bijoy-kumar-hrangkhawl.webp"
+},
+{
 "id": "biju-patnaik",
 "name": "Biju Patnaik",
 "born": "1916-03-05",
@@ -2209,6 +2492,20 @@
 "Janata Party (1977–1989) Utkal Congress (1969–1977) Indian National Congress (1946–1969)"
 ],
 "img": "/img/people/biju-patnaik.webp"
+},
+{
+"id": "bimal-gurung",
+"name": "Bimal Gurung",
+"born": "1964-07-17",
+"birthPlace": "Pathley Bash",
+"desc": "Indian politician",
+"article": "Bimal Gurung",
+"rev": 1352979853,
+"asof": "2026-05-07",
+"partyText": [
+"Gorkha Janmukti Morcha"
+],
+"known": "Founder of the Gorkha Janmukti Morcha"
 },
 {
 "id": "bimala-prasad-chaliha",
@@ -2256,6 +2553,25 @@
 "Indian National Congress"
 ],
 "img": "/img/people/bindeshwari-dubey.webp"
+},
+{
+"id": "binod-bihari-mahato",
+"name": "Binod Bihari Mahato",
+"born": "1923-09-23",
+"birthPlace": "Badawaha, Bihar and Orissa Province (now Jharkhand), British India",
+"died": "1991-12-18",
+"deathPlace": "Delhi, India",
+"edu": "Ranchi College, Law College Patna",
+"desc": "Indian politician",
+"article": "Binod Bihari Mahato",
+"rev": 1347738414,
+"asof": "2026-04-08",
+"partyText": [
+"Communist Party of India",
+"Jharkhand Mukti Morcha"
+],
+"known": "A founder of the Jharkhand Mukti Morcha",
+"img": "/img/people/binod-bihari-mahato.webp"
 },
 {
 "id": "binodanand-jha",
@@ -2357,6 +2673,22 @@
 "img": "/img/people/bishambhar-nath-pande.webp"
 },
 {
+"id": "bishnu-pada-ray",
+"name": "Bishnu Pada Ray",
+"born": "1950-06-19",
+"birthPlace": "Ashoknagar Kalyangarh, West Bengal, India",
+"edu": "Anandamohan College, Kolkata",
+"desc": "Indian politician (born 1950)",
+"article": "Bishnu Pada Ray",
+"rev": 1349798287,
+"asof": "2026-04-19",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Member of Parliament for the Andaman and Nicobar Islands",
+"img": "/img/people/bishnu-pada-ray.webp"
+},
+{
 "id": "bishnuram-medhi",
 "name": "Bishnuram Medhi",
 "born": "1888-04-24",
@@ -2399,6 +2731,20 @@
 "Janata Party"
 ],
 "img": "/img/people/biswabhusan-harichandan.webp"
+},
+{
+"id": "bodhchandra-singh",
+"name": "Bodhchandra Singh",
+"born": "1908-07-24",
+"birthPlace": "Imphal, Kingdom of Manipur, British India",
+"died": "1955-12-09",
+"deathPlace": "Imphal, Manipur, India",
+"desc": "Maharaja of Manipur from 1941 to 1949",
+"article": "Bodhchandra Singh",
+"rev": 1340618656,
+"asof": "2026-02-26",
+"known": "Last ruling Maharaja of Manipur, who signed the merger of 1949",
+"img": "/img/people/bodhchandra-singh.webp"
 },
 {
 "id": "brahm-prakash",
@@ -2617,6 +2963,21 @@
 "article": "C. K. Daphtary",
 "rev": 1349598297,
 "asof": "2026-04-18"
+},
+{
+"id": "c-k-janu",
+"name": "C. K. Janu",
+"born": "1970",
+"birthPlace": "Thrissileri, Mananthavady, Wayanad district",
+"desc": "Indian social activist (born 1970)",
+"article": "C. K. Janu",
+"rev": 1353417294,
+"asof": "2026-05-10",
+"partyText": [
+"Janadhipathya Rashtriya Sabha (JRS)"
+],
+"known": "Leader of Adivasi land struggles in Kerala",
+"img": "/img/people/c-k-janu.webp"
 },
 {
 "id": "c-k-thakker",
@@ -2838,7 +3199,8 @@
 "article": "Chandi Prasad Bhatt",
 "rev": 1345468914,
 "asof": "2026-03-26",
-"known": "Gandhian who organised the first Chipko protests"
+"known": "Gandhian who organised the first Chipko protests",
+"img": "/img/people/chandi-prasad-bhatt.webp"
 },
 {
 "id": "chandra-bhanu-gupta",
@@ -2875,6 +3237,22 @@
 "Indian National Congress (1964–1975)"
 ],
 "img": "/img/people/chandra-shekhar.webp"
+},
+{
+"id": "chandrashekhar-azad",
+"name": "Chandrashekhar Azad",
+"born": "1987-12-05",
+"birthPlace": "Chhutmalpur, Uttar Pradesh, India",
+"edu": "B.A. Hons. & L.L.B.",
+"desc": "Indian politician and social activist(born 1987)",
+"article": "Chandrashekhar Azad (politician)",
+"rev": 1353518132,
+"asof": "2026-05-10",
+"partyText": [
+"Aazad Samaj Party (Kanshi Ram)"
+],
+"known": "Founder of the Bhim Army and the Azad Samaj Party",
+"img": "/img/people/chandrashekhar-azad.webp"
 },
 {
 "id": "chandrashekhar-singh",
@@ -3425,6 +3803,22 @@
 ]
 },
 {
+"id": "daying-ering",
+"name": "Daying Ering",
+"born": "1929-12-11",
+"birthPlace": "Runne, East Siang district, NEFA, British India",
+"died": "1970-06-21",
+"deathPlace": "Shillong, India",
+"article": "Daying Ering",
+"rev": 1347547615,
+"asof": "2026-04-07",
+"partyText": [
+"NEFA Sangam"
+],
+"known": "Member of Parliament whose commission led to elected councils in the North-East Frontier Agency",
+"img": "/img/people/daying-ering.webp"
+},
+{
 "id": "deendayal-upadhyaya",
 "name": "Deendayal Upadhyaya",
 "born": "1916-09-25",
@@ -3815,6 +4209,23 @@
 "asof": "2026-05-11",
 "known": "Member of the Constituent Assembly and first chair of the Central Social Welfare Board",
 "img": "/img/people/durgabai-deshmukh.webp"
+},
+{
+"id": "dushyant-chautala",
+"name": "Dushyant Chautala",
+"born": "1988-04-03",
+"birthPlace": "Hisar, Haryana, India",
+"edu": "California State University (BSc) National Law University, Delhi (LLM) Guru Jambheshwar University of Science and Technology (MA Mass Communication)",
+"desc": "Indian politician (born 1988)",
+"article": "Dushyant Chautala",
+"rev": 1348951977,
+"asof": "2026-04-15",
+"partyText": [
+"Jannayak Janta Party",
+"Indian National Lok Dal (till December 2018)"
+],
+"known": "Founder of the Jannayak Janta Party and deputy Chief Minister of Haryana",
+"img": "/img/people/dushyant-chautala.webp"
 },
 {
 "id": "dushyant-kumar-gautam",
@@ -4265,6 +4676,38 @@
 "known": "Village leader who stopped the felling at Reni in 1974"
 },
 {
+"id": "gaurav-gogoi",
+"name": "Gaurav Gogoi",
+"born": "1982-09-04",
+"birthPlace": "Delhi, India",
+"edu": "Guru Gobind Singh Indraprastha University New York University (MPA)",
+"desc": "Indian politician (born 1982)",
+"article": "Gaurav Gogoi",
+"rev": 1353009733,
+"asof": "2026-05-07",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Deputy leader of the Congress in the Lok Sabha"
+},
+{
+"id": "gayatri-devi",
+"name": "Gayatri Devi",
+"born": "1919-05-23",
+"birthPlace": "London, England",
+"died": "2009-07-29",
+"deathPlace": "Jaipur, Rajasthan, India",
+"desc": "Maharani of Jaipur and Indian politician (1919–2009)",
+"article": "Gayatri Devi",
+"rev": 1346220309,
+"asof": "2026-03-30",
+"partyText": [
+"Swatantra Party (1962 – 1976)"
+],
+"known": "Maharani of Jaipur and Swatantra Party leader",
+"img": "/img/people/gayatri-devi.webp"
+},
+{
 "id": "geeta-mukherjee",
 "name": "Geeta Mukherjee",
 "born": "1924-01-08",
@@ -4458,6 +4901,15 @@
 "name": "Gokul Lal Asawa"
 },
 {
+"id": "gokulbhai-bhatt",
+"name": "Gokulbhai Bhatt",
+"desc": "Indian activist (1898–1986)",
+"article": "Gokulbhai Bhatt",
+"rev": 1334598431,
+"asof": "2026-01-24",
+"known": "Congress leader in the formation of Rajasthan"
+},
+{
 "id": "golap-borbora",
 "name": "Golap Borbora",
 "born": "1926-08-29",
@@ -4589,6 +5041,23 @@
 "img": "/img/people/gopinath-bordoloi.webp"
 },
 {
+"id": "gopinath-munde",
+"name": "Gopinath Munde",
+"born": "1949-12-12",
+"birthPlace": "Parli, Hyderabad State, India (now Maharashtra)",
+"died": "2014-06-03",
+"deathPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician and statesman (1949–2013)",
+"article": "Gopinath Munde",
+"rev": 1349891755,
+"asof": "2026-04-19",
+"partyText": [
+"Bhartiya Janata Party"
+],
+"known": "BJP leader and deputy Chief Minister of Maharashtra",
+"img": "/img/people/gopinath-munde.webp"
+},
+{
 "id": "govind-ballabh-pant",
 "name": "Govind Ballabh Pant",
 "born": "1887-09-10",
@@ -4705,6 +5174,23 @@
 "article": "Gurbachan Jagat",
 "rev": 1346054383,
 "asof": "2026-03-29"
+},
+{
+"id": "gurcharan-singh-tohra",
+"name": "Gurcharan Singh Tohra",
+"born": "1924-09-24",
+"birthPlace": "Tohra, Patiala State, British India",
+"died": "2004-04-01",
+"deathPlace": "New Delhi, India",
+"desc": "President of Shiromani Gurdwara Parbandhak Committee for 27 years",
+"article": "Gurcharan Singh Tohra",
+"rev": 1352915161,
+"asof": "2026-05-07",
+"partyText": [
+"Shiromani Gurdwara Parbandhak Committee (SGPC) Shiromani Akali Dal"
+],
+"known": "Head of the Sikh gurdwara committee for a record 24 years",
+"img": "/img/people/gurcharan-singh-tohra.webp"
 },
 {
 "id": "gurdial-singh-dhillon",
@@ -4853,6 +5339,23 @@
 "asof": "2025-08-01"
 },
 {
+"id": "h-k-l-bhagat",
+"name": "H. K. L. Bhagat",
+"born": "1921-04-04",
+"birthPlace": "Sahiwal, Punjab, British India",
+"died": "2005-10-21",
+"deathPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician (1921–2005)",
+"article": "H. K. L. Bhagat",
+"rev": 1350667948,
+"asof": "2026-04-23",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress minister from Delhi",
+"img": "/img/people/h-k-l-bhagat.webp"
+},
+{
 "id": "h-l-dattu",
 "name": "H. L. Dattu",
 "born": "1950-12-03",
@@ -4945,6 +5448,21 @@
 "img": "/img/people/hafiz-mohamad-ibrahim.webp"
 },
 {
+"id": "hagrama-mohilary",
+"name": "Hagrama Mohilary",
+"born": "1969-03-01",
+"birthPlace": "Kokrajhar district, Assam, India",
+"desc": "Indian politician",
+"article": "Hagrama Mohilary",
+"rev": 1350952234,
+"asof": "2026-04-25",
+"partyText": [
+"Bodoland People's Front"
+],
+"known": "Bodo leader who signed the accord of 2003",
+"img": "/img/people/hagrama-mohilary.webp"
+},
+{
 "id": "hansa-mehta",
 "name": "Hansa Mehta",
 "known": "Member of the Constituent Assembly who worked on the Universal Declaration of Human Rights"
@@ -4982,6 +5500,41 @@
 "Indian National Congress"
 ],
 "img": "/img/people/harcharan-singh-brar.webp"
+},
+{
+"id": "hardik-patel",
+"name": "Hardik Patel",
+"born": "1993-07-20",
+"birthPlace": "Viramgam, Gujarat, India",
+"edu": "Gujarat University (Bachelor of Commerce)",
+"desc": "Indian politician (born 1993)",
+"article": "Hardik Patel",
+"rev": 1352477319,
+"asof": "2026-05-04",
+"partyText": [
+"Bharatiya Janata Party",
+"Indian National Congress (2017–2022)"
+],
+"known": "Leader of the Patidar reservation agitation of 2015"
+},
+{
+"id": "hare-krishna-konar",
+"name": "Hare Krishna Konar",
+"born": "1915-08-05",
+"birthPlace": "Kamargoria, Bardhaman district, Bengal Presidency, British India",
+"died": "1974-07-23",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "Bangabasi College",
+"desc": "Indian revolutionary and politician (1915–1974)",
+"article": "Hare Krishna Konar",
+"rev": 1336189954,
+"asof": "2026-02-02",
+"partyText": [
+"Communist Party of India (Marxist) (1964–1974)",
+"Communist Party of India (1938–1964)"
+],
+"known": "Peasant leader and architect of land reform in West Bengal",
+"img": "/img/people/hare-krishna-konar.webp"
 },
 {
 "id": "harekrushna-mahatab",
@@ -5064,7 +5617,8 @@
 "article": "Hari Singh",
 "rev": 1345307020,
 "asof": "2026-03-25",
-"known": "Last ruling Maharaja of Jammu and Kashmir"
+"known": "Last ruling Maharaja of Jammu and Kashmir",
+"img": "/img/people/hari-singh.webp"
 },
 {
 "id": "hari-vinayak-pataskar",
@@ -5285,6 +5839,16 @@
 "img": "/img/people/hemwati-nandan-bahuguna.webp"
 },
 {
+"id": "hijam-irabot",
+"name": "Hijam Irabot",
+"desc": "Freedom fighter, social activist and politician from Manipur",
+"article": "Hijam Irabot",
+"rev": 1314932461,
+"asof": "2025-10-04",
+"known": "Founder of the communist movement in Manipur",
+"img": "/img/people/hijam-irabot.webp"
+},
+{
 "id": "himanta-biswa-sarma",
 "name": "Himanta Biswa Sarma",
 "born": "1969-02-01",
@@ -5458,6 +6022,22 @@
 "asof": "2025-10-16"
 },
 {
+"id": "hopingstone-lyngdoh",
+"name": "Hopingstone Lyngdoh",
+"born": "1929-03-15",
+"birthPlace": "Nonglait Village, Mawthadraishan Tehsil, West Khasi Hills district",
+"died": "2015-09-26",
+"deathPlace": "NEIGRIHMS, Shillong",
+"desc": "Indian politician (1929–2015)",
+"article": "Hopingstone Lyngdoh",
+"rev": 1347302767,
+"asof": "2026-04-05",
+"partyText": [
+"HSPDP"
+],
+"known": "Founder of the Hill State People’s Democratic Party"
+},
+{
 "id": "hukam-singh",
 "name": "Hukam Singh",
 "born": "1895-08-30",
@@ -5482,6 +6062,17 @@
 "rev": 1349556123,
 "asof": "2026-04-17",
 "img": "/img/people/idris-hasan-latif.webp"
+},
+{
+"id": "imkongliba-ao",
+"name": "Imkongliba Ao",
+"died": "1961-08-22",
+"deathPlace": "Mokokchung, Nagaland (Union Territory) (Now in Nagaland, India)",
+"desc": "Naga leader",
+"article": "Imkongliba Ao",
+"rev": 1351811101,
+"asof": "2026-04-30",
+"known": "A leader of the movement for the statehood of Nagaland"
 },
 {
 "id": "inder-kumar-gujral",
@@ -5536,6 +6127,22 @@
 "Communist Party of India"
 ],
 "img": "/img/people/indrajit-gupta.webp"
+},
+{
+"id": "indramani-badoni",
+"name": "Indramani Badoni",
+"born": "1925-12-24",
+"birthPlace": "Akhodi, Garhwal Kingdom",
+"died": "1998-08-18",
+"deathPlace": "Rishikesh, Uttarakhand, India",
+"desc": "Indian politician (1925–1999)",
+"article": "Indramani Badoni",
+"rev": 1349948422,
+"asof": "2026-04-19",
+"partyText": [
+"Uttarakhand Kranti Dal"
+],
+"known": "Leader of the movement for Uttarakhand"
 },
 {
 "id": "indulal-yagnik",
@@ -5663,6 +6270,23 @@
 ]
 },
 {
+"id": "j-j-m-nichols-roy",
+"name": "J. J. M. Nichols Roy",
+"born": "1884-06-12",
+"birthPlace": "Mawsyiarwait, Shella confederacy, Meghalaya, India",
+"died": "1959-11-01",
+"desc": "Christian minister and politician in Meghalaya, India (1884–1959)",
+"article": "James Joy Mohan Nichols Roy",
+"rev": 1349582718,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress",
+"Independent Progressive Party"
+],
+"known": "Member of the Constituent Assembly who designed the autonomous district councils",
+"img": "/img/people/j-j-m-nichols-roy.webp"
+},
+{
 "id": "j-jayalalithaa",
 "name": "J. Jayalalithaa",
 "born": "1948-02-24",
@@ -5700,6 +6324,25 @@
 {
 "id": "j-sagar",
 "name": "J. Sagar"
+},
+{
+"id": "jack-de-sequeira",
+"name": "Jack de Sequeira",
+"born": "1915-04-20",
+"birthPlace": "Rangoon, British India",
+"died": "1989-10-17",
+"deathPlace": "Goa, India",
+"edu": "Escola Médico-Cirúrgica de Goa (M.D.)",
+"desc": "Indian politician and businessman (1915–1989)",
+"article": "Jack de Sequeira",
+"rev": 1350649634,
+"asof": "2026-04-23",
+"partyText": [
+"Janata Party (1977–1979)",
+"United Goans Party (1963–1977)"
+],
+"known": "Leader who opposed the merger of Goa with Maharashtra",
+"img": "/img/people/jack-de-sequeira.webp"
 },
 {
 "id": "jagadish-shettar",
@@ -5784,6 +6427,23 @@
 "Indian National Congress (1991–2003) Janata Dal (until 1991)"
 ],
 "img": "/img/people/jagdeep-dhankhar.webp"
+},
+{
+"id": "jagdeo-prasad",
+"name": "Jagdeo Prasad",
+"born": "1922-02-02",
+"birthPlace": "Kurhari, Jahanabad district, Bihar, India",
+"died": "1974-09-05",
+"deathPlace": "Kurtha, Jahanabad district, Bihar, India",
+"edu": "Patna University",
+"desc": "Indian politician (1922–1974)",
+"article": "Jagdeo Prasad",
+"rev": 1349233628,
+"asof": "2026-04-16",
+"partyText": [
+"Shoshit Samaj Dal"
+],
+"known": "Socialist leader who founded the Shoshit Dal in Bihar"
 },
 {
 "id": "jagdish-mukhi",
@@ -6125,6 +6785,23 @@
 "known": "Economist who helped draft the employment guarantee law"
 },
 {
+"id": "jignesh-mevani",
+"name": "Jignesh Mevani",
+"born": "1980-12-11",
+"birthPlace": "Ahmedabad, Gujarat, India",
+"edu": "Gujarat University (BA, LLB) Bharatiya Vidya Bhavan (PGD)",
+"desc": "Indian politician and activist",
+"article": "Jignesh Mevani",
+"rev": 1347601082,
+"asof": "2026-04-07",
+"partyText": [
+"Indian National Congress (2021–Present)",
+"Independent (2017–2021)"
+],
+"known": "Lawyer and legislator who led protests after the Una assault of 2016",
+"img": "/img/people/jignesh-mevani.webp"
+},
+{
 "id": "jishnu-dev-varma",
 "name": "Jishnu Dev Varma",
 "born": "1957-08-15",
@@ -6291,6 +6968,23 @@
 "asof": "2026-05-10"
 },
 {
+"id": "jyotiraditya-scindia",
+"name": "Jyotiraditya Scindia",
+"born": "1971-01-01",
+"birthPlace": "Bombay, Maharashtra, India (now Mumbai)",
+"edu": "Harvard University (B.A) Stanford University (MBA)",
+"desc": "Indian politician (born 1971)",
+"article": "Jyotiraditya Scindia",
+"rev": 1350012127,
+"asof": "2026-04-19",
+"partyText": [
+"Bharatiya Janata Party (since 2020)",
+"Indian National Congress (2001–2020)"
+],
+"known": "Union minister whose move to the BJP in 2020 changed the government of Madhya Pradesh",
+"img": "/img/people/jyotiraditya-scindia.webp"
+},
+{
 "id": "k-a-a-raja",
 "name": "K. A. A. Raja"
 },
@@ -6405,6 +7099,23 @@
 "known": "Civil liberties lawyer"
 },
 {
+"id": "k-k-shailaja",
+"name": "K. K. Shailaja",
+"born": "1956-11-20",
+"birthPlace": "Mattanur, Kerala, India",
+"edu": "Pazhassi Raja N. S. S. College, Mattanur (B.Sc.Chemistry)",
+"awards": "CEU Open Society Prize (2021)",
+"desc": "Indian politician",
+"article": "K. K. Shailaja",
+"rev": 1353823525,
+"asof": "2026-05-12",
+"partyText": [
+"Communist Party of India (Marxist)"
+],
+"known": "Kerala health minister during the Nipah and Covid-19 outbreaks",
+"img": "/img/people/k-k-shailaja.webp"
+},
+{
 "id": "k-k-venugopal",
 "name": "K. K. Venugopal",
 "born": "1931-09-06",
@@ -6463,6 +7174,22 @@
 "img": "/img/people/k-karunakaran.webp"
 },
 {
+"id": "k-kavitha",
+"name": "K. Kavitha",
+"born": "1978-03-13",
+"birthPlace": "Karimnagar, Andhra Pradesh (now Telangana), India",
+"desc": "Indian politician (born 1978)",
+"article": "K. Kavitha",
+"rev": 1352891926,
+"asof": "2026-05-06",
+"partyText": [
+"Telangana Rakshana Sena",
+"Bharat Rashtra Samithi (until 2025)"
+],
+"known": "Legislator from Telangana",
+"img": "/img/people/k-kavitha.webp"
+},
+{
 "id": "k-l-chishi",
 "name": "K. L. Chishi",
 "born": "1944-01-01",
@@ -6494,6 +7221,24 @@
 "img": "/img/people/k-m-chandy.webp"
 },
 {
+"id": "k-m-mani",
+"name": "K. M. Mani",
+"born": "1933-01-30",
+"birthPlace": "Marangattupilly, Kingdom of Travancore, British India (now Kottayam, Kerala, India)",
+"died": "2019-04-09",
+"deathPlace": "Lakeshore Hospital, Kochi, Ernakulam, Kerala, India",
+"edu": "St. Mary's Boys High School, Kuravilangad",
+"desc": "Indian politician (1933–2019)",
+"article": "K. M. Mani",
+"rev": 1348263926,
+"asof": "2026-04-11",
+"partyText": [
+"Kerala Congress (M)"
+],
+"known": "Leader of a Kerala Congress and long-serving finance minister of Kerala",
+"img": "/img/people/k-m-mani.webp"
+},
+{
 "id": "k-m-panikkar",
 "name": "K. M. Panikkar",
 "born": "1895-06-03",
@@ -6506,6 +7251,22 @@
 "rev": 1345052050,
 "asof": "2026-03-24",
 "known": "Historian, diplomat and member of the States Reorganisation Commission"
+},
+{
+"id": "k-p-s-gill",
+"name": "K. P. S. Gill",
+"born": "1934-12-29",
+"birthPlace": "Ludhiana, Punjab, British India",
+"died": "2017-05-26",
+"deathPlace": "New Delhi, India",
+"edu": "Panjab University",
+"awards": "Padma Shri",
+"desc": "Indian police officer",
+"article": "Kanwar Pal Singh Gill",
+"rev": 1351885150,
+"asof": "2026-04-30",
+"known": "Head of the Punjab Police during the insurgency",
+"img": "/img/people/k-p-s-gill.webp"
 },
 {
 "id": "k-parasaran",
@@ -6522,6 +7283,26 @@
 {
 "id": "k-r-damle",
 "name": "K. R. Damle"
+},
+{
+"id": "k-r-gouri-amma",
+"name": "K. R. Gouri Amma",
+"born": "1919-07-14",
+"birthPlace": "Pattanakkad, (near Cherthala), Travancore, British India (now Alappuzha, Kerala, India)",
+"died": "2021-05-11",
+"deathPlace": "Thiruvananthapuram, Kerala",
+"edu": "Maharaja's College, Ernakulam St. Teresa's College, Ernakulam Government Law College, Thiruvananthapuram",
+"awards": "Kerala Sahitya Academy Award",
+"desc": "Indian politician (1919–2021)",
+"article": "K. R. Gouri Amma",
+"rev": 1352127123,
+"asof": "2026-05-02",
+"partyText": [
+"JSS",
+"CPI (1948–1964) CPI(M) (1964–1994)"
+],
+"known": "Minister who piloted Kerala’s first land reform law",
+"img": "/img/people/k-r-gouri-amma.webp"
 },
 {
 "id": "k-r-malkani",
@@ -6607,6 +7388,22 @@
 "img": "/img/people/k-sankaranarayanan.webp"
 },
 {
+"id": "k-t-rama-rao",
+"name": "K. T. Rama Rao",
+"born": "1976-07-24",
+"birthPlace": "Karimnagar, Andhra Pradesh (now Telangana), India",
+"edu": "BSc (Osmania) in Hyderabad",
+"desc": "Indian politician",
+"article": "K. T. Rama Rao",
+"rev": 1350891696,
+"asof": "2026-04-24",
+"partyText": [
+"Bharat Rashtra Samithi"
+],
+"known": "Minister in Telangana and working president of the BRS",
+"img": "/img/people/k-t-rama-rao.webp"
+},
+{
 "id": "k-t-shah",
 "name": "K. T. Shah",
 "desc": "Indian economist, advocate and socialist (1888–1953)",
@@ -6640,6 +7437,23 @@
 "rev": 1350013836,
 "asof": "2026-04-19",
 "img": "/img/people/k-v-raghunatha-reddy.webp"
+},
+{
+"id": "k-v-ranga-reddy",
+"name": "K. V. Ranga Reddy",
+"born": "1890-12-12",
+"birthPlace": "Peddamanagalaram, Hyderabad State",
+"died": "1970-07-24",
+"deathPlace": "Hyderabad",
+"desc": "Indian statesman and activist (1890–1970)",
+"article": "K. V. Ranga Reddy",
+"rev": 1347637609,
+"asof": "2026-04-07",
+"partyText": [
+"Congress (I)"
+],
+"known": "Congress leader who argued for Telangana before the merger of 1956",
+"img": "/img/people/k-v-ranga-reddy.webp"
 },
 {
 "id": "kadidal-manjappa",
@@ -6901,6 +7715,32 @@
 "img": "/img/people/kanaiyalal-maneklal-munshi.webp"
 },
 {
+"id": "kanchan-prava-devi",
+"name": "Kanchan Prava Devi",
+"desc": "Queen of Tripura state and politician",
+"article": "Kanchan Prava Devi",
+"rev": 1333299611,
+"asof": "2026-01-16",
+"known": "Regent of Tripura who signed the merger with India",
+"img": "/img/people/kanchan-prava-devi.webp"
+},
+{
+"id": "kanimozhi",
+"name": "Kanimozhi",
+"born": "1968-01-05",
+"birthPlace": "Madras, Madras State, India (now Chennai, Tamil Nadu)",
+"edu": "Master of Economics",
+"desc": "Indian politician (born 1968)",
+"article": "Kanimozhi",
+"rev": 1350015571,
+"asof": "2026-04-19",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "DMK leader in Parliament",
+"img": "/img/people/kanimozhi.webp"
+},
+{
 "id": "kanshi-ram",
 "name": "Kanshi Ram",
 "born": "1934-03-15",
@@ -6914,7 +7754,8 @@
 "partyText": [
 "Bahujan Samaj Party"
 ],
-"known": "Founder of the Bahujan Samaj Party"
+"known": "Founder of the Bahujan Samaj Party",
+"img": "/img/people/kanshi-ram.webp"
 },
 {
 "id": "kanu-sanyal",
@@ -6944,7 +7785,8 @@
 "Independent (2022–present)",
 "Indian National Congress (2003–2022)"
 ],
-"known": "Lawyer and former Union minister"
+"known": "Lawyer and former Union minister",
+"img": "/img/people/kapil-sibal.webp"
 },
 {
 "id": "kaptan-singh-solanki",
@@ -7144,6 +7986,22 @@
 "img": "/img/people/keshari-nath-tripathi.webp"
 },
 {
+"id": "keshav-prasad-maurya",
+"name": "Keshav Prasad Maurya",
+"born": "1969-05-07",
+"birthPlace": "Sirathu, Uttar Pradesh, India",
+"edu": "B.A",
+"desc": "Indian politician (born 1969)",
+"article": "Keshav Prasad Maurya",
+"rev": 1353113564,
+"asof": "2026-05-08",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Deputy Chief Minister of Uttar Pradesh since 2017",
+"img": "/img/people/keshav-prasad-maurya.webp"
+},
+{
 "id": "keshubhai-patel",
 "name": "Keshubhai Patel",
 "born": "1928-07-24",
@@ -7185,6 +8043,19 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "khubchand-baghel",
+"name": "Khubchand Baghel",
+"born": "1900-07-19",
+"birthPlace": "Pathri, Raipur district, Central Provinces and Berar, British India",
+"died": "1969-02-22",
+"deathPlace": "Raipur, Madhya Pradesh, India",
+"desc": "Indian freedom fighter and politician",
+"article": "Khubchand Baghel",
+"rev": 1348015231,
+"asof": "2026-04-10",
+"known": "Early campaigner for a separate Chhattisgarh"
 },
 {
 "id": "khurshed-alam-khan",
@@ -7274,6 +8145,56 @@
 "img": "/img/people/kiren-rijiju.webp"
 },
 {
+"id": "kirori-singh-bainsla",
+"name": "Kirori Singh Bainsla",
+"born": "1939-09-12",
+"birthPlace": "Rajputana Agency, British Raj",
+"died": "2022-03-31",
+"deathPlace": "Jaipur, Rajasthan, India",
+"edu": "Maharaja College, Jaipur",
+"desc": "Indian Army officer (1940–2022)",
+"article": "Kirori Singh Bainsla",
+"rev": 1353430219,
+"asof": "2026-05-10",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Leader of the Gurjar reservation movement",
+"img": "/img/people/kirori-singh-bainsla.webp"
+},
+{
+"id": "kirron-kher",
+"name": "Kirron Kher",
+"born": "1952-06-14",
+"birthPlace": "Bangalore, Mysore State, India",
+"desc": "Indian actress and politician (born 1952)",
+"article": "Kirron Kher",
+"rev": 1352443994,
+"asof": "2026-05-04",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Actor and member of Parliament for Chandigarh",
+"img": "/img/people/kirron-kher.webp"
+},
+{
+"id": "kishen-pattanayak",
+"name": "Kishen Pattanayak",
+"born": "1930-07-30",
+"birthPlace": "Bhawanipatna, Kalahandi, British India",
+"died": "2004-09-27",
+"deathPlace": "Bhubaneswar",
+"edu": "Brajamohan High School",
+"desc": "Indian social leader, socialist thinker, author and activist",
+"article": "Kishen Pattnaik",
+"rev": 1344805021,
+"asof": "2026-03-22",
+"partyText": [
+"Socialist Party, Samajwadi Jan Parishad"
+],
+"known": "Socialist thinker and member of Parliament from Sambalpur"
+},
+{
 "id": "kishinchand-gobindram-badlani",
 "name": "Kishinchand Gobindram Badlani"
 },
@@ -7312,6 +8233,20 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "konda-laxman-bapuji",
+"name": "Konda Laxman Bapuji",
+"born": "1915-09-27",
+"birthPlace": "Wankidi, Asifabad district, Telangana State",
+"died": "2012-09-21",
+"deathPlace": "Hyderabad, Andhra Pradesh",
+"desc": "Indian politician (1915–2012)",
+"article": "Konda Laxman Bapuji",
+"rev": 1350026037,
+"asof": "2026-04-19",
+"known": "Congress minister who resigned in 1969 for a separate Telangana",
+"img": "/img/people/konda-laxman-bapuji.webp"
 },
 {
 "id": "konda-madhava-reddy",
@@ -7471,6 +8406,22 @@
 "asof": "2026-04-17"
 },
 {
+"id": "kumari-selja",
+"name": "Kumari Selja",
+"born": "1962-09-24",
+"birthPlace": "Parbhuwala, Punjab, India (now Haryana)",
+"edu": "M.A., M.Phil.",
+"desc": "Indian politician (born 1962)",
+"article": "Selja Kumari",
+"rev": 1350344932,
+"asof": "2026-04-21",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress leader and Union minister from Haryana",
+"img": "/img/people/kumari-selja.webp"
+},
+{
 "id": "kummanam-rajasekharan",
 "name": "Kummanam Rajasekharan",
 "born": "1952-12-23",
@@ -7528,6 +8479,36 @@
 "Independent"
 ],
 "img": "/img/people/kuniyil-kailashnathan.webp"
+},
+{
+"id": "kushabhau-thakre",
+"name": "Kushabhau Thakre",
+"born": "1922-08-15",
+"birthPlace": "Dhar, Central India Agency, British India",
+"died": "2003-12-28",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1922–2003)",
+"article": "Kushabhau Thakre",
+"rev": 1353184679,
+"asof": "2026-05-08",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "President of the BJP, 1998–2000",
+"img": "/img/people/kushabhau-thakre.webp"
+},
+{
+"id": "kushok-bakula-rinpoche",
+"name": "Kushok Bakula Rinpoche",
+"born": "1918-05-27",
+"birthPlace": "Royal Palace of Matho",
+"died": "2003-11-04",
+"deathPlace": "Saket, New Delhi",
+"desc": "Buddhist lama",
+"article": "19th Kushok Bakula Rinpoche",
+"rev": 1316785739,
+"asof": "2025-10-14",
+"known": "Buddhist leader and minister from Ladakh"
 },
 {
 "id": "l-k-advani",
@@ -7968,6 +8949,18 @@
 "name": "M. C. Verma"
 },
 {
+"id": "m-d-nanjundaswamy",
+"name": "M. D. Nanjundaswamy",
+"born": "1936-02-13",
+"died": "2004-02-03",
+"deathPlace": "Bangalore, India",
+"desc": "Gandhian leader, anti-globalization activist",
+"article": "M. D. Nanjundaswamy",
+"rev": 1337265874,
+"asof": "2026-02-08",
+"known": "Leader of the Karnataka Rajya Raitha Sangha, a farmers’ union"
+},
+{
 "id": "m-d-r-ramachandran",
 "name": "M. D. R. Ramachandran",
 "born": "1934-01-31",
@@ -8069,6 +9062,21 @@
 "img": "/img/people/m-karunanidhi.webp"
 },
 {
+"id": "m-kodandaram",
+"name": "M. Kodandaram",
+"born": "1955-09-05",
+"edu": "MA, M.Phil, PhD .",
+"desc": "Indian politician (born 1955)",
+"article": "M. Kodandaram",
+"rev": 1351333421,
+"asof": "2026-04-27",
+"partyText": [
+"Telangana Jana Samithi"
+],
+"known": "Professor who led the joint action committee for Telangana",
+"img": "/img/people/m-kodandaram.webp"
+},
+{
 "id": "m-m-ismail",
 "name": "M. M. Ismail",
 "desc": "Indian politician and judge",
@@ -8163,6 +9171,20 @@
 "Dravida Munnetra Kazhagam"
 ],
 "img": "/img/people/m-o-h-farook.webp"
+},
+{
+"id": "m-p-sivagnanam",
+"name": "M. P. Sivagnanam",
+"born": "1906-06-26",
+"birthPlace": "Chennai, Tamil Nadu",
+"died": "1995-10-03",
+"deathPlace": "Chennai, Tamil Nadu",
+"desc": "Indian politician",
+"article": "M. P. Sivagnanam",
+"rev": 1300934345,
+"asof": "2025-07-17",
+"known": "Campaigner for the Tamil-speaking border areas of Madras",
+"img": "/img/people/m-p-sivagnanam.webp"
 },
 {
 "id": "m-patanjali-sastri",
@@ -8350,6 +9372,24 @@
 "img": "/img/people/madhav-singh-solanki.webp"
 },
 {
+"id": "madhavrao-scindia",
+"name": "Madhavrao Scindia",
+"born": "1945-03-10",
+"birthPlace": "Bombay, Bombay Province, British India (now Mumbai, Maharashtra, India)",
+"died": "2001-09-30",
+"deathPlace": "Mainpuri, Uttar Pradesh, India",
+"desc": "Indian politician and last titular Maharaja of Gwalior (1945–2001)",
+"article": "Madhavrao Scindia",
+"rev": 1347331848,
+"asof": "2026-04-06",
+"partyText": [
+"Indian National Congress",
+"Bharatiya Jana Sangh (1971–1977)"
+],
+"known": "Congress minister from Gwalior",
+"img": "/img/people/madhavrao-scindia.webp"
+},
+{
 "id": "madhu-dandavate",
 "name": "Madhu Dandavate",
 "born": "1924-01-21",
@@ -8456,6 +9496,20 @@
 "img": "/img/people/mahaveer-prasad.webp"
 },
 {
+"id": "mahendra-karma",
+"name": "Mahendra Karma",
+"born": "1950-08-05",
+"birthPlace": "Dantewada, Madhya Pradesh, India",
+"died": "2013-05-25",
+"deathPlace": "Sukma, Chhattisgarh, India",
+"edu": "Graduate",
+"desc": "Indian politician",
+"article": "Mahendra Karma",
+"rev": 1350051869,
+"asof": "2026-04-20",
+"known": "Congress leader in Bastar who backed Salwa Judum and was killed in 2013"
+},
+{
 "id": "mahendra-mohan-choudhry",
 "name": "Mahendra Mohan Choudhry",
 "born": "1908-04-12",
@@ -8509,6 +9563,21 @@
 "article": "Mairembam Koireng Singh",
 "rev": 1344605759,
 "asof": "2026-03-21"
+},
+{
+"id": "malati-choudhury",
+"name": "Malati Choudhury",
+"born": "1904-07-26",
+"birthPlace": "Bihar, British India",
+"died": "1998-03-15",
+"edu": "Santiniketan",
+"awards": "Jamnalal Bajaj Award",
+"desc": "Indian civil rights activist (1904–1998)",
+"article": "Malati Choudhury",
+"rev": 1341026952,
+"asof": "2026-03-01",
+"known": "Gandhian activist and Congress leader in Odisha",
+"img": "/img/people/malati-choudhury.webp"
 },
 {
 "id": "mallikarjun-kharge",
@@ -8629,6 +9698,22 @@
 "img": "/img/people/manikya-lal-verma.webp"
 },
 {
+"id": "manish-sisodia",
+"name": "Manish Sisodia",
+"born": "1972-01-05",
+"birthPlace": "Hapur, Uttar Pradesh, India",
+"edu": "DJMC",
+"desc": "Indian politician (born 1972)",
+"article": "Manish Sisodia",
+"rev": 1347260988,
+"asof": "2026-04-05",
+"partyText": [
+"Aam Aadmi Party"
+],
+"known": "Deputy Chief Minister of Delhi, 2015–23",
+"img": "/img/people/manish-sisodia.webp"
+},
+{
 "id": "manmohan-singh",
 "name": "Manmohan Singh",
 "born": "1932-09-26",
@@ -8645,6 +9730,24 @@
 "Indian National Congress"
 ],
 "img": "/img/people/manmohan-singh.webp"
+},
+{
+"id": "mannathu-padmanabhan",
+"name": "Mannathu Padmanabhan",
+"born": "1878-01-02",
+"birthPlace": "Perunna, Changanassery, Kingdom of Travancore (now Kottayam, Kerala, India)",
+"died": "1970-02-25",
+"deathPlace": "Perunna, Changanassery, Kerala, India",
+"desc": "Indian social reformer and freedom fighter",
+"article": "Mannathu Padmanabha Pillai",
+"rev": 1347261030,
+"asof": "2026-04-05",
+"partyText": [
+"Kerala Congress (from 1964)",
+"Indian National Congress (until 1964)"
+],
+"known": "Founder of the Nair Service Society, who led the agitation of 1958–59",
+"img": "/img/people/mannathu-padmanabhan.webp"
 },
 {
 "id": "manohar-joshi",
@@ -8724,6 +9827,23 @@
 "img": "/img/people/manoj-sinha.webp"
 },
 {
+"id": "manoranjan-bhakta",
+"name": "Manoranjan Bhakta",
+"born": "1939-04-10",
+"birthPlace": "Charmanshi, Barisal District, Bengal Presidency, British India",
+"died": "2015-06-12",
+"deathPlace": "Salt Lake, Kolkata",
+"desc": "Indian politician (1939–2015)",
+"article": "Manoranjan Bhakta",
+"rev": 1350055520,
+"asof": "2026-04-20",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Eight-term member of Parliament for the Andaman and Nicobar Islands",
+"img": "/img/people/manoranjan-bhakta.webp"
+},
+{
 "id": "mansukh-mandaviya",
 "name": "Mansukh Mandaviya",
 "born": "1972-06-01",
@@ -8796,6 +9916,21 @@
 "article": "Martand Singh",
 "rev": 1350866141,
 "asof": "2026-04-24"
+},
+{
+"id": "master-tara-singh",
+"name": "Master Tara Singh",
+"born": "1885-06-24",
+"birthPlace": "Rawalpindi, Punjab, British India (now Pakistan)",
+"died": "1967-11-22",
+"deathPlace": "Chandigarh, India",
+"edu": "Lyallpur Khalsa College, Lyallpur",
+"desc": "Indian Sikh political and religious leader (1885–1967)",
+"article": "Tara Singh (activist)",
+"rev": 1349100905,
+"asof": "2026-04-15",
+"known": "Akali leader who first campaigned for a Punjabi-speaking state",
+"img": "/img/people/master-tara-singh.webp"
 },
 {
 "id": "mata-prasad",
@@ -8953,6 +10088,25 @@
 "known": "Liberal politician and a founder of the Swatantra Party"
 },
 {
+"id": "mirza-afzal-beg",
+"name": "Mirza Afzal Beg",
+"born": "1929-02-03",
+"birthPlace": "Anantnag, British India",
+"died": "1982-06-11",
+"deathPlace": "Srinagar, India",
+"edu": "Aligarh Muslim University",
+"desc": "Indian politician (1908–1982)",
+"article": "Mirza Afzal Beg",
+"rev": 1349188869,
+"asof": "2026-04-16",
+"partyText": [
+"Jammu and Kashmir National Conference (until 1953, after 1975)",
+"Plebiscite Front (1955–1975)"
+],
+"known": "Colleague of Sheikh Abdullah who founded the Plebiscite Front",
+"img": "/img/people/mirza-afzal-beg.webp"
+},
+{
 "id": "mirza-hameedullah-beg",
 "name": "Mirza Hameedullah Beg",
 "born": "1913-02-22",
@@ -9060,6 +10214,22 @@
 ]
 },
 {
+"id": "mohammed-faizal",
+"name": "Mohammed Faizal",
+"born": "1975-05-28",
+"birthPlace": "Andrott, Lakshadweep, India",
+"edu": "Master of Business Administration (University of Calicut)",
+"desc": "Indian politician (born 1975)",
+"article": "Mohammed Faizal Padippura",
+"rev": 1350087812,
+"asof": "2026-04-20",
+"partyText": [
+"Nationalist Congress Party (Sharadchandra Pawar) (2024–present) Nationalist Congress Party (until 2024)"
+],
+"known": "Member of Parliament for Lakshadweep, 2014–24",
+"img": "/img/people/mohammed-faizal.webp"
+},
+{
 "id": "mohammed-fazal",
 "name": "Mohammed Fazal",
 "desc": "Indian politician",
@@ -9094,6 +10264,19 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/mohan-charan-majhi.webp"
+},
+{
+"id": "mohan-delkar",
+"name": "Mohan Delkar",
+"born": "1962-12-19",
+"birthPlace": "Silvassa, Dadra and Nagar Haveli, India",
+"died": "2021-02-22",
+"deathPlace": "Mumbai, Maharashtra, India",
+"desc": "Indian politician (1962–2021)",
+"article": "Mohanbhai Sanjibhai Delkar",
+"rev": 1353362903,
+"asof": "2026-05-09",
+"known": "Seven-term member of Parliament for Dadra and Nagar Haveli"
 },
 {
 "id": "mohan-lal-sukhadia",
@@ -9232,6 +10415,25 @@
 "article": "Mukul Rohatgi",
 "rev": 1351377633,
 "asof": "2026-04-27"
+},
+{
+"id": "mukul-roy",
+"name": "Mukul Roy",
+"born": "1954-04-17",
+"birthPlace": "Kanchrapara, West Bengal, India",
+"died": "2026-02-23",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "University of Calcutta Madurai Kamaraj University",
+"desc": "Indian politician (1954–2026)",
+"article": "Mukul Roy",
+"rev": 1350091593,
+"asof": "2026-04-20",
+"partyText": [
+"Trinamool Congress (1998–2017; 2021–2026)",
+"Indian National Congress (until 1998) Bharatiya Janata Party (2017–2021)"
+],
+"known": "Trinamool organiser and railway minister",
+"img": "/img/people/mukul-roy.webp"
 },
 {
 "id": "mukul-sangma",
@@ -9377,6 +10579,21 @@
 "Indian National Congress (1963-1996 and 1998-2017) Praja Socialist Party (till 1963) All India Indira Congress (Tiwari) (1996–1998)"
 ],
 "img": "/img/people/n-d-tiwari.webp"
+},
+{
+"id": "n-g-ranga",
+"name": "N. G. Ranga",
+"born": "1900-11-07",
+"birthPlace": "Nidubrolu, Madras Presidency, British India (now Andhra Pradesh, India)",
+"died": "1995-06-09",
+"deathPlace": "Guntur, Andhra Pradesh, India",
+"edu": "Oxford University",
+"desc": "Indian freedom fighter and parliamentarian (1900–1995)",
+"article": "N. G. Ranga",
+"rev": 1351691744,
+"asof": "2026-04-29",
+"known": "Farmers’ leader and first president of the Swatantra Party",
+"img": "/img/people/n-g-ranga.webp"
 },
 {
 "id": "n-gopalaswami",
@@ -9866,6 +11083,23 @@
 "asof": "2026-04-11"
 },
 {
+"id": "navjot-singh-sidhu",
+"name": "Navjot Singh Sidhu",
+"born": "1963-10-20",
+"birthPlace": "Patiala, Punjab, India",
+"edu": "H.R. College of Commerce and Economics Government Mohindra College",
+"desc": "Indian politician and cricketer (born 1963)",
+"article": "Navjot Singh Sidhu",
+"rev": 1347879521,
+"asof": "2026-04-09",
+"partyText": [
+"Indian National Congress (2017–2026)",
+"Bharatiya Janata Party (2004–2016) Aawaaz-e-Punjab (2016-2017)"
+],
+"known": "Cricketer and president of the Punjab Congress, 2021–22",
+"img": "/img/people/navjot-singh-sidhu.webp"
+},
+{
 "id": "navrang-lal-tibrewal",
 "name": "Navrang Lal Tibrewal",
 "born": "1937-01-17",
@@ -10331,6 +11565,15 @@
 "Jammu & Kashmir National Conference"
 ],
 "img": "/img/people/omar-abdullah.webp"
+},
+{
+"id": "omem-moyong-deori",
+"name": "Omem Moyong Deori",
+"desc": "Indian politician",
+"article": "Omem Moyong Deori",
+"rev": 1292484398,
+"asof": "2025-05-27",
+"known": "Congress leader who headed the party in Arunachal Pradesh"
 },
 {
 "id": "omesh-saigal",
@@ -10827,6 +12070,17 @@
 "asof": "2026-05-10"
 },
 {
+"id": "paresh-baruah",
+"name": "Paresh Baruah",
+"born": "1957-02-15",
+"birthPlace": "Jeraigaon, Chabua, Assam, India",
+"desc": "Assamese insurgency leader",
+"article": "Paresh Baruah",
+"rev": 1352951596,
+"asof": "2026-05-07",
+"known": "Commander of the armed wing of ULFA"
+},
+{
 "id": "parimal-rai",
 "name": "Parimal Rai"
 },
@@ -10898,6 +12152,21 @@
 "img": "/img/people/paty-ripple-kyndiah.webp"
 },
 {
+"id": "pawan-kumar-bansal",
+"name": "Pawan Kumar Bansal",
+"born": "1948-07-16",
+"birthPlace": "Sunam, East Punjab, India",
+"desc": "Indian politician (born 1948)",
+"article": "Pawan Kumar Bansal",
+"rev": 1349723556,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Railway minister from Chandigarh",
+"img": "/img/people/pawan-kumar-bansal.webp"
+},
+{
 "id": "pawan-kumar-chamling",
 "name": "Pawan Kumar Chamling",
 "born": "1950-09-22",
@@ -10937,6 +12206,25 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "periyar",
+"name": "Periyar",
+"born": "1879-09-17",
+"birthPlace": "Erode, Coimbatore District, Madras Presidency, British India",
+"died": "1973-12-24",
+"deathPlace": "Vellore, Tamil Nadu, India",
+"desc": "Indian social activist and politician (1879–1973)",
+"article": "Periyar",
+"rev": 1353683404,
+"asof": "2026-05-11",
+"partyText": [
+"Dravidar Kazhagam (from 1944)",
+"Indian National Congress (1919–1925)",
+"Justice Party (1925–1944)"
+],
+"known": "Founder of the Dravidar Kazhagam and the Self-Respect Movement",
+"img": "/img/people/periyar.webp"
 },
 {
 "id": "periyar-e-v-ramasamy",
@@ -10981,6 +12269,22 @@
 "article": "Phani Bhusan Chakravartti",
 "rev": 1345972236,
 "asof": "2026-03-29"
+},
+{
+"id": "phoolan-devi",
+"name": "Phoolan Devi",
+"born": "1963-08-10",
+"birthPlace": "Gorha Ka Purwa, Jalaun, Uttar Pradesh, India",
+"died": "2001-07-25",
+"deathPlace": "New Delhi, Delhi, India",
+"desc": "Indian bandit and politician (1963–2001)",
+"article": "Phoolan Devi",
+"rev": 1351518283,
+"asof": "2026-04-28",
+"partyText": [
+"Samajwadi Party"
+],
+"known": "Former bandit who became a member of Parliament"
 },
 {
 "id": "pinarayi-vijayan",
@@ -11078,6 +12382,22 @@
 "name": "Pradip Singh"
 },
 {
+"id": "pradyot-bikram-manikya-deb-barma",
+"name": "Pradyot Bikram Manikya Deb Barma",
+"born": "1978-07-04",
+"birthPlace": "New Delhi, India",
+"edu": "St. Edmund's College, Shillong",
+"desc": "Indian politician (born 1978)",
+"article": "Pradyot Bikram Manikya Deb Barma",
+"rev": 1352038383,
+"asof": "2026-05-01",
+"partyText": [
+"Tipra Motha Party"
+],
+"known": "Founder of the TIPRA Motha Party",
+"img": "/img/people/pradyot-bikram-manikya-deb-barma.webp"
+},
+{
 "id": "praful-khoda-patel",
 "name": "Praful Khoda Patel",
 "born": "1957-08-28",
@@ -11153,6 +12473,36 @@
 "National Democratic Alliance North-East Democratic Alliance"
 ],
 "img": "/img/people/prafulla-kumar-mahanta.webp"
+},
+{
+"id": "prahlad-keshav-atre",
+"name": "Prahlad Keshav Atre",
+"born": "1898-08-13",
+"birthPlace": "Kodit Khurd, Pune district, Maharashtra",
+"died": "1969-06-13",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "Bachelor of Arts",
+"desc": "Indian writer and politician",
+"article": "Pralhad Keshav Atre",
+"rev": 1337399039,
+"asof": "2026-02-09",
+"known": "Writer and leader of the campaign for Samyukta Maharashtra"
+},
+{
+"id": "prakash-ambedkar",
+"name": "Prakash Ambedkar",
+"born": "1954-05-10",
+"birthPlace": "Bombay, Bombay State, India",
+"edu": "Bachelor of Arts Bachelor of Laws",
+"desc": "Indian politician and social activist",
+"article": "Prakash Yashwant Ambedkar",
+"rev": 1353299735,
+"asof": "2026-05-09",
+"partyText": [
+"Vanchit Bahujan Aghadi (since 2019)"
+],
+"known": "Leader of the Vanchit Bahujan Aghadi",
+"img": "/img/people/prakash-ambedkar.webp"
 },
 {
 "id": "prakash-chandra-sethi",
@@ -11247,6 +12597,22 @@
 "img": "/img/people/pranab-mukherjee.webp"
 },
 {
+"id": "prashant-kishor",
+"name": "Prashant Kishor",
+"born": "1977-03-20",
+"birthPlace": "Konar, Rohtas, Bihar, India",
+"desc": "Indian politician",
+"article": "Prashant Kishor",
+"rev": 1353336851,
+"asof": "2026-05-09",
+"partyText": [
+"Jan Suraaj Party (2022–present)",
+"Janata Dal (United) (2018–2020)"
+],
+"known": "Election strategist who founded the Jan Suraaj Party",
+"img": "/img/people/prashant-kishor.webp"
+},
+{
 "id": "pratapsingh-rane",
 "name": "Pratapsingh Rane",
 "born": "1939-01-28",
@@ -11277,6 +12643,19 @@
 "img": "/img/people/pratibha-patil.webp"
 },
 {
+"id": "pravir-chandra-bhanj-deo",
+"name": "Pravir Chandra Bhanj Deo",
+"born": "1929-06-25",
+"birthPlace": "Jagdalpur, Bastar State, British India (now Jagdalpur, Chhattisgarh)",
+"died": "1966-03-25",
+"deathPlace": "Jagdalpur Palace, Madhya Pradesh (now Chhattisgarh)",
+"desc": "Oriya ruler",
+"article": "Pravir Chandra Bhanj Deo",
+"rev": 1350972688,
+"asof": "2026-04-25",
+"known": "Ruler of Bastar killed in police firing in 1966"
+},
+{
 "id": "prem-khandu-thungan",
 "name": "Prem Khandu Thungan",
 "born": "1946-06-05",
@@ -11303,6 +12682,15 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/prem-kumar-dhumal.webp"
+},
+{
+"id": "prem-nath-dogra",
+"name": "Prem Nath Dogra",
+"desc": "Indian politician",
+"article": "Prem Nath Dogra",
+"rev": 1327797110,
+"asof": "2025-12-16",
+"known": "Leader of the Praja Parishad in Jammu"
 },
 {
 "id": "prem-singh-tamang",
@@ -11336,6 +12724,40 @@
 "img": "/img/people/prithviraj-chavan.webp"
 },
 {
+"id": "priya-ranjan-dasmunsi",
+"name": "Priya Ranjan Dasmunsi",
+"born": "1945-11-13",
+"birthPlace": "Chirirbander, Bengal Province, British India (now in Dinajpur, Bangladesh)",
+"died": "2017-11-20",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1945–2017)",
+"article": "Priya Ranjan Dasmunsi",
+"rev": 1350121279,
+"asof": "2026-04-20",
+"partyText": [
+"Indian National Congress (1967–1978) (1984–2017)",
+"Indian National Congress (U) / Indian Congress (Socialist) (1978–1984)"
+],
+"known": "Congress leader and Union minister from West Bengal",
+"img": "/img/people/priya-ranjan-dasmunsi.webp"
+},
+{
+"id": "priyanka-gandhi",
+"name": "Priyanka Gandhi",
+"born": "1972-01-12",
+"birthPlace": "New Delhi, Delhi, India",
+"edu": "University of Delhi (B.A, M.A)",
+"desc": "Indian politician (born 1972)",
+"article": "Priyanka Gandhi",
+"rev": 1349786022,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress general secretary and member of Parliament for Wayanad",
+"img": "/img/people/priyanka-gandhi.webp"
+},
+{
 "id": "priyanka-gandhi-vadra",
 "name": "Priyanka Gandhi Vadra",
 "born": "1972-01-12",
@@ -11350,6 +12772,50 @@
 ],
 "known": "Congress general secretary and MP for Wayanad",
 "img": "/img/people/priyanka-gandhi-vadra.webp"
+},
+{
+"id": "promode-dasgupta",
+"name": "Promode Dasgupta",
+"born": "1910-07-13",
+"birthPlace": "Kaurpur village, Bengal Presidency, British India (now in Bangladesh)",
+"died": "1982-11-29",
+"deathPlace": "Beijing, China",
+"desc": "Indian politician",
+"article": "Promode Dasgupta",
+"rev": 1350817505,
+"asof": "2026-04-24",
+"known": "First state secretary of the CPI(M) in West Bengal, 1964–82"
+},
+{
+"id": "puchalapalli-sundarayya",
+"name": "Puchalapalli Sundarayya",
+"born": "1913-05-01",
+"birthPlace": "Nellore, Madras Presidency, British India (now Andhra Pradesh, India)",
+"died": "1985-05-19",
+"desc": "Indian politician (1913–1985)",
+"article": "Puchalapalli Sundarayya",
+"rev": 1349202785,
+"asof": "2026-04-16",
+"partyText": [
+"Communist Party of India (Marxist) (1964-1978)",
+"Communist Party of India (before 1964)"
+],
+"known": "Communist leader of the Telangana armed struggle and first general secretary of the CPI(M)",
+"img": "/img/people/puchalapalli-sundarayya.webp"
+},
+{
+"id": "purushottam-kakodkar",
+"name": "Purushottam Kakodkar",
+"born": "1913-05-18",
+"birthPlace": "Curchorem, Goa, Portuguese India",
+"died": "1998-05-02",
+"deathPlace": "Delhi, India",
+"desc": "Indian politician and social worker (1913–1998)",
+"article": "Purushottam Kakodkar",
+"rev": 1347631572,
+"asof": "2026-04-07",
+"known": "Freedom campaigner and member of Parliament from Goa",
+"img": "/img/people/purushottam-kakodkar.webp"
 },
 {
 "id": "pushkar-singh-dhami",
@@ -12232,6 +13698,22 @@
 ]
 },
 {
+"id": "ramdas-athawale",
+"name": "Ramdas Athawale",
+"born": "1959-12-25",
+"birthPlace": "Agalgaon, Maharashtra, India",
+"desc": "Indian politician (born 1959)",
+"article": "Ramdas Athawale",
+"rev": 1350126663,
+"asof": "2026-04-20",
+"partyText": [
+"Republican Party of India (A) (since 1990)",
+"National Democratic Alliance (since 2014) Republican Party of India (until 1990)"
+],
+"known": "Leader of the Republican Party of India (Athawale) and Union minister",
+"img": "/img/people/ramdas-athawale.webp"
+},
+{
 "id": "ramen-deka",
 "name": "Ramen Deka",
 "born": "1954-03-01",
@@ -12312,6 +13794,23 @@
 "img": "/img/people/rameshwar-thakur.webp"
 },
 {
+"id": "ranbir-singh-hooda",
+"name": "Ranbir Singh Hooda",
+"born": "1914-11-26",
+"birthPlace": "Sanghi, Punjab, British India",
+"died": "2009-02-01",
+"deathPlace": "Rohtak, Haryana, India",
+"edu": "Ramjas College",
+"desc": "Indian politician (1914–2009)",
+"article": "Ranbir Singh Hooda",
+"rev": 1345593140,
+"asof": "2026-03-26",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Member of the Constituent Assembly from Rohtak"
+},
+{
 "id": "ranganath-misra",
 "name": "Ranganath Misra",
 "born": "1926-11-25",
@@ -12341,6 +13840,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/ranganath-ramachandra-diwakar.webp"
+},
+{
+"id": "rani-gaidinliu",
+"name": "Rani Gaidinliu",
+"born": "1915-10-26",
+"birthPlace": "Longkao village, Manipur, British India",
+"died": "1993-02-17",
+"deathPlace": "Longkao, Manipur, India",
+"awards": "Padma Bhushan (1982), Tamrapatra Freedom Fighter Award (1972), Vivekananda Seva Award (1983)",
+"desc": "Indian freedom fighter (1915 – 1993)",
+"article": "Rani Gaidinliu",
+"rev": 1345510821,
+"asof": "2026-03-26",
+"known": "Naga spiritual leader who fought British rule",
+"img": "/img/people/rani-gaidinliu.webp"
 },
 {
 "id": "ranjan-gogoi",
@@ -12388,6 +13902,22 @@
 "asof": "2025-09-15"
 },
 {
+"id": "rano-m-shaiza",
+"name": "Rano M. Shaiza",
+"born": "1928-11-11",
+"birthPlace": "Phek, Naga Hills District, Assam Province, British India (Now in Nagaland, India)",
+"died": "2015-04-01",
+"deathPlace": "Kohima, Nagaland, India",
+"desc": "Indian politician",
+"article": "Rano M. Shaiza",
+"rev": 1348291254,
+"asof": "2026-04-11",
+"partyText": [
+"United Democratic Front"
+],
+"known": "First woman from Nagaland in the Lok Sabha"
+},
+{
 "id": "rasiklal-umedchand-parikh",
 "name": "Rasiklal Umedchand Parikh",
 "desc": "Indian politician",
@@ -12410,6 +13940,23 @@
 "Bharatiya Janata Party (2000–2002; 2021–2025)"
 ],
 "img": "/img/people/ravi-naik.webp"
+},
+{
+"id": "ravi-narayana-reddy",
+"name": "Ravi Narayana Reddy",
+"born": "1908-06-05",
+"birthPlace": "Bollepally, Hyderabad State, British India (now in Telangana, India)",
+"died": "1991-09-07",
+"deathPlace": "Andhra Pradesh, India now in Telangana, India",
+"awards": "Padma Vibhushan (1992)",
+"desc": "Indian politician",
+"article": "Ravi Narayana Reddy",
+"rev": 1314356185,
+"asof": "2025-10-01",
+"partyText": [
+"Communist Party of India"
+],
+"known": "A leader of the armed struggle in Telangana, elected to the first Lok Sabha"
 },
 {
 "id": "ravishankar-shukla",
@@ -12801,6 +14348,23 @@
 "asof": "2026-05-07"
 },
 {
+"id": "s-ramadoss",
+"name": "S. Ramadoss",
+"born": "1939-07-25",
+"birthPlace": "Kilsiviri Village, Villupuram, Madras Presidency, British India (now Tamil Nadu, India)",
+"edu": "Madras Medical College",
+"desc": "Tamil politician (born 1939)",
+"article": "S. Ramadoss",
+"rev": 1352119425,
+"asof": "2026-05-02",
+"partyText": [
+"Ayya Pattali Makkal Katchi (2025-present)",
+"Pattali Makkal Katchi (1989-2025)"
+],
+"known": "Founder of the Pattali Makkal Katchi",
+"img": "/img/people/s-ramadoss.webp"
+},
+{
 "id": "s-ramassamy",
 "name": "S. Ramassamy",
 "born": "1939-06-05",
@@ -12858,6 +14422,22 @@
 "article": "Sabyasachi Mukharji",
 "rev": 1352963111,
 "asof": "2026-05-07"
+},
+{
+"id": "sachin-pilot",
+"name": "Sachin Pilot",
+"born": "1977-09-07",
+"birthPlace": "Saharanpur, Uttar Pradesh, India",
+"edu": "Delhi University (BA) I.M.T. Ghaziabad (PGDM) Pennsylvania University (MBA)",
+"desc": "Indian politician (born 1977)",
+"article": "Sachin Pilot",
+"rev": 1353772889,
+"asof": "2026-05-12",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Deputy Chief Minister of Rajasthan, 2018–20",
+"img": "/img/people/sachin-pilot.webp"
 },
 {
 "id": "sachindra-chaudhuri",
@@ -13290,6 +14870,22 @@
 "img": "/img/people/satyendra-narayan-sinha.webp"
 },
 {
+"id": "seth-govind-das",
+"name": "Seth Govind Das",
+"born": "1896-10-16",
+"died": "1974-06-18",
+"deathPlace": "Bombay, Maharashtra, India",
+"edu": "Rani Durgavati University, Jabalpur",
+"desc": "Indian politician (1896–1974)",
+"article": "Seth Govind Das",
+"rev": 1348385724,
+"asof": "2026-04-12",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Member of Parliament from Jabalpur who campaigned for Hindi"
+},
+{
 "id": "shambhu-nath-shukla",
 "name": "Shambhu Nath Shukla"
 },
@@ -13309,6 +14905,17 @@
 "Indian National Congress"
 ],
 "img": "/img/people/shankar-dayal-sharma.webp"
+},
+{
+"id": "shankar-guha-niyogi",
+"name": "Shankar Guha Niyogi",
+"born": "1943-02-14",
+"died": "1991-09-28",
+"desc": "Indian trade unionist and social worker",
+"article": "Shankar Guha Niyogi",
+"rev": 1348461276,
+"asof": "2026-04-12",
+"known": "Trade union leader of the iron-ore miners at Dalli Rajhara"
 },
 {
 "id": "shankarrao-chavan",
@@ -13371,6 +14978,19 @@
 "img": "/img/people/shanta-kumar.webp"
 },
 {
+"id": "shantaveri-gopala-gowda",
+"name": "Shantaveri Gopala Gowda",
+"born": "1923-03-14",
+"birthPlace": "Araga, Thirthahalli, Kingdom of Mysore",
+"died": "1972-06-09",
+"deathPlace": "Bangalore, Karnataka, India",
+"desc": "Indian socialist, politician",
+"article": "Shantaveri Gopala Gowda",
+"rev": 1352963547,
+"asof": "2026-05-07",
+"known": "Socialist leader in Mysore"
+},
+{
 "id": "shanti-swaroop-dhavan",
 "name": "Shanti Swaroop Dhavan",
 "born": "1906-07-02",
@@ -13419,6 +15039,26 @@
 "Indian National Congress (1958–1999) Nationalist Congress Party (1999–2024)"
 ],
 "img": "/img/people/sharad-pawar.webp"
+},
+{
+"id": "sharad-yadav",
+"name": "Sharad Yadav",
+"born": "1947-07-01",
+"birthPlace": "Babai, Central Provinces and Berar, British India",
+"died": "2023-01-12",
+"deathPlace": "Gurugram, Haryana, India",
+"edu": "Jabalpur Engineering College (B.E)",
+"desc": "Indian politician (1947–2023)",
+"article": "Sharad Yadav",
+"rev": 1349742052,
+"asof": "2026-04-18",
+"partyText": [
+"Rashtriya Janata Dal (2022-2023)",
+"Loktantrik Janata Dal (2018-2022)",
+"Janata Dal (United) (1999-2017)"
+],
+"known": "Socialist leader and president of the Janata Dal (United)",
+"img": "/img/people/sharad-yadav.webp"
 },
 {
 "id": "sharda-mukherjee",
@@ -13844,6 +15484,23 @@
 "img": "/img/people/sikander-bakht.webp"
 },
 {
+"id": "simranjit-singh-mann",
+"name": "Simranjit Singh Mann",
+"born": "1945-05-20",
+"birthPlace": "Shimla, Punjab, British India (now Himachal Pradesh, India)",
+"edu": "B.A. (honours) (gold medalist)",
+"desc": "Indian politician (born 1955)",
+"article": "Simranjit Singh Mann",
+"rev": 1353363220,
+"asof": "2026-05-09",
+"partyText": [
+"Shiromani Akali Dal (Amritsar)",
+"Shiromani Akali Dal (until 1991)"
+],
+"known": "Leader of the Shiromani Akali Dal (Amritsar)",
+"img": "/img/people/simranjit-singh-mann.webp"
+},
+{
 "id": "sitaram-kesri",
 "name": "Sitaram Kesri",
 "born": "1919-11-15",
@@ -13907,6 +15564,36 @@
 "Independent (2008–2018) Communist Party of India (Marxist) (1968–2008)"
 ],
 "img": "/img/people/somnath-chatterjee.webp"
+},
+{
+"id": "sonam-wangchuk",
+"name": "Sonam Wangchuk",
+"born": "1966-09-01",
+"birthPlace": "Alchi, Jammu and Kashmir, India (now in Ladakh, India)",
+"edu": "NIT Srinagar (B.Tech.) CRAterre",
+"desc": "Indian engineer, innovator, and education reformist",
+"article": "Sonam Wangchuk",
+"rev": 1352631810,
+"asof": "2026-05-05",
+"known": "Engineer and campaigner for constitutional safeguards in Ladakh",
+"img": "/img/people/sonam-wangchuk.webp"
+},
+{
+"id": "soni-sori",
+"name": "Soni Sori",
+"born": "1975-04-15",
+"birthPlace": "Bade Bedma, Chhattisgarh, India",
+"edu": "Higher Secondary",
+"awards": "Front line defender award 2018 regional",
+"desc": "Indian activist and prisoner",
+"article": "Soni Sori",
+"rev": 1336691101,
+"asof": "2026-02-05",
+"partyText": [
+"Aam Aadmi Party"
+],
+"known": "Adivasi teacher and rights activist from Bastar",
+"img": "/img/people/soni-sori.webp"
 },
 {
 "id": "sonia-gandhi",
@@ -13979,6 +15666,20 @@
 ]
 },
 {
+"id": "stan-swamy",
+"name": "Stan Swamy",
+"born": "1937-04-26",
+"died": "2021-07-05",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "University of Manila (Philippines)",
+"desc": "Indian Roman Catholic priest and tribal rights activist (1937–2021)",
+"article": "Stan Swamy",
+"rev": 1333403480,
+"asof": "2026-01-17",
+"known": "Jesuit activist for Adivasi rights who died in custody in 2021",
+"img": "/img/people/stan-swamy.webp"
+},
+{
 "id": "subhash-ghisingh",
 "name": "Subhash Ghisingh",
 "born": "1936-06-22",
@@ -14019,6 +15720,21 @@
 "article": "Sudarshan Agarwal",
 "rev": 1350358016,
 "asof": "2026-04-21"
+},
+{
+"id": "sudesh-mahto",
+"name": "Sudesh Mahto",
+"born": "1974-06-21",
+"birthPlace": "Silli, Bihar (present–day Jharkhand), India",
+"desc": "Indian politician",
+"article": "Sudesh Mahto",
+"rev": 1350358066,
+"asof": "2026-04-21",
+"partyText": [
+"AJSU Party"
+],
+"known": "President of the All Jharkhand Students Union party",
+"img": "/img/people/sudesh-mahto.webp"
 },
 {
 "id": "sudha-yadav",
@@ -14112,6 +15828,22 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "sukhbir-singh-badal",
+"name": "Sukhbir Singh Badal",
+"born": "1962-07-09",
+"birthPlace": "Faridkot, Punjab, India",
+"desc": "Indian politician (born 1962)",
+"article": "Sukhbir Singh Badal",
+"rev": 1351477572,
+"asof": "2026-04-28",
+"partyText": [
+"Shiromani Akali Dal",
+"National Democratic Alliance (1998–2020)"
+],
+"known": "President of the Shiromani Akali Dal and deputy Chief Minister of Punjab",
+"img": "/img/people/sukhbir-singh-badal.webp"
 },
 {
 "id": "sukhdev-prasad",
@@ -14273,6 +16005,23 @@
 "rev": 1352341260,
 "asof": "2026-05-03",
 "img": "/img/people/sunith-francis-rodrigues.webp"
+},
+{
+"id": "supriya-sule",
+"name": "Supriya Sule",
+"born": "1969-06-30",
+"birthPlace": "Pune, Maharashtra, India",
+"edu": "Jai Hind College, Mumbai",
+"desc": "Indian politician (born 1969)",
+"article": "Supriya Sule",
+"rev": 1350432552,
+"asof": "2026-04-21",
+"partyText": [
+"Nationalist Congress Party (Sharadchandra Pawar) (2024–present)",
+"Nationalist Congress Party (2009–2024)"
+],
+"known": "Member of Parliament for Baramati",
+"img": "/img/people/supriya-sule.webp"
 },
 {
 "id": "suraj-bhan",
@@ -14824,6 +16573,21 @@
 ]
 },
 {
+"id": "tejashwi-yadav",
+"name": "Tejashwi Yadav",
+"born": "1989-11-09",
+"birthPlace": "Gopalganj, Bihar, India",
+"desc": "Indian politician (born 1989)",
+"article": "Tejashwi Yadav",
+"rev": 1352491615,
+"asof": "2026-05-04",
+"partyText": [
+"Rashtriya Janata Dal (since 2015)"
+],
+"known": "RJD leader and deputy Chief Minister of Bihar",
+"img": "/img/people/tejashwi-yadav.webp"
+},
+{
 "id": "tejendra-khanna",
 "name": "Tejendra Khanna",
 "born": "1938-12-16",
@@ -14866,6 +16630,23 @@
 ]
 },
 {
+"id": "thol-thirumavalavan",
+"name": "Thol. Thirumavalavan",
+"born": "1962-08-17",
+"birthPlace": "Anganur, Tiruchirappalli district, Madras State (now in Ariyalur district, Tamil Nadu), India",
+"edu": "Presidency College, Chennai",
+"desc": "Indian politician (born 1962)",
+"article": "Thol. Thirumavalavan",
+"rev": 1353563644,
+"asof": "2026-05-11",
+"partyText": [
+"Viduthalai Chiruthaigal Katchi (1982–present)",
+"Dalit Panthers (till 1982)"
+],
+"known": "Leader of the Viduthalai Chiruthaigal Katchi",
+"img": "/img/people/thol-thirumavalavan.webp"
+},
+{
 "id": "thuingaleng-muivah",
 "name": "Thuingaleng Muivah",
 "born": "1934-03-03",
@@ -14875,6 +16656,21 @@
 "rev": 1352154437,
 "asof": "2026-05-02",
 "known": "General secretary of the NSCN (I-M)"
+},
+{
+"id": "thupstan-chhewang",
+"name": "Thupstan Chhewang",
+"born": "1947-09-01",
+"birthPlace": "Shey (Leh, Ladakh)",
+"desc": "Indian politician (born 1947)",
+"article": "Thupstan Chhewang",
+"rev": 1352287959,
+"asof": "2026-05-03",
+"partyText": [
+"Bharatiya Janata Party (resigned in November 2018)"
+],
+"known": "Leader of the movement for Union Territory status in Ladakh",
+"img": "/img/people/thupstan-chhewang.webp"
 },
 {
 "id": "tika-ram-paliwal",
@@ -15039,6 +16835,22 @@
 "img": "/img/people/uddhav-thackeray.webp"
 },
 {
+"id": "udhayanidhi-stalin",
+"name": "Udhayanidhi Stalin",
+"born": "1977-11-27",
+"birthPlace": "Madras, Tamil Nadu, India",
+"edu": "Loyola College, Chennai",
+"desc": "Former Deputy Chief Minister of Tamil Nadu from 2024 to 2026 (born 1977)",
+"article": "Udhayanidhi Stalin",
+"rev": 1353847792,
+"asof": "2026-05-12",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "Deputy Chief Minister of Tamil Nadu, 2024–26",
+"img": "/img/people/udhayanidhi-stalin.webp"
+},
+{
 "id": "ujjal-narayan-sinha",
 "name": "Ujjal Narayan Sinha",
 "desc": "Indian judge",
@@ -15093,6 +16905,20 @@
 "Indian National Congress"
 ],
 "img": "/img/people/uma-shankar-dikshit.webp"
+},
+{
+"id": "upendranath-brahma",
+"name": "Upendranath Brahma",
+"born": "1956-03-31",
+"birthPlace": "Kokrajhar district, Assam, India",
+"died": "1990-05-01",
+"deathPlace": "Bombay",
+"edu": "M.Sc. from Gauhati University",
+"desc": "Boro activist",
+"article": "Upendranath Brahma",
+"rev": 1353530010,
+"asof": "2026-05-10",
+"known": "Student leader of the movement for Bodoland"
 },
 {
 "id": "urjit-patel",
@@ -15178,6 +17004,34 @@
 "article": "V. K. Nayar",
 "rev": 1350454738,
 "asof": "2026-04-22"
+},
+{
+"id": "v-k-pandian",
+"name": "V. K. Pandian",
+"born": "1974-05-29",
+"birthPlace": "Tamil Nadu, India",
+"edu": "Tamil Nadu Agricultural University (MSc) Indian Agricultural Research Institute",
+"desc": "5T Secretary Government Of Odisha",
+"article": "V. K. Pandian",
+"rev": 1339168590,
+"asof": "2026-02-19",
+"known": "Civil servant who became an aide to Naveen Patnaik"
+},
+{
+"id": "v-k-sasikala",
+"name": "V. K. Sasikala",
+"born": "1954-08-18",
+"birthPlace": "Thiruthuraipoondi, Madras State (now Tamil Nadu), India",
+"desc": "Indian politician (born 1954)",
+"article": "V. K. Sasikala",
+"rev": 1353534436,
+"asof": "2026-05-10",
+"partyText": [
+"All India Puratchi Thalaivar Makkal Munnettra Kazhagam (Since 2026)",
+"All India Anna Dravida Munnetra Kazhagam (until 1996, 1997–2011, 2012–2017) Amma Makkal Munnetra Kazhagam (2018–2021)"
+],
+"known": "Close aide of J. Jayalalithaa, convicted in the assets case in 2017",
+"img": "/img/people/v-k-sasikala.webp"
 },
 {
 "id": "v-k-singh",
@@ -15379,6 +17233,24 @@
 "img": "/img/people/v-shanmuganathan.webp"
 },
 {
+"id": "v-subbiah",
+"name": "V. Subbiah",
+"born": "1911-02-07",
+"birthPlace": "Pondicherry, French India",
+"died": "1993-10-12",
+"deathPlace": "Pondicherry, India",
+"edu": "Calve College High School, Pondicherry",
+"desc": "Indian independence activist and politician",
+"article": "V. Subbiah",
+"rev": 1350455122,
+"asof": "2026-04-22",
+"partyText": [
+"Communist Party of India"
+],
+"known": "Communist leader and freedom campaigner in Pondicherry",
+"img": "/img/people/v-subbiah.webp"
+},
+{
 "id": "v-v-giri",
 "name": "V. V. Giri",
 "born": "1894-08-10",
@@ -15435,6 +17307,22 @@
 "rev": 1347489861,
 "asof": "2026-04-07",
 "img": "/img/people/v-viswanathan.webp"
+},
+{
+"id": "vaiko",
+"name": "Vaiko",
+"born": "1944-05-22",
+"edu": "St. Xavier's College, Palayamkottai, Presidency College, Chennai, Madras Law College",
+"desc": "Indian politician (born 1944)",
+"article": "Vaiko",
+"rev": 1350455429,
+"asof": "2026-04-22",
+"partyText": [
+"Marumalarchi Dravida Munnetra Kazhagam (1994)",
+"Dravida Munnetra Kazhagam (1964–1993)"
+],
+"known": "Founder of the MDMK",
+"img": "/img/people/vaiko.webp"
 },
 {
 "id": "vajubhai-vala",
@@ -15663,6 +17551,20 @@
 "img": "/img/people/vidya-charan-shukla.webp"
 },
 {
+"id": "vidya-stokes",
+"name": "Vidya Stokes",
+"born": "1927-12-08",
+"birthPlace": "Kotgarh, Punjab, British India (now in Himachal Pradesh, India)",
+"desc": "Indian politician",
+"article": "Vidya Stokes",
+"rev": 1349735309,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Congress minister in Himachal Pradesh for many years"
+},
+{
 "id": "vijai-kapoor",
 "name": "Vijai Kapoor"
 },
@@ -15685,6 +17587,22 @@
 {
 "id": "vijay-kumar",
 "name": "Vijay Kumar (administrator)"
+},
+{
+"id": "vijay-kumar-malhotra",
+"name": "Vijay Kumar Malhotra",
+"born": "1931-12-03",
+"birthPlace": "Lahore, Punjab, British India (Present-day Lahore, Punjab, Pakistan)",
+"died": "2025-09-30",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1931–2025)",
+"article": "Vijay Kumar Malhotra",
+"rev": 1350459643,
+"asof": "2026-04-22",
+"partyText": [
+"BJP"
+],
+"known": "BJP leader in Delhi"
 },
 {
 "id": "vijay-rupani",
@@ -15717,6 +17635,43 @@
 "Indian National Congress"
 ],
 "img": "/img/people/vijaya-lakshmi-pandit.webp"
+},
+{
+"id": "vijaya-raje-scindia",
+"name": "Vijaya Raje Scindia",
+"born": "1919-10-12",
+"birthPlace": "Sagar, Central Provinces and Berar, British India",
+"died": "2001-01-25",
+"deathPlace": "New Delhi, India",
+"desc": "Rajmata of Gwalior (1919–2001)",
+"article": "Vijaya Raje Scindia",
+"rev": 1347339543,
+"asof": "2026-04-06",
+"partyText": [
+"Bharatiya Janata Party (1980–2001)",
+"Indian National Congress (1957-1967)",
+"Bharatiya Jana Sangh (1967–1977)"
+],
+"known": "Former Maharani of Gwalior and a founder of the BJP",
+"img": "/img/people/vijaya-raje-scindia.webp"
+},
+{
+"id": "vijayakanth",
+"name": "Vijayakanth",
+"born": "1952-08-25",
+"birthPlace": "Madurai, Madras State, India",
+"died": "2023-12-28",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"awards": "Padma Bhushan (2024) (posthumous) Kalaimamani (2001)",
+"desc": "Indian actor and politician (1952–2023)",
+"article": "Vijayakanth",
+"rev": 1353763548,
+"asof": "2026-05-12",
+"partyText": [
+"Desiya Murpokku Dravida Kazhagam"
+],
+"known": "Film actor who founded the DMDK and led the opposition in Tamil Nadu",
+"img": "/img/people/vijayakanth.webp"
 },
 {
 "id": "vikram-dev-dutt",
@@ -15810,6 +17765,22 @@
 "article": "Vinod Kumar Duggal",
 "rev": 1349570067,
 "asof": "2026-04-17"
+},
+{
+"id": "vinod-mishra",
+"name": "Vinod Mishra",
+"born": "1947-03-24",
+"birthPlace": "Jabalpur, Central Provinces and Berar, British India",
+"died": "1998-12-18",
+"deathPlace": "Lucknow, Uttar Pradesh, India",
+"desc": "Indian communist politician (1947–1998)",
+"article": "Vinod Mishra",
+"rev": 1347376438,
+"asof": "2026-04-06",
+"partyText": [
+"CPI(ML) Liberation"
+],
+"known": "General secretary of the CPI(ML) Liberation"
 },
 {
 "id": "violet-alva",
@@ -16191,6 +18162,22 @@
 "asof": "2026-04-09",
 "known": "Leader of the Jammu Kashmir Liberation Front",
 "img": "/img/people/yasin-malik.webp"
+},
+{
+"id": "yogendra-yadav",
+"name": "Yogendra Yadav",
+"born": "1963-09-05",
+"birthPlace": "Saharanwas, Punjab, India",
+"edu": "Rajasthan University (BA) Jawaharlal Nehru University (MA) Panjab University (MPhil)",
+"desc": "Indian psephologist, activist and politician",
+"article": "Yogendra Yadav",
+"rev": 1353363035,
+"asof": "2026-05-09",
+"partyText": [
+"Swaraj India (2016-present) Aam Aadmi Party (2012-2015)"
+],
+"known": "Political scientist who founded Swaraj India",
+"img": "/img/people/yogendra-yadav.webp"
 },
 {
 "id": "yogesh-kumar-sabharwal",
