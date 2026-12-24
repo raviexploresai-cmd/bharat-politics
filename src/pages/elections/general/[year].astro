@@ -1,0 +1,129 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Hemicycle from '@/components/ui/Hemicycle.astro';
+import ElectionExplorer from '@/islands/ElectionExplorer';
+import { general, party, person, unit, hasPerson, hasParty } from '@/lib/data';
+import { chamber, groups, GE_META, primeMinisters, ALLIANCES } from '@/lib/ge';
+import { geLabel, crore, num, pct, fmtDate } from '@/lib/format';
+import { resolve } from '@/lib/links';
+import fs from 'node:fs';
+
+export function getStaticPaths() {
+  return general.map((g, i) => ({ params: { year: String(g.year) }, props: { g, prev: general[i - 1], next: general[i + 1] } }));
+}
+const { g, prev, next } = Astro.props;
+const entry = await getEntry('elections', String(g.year));
+if (!entry) throw new Error(`No article for the ${g.year} election`);
+const { Content, remarkPluginFrontmatter } = await render(entry);
+const d = entry.data;
+const lab = geLabel(g.year);
+const m = GE_META[g.year];
+const pms = primeMinisters(g.year);
+const lead = g.parties.find((p) => p[0] !== 'ind')!;
+const half = Math.floor(g.seats / 2) + 1;
+const before = new Map((prev?.parties ?? []).map((p) => [p[0], p]));
+const shown = g.parties.filter((p) => p[2] > 0 || p[4] >= 1);
+const file = JSON.parse(fs.readFileSync(`public/data/ge/${g.year}.json`, 'utf8'));
+const topOf = (s: any) => s.p.filter((p: any) => p[2] > 0).slice(0, 4);
+const al = ALLIANCES[g.year];
+const rel = await resolve([...d.related, ...d.people.filter(hasPerson).map((i) => 'people/' + i).slice(0, 6), ...d.parties.filter(hasParty).slice(0, 4).map((i) => 'parties/' + i)]);
+const cites: string[] = [...(remarkPluginFrontmatter.cites ?? [])];
+for (const c of [`eci-ge-${g.year}`, 'w:Lok Sabha']) if (!cites.includes(c)) cites.push(c);
+---
+<Base title={d.title} description={d.summary} kind="Elections" aliases={[...d.aliases, `${g.year} Lok Sabha election`, `${g.ls}th Lok Sabha`]} weight={2}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, dateModified: d.verified, inLanguage: 'en-IN', about: { '@type': 'Event', name: d.title, location: { '@type': 'Country', name: 'India' } }, author: { '@type': 'Organization', name: 'Bharat Politics' } }}>
+  <PageHead tone="dark" title={d.title} lead={d.summary} mark={lab} crumbs={[{ title: 'Elections' }, { title: 'General elections', href: '/elections/general/' }, { title: lab }]}>
+    <div slot="side"><Hemicycle groups={groups(g, 8).map((x) => ({ label: x.name, color: x.color, seats: x.seats }))} title={`Lok Sabha after the ${lab} election: ${groups(g, 8).map((x) => `${x.name} ${x.seats}`).join(', ')}`} centre={String(g.seats)} sub={`seats, ${half} for a majority`} />
+      <ul class="leg">{groups(g, 8).map((x) => <li><i class="swatch" style={`--c:${x.color}`}></i>{x.name} <b class="num">{x.seats}</b></li>)}</ul></div>
+  </PageHead>
+
+  <dl class="wrap key">
+    <div><dt>Voting</dt><dd>{d.polled}</dd></div>
+    <div><dt>Electors</dt><dd>{crore(g.electors)}</dd></div>
+    <div><dt>Turnout</dt><dd>{g.turnout == null ? 'about 45%, not computable from this data' : pct(g.turnout)}</dd></div>
+    <div><dt>Candidates</dt><dd>{num(g.candidates)} in {g.constituencies} constituencies</dd></div>
+    <div><dt>Lok Sabha</dt><dd>{fmtDate(m.first)} to {m.dissolved ? fmtDate(m.dissolved) : 'present'}</dd></div>
+  </dl>
+
+  <div class="wrap grid">
+    <div class="main">
+      <div class="prose"><Content /></div>
+    </div>
+    <aside>
+      <p class="label">{pms.length > 1 ? 'Prime Ministers of this Lok Sabha' : 'Prime Minister of this Lok Sabha'}</p>
+      <ul class="pms">{pms.map((p) => <li><a href={`/people/${p.person}/`}><Portrait id={p.person} size="s" /><span><b>{p.name}</b>{p.acting && ' (acting)'}<span class="label">{p.party?.map((x) => party(x).abbr).join(', ')}, from {fmtDate(p.start, true)}</span></span></a></li>)}</ul>
+      {al && <><p class="label">Alliances</p><table class="data"><caption class="sr">Alliance totals</caption><tbody>{al.map((a) => <tr><td><b>{a.name}</b><span class="label blk">{a.when === 'before' ? 'formed before the vote' : 'after the vote'}{a.note && `; ${a.note}`}</span></td><td class="r">{a.seats}</td></tr>)}</tbody></table></>}
+    </aside>
+  </div>
+
+  <section class="wrap sec" id="parties">
+    <h2>Party results</h2>
+    <p class="intro">“Contested” is the number of seats where the party stood. Votes are for candidates only. The last column compares with {prev ? <a href={`/elections/general/${prev.year}/`}>{geLabel(prev.year)}</a> : 'the previous election'}.</p>
+    <div class="tbl-scroll"><table class="data parties"><caption class="sr">Party results, {lab}</caption>
+      <thead><tr><th scope="col">Party</th><th scope="col" class="r">Contested</th><th scope="col" class="r">Won</th><th scope="col"><span class="sr">Seats and votes</span></th><th scope="col" class="r">Votes</th><th scope="col" class="r">Share</th><th scope="col" class="r">Change</th></tr></thead>
+      <tbody>{shown.map((p) => { const b = before.get(p[0]); const ch = b ? p[2] - b[2] : null; return (
+        <tr class:list={{ win: p === lead }}><th scope="row"><PartyTag id={p[0]} full /></th><td class="r">{num(p[1])}</td><td class="r">{p[2]}</td>
+          <td class="bar" aria-hidden="true"><i style={`width:${(100 * p[2]) / g.seats}%;background:${party(p[0]).color}`}></i><i class="v" style={`width:${p[4]}%`}></i></td>
+          <td class="r">{num(p[3])}</td><td class="r">{pct(p[4], 2)}</td><td class="r">{ch == null ? '' : ch > 0 ? `+${ch}` : ch === 0 ? '0' : `−${-ch}`}</td></tr>); })}</tbody></table></div>
+    <p class="label">Upper bar: share of seats. Lower bar: share of votes. {g.parties.length - shown.length + (g.others || 0)} smaller parties that won nothing and polled under 1 per cent are not listed.</p>
+  </section>
+
+  <section class="wrap sec" id="states">
+    <h2>State by state</h2>
+    <p class="intro">States and territories as they were in {lab.slice(0, 4)}. Each line shows the four parties with the most seats.</p>
+    <div class="states">
+      {file.states.map((s: any) => (
+        <div class="st"><p><a href={`/states/${s.s}/`}>{s.name}</a> <span class="label num">{s.seats} {s.seats === 1 ? 'seat' : 'seats'}{s.to ? `, ${pct(s.to)} turnout` : ''}</span></p>
+          <p class="ps">{topOf(s).map((p: any) => <span><i class="swatch" style={`--c:${party(p[0]).color}`}></i>{party(p[0]).abbr || party(p[0]).name} <b class="num">{p[2]}</b></span>)}</p></div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap sec" id="constituencies">
+    <h2>Constituency results</h2>
+    <p class="intro">Winner, runner-up and margin for every seat. Names are spelled as in the Election Commission's report.</p>
+    <ElectionExplorer client:visible src={`/data/ge/${g.year}.json`} kind="ge" title={d.title} />
+    <noscript><p><a href={`/data/ge/${g.year}.json`}>Download the constituency results (JSON)</a></p></noscript>
+    <p class="label dl"><a href={`/data/ge/${g.year}.json`} download>Download this election as JSON</a></p>
+  </section>
+
+  <div class="wrap">
+    <Sources cites={cites} further={d.further} verified={d.verified} />
+    <Related links={rel} />
+    <nav class="pn" aria-label="Other elections">{prev ? <a href={`/elections/general/${prev.year}/`}><span class="label">Previous</span><b class="year">{geLabel(prev.year)}</b></a> : <span></span>}{next && <a class="n" href={`/elections/general/${next.year}/`}><span class="label">Next</span><b class="year">{geLabel(next.year)}</b></a>}</nav>
+  </div>
+</Base>
+<style>
+  .leg { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; font-size: 1rem; }
+  .leg b { font-family: var(--cond); margin-left: .25rem; }
+  .key { position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem 2rem; padding-block: 1.6rem; margin-block: 0; border-bottom: 1px solid var(--rule); }
+  .key dt, dt { font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); }
+  .key dd { margin: .1rem 0 0; font-size: 1.125rem; line-height: 1.35; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 2.5rem 4.5rem; padding-top: 1rem; }
+  aside { padding-top: 2.6rem; }
+  .pms { list-style: none; padding: 0; margin: .6rem 0 2rem; display: grid; gap: .8rem; }
+  .pms a { display: grid; grid-template-columns: 4.2rem 1fr; gap: .9rem; align-items: center; text-decoration: none; color: inherit; line-height: 1.3; }
+  .pms b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; }
+  .pms a:hover b { color: var(--terracotta); }
+  .pms .label, .blk { display: block; }
+  .sec { padding-top: var(--sec); }
+  .intro { max-width: 42rem; margin: .7rem 0 1.4rem; }
+  .bar { width: 26%; min-width: 7rem; }
+  .bar i { display: block; height: .5rem; border-radius: 0 3px 3px 0; min-width: 1px; margin-top: .18rem; }
+  .bar .v { background: var(--ink-3); height: .2rem; margin-top: 2px; }
+  .states { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 2.4rem; border-top: 1.5px solid var(--rule-strong); }
+  .st { border-bottom: 1px solid var(--rule); padding: .7rem 0 .6rem; }
+  .st p { margin: 0; } .st a { font-weight: 600; color: var(--ink); }
+  .ps { display: flex; flex-wrap: wrap; gap: 0 1rem; font-size: 1rem; }
+  .ps b { font-family: var(--cond); }
+  .dl { margin-top: 1rem; }
+  .pn { display: flex; justify-content: space-between; margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+  .pn a { text-decoration: none; } .pn b { display: block; font-size: 2.2rem; line-height: 1; } .n { text-align: right; }
+  @media (max-width: 62rem) { .grid { grid-template-columns: 1fr; } aside { padding-top: 0; order: -1; } .pms { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); } }
+</style>

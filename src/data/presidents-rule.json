@@ -1,0 +1,1217 @@
+[
+{
+"id": "pr-punjab-1951-06-20",
+"unit": "punjab",
+"start": "1951-06-20",
+"end": "1952-04-17",
+"days": 302,
+"kind": "instability",
+"reason": "The Congress ministry of Gopi Chand Bhargava resigned amid factional conflict in the state party; central rule lasted until after the first general election. This was the first use of Article 356."
+},
+{
+"id": "pr-pepsu-1953-03-05",
+"unit": "pepsu",
+"start": "1953-03-05",
+"end": "1954-03-07",
+"days": 367,
+"kind": "instability",
+"reason": "The United Front ministry of Gian Singh Rarewala was removed after election petitions unseated several members, including the Chief Minister, and fresh elections were ordered."
+},
+{
+"id": "pr-andhra-state-1954-11-15",
+"unit": "andhra-state",
+"start": "1954-11-15",
+"end": "1955-03-28",
+"days": 133,
+"kind": "majority",
+"reason": "The Prakasam ministry lost a vote in the Assembly over prohibition policy; mid-term elections followed in 1955."
+},
+{
+"id": "pr-travancore-cochin-1956-03-23",
+"unit": "travancore-cochin",
+"start": "1956-03-23",
+"end": "1956-10-31",
+"days": 222,
+"kind": "majority",
+"reason": "The Panampilly Govinda Menon ministry lost its majority after defections from Congress. Central rule continued in the new state of Kerala until its first election."
+},
+{
+"id": "pr-kerala-1956-11-01",
+"unit": "kerala",
+"start": "1956-11-01",
+"end": "1957-04-05",
+"days": 155,
+"kind": "new-state",
+"reason": "The new state began under central rule carried over from Travancore-Cochin, pending the first Kerala election."
+},
+{
+"id": "pr-kerala-1959-07-31",
+"unit": "kerala",
+"start": "1959-07-31",
+"end": "1960-02-22",
+"days": 206,
+"kind": "law-order",
+"reason": "The elected Communist ministry of E. M. S. Namboodiripad was dismissed, while it still held a majority, after the agitation known as the Liberation Struggle. The dismissal remains one of the most debated uses of Article 356."
+},
+{
+"id": "pr-odisha-1961-02-25",
+"unit": "odisha",
+"start": "1961-02-25",
+"end": "1961-06-23",
+"days": 118,
+"kind": "majority",
+"reason": "The Congress–Ganatantra Parishad coalition led by Harekrushna Mahatab resigned; mid-term elections were held."
+},
+{
+"id": "pr-kerala-1964-09-10",
+"unit": "kerala",
+"start": "1964-09-10",
+"end": "1967-03-06",
+"days": 907,
+"kind": "majority",
+"reason": "The R. Sankar ministry lost a no-confidence vote. The 1965 election gave no party a majority and the Assembly never met, so central rule ran until 1967."
+},
+{
+"id": "pr-punjab-1966-07-05",
+"unit": "punjab",
+"start": "1966-07-05",
+"end": "1966-11-01",
+"days": 119,
+"kind": "reorganisation",
+"reason": "The Ram Kishan ministry resigned before the state was reorganised into Punjab, Haryana and the Union Territory of Chandigarh."
+},
+{
+"id": "pr-goa-daman-and-diu-1966-12-03",
+"unit": "goa-daman-and-diu",
+"start": "1966-12-03",
+"end": "1967-04-05",
+"days": 123,
+"kind": "reorganisation",
+"reason": "The Assembly was dissolved so that an opinion poll on merger with Maharashtra could be held under a neutral administration. (Union Territory: central rule under the Government of Union Territories Act, 1963.)"
+},
+{
+"id": "pr-manipur-1967-01-12",
+"unit": "manipur",
+"start": "1967-01-12",
+"end": "1967-03-19",
+"days": 66,
+"kind": "administrative",
+"reason": "Central rule covered the first general election to the territorial Assembly created under the Government of Union Territories Act, 1963. (Union Territory.)"
+},
+{
+"id": "pr-rajasthan-1967-03-13",
+"unit": "rajasthan",
+"start": "1967-03-13",
+"end": "1967-04-26",
+"days": 44,
+"kind": "majority",
+"reason": "The 1967 election left no clear majority, and disorder followed the Governor's invitation to Congress to form a government."
+},
+{
+"id": "pr-manipur-1967-10-25",
+"unit": "manipur",
+"start": "1967-10-25",
+"end": "1968-02-19",
+"days": 117,
+"kind": "majority",
+"reason": "The Thambou Singh ministry fell within weeks and neither side held a clear majority. (Union Territory.)"
+},
+{
+"id": "pr-haryana-1967-11-02",
+"unit": "haryana",
+"start": "1967-11-02",
+"end": "1968-05-21",
+"days": 201,
+"kind": "defections",
+"reason": "The Rao Birender Singh ministry was dismissed after repeated defections, the period that gave Indian politics the phrase \"Aaya Ram, Gaya Ram\"."
+},
+{
+"id": "pr-west-bengal-1968-02-20",
+"unit": "west-bengal",
+"start": "1968-02-20",
+"end": "1969-02-25",
+"days": 371,
+"kind": "majority",
+"reason": "Two short-lived ministries, those of Ajoy Mukherjee and Prafulla Chandra Ghosh, collapsed within a year of the 1967 election."
+},
+{
+"id": "pr-uttar-pradesh-1968-02-25",
+"unit": "uttar-pradesh",
+"start": "1968-02-25",
+"end": "1969-02-26",
+"days": 367,
+"kind": "majority",
+"reason": "The Samyukta Vidhayak Dal coalition under Charan Singh broke up."
+},
+{
+"id": "pr-bihar-1968-06-29",
+"unit": "bihar",
+"start": "1968-06-29",
+"end": "1969-02-26",
+"days": 242,
+"kind": "majority",
+"reason": "The Bhola Paswan Shastri ministry lost its majority through defections."
+},
+{
+"id": "pr-punjab-1968-08-23",
+"unit": "punjab",
+"start": "1968-08-23",
+"end": "1969-02-17",
+"days": 178,
+"kind": "majority",
+"reason": "Congress withdrew support from the Lachhman Singh Gill ministry."
+},
+{
+"id": "pr-puducherry-1968-09-18",
+"unit": "puducherry",
+"start": "1968-09-18",
+"end": "1969-03-17",
+"days": 180,
+"kind": "majority",
+"reason": "The Congress ministry lost its majority through defections and the Assembly was dissolved. (Union Territory.)"
+},
+{
+"id": "pr-bihar-1969-07-04",
+"unit": "bihar",
+"start": "1969-07-04",
+"end": "1970-02-16",
+"days": 227,
+"kind": "majority",
+"reason": "The second Bhola Paswan Shastri ministry resigned within a fortnight; the Congress split then prevented a stable majority."
+},
+{
+"id": "pr-manipur-1969-10-16",
+"unit": "manipur",
+"start": "1969-10-16",
+"end": "1972-03-20",
+"days": 886,
+"kind": "law-order",
+"reason": "Central rule was imposed during the statehood agitation and insurgent violence, and lasted until after Manipur became a state in January 1972."
+},
+{
+"id": "pr-west-bengal-1970-03-19",
+"unit": "west-bengal",
+"start": "1970-03-19",
+"end": "1971-04-02",
+"days": 379,
+"kind": "majority",
+"reason": "The second United Front government broke up when Ajoy Mukherjee resigned over differences with the CPI(M)."
+},
+{
+"id": "pr-kerala-1970-08-04",
+"unit": "kerala",
+"start": "1970-08-04",
+"end": "1970-10-03",
+"days": 60,
+"kind": "majority",
+"reason": "C. Achutha Menon advised dissolution and resigned; a mid-term election followed."
+},
+{
+"id": "pr-uttar-pradesh-1970-10-01",
+"unit": "uttar-pradesh",
+"start": "1970-10-01",
+"end": "1970-10-18",
+"days": 17,
+"kind": "majority",
+"reason": "The Charan Singh ministry lost the support of Congress (R)."
+},
+{
+"id": "pr-odisha-1971-01-11",
+"unit": "odisha",
+"start": "1971-01-11",
+"end": "1971-04-03",
+"days": 82,
+"kind": "majority",
+"reason": "The Swatantra–Jana Congress coalition led by R. N. Singh Deo broke up."
+},
+{
+"id": "pr-karnataka-1971-03-27",
+"unit": "karnataka",
+"start": "1971-03-27",
+"end": "1972-03-20",
+"days": 359,
+"kind": "majority",
+"reason": "The Congress (O) ministry of Veerendra Patil lost its majority after the 1971 general election."
+},
+{
+"id": "pr-gujarat-1971-05-13",
+"unit": "gujarat",
+"start": "1971-05-13",
+"end": "1972-03-17",
+"days": 309,
+"kind": "majority",
+"reason": "The Congress (O) ministry of Hitendra Desai lost its majority through defections."
+},
+{
+"id": "pr-punjab-1971-06-15",
+"unit": "punjab",
+"start": "1971-06-15",
+"end": "1972-03-17",
+"days": 276,
+"kind": "majority",
+"reason": "Parkash Singh Badal advised dissolution as his Akali ministry faced defections."
+},
+{
+"id": "pr-west-bengal-1971-06-29",
+"unit": "west-bengal",
+"start": "1971-06-29",
+"end": "1972-03-20",
+"days": 265,
+"kind": "majority",
+"reason": "The Democratic Coalition ministry resigned within three months, during the refugee crisis and widespread political violence."
+},
+{
+"id": "pr-tripura-1971-11-01",
+"unit": "tripura",
+"start": "1971-11-01",
+"end": "1972-03-20",
+"days": 140,
+"kind": "reorganisation",
+"reason": "The Sachindra Lal Singh ministry fell through a split in the ruling party; Tripura became a state on 21 January 1972 while under central rule."
+},
+{
+"id": "pr-bihar-1972-01-09",
+"unit": "bihar",
+"start": "1972-01-09",
+"end": "1972-03-19",
+"days": 70,
+"kind": "majority",
+"reason": "The Bhola Paswan Shastri coalition lost its majority before the 1972 elections."
+},
+{
+"id": "pr-andhra-pradesh-1973-01-18",
+"unit": "andhra-pradesh",
+"start": "1973-01-18",
+"end": "1973-12-10",
+"days": 326,
+"kind": "law-order",
+"reason": "P. V. Narasimha Rao resigned during the Jai Andhra agitation for a separate Andhra state."
+},
+{
+"id": "pr-odisha-1973-03-03",
+"unit": "odisha",
+"start": "1973-03-03",
+"end": "1974-03-06",
+"days": 368,
+"kind": "majority",
+"reason": "Nandini Satpathy resigned after defections and advised dissolution."
+},
+{
+"id": "pr-manipur-1973-03-28",
+"unit": "manipur",
+"start": "1973-03-28",
+"end": "1974-03-04",
+"days": 341,
+"kind": "majority",
+"reason": "The Alimuddin coalition lost its majority and the Assembly was dissolved."
+},
+{
+"id": "pr-uttar-pradesh-1973-06-13",
+"unit": "uttar-pradesh",
+"start": "1973-06-13",
+"end": "1973-11-08",
+"days": 148,
+"kind": "law-order",
+"reason": "Kamalapati Tripathi resigned after the Provincial Armed Constabulary mutiny of May 1973."
+},
+{
+"id": "pr-puducherry-1974-01-03",
+"unit": "puducherry",
+"start": "1974-01-03",
+"end": "1974-03-06",
+"days": 62,
+"kind": "majority",
+"reason": "The DMK ministry fell when members crossed to the new AIADMK. (Union Territory.)"
+},
+{
+"id": "pr-gujarat-1974-02-09",
+"unit": "gujarat",
+"start": "1974-02-09",
+"end": "1975-06-18",
+"days": 494,
+"kind": "law-order",
+"reason": "Chimanbhai Patel resigned under pressure from the Navnirman agitation against prices and corruption; the Assembly was later dissolved."
+},
+{
+"id": "pr-puducherry-1974-03-28",
+"unit": "puducherry",
+"start": "1974-03-28",
+"end": "1977-07-02",
+"days": 1192,
+"kind": "majority",
+"reason": "The AIADMK-led ministry lost a vote on its budget within weeks. (Union Territory.)"
+},
+{
+"id": "pr-nagaland-1975-03-22",
+"unit": "nagaland",
+"start": "1975-03-22",
+"end": "1977-11-25",
+"days": 979,
+"kind": "defections",
+"reason": "Repeated defections brought down two ministries within a month."
+},
+{
+"id": "pr-uttar-pradesh-1975-11-30",
+"unit": "uttar-pradesh",
+"start": "1975-11-30",
+"end": "1976-01-21",
+"days": 52,
+"kind": "instability",
+"reason": "H. N. Bahuguna resigned after losing the confidence of the central Congress leadership. Imposed during the Emergency."
+},
+{
+"id": "pr-tamil-nadu-1976-01-31",
+"unit": "tamil-nadu",
+"start": "1976-01-31",
+"end": "1977-06-30",
+"days": 516,
+"kind": "dismissal",
+"reason": "The DMK ministry of M. Karunanidhi was dismissed during the Emergency on the Governor's report alleging corruption and misuse of power. The Sarkaria inquiry followed."
+},
+{
+"id": "pr-gujarat-1976-03-12",
+"unit": "gujarat",
+"start": "1976-03-12",
+"end": "1976-12-24",
+"days": 287,
+"kind": "majority",
+"reason": "The Janata Morcha ministry of Babubhai Patel lost a budget vote after defections."
+},
+{
+"id": "pr-odisha-1976-12-16",
+"unit": "odisha",
+"start": "1976-12-16",
+"end": "1976-12-29",
+"days": 13,
+"kind": "instability",
+"reason": "Nandini Satpathy resigned after losing the central leadership's support; a new Congress ministry took office two weeks later."
+},
+{
+"id": "pr-jammu-and-kashmir-1977-03-27",
+"unit": "jammu-and-kashmir",
+"start": "1977-03-27",
+"end": "1977-07-09",
+"days": 104,
+"kind": "majority",
+"reason": "Congress withdrew support from Sheikh Abdullah's ministry. Governor's Rule under Section 92 of the state constitution, the first in the state."
+},
+{
+"id": "pr-bihar-1977-04-30",
+"unit": "bihar",
+"start": "1977-04-30",
+"end": "1977-06-24",
+"days": 55,
+"kind": "centre-change",
+"reason": "One of nine Congress-ruled states where the new Janata government at the Centre dissolved the Assembly, arguing that the 1977 result showed the state governments had lost the electorate's confidence. The Supreme Court declined to intervene (State of Rajasthan v. Union of India, 1977)."
+},
+{
+"id": "pr-haryana-1977-04-30",
+"unit": "haryana",
+"start": "1977-04-30",
+"end": "1977-06-21",
+"days": 52,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-himachal-pradesh-1977-04-30",
+"unit": "himachal-pradesh",
+"start": "1977-04-30",
+"end": "1977-06-22",
+"days": 53,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-madhya-pradesh-1977-04-30",
+"unit": "madhya-pradesh",
+"start": "1977-04-30",
+"end": "1977-06-23",
+"days": 54,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-odisha-1977-04-30",
+"unit": "odisha",
+"start": "1977-04-30",
+"end": "1977-06-26",
+"days": 57,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-punjab-1977-04-30",
+"unit": "punjab",
+"start": "1977-04-30",
+"end": "1977-06-20",
+"days": 51,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-rajasthan-1977-04-30",
+"unit": "rajasthan",
+"start": "1977-04-30",
+"end": "1977-06-22",
+"days": 53,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states. Rajasthan was the lead petitioner in the Supreme Court challenge."
+},
+{
+"id": "pr-uttar-pradesh-1977-04-30",
+"unit": "uttar-pradesh",
+"start": "1977-04-30",
+"end": "1977-06-23",
+"days": 54,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-west-bengal-1977-04-30",
+"unit": "west-bengal",
+"start": "1977-04-30",
+"end": "1977-06-21",
+"days": 52,
+"kind": "centre-change",
+"reason": "Assembly dissolved by the Janata government at the Centre with eight other Congress-ruled states."
+},
+{
+"id": "pr-mizoram-1977-05-11",
+"unit": "mizoram",
+"start": "1977-05-11",
+"end": "1978-06-02",
+"days": 387,
+"kind": "instability",
+"reason": "The Ch. Chhunga ministry resigned at the end of the Assembly's term. (Union Territory.)"
+},
+{
+"id": "pr-manipur-1977-05-16",
+"unit": "manipur",
+"start": "1977-05-16",
+"end": "1977-06-28",
+"days": 43,
+"kind": "defections",
+"reason": "The R. K. Dorendra Singh ministry fell through defections."
+},
+{
+"id": "pr-tripura-1977-11-05",
+"unit": "tripura",
+"start": "1977-11-05",
+"end": "1978-01-05",
+"days": 61,
+"kind": "majority",
+"reason": "A short-lived coalition collapsed and elections were called."
+},
+{
+"id": "pr-karnataka-1977-12-31",
+"unit": "karnataka",
+"start": "1977-12-31",
+"end": "1978-02-27",
+"days": 58,
+"kind": "majority",
+"reason": "The Devaraj Urs ministry was dismissed on the Governor's report that it had lost its majority after a split in Congress; Urs returned to office after the election."
+},
+{
+"id": "pr-sikkim-1978-08-18",
+"unit": "sikkim",
+"start": "1978-08-18",
+"end": "1979-10-17",
+"days": 425,
+"kind": "majority",
+"reason": "The Kazi Lhendup Dorjee ministry lost its majority."
+},
+{
+"id": "pr-mizoram-1978-11-11",
+"unit": "mizoram",
+"start": "1978-11-11",
+"end": "1979-05-08",
+"days": 178,
+"kind": "majority",
+"reason": "Dissension in the People's Conference brought down the first Thenphunga Sailo ministry. (Union Territory.)"
+},
+{
+"id": "pr-puducherry-1978-11-12",
+"unit": "puducherry",
+"start": "1978-11-12",
+"end": "1980-01-16",
+"days": 430,
+"kind": "majority",
+"reason": "The AIADMK ministry lost its majority. (Union Territory.)"
+},
+{
+"id": "pr-goa-daman-and-diu-1979-04-27",
+"unit": "goa-daman-and-diu",
+"start": "1979-04-27",
+"end": "1980-01-16",
+"days": 264,
+"kind": "majority",
+"reason": "The Shashikala Kakodkar ministry fell after a split in the ruling Maharashtrawadi Gomantak Party. (Union Territory.)"
+},
+{
+"id": "pr-arunachal-pradesh-1979-11-03",
+"unit": "arunachal-pradesh",
+"start": "1979-11-03",
+"end": "1980-01-18",
+"days": 76,
+"kind": "defections",
+"reason": "The Tomo Riba ministry fell through defections. (Union Territory.)"
+},
+{
+"id": "pr-manipur-1979-11-14",
+"unit": "manipur",
+"start": "1979-11-14",
+"end": "1980-01-13",
+"days": 60,
+"kind": "majority",
+"reason": "The Yangmaso Shaiza ministry was dismissed amid dissent in the ruling party and corruption charges."
+},
+{
+"id": "pr-kerala-1979-12-05",
+"unit": "kerala",
+"start": "1979-12-05",
+"end": "1980-01-25",
+"days": 51,
+"kind": "majority",
+"reason": "C. H. Mohammed Koya resigned as support for his minority ministry fell away."
+},
+{
+"id": "pr-assam-1979-12-12",
+"unit": "assam",
+"start": "1979-12-12",
+"end": "1980-12-05",
+"days": 359,
+"kind": "law-order",
+"reason": "The Jogendra Nath Hazarika ministry lost its majority as the Assam agitation over citizenship and electoral rolls intensified."
+},
+{
+"id": "pr-bihar-1980-02-17",
+"unit": "bihar",
+"start": "1980-02-17",
+"end": "1980-06-08",
+"days": 112,
+"kind": "centre-change",
+"reason": "One of nine states whose non-Congress governments were dismissed by the newly returned Congress government at the Centre, which cited the 1977 precedent."
+},
+{
+"id": "pr-gujarat-1980-02-17",
+"unit": "gujarat",
+"start": "1980-02-17",
+"end": "1980-06-07",
+"days": 111,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-madhya-pradesh-1980-02-17",
+"unit": "madhya-pradesh",
+"start": "1980-02-17",
+"end": "1980-06-09",
+"days": 113,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-maharashtra-1980-02-17",
+"unit": "maharashtra",
+"start": "1980-02-17",
+"end": "1980-06-09",
+"days": 113,
+"kind": "centre-change",
+"reason": "The Progressive Democratic Front ministry of Sharad Pawar was dismissed with those of eight other states."
+},
+{
+"id": "pr-odisha-1980-02-17",
+"unit": "odisha",
+"start": "1980-02-17",
+"end": "1980-06-09",
+"days": 113,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-punjab-1980-02-17",
+"unit": "punjab",
+"start": "1980-02-17",
+"end": "1980-06-06",
+"days": 110,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-rajasthan-1980-02-17",
+"unit": "rajasthan",
+"start": "1980-02-17",
+"end": "1980-06-05",
+"days": 109,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-tamil-nadu-1980-02-17",
+"unit": "tamil-nadu",
+"start": "1980-02-17",
+"end": "1980-06-09",
+"days": 113,
+"kind": "centre-change",
+"reason": "The AIADMK ministry of M. G. Ramachandran was dismissed with those of eight other states; it won the election that followed."
+},
+{
+"id": "pr-uttar-pradesh-1980-02-17",
+"unit": "uttar-pradesh",
+"start": "1980-02-17",
+"end": "1980-06-09",
+"days": 113,
+"kind": "centre-change",
+"reason": "Assembly dissolved with eight others after Congress returned to power at the Centre."
+},
+{
+"id": "pr-manipur-1981-02-28",
+"unit": "manipur",
+"start": "1981-02-28",
+"end": "1981-06-18",
+"days": 110,
+"kind": "defections",
+"reason": "The first Rishang Keishing ministry lost its majority through defections."
+},
+{
+"id": "pr-assam-1981-06-30",
+"unit": "assam",
+"start": "1981-06-30",
+"end": "1982-01-13",
+"days": 197,
+"kind": "majority",
+"reason": "The Anwara Taimur ministry lost its majority during the Assam agitation."
+},
+{
+"id": "pr-kerala-1981-10-21",
+"unit": "kerala",
+"start": "1981-10-21",
+"end": "1981-12-28",
+"days": 68,
+"kind": "majority",
+"reason": "The first E. K. Nayanar ministry fell when Congress (S) and Kerala Congress (M) withdrew support."
+},
+{
+"id": "pr-kerala-1982-03-17",
+"unit": "kerala",
+"start": "1982-03-17",
+"end": "1982-05-24",
+"days": 68,
+"kind": "majority",
+"reason": "The K. Karunakaran ministry, which had depended on the Speaker's casting vote, lost its majority."
+},
+{
+"id": "pr-assam-1982-03-19",
+"unit": "assam",
+"start": "1982-03-19",
+"end": "1983-02-27",
+"days": 345,
+"kind": "majority",
+"reason": "The Keshab Chandra Gogoi ministry resigned ahead of a no-confidence motion; central rule ran until the disputed 1983 election."
+},
+{
+"id": "pr-puducherry-1983-06-24",
+"unit": "puducherry",
+"start": "1983-06-24",
+"end": "1985-03-16",
+"days": 631,
+"kind": "majority",
+"reason": "Congress withdrew from the DMK-led coalition. (Union Territory.)"
+},
+{
+"id": "pr-punjab-1983-10-06",
+"unit": "punjab",
+"start": "1983-10-06",
+"end": "1985-09-29",
+"days": 724,
+"kind": "law-order",
+"reason": "The Darbara Singh ministry was removed as militant violence grew. The period covers Operation Blue Star (June 1984) and ended after the Rajiv–Longowal Accord."
+},
+{
+"id": "pr-sikkim-1984-05-25",
+"unit": "sikkim",
+"start": "1984-05-25",
+"end": "1985-03-08",
+"days": 287,
+"kind": "majority",
+"reason": "The B. B. Gurung ministry, formed after the dismissal of Nar Bahadur Bhandari, lacked a majority."
+},
+{
+"id": "pr-jammu-and-kashmir-1986-03-07",
+"unit": "jammu-and-kashmir",
+"start": "1986-03-07",
+"end": "1986-11-07",
+"days": 245,
+"kind": "majority",
+"reason": "Congress withdrew support from the G. M. Shah ministry. Governor's Rule for six months, then President's Rule."
+},
+{
+"id": "pr-punjab-1987-05-11",
+"unit": "punjab",
+"start": "1987-05-11",
+"end": "1992-02-25",
+"days": 1751,
+"kind": "law-order",
+"reason": "The Surjit Singh Barnala ministry was dismissed during the insurgency. Parliament amended the Constitution several times to extend central rule beyond the three-year limit."
+},
+{
+"id": "pr-tamil-nadu-1988-01-30",
+"unit": "tamil-nadu",
+"start": "1988-01-30",
+"end": "1989-01-27",
+"days": 363,
+"kind": "majority",
+"reason": "The V. N. Janaki ministry was dismissed after disorder in the Assembly during its confidence vote, following the AIADMK split."
+},
+{
+"id": "pr-nagaland-1988-08-07",
+"unit": "nagaland",
+"start": "1988-08-07",
+"end": "1989-01-25",
+"days": 171,
+"kind": "defections",
+"reason": "The Hokishe Sema ministry lost its majority through defections. In S. R. Bommai (1994) the Supreme Court held this proclamation unconstitutional."
+},
+{
+"id": "pr-mizoram-1988-09-07",
+"unit": "mizoram",
+"start": "1988-09-07",
+"end": "1989-01-24",
+"days": 139,
+"kind": "defections",
+"reason": "Defections from the Mizo National Front reduced the Laldenga ministry to a minority."
+},
+{
+"id": "pr-karnataka-1989-04-21",
+"unit": "karnataka",
+"start": "1989-04-21",
+"end": "1989-11-30",
+"days": 223,
+"kind": "majority",
+"reason": "The S. R. Bommai ministry was dismissed on the Governor's report without a test on the floor of the House. The challenge produced the Supreme Court's landmark judgment of 1994, which held the proclamation unconstitutional."
+},
+{
+"id": "pr-jammu-and-kashmir-1990-01-19",
+"unit": "jammu-and-kashmir",
+"start": "1990-01-19",
+"end": "1996-10-09",
+"days": 2455,
+"kind": "law-order",
+"reason": "Farooq Abdullah resigned as the insurgency escalated. Six years of Governor's Rule and President's Rule followed, the longest spell in any state."
+},
+{
+"id": "pr-karnataka-1990-10-10",
+"unit": "karnataka",
+"start": "1990-10-10",
+"end": "1990-10-17",
+"days": 7,
+"kind": "instability",
+"reason": "The Veerendra Patil ministry was removed during a leadership change in the ruling Congress and communal disturbances; S. Bangarappa took office a week later."
+},
+{
+"id": "pr-assam-1990-11-28",
+"unit": "assam",
+"start": "1990-11-28",
+"end": "1991-06-30",
+"days": 214,
+"kind": "law-order",
+"reason": "The Asom Gana Parishad ministry was dismissed on grounds of internal security as ULFA violence grew."
+},
+{
+"id": "pr-goa-1990-12-14",
+"unit": "goa",
+"start": "1990-12-14",
+"end": "1991-01-25",
+"days": 42,
+"kind": "majority",
+"reason": "The Luis Proto Barbosa ministry lost its majority through defections and disqualifications."
+},
+{
+"id": "pr-puducherry-1991-01-12",
+"unit": "puducherry",
+"start": "1991-01-12",
+"end": "1991-07-04",
+"days": 173,
+"kind": "majority",
+"reason": "The DMK-led ministry lost its majority. (Union Territory.)"
+},
+{
+"id": "pr-tamil-nadu-1991-01-30",
+"unit": "tamil-nadu",
+"start": "1991-01-30",
+"end": "1991-06-24",
+"days": 145,
+"kind": "law-order",
+"reason": "The DMK ministry was dismissed without a Governor's report, on the Centre's statement that LTTE activity in the state threatened security. The DMK disputed the grounds."
+},
+{
+"id": "pr-haryana-1991-04-06",
+"unit": "haryana",
+"start": "1991-04-06",
+"end": "1991-06-23",
+"days": 78,
+"kind": "majority",
+"reason": "The Om Prakash Chautala ministry lost its majority as the Samajwadi Janata Party split."
+},
+{
+"id": "pr-meghalaya-1991-10-11",
+"unit": "meghalaya",
+"start": "1991-10-11",
+"end": "1992-02-05",
+"days": 117,
+"kind": "instability",
+"reason": "A crisis over the Speaker's suspension of members before a confidence vote ended in central rule. In 1994 the Supreme Court held this proclamation unconstitutional."
+},
+{
+"id": "pr-manipur-1992-01-07",
+"unit": "manipur",
+"start": "1992-01-07",
+"end": "1992-04-08",
+"days": 92,
+"kind": "defections",
+"reason": "The R. K. Ranbir Singh coalition fell through defections."
+},
+{
+"id": "pr-nagaland-1992-04-02",
+"unit": "nagaland",
+"start": "1992-04-02",
+"end": "1993-02-22",
+"days": 326,
+"kind": "instability",
+"reason": "The Vamuzo ministry's advice to dissolve the Assembly was followed by central rule amid disputes over defections."
+},
+{
+"id": "pr-uttar-pradesh-1992-12-06",
+"unit": "uttar-pradesh",
+"start": "1992-12-06",
+"end": "1993-12-04",
+"days": 363,
+"kind": "ayodhya",
+"reason": "The Kalyan Singh ministry ended on the day the Babri Masjid was demolished. The Supreme Court later upheld the action against the four BJP-ruled states as a defence of secularism, a basic feature of the Constitution."
+},
+{
+"id": "pr-himachal-pradesh-1992-12-15",
+"unit": "himachal-pradesh",
+"start": "1992-12-15",
+"end": "1993-12-03",
+"days": 353,
+"kind": "ayodhya",
+"reason": "The BJP ministry of Shanta Kumar was dismissed after the demolition of the Babri Masjid. Upheld in S. R. Bommai (1994)."
+},
+{
+"id": "pr-madhya-pradesh-1992-12-15",
+"unit": "madhya-pradesh",
+"start": "1992-12-15",
+"end": "1993-12-07",
+"days": 357,
+"kind": "ayodhya",
+"reason": "The BJP ministry of Sunderlal Patwa was dismissed after the demolition of the Babri Masjid. Upheld in S. R. Bommai (1994)."
+},
+{
+"id": "pr-rajasthan-1992-12-15",
+"unit": "rajasthan",
+"start": "1992-12-15",
+"end": "1993-12-04",
+"days": 354,
+"kind": "ayodhya",
+"reason": "The BJP ministry of Bhairon Singh Shekhawat was dismissed after the demolition of the Babri Masjid. Upheld in S. R. Bommai (1994)."
+},
+{
+"id": "pr-tripura-1993-03-11",
+"unit": "tripura",
+"start": "1993-03-11",
+"end": "1993-04-10",
+"days": 30,
+"kind": "administrative",
+"reason": "Elections had been postponed and the previous ministry's term had ended."
+},
+{
+"id": "pr-manipur-1993-12-31",
+"unit": "manipur",
+"start": "1993-12-31",
+"end": "1994-12-13",
+"days": 347,
+"kind": "law-order",
+"reason": "The R. K. Dorendra Singh ministry was removed during severe Naga–Kuki violence."
+},
+{
+"id": "pr-bihar-1995-03-28",
+"unit": "bihar",
+"start": "1995-03-28",
+"end": "1995-04-04",
+"days": 7,
+"kind": "administrative",
+"reason": "A one-week proclamation that allowed Parliament to authorise spending because the election count was not complete."
+},
+{
+"id": "pr-uttar-pradesh-1995-10-18",
+"unit": "uttar-pradesh",
+"start": "1995-10-18",
+"end": "1997-03-21",
+"days": 520,
+"kind": "majority",
+"reason": "The BJP withdrew support from the first Mayawati ministry. The 1996 election produced no majority and central rule was re-imposed until a BSP–BJP agreement."
+},
+{
+"id": "pr-gujarat-1996-09-19",
+"unit": "gujarat",
+"start": "1996-09-19",
+"end": "1996-10-23",
+"days": 34,
+"kind": "majority",
+"reason": "The BJP split between supporters of Suresh Mehta and Shankersinh Vaghela led to disorder in the Assembly and central rule."
+},
+{
+"id": "pr-goa-1999-02-10",
+"unit": "goa",
+"start": "1999-02-10",
+"end": "1999-06-09",
+"days": 119,
+"kind": "majority",
+"reason": "The Luizinho Faleiro ministry lost its majority and the Assembly was dissolved."
+},
+{
+"id": "pr-bihar-1999-02-12",
+"unit": "bihar",
+"start": "1999-02-12",
+"end": "1999-03-08",
+"days": 24,
+"kind": "law-order",
+"reason": "The Rabri Devi ministry was dismissed after massacres of Dalit villagers. The proclamation was withdrawn because the Government lacked a majority for it in the Rajya Sabha, and the ministry was reinstated."
+},
+{
+"id": "pr-manipur-2001-06-02",
+"unit": "manipur",
+"start": "2001-06-02",
+"end": "2002-03-06",
+"days": 277,
+"kind": "majority",
+"reason": "The Radhabinod Koijam ministry lost a confidence vote; protests over the extension of the Naga ceasefire followed."
+},
+{
+"id": "pr-uttar-pradesh-2002-03-08",
+"unit": "uttar-pradesh",
+"start": "2002-03-08",
+"end": "2002-05-03",
+"days": 56,
+"kind": "majority",
+"reason": "The 2002 election left no majority until a BSP–BJP coalition was agreed."
+},
+{
+"id": "pr-jammu-and-kashmir-2002-10-18",
+"unit": "jammu-and-kashmir",
+"start": "2002-10-18",
+"end": "2002-11-02",
+"days": 15,
+"kind": "majority",
+"reason": "Governor's Rule for a fortnight while a coalition was negotiated after the 2002 election."
+},
+{
+"id": "pr-goa-2005-03-04",
+"unit": "goa",
+"start": "2005-03-04",
+"end": "2005-06-07",
+"days": 95,
+"kind": "majority",
+"reason": "The Pratapsingh Rane ministry's confidence vote was disputed; by-elections followed."
+},
+{
+"id": "pr-bihar-2005-03-07",
+"unit": "bihar",
+"start": "2005-03-07",
+"end": "2005-11-24",
+"days": 262,
+"kind": "majority",
+"reason": "No government could be formed after the February 2005 election. In Rameshwar Prasad (2006) the Supreme Court held the dissolution of the Assembly unconstitutional but did not restore it."
+},
+{
+"id": "pr-karnataka-2007-10-09",
+"unit": "karnataka",
+"start": "2007-10-09",
+"end": "2007-11-12",
+"days": 34,
+"kind": "majority",
+"reason": "The Janata Dal (Secular)–BJP coalition broke down over the transfer of the Chief Minister's post."
+},
+{
+"id": "pr-karnataka-2007-11-20",
+"unit": "karnataka",
+"start": "2007-11-20",
+"end": "2008-05-30",
+"days": 192,
+"kind": "majority",
+"reason": "The first B. S. Yediyurappa ministry resigned after a week when the Janata Dal (Secular) withheld support."
+},
+{
+"id": "pr-nagaland-2008-01-03",
+"unit": "nagaland",
+"start": "2008-01-03",
+"end": "2008-03-12",
+"days": 69,
+"kind": "majority",
+"reason": "The Neiphiu Rio ministry was removed after a disputed confidence vote, shortly before the scheduled election."
+},
+{
+"id": "pr-jammu-and-kashmir-2008-07-11",
+"unit": "jammu-and-kashmir",
+"start": "2008-07-11",
+"end": "2009-01-05",
+"days": 178,
+"kind": "majority",
+"reason": "The PDP withdrew from the coalition during the dispute over land for the Amarnath shrine board. Governor's Rule."
+},
+{
+"id": "pr-jharkhand-2009-01-19",
+"unit": "jharkhand",
+"start": "2009-01-19",
+"end": "2009-12-30",
+"days": 345,
+"kind": "majority",
+"reason": "Shibu Soren resigned after losing a by-election he needed to win to remain in office."
+},
+{
+"id": "pr-meghalaya-2009-03-19",
+"unit": "meghalaya",
+"start": "2009-03-19",
+"end": "2009-05-13",
+"days": 55,
+"kind": "majority",
+"reason": "The Donkupar Roy ministry was removed after a disputed confidence vote."
+},
+{
+"id": "pr-jharkhand-2010-06-01",
+"unit": "jharkhand",
+"start": "2010-06-01",
+"end": "2010-09-11",
+"days": 102,
+"kind": "majority",
+"reason": "The BJP withdrew support from the Shibu Soren ministry."
+},
+{
+"id": "pr-jharkhand-2013-01-18",
+"unit": "jharkhand",
+"start": "2013-01-18",
+"end": "2013-07-13",
+"days": 176,
+"kind": "majority",
+"reason": "The JMM withdrew support from the Arjun Munda ministry."
+},
+{
+"id": "pr-delhi-2014-02-16",
+"unit": "delhi",
+"start": "2014-02-16",
+"end": "2015-02-14",
+"days": 363,
+"kind": "majority",
+"reason": "Arvind Kejriwal's 49-day minority government resigned when the Jan Lokpal Bill could not be introduced. (Union Territory: central rule under Article 239AB.)"
+},
+{
+"id": "pr-andhra-pradesh-2014-03-01",
+"unit": "andhra-pradesh",
+"start": "2014-03-01",
+"end": "2014-06-08",
+"days": 99,
+"kind": "reorganisation",
+"reason": "N. Kiran Kumar Reddy resigned over the bill to divide the state. Central rule covered the period in which Telangana was created on 2 June 2014."
+},
+{
+"id": "pr-maharashtra-2014-09-28",
+"unit": "maharashtra",
+"start": "2014-09-28",
+"end": "2014-10-31",
+"days": 33,
+"kind": "majority",
+"reason": "The Congress–NCP coalition broke up a few weeks before the election."
+},
+{
+"id": "pr-jammu-and-kashmir-2015-01-09",
+"unit": "jammu-and-kashmir",
+"start": "2015-01-09",
+"end": "2015-03-01",
+"days": 51,
+"kind": "majority",
+"reason": "No party had a majority after the 2014 election. Governor's Rule until the PDP–BJP agreement."
+},
+{
+"id": "pr-jammu-and-kashmir-2016-01-08",
+"unit": "jammu-and-kashmir",
+"start": "2016-01-08",
+"end": "2016-04-04",
+"days": 87,
+"kind": "vacancy",
+"reason": "Mufti Mohammad Sayeed died in office and the PDP delayed forming a new government. Governor's Rule."
+},
+{
+"id": "pr-arunachal-pradesh-2016-01-26",
+"unit": "arunachal-pradesh",
+"start": "2016-01-26",
+"end": "2016-02-19",
+"days": 24,
+"kind": "defections",
+"reason": "A split in the ruling Congress and a dispute over the Governor's summoning of the Assembly led to central rule. In Nabam Rebia (July 2016) the Supreme Court restored the position of 15 December 2015."
+},
+{
+"id": "pr-uttarakhand-2016-03-27",
+"unit": "uttarakhand",
+"start": "2016-03-27",
+"end": "2016-04-21",
+"days": 25,
+"kind": "defections",
+"reason": "Imposed a day before a scheduled confidence vote, after nine Congress members rebelled. The Uttarakhand High Court quashed the proclamation on 21 April 2016."
+},
+{
+"id": "pr-uttarakhand-2016-04-22",
+"unit": "uttarakhand",
+"start": "2016-04-22",
+"end": "2016-05-11",
+"days": 19,
+"kind": "defections",
+"reason": "The Supreme Court stayed the High Court order; central rule ended after Harish Rawat won a court-supervised floor test on 10 May 2016."
+},
+{
+"id": "pr-jammu-and-kashmir-2018-06-20",
+"unit": "jammu-and-kashmir",
+"start": "2018-06-20",
+"end": "2019-10-30",
+"days": 497,
+"kind": "majority",
+"reason": "The BJP withdrew from its coalition with the PDP. Governor's Rule was followed by President's Rule from 20 December 2018, during which Parliament ended the state's special status and divided it."
+},
+{
+"id": "pr-jammu-and-kashmir-2019-10-31",
+"unit": "jammu-and-kashmir",
+"start": "2019-10-31",
+"end": "2024-10-13",
+"days": 1809,
+"kind": "new-state",
+"reason": "Central rule in the new Union Territory under Section 73 of the Jammu and Kashmir Reorganisation Act, 2019, until an elected government took office. Article 356 does not apply to Union Territories."
+},
+{
+"id": "pr-maharashtra-2019-11-12",
+"unit": "maharashtra",
+"start": "2019-11-12",
+"end": "2019-11-23",
+"days": 11,
+"kind": "majority",
+"reason": "No party could show a majority after the Shiv Sena and the BJP parted following the 2019 election."
+},
+{
+"id": "pr-puducherry-2021-02-25",
+"unit": "puducherry",
+"start": "2021-02-25",
+"end": "2021-05-07",
+"days": 71,
+"kind": "defections",
+"reason": "The V. Narayanasamy ministry fell after resignations by members before a confidence vote. (Union Territory.)"
+},
+{
+"id": "pr-manipur-2025-02-13",
+"unit": "manipur",
+"start": "2025-02-13",
+"end": "2026-02-04",
+"days": 356,
+"kind": "law-order",
+"reason": "N. Biren Singh resigned twenty-one months after ethnic violence began between Meitei and Kuki-Zo communities. The Assembly was kept in suspended animation until a new BJP-led ministry took office."
+}
+]

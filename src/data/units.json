@@ -1,0 +1,1325 @@
+[
+ {
+  "id": "andhra-pradesh",
+  "name": "Andhra Pradesh",
+  "native": "ఆంధ్ర ప్రదేశ్",
+  "lang": "te",
+  "kind": "state",
+  "code": "AP",
+  "region": "South",
+  "capital": "Amaravati",
+  "formed": "1956-11-01",
+  "formedNote": "Formed by joining Andhra State with the Telugu-speaking districts of Hyderabad State. Present boundaries date from 2 June 2014, when Telangana was separated.",
+  "ls": 25,
+  "rs": 11,
+  "assembly": 175,
+  "council": 58,
+  "districts": 28,
+  "area": 162975,
+  "pop": 49506799,
+  "languages": "Telugu, Urdu",
+  "highCourt": "High Court of Andhra Pradesh (Amaravati)",
+  "from": [
+   "andhra-state",
+   "hyderabad-state"
+  ],
+  "alias": [
+   "AP",
+   "Andhra"
+  ]
+ },
+ {
+  "id": "arunachal-pradesh",
+  "name": "Arunachal Pradesh",
+  "native": "Arunachal Pradesh",
+  "lang": "en",
+  "kind": "state",
+  "code": "AR",
+  "region": "North-East",
+  "capital": "Itanagar",
+  "formed": "1987-02-20",
+  "formedNote": "The North-East Frontier Agency became a Union Territory on 21 January 1972 and a state on 20 February 1987.",
+  "ls": 2,
+  "rs": 1,
+  "assembly": 60,
+  "council": 0,
+  "districts": 28,
+  "area": 83743,
+  "pop": 1383727,
+  "languages": "English",
+  "highCourt": "Gauhati High Court (Itanagar bench)",
+  "from": [
+   "assam"
+  ],
+  "alias": [
+   "NEFA",
+   "Arunachal"
+  ]
+ },
+ {
+  "id": "assam",
+  "name": "Assam",
+  "native": "অসম",
+  "lang": "as",
+  "kind": "state",
+  "code": "AS",
+  "region": "North-East",
+  "capital": "Dispur",
+  "formed": "1950-01-26",
+  "formedNote": "A province before the Constitution. Nagaland, Meghalaya, Mizoram and Arunachal Pradesh were later carved out of it.",
+  "ls": 14,
+  "rs": 7,
+  "assembly": 126,
+  "council": 0,
+  "districts": 35,
+  "area": 78438,
+  "pop": 31205576,
+  "languages": "Assamese, Boro; Bengali and Meitei in some districts",
+  "highCourt": "Gauhati High Court (Guwahati)",
+  "alias": [
+   "Asom"
+  ],
+  "from": []
+ },
+ {
+  "id": "bihar",
+  "name": "Bihar",
+  "native": "बिहार",
+  "lang": "hi",
+  "kind": "state",
+  "code": "BR",
+  "region": "East",
+  "capital": "Patna",
+  "formed": "1950-01-26",
+  "formedNote": "A province before the Constitution. Lost territory to West Bengal in 1956 and to Jharkhand in 2000.",
+  "ls": 40,
+  "rs": 16,
+  "assembly": 243,
+  "council": 75,
+  "districts": 38,
+  "area": 94163,
+  "pop": 104099452,
+  "languages": "Hindi, Urdu",
+  "highCourt": "Patna High Court",
+  "from": [],
+  "alias": []
+ },
+ {
+  "id": "chhattisgarh",
+  "name": "Chhattisgarh",
+  "native": "छत्तीसगढ़",
+  "lang": "hi",
+  "kind": "state",
+  "code": "CG",
+  "region": "Central",
+  "capital": "Raipur",
+  "formed": "2000-11-01",
+  "formedNote": "Separated from Madhya Pradesh.",
+  "ls": 11,
+  "rs": 5,
+  "assembly": 90,
+  "council": 0,
+  "districts": 33,
+  "area": 135194,
+  "pop": 25545198,
+  "languages": "Hindi, Chhattisgarhi",
+  "highCourt": "Chhattisgarh High Court (Bilaspur)",
+  "from": [
+   "madhya-pradesh"
+  ],
+  "alias": [
+   "Chattisgarh"
+  ]
+ },
+ {
+  "id": "goa",
+  "name": "Goa",
+  "native": "गोंय",
+  "lang": "gom",
+  "kind": "state",
+  "code": "GA",
+  "region": "West",
+  "capital": "Panaji",
+  "formed": "1987-05-30",
+  "formedNote": "Under Portuguese rule until December 1961, then part of the Union Territory of Goa, Daman and Diu until statehood.",
+  "ls": 2,
+  "rs": 1,
+  "assembly": 40,
+  "council": 0,
+  "districts": 3,
+  "area": 3702,
+  "pop": 1458545,
+  "languages": "Konkani, Marathi",
+  "highCourt": "Bombay High Court (Goa bench)",
+  "from": [
+   "goa-daman-and-diu"
+  ],
+  "alias": [
+   "Gomantak"
+  ]
+ },
+ {
+  "id": "gujarat",
+  "name": "Gujarat",
+  "native": "ગુજરાત",
+  "lang": "gu",
+  "kind": "state",
+  "code": "GJ",
+  "region": "West",
+  "capital": "Gandhinagar",
+  "formed": "1960-05-01",
+  "formedNote": "Formed from the Gujarati-speaking areas of Bombay State, which had absorbed Saurashtra and Kutch in 1956.",
+  "ls": 26,
+  "rs": 11,
+  "assembly": 182,
+  "council": 0,
+  "districts": 34,
+  "area": 196024,
+  "pop": 60439692,
+  "languages": "Gujarati, Hindi",
+  "highCourt": "Gujarat High Court (Ahmedabad)",
+  "from": [
+   "bombay-state"
+  ],
+  "alias": []
+ },
+ {
+  "id": "haryana",
+  "name": "Haryana",
+  "native": "हरियाणा",
+  "lang": "hi",
+  "kind": "state",
+  "code": "HR",
+  "region": "North",
+  "capital": "Chandigarh",
+  "formed": "1966-11-01",
+  "formedNote": "Formed from the Hindi-speaking districts of Punjab.",
+  "ls": 10,
+  "rs": 5,
+  "assembly": 90,
+  "council": 0,
+  "districts": 23,
+  "area": 44212,
+  "pop": 25351462,
+  "languages": "Hindi, Punjabi",
+  "highCourt": "Punjab and Haryana High Court (Chandigarh)",
+  "from": [
+   "punjab"
+  ],
+  "alias": []
+ },
+ {
+  "id": "himachal-pradesh",
+  "name": "Himachal Pradesh",
+  "native": "हिमाचल प्रदेश",
+  "lang": "hi",
+  "kind": "state",
+  "code": "HP",
+  "region": "North",
+  "capital": "Shimla",
+  "formed": "1971-01-25",
+  "formedNote": "Formed as a Chief Commissioner's province in 1948, a Part C state in 1950 and a Union Territory in 1956. It gained hill areas of Punjab in 1966 and statehood in 1971.",
+  "ls": 4,
+  "rs": 3,
+  "assembly": 68,
+  "council": 0,
+  "districts": 12,
+  "area": 55673,
+  "pop": 6864602,
+  "languages": "Hindi, Sanskrit",
+  "highCourt": "Himachal Pradesh High Court (Shimla)",
+  "from": [
+   "bilaspur"
+  ],
+  "alias": [
+   "HP",
+   "Himachal"
+  ]
+ },
+ {
+  "id": "jharkhand",
+  "name": "Jharkhand",
+  "native": "झारखण्ड",
+  "lang": "hi",
+  "kind": "state",
+  "code": "JH",
+  "region": "East",
+  "capital": "Ranchi",
+  "formed": "2000-11-15",
+  "formedNote": "Separated from Bihar.",
+  "ls": 14,
+  "rs": 6,
+  "assembly": 81,
+  "council": 0,
+  "districts": 24,
+  "area": 79714,
+  "pop": 32988134,
+  "languages": "Hindi, with 16 additional languages",
+  "highCourt": "Jharkhand High Court (Ranchi)",
+  "from": [
+   "bihar"
+  ],
+  "alias": []
+ },
+ {
+  "id": "karnataka",
+  "name": "Karnataka",
+  "native": "ಕರ್ನಾಟಕ",
+  "lang": "kn",
+  "kind": "state",
+  "code": "KA",
+  "region": "South",
+  "capital": "Bengaluru",
+  "formed": "1956-11-01",
+  "formedNote": "Formed as an enlarged Mysore from Mysore State, Coorg and Kannada-speaking areas of Bombay, Hyderabad and Madras. Renamed Karnataka on 1 November 1973.",
+  "ls": 28,
+  "rs": 12,
+  "assembly": 224,
+  "council": 75,
+  "districts": 31,
+  "area": 191791,
+  "pop": 61095297,
+  "languages": "Kannada",
+  "highCourt": "High Court of Karnataka (Bengaluru)",
+  "from": [
+   "mysore-state",
+   "coorg",
+   "bombay-state",
+   "hyderabad-state",
+   "madras-state"
+  ],
+  "alias": [
+   "Mysore",
+   "Bangalore"
+  ]
+ },
+ {
+  "id": "kerala",
+  "name": "Keralam",
+  "native": "കേരളം",
+  "lang": "ml",
+  "kind": "state",
+  "code": "KL",
+  "region": "South",
+  "capital": "Thiruvananthapuram",
+  "formed": "1956-11-01",
+  "formedNote": "Formed from Travancore-Cochin (without its southern Tamil taluks) and the Malabar district of Madras. Named Kerala until 25 August 2026, when the Kerala (Alteration of Name) Act, 2026 came into force.",
+  "ls": 20,
+  "rs": 9,
+  "assembly": 140,
+  "council": 0,
+  "districts": 14,
+  "area": 38863,
+  "pop": 33406061,
+  "languages": "Malayalam, English",
+  "highCourt": "Kerala High Court (Kochi)",
+  "from": [
+   "travancore-cochin",
+   "madras-state"
+  ],
+  "alias": [
+   "Kerala",
+   "Malabar"
+  ]
+ },
+ {
+  "id": "madhya-pradesh",
+  "name": "Madhya Pradesh",
+  "native": "मध्य प्रदेश",
+  "lang": "hi",
+  "kind": "state",
+  "code": "MP",
+  "region": "Central",
+  "capital": "Bhopal",
+  "formed": "1956-11-01",
+  "formedNote": "Formed by joining the Hindi-speaking part of the earlier Madhya Pradesh with Madhya Bharat, Vindhya Pradesh and Bhopal. Chhattisgarh was separated in 2000.",
+  "ls": 29,
+  "rs": 11,
+  "assembly": 230,
+  "council": 0,
+  "districts": 55,
+  "area": 308252,
+  "pop": 72626809,
+  "languages": "Hindi",
+  "highCourt": "Madhya Pradesh High Court (Jabalpur)",
+  "from": [
+   "madhya-bharat",
+   "vindhya-pradesh",
+   "bhopal"
+  ],
+  "alias": [
+   "MP"
+  ]
+ },
+ {
+  "id": "maharashtra",
+  "name": "Maharashtra",
+  "native": "महाराष्ट्र",
+  "lang": "mr",
+  "kind": "state",
+  "code": "MH",
+  "region": "West",
+  "capital": "Mumbai",
+  "formed": "1960-05-01",
+  "formedNote": "Formed from the Marathi-speaking areas of Bombay State, which had gained Marathwada and Vidarbha in 1956.",
+  "ls": 48,
+  "rs": 19,
+  "assembly": 288,
+  "council": 78,
+  "districts": 36,
+  "area": 307713,
+  "pop": 112374333,
+  "languages": "Marathi",
+  "highCourt": "Bombay High Court (Mumbai)",
+  "from": [
+   "bombay-state"
+  ],
+  "alias": [
+   "Bombay",
+   "Mumbai"
+  ]
+ },
+ {
+  "id": "manipur",
+  "name": "Manipur",
+  "native": "ꯃꯅꯤꯄꯨꯔ",
+  "lang": "mni",
+  "kind": "state",
+  "code": "MN",
+  "region": "North-East",
+  "capital": "Imphal",
+  "formed": "1972-01-21",
+  "formedNote": "A princely state merged with India on 15 October 1949. A Part C state, then a Union Territory from 1956, and a state from 1972.",
+  "ls": 2,
+  "rs": 1,
+  "assembly": 60,
+  "council": 0,
+  "districts": 16,
+  "area": 22327,
+  "pop": 2855794,
+  "languages": "Meitei (Manipuri), English",
+  "highCourt": "Manipur High Court (Imphal)",
+  "from": [],
+  "alias": []
+ },
+ {
+  "id": "meghalaya",
+  "name": "Meghalaya",
+  "native": "Meghalaya",
+  "lang": "en",
+  "kind": "state",
+  "code": "ML",
+  "region": "North-East",
+  "capital": "Shillong",
+  "formed": "1972-01-21",
+  "formedNote": "An autonomous state within Assam from 2 April 1970 and a full state from 21 January 1972.",
+  "ls": 2,
+  "rs": 1,
+  "assembly": 60,
+  "council": 0,
+  "districts": 12,
+  "area": 22429,
+  "pop": 2966889,
+  "languages": "English",
+  "highCourt": "Meghalaya High Court (Shillong)",
+  "from": [
+   "assam"
+  ],
+  "alias": []
+ },
+ {
+  "id": "mizoram",
+  "name": "Mizoram",
+  "native": "Mizoram",
+  "lang": "lus",
+  "kind": "state",
+  "code": "MZ",
+  "region": "North-East",
+  "capital": "Aizawl",
+  "formed": "1987-02-20",
+  "formedNote": "The Lushai (Mizo) Hills district of Assam became a Union Territory in 1972 and a state after the Mizoram Peace Accord.",
+  "ls": 1,
+  "rs": 1,
+  "assembly": 40,
+  "council": 0,
+  "districts": 11,
+  "area": 21081,
+  "pop": 1097206,
+  "languages": "Mizo, English",
+  "highCourt": "Gauhati High Court (Aizawl bench)",
+  "from": [
+   "assam"
+  ],
+  "alias": [
+   "Lushai Hills"
+  ]
+ },
+ {
+  "id": "nagaland",
+  "name": "Nagaland",
+  "native": "Nagaland",
+  "lang": "en",
+  "kind": "state",
+  "code": "NL",
+  "region": "North-East",
+  "capital": "Kohima",
+  "formed": "1963-12-01",
+  "formedNote": "The Naga Hills–Tuensang Area was separated from Assam in 1957 and became a state in 1963.",
+  "ls": 1,
+  "rs": 1,
+  "assembly": 60,
+  "council": 0,
+  "districts": 17,
+  "area": 16579,
+  "pop": 1978502,
+  "languages": "English",
+  "highCourt": "Gauhati High Court (Kohima bench)",
+  "from": [
+   "assam"
+  ],
+  "alias": [
+   "Naga Hills"
+  ]
+ },
+ {
+  "id": "odisha",
+  "name": "Odisha",
+  "native": "ଓଡ଼ିଶା",
+  "lang": "or",
+  "kind": "state",
+  "code": "OD",
+  "region": "East",
+  "capital": "Bhubaneswar",
+  "formed": "1950-01-26",
+  "formedNote": "A province from 1936, enlarged by the merger of princely states in 1948–49. Renamed from Orissa in November 2011.",
+  "ls": 21,
+  "rs": 10,
+  "assembly": 147,
+  "council": 0,
+  "districts": 30,
+  "area": 155707,
+  "pop": 41974218,
+  "languages": "Odia",
+  "highCourt": "Orissa High Court (Cuttack)",
+  "alias": [
+   "Orissa"
+  ],
+  "from": []
+ },
+ {
+  "id": "punjab",
+  "name": "Punjab",
+  "native": "ਪੰਜਾਬ",
+  "lang": "pa",
+  "kind": "state",
+  "code": "PB",
+  "region": "North",
+  "capital": "Chandigarh",
+  "formed": "1966-11-01",
+  "formedNote": "East Punjab was created at Partition, absorbed PEPSU in 1956 and was reorganised on 1 November 1966, when Haryana and Chandigarh were separated and hill areas went to Himachal Pradesh.",
+  "ls": 13,
+  "rs": 7,
+  "assembly": 117,
+  "council": 0,
+  "districts": 23,
+  "area": 50362,
+  "pop": 27743338,
+  "languages": "Punjabi",
+  "highCourt": "Punjab and Haryana High Court (Chandigarh)",
+  "from": [
+   "pepsu"
+  ],
+  "alias": [
+   "East Punjab"
+  ]
+ },
+ {
+  "id": "rajasthan",
+  "name": "Rajasthan",
+  "native": "राजस्थान",
+  "lang": "hi",
+  "kind": "state",
+  "code": "RJ",
+  "region": "North",
+  "capital": "Jaipur",
+  "formed": "1949-03-30",
+  "formedNote": "Assembled from more than twenty princely states between 1948 and 1950. Ajmer and Abu Road were added on 1 November 1956.",
+  "ls": 25,
+  "rs": 10,
+  "assembly": 200,
+  "council": 0,
+  "districts": 41,
+  "area": 342239,
+  "pop": 68548437,
+  "languages": "Hindi, English",
+  "highCourt": "Rajasthan High Court (Jodhpur)",
+  "from": [
+   "ajmer"
+  ],
+  "alias": [
+   "Rajputana"
+  ]
+ },
+ {
+  "id": "sikkim",
+  "name": "Sikkim",
+  "native": "Sikkim",
+  "lang": "en",
+  "kind": "state",
+  "code": "SK",
+  "region": "North-East",
+  "capital": "Gangtok",
+  "formed": "1975-05-16",
+  "formedNote": "A protectorate from 1950 and an associate state from 1974. Joined the Union as its 22nd state after the monarchy was abolished.",
+  "ls": 1,
+  "rs": 1,
+  "assembly": 32,
+  "council": 0,
+  "districts": 6,
+  "area": 7096,
+  "pop": 610577,
+  "languages": "English, Nepali, Sikkimese, Lepcha",
+  "highCourt": "Sikkim High Court (Gangtok)",
+  "from": [],
+  "alias": []
+ },
+ {
+  "id": "tamil-nadu",
+  "name": "Tamil Nadu",
+  "native": "தமிழ்நாடு",
+  "lang": "ta",
+  "kind": "state",
+  "code": "TN",
+  "region": "South",
+  "capital": "Chennai",
+  "formed": "1956-11-01",
+  "formedNote": "Madras State took its present shape in 1956 and was renamed Tamil Nadu on 14 January 1969.",
+  "ls": 39,
+  "rs": 18,
+  "assembly": 234,
+  "council": 0,
+  "districts": 38,
+  "area": 130058,
+  "pop": 72147030,
+  "languages": "Tamil, English",
+  "highCourt": "Madras High Court (Chennai)",
+  "from": [
+   "madras-state"
+  ],
+  "alias": [
+   "Madras",
+   "TN"
+  ]
+ },
+ {
+  "id": "telangana",
+  "name": "Telangana",
+  "native": "తెలంగాణ",
+  "lang": "te",
+  "kind": "state",
+  "code": "TG",
+  "region": "South",
+  "capital": "Hyderabad",
+  "formed": "2014-06-02",
+  "formedNote": "Separated from Andhra Pradesh. Largely the Telugu-speaking districts of the former Hyderabad State.",
+  "ls": 17,
+  "rs": 7,
+  "assembly": 119,
+  "council": 40,
+  "districts": 33,
+  "area": 112077,
+  "pop": 35193978,
+  "languages": "Telugu, Urdu",
+  "highCourt": "High Court for the State of Telangana (Hyderabad)",
+  "from": [
+   "andhra-pradesh"
+  ],
+  "alias": []
+ },
+ {
+  "id": "tripura",
+  "name": "Tripura",
+  "native": "ত্রিপুরা",
+  "lang": "bn",
+  "kind": "state",
+  "code": "TR",
+  "region": "North-East",
+  "capital": "Agartala",
+  "formed": "1972-01-21",
+  "formedNote": "A princely state merged with India on 15 October 1949. A Part C state, then a Union Territory from 1956, and a state from 1972.",
+  "ls": 2,
+  "rs": 1,
+  "assembly": 60,
+  "council": 0,
+  "districts": 8,
+  "area": 10491,
+  "pop": 3673917,
+  "languages": "Bengali, Kokborok, English",
+  "highCourt": "Tripura High Court (Agartala)",
+  "from": [],
+  "alias": []
+ },
+ {
+  "id": "uttar-pradesh",
+  "name": "Uttar Pradesh",
+  "native": "उत्तर प्रदेश",
+  "lang": "hi",
+  "kind": "state",
+  "code": "UP",
+  "region": "North",
+  "capital": "Lucknow",
+  "formed": "1950-01-26",
+  "formedNote": "Named the United Provinces until 24 January 1950. Uttarakhand was separated in 2000.",
+  "ls": 80,
+  "rs": 31,
+  "assembly": 403,
+  "council": 100,
+  "districts": 75,
+  "area": 240928,
+  "pop": 199812341,
+  "languages": "Hindi, Urdu",
+  "highCourt": "Allahabad High Court (Prayagraj)",
+  "alias": [
+   "UP",
+   "United Provinces"
+  ],
+  "from": []
+ },
+ {
+  "id": "uttarakhand",
+  "name": "Uttarakhand",
+  "native": "उत्तराखण्ड",
+  "lang": "hi",
+  "kind": "state",
+  "code": "UK",
+  "region": "North",
+  "capital": "Dehradun",
+  "formed": "2000-11-09",
+  "formedNote": "Separated from Uttar Pradesh under the name Uttaranchal. Renamed on 1 January 2007.",
+  "ls": 5,
+  "rs": 3,
+  "assembly": 70,
+  "council": 0,
+  "districts": 13,
+  "area": 53483,
+  "pop": 10086292,
+  "languages": "Hindi, Sanskrit",
+  "highCourt": "Uttarakhand High Court (Nainital)",
+  "from": [
+   "uttar-pradesh"
+  ],
+  "alias": [
+   "Uttaranchal"
+  ]
+ },
+ {
+  "id": "west-bengal",
+  "name": "West Bengal",
+  "native": "পশ্চিমবঙ্গ",
+  "lang": "bn",
+  "kind": "state",
+  "code": "WB",
+  "region": "East",
+  "capital": "Kolkata",
+  "formed": "1947-08-15",
+  "formedNote": "Created by the partition of Bengal. Gained Cooch Behar in 1950, Chandannagar in 1954 and territory from Bihar in 1956.",
+  "ls": 42,
+  "rs": 16,
+  "assembly": 294,
+  "council": 0,
+  "districts": 23,
+  "area": 88752,
+  "pop": 91276115,
+  "languages": "Bengali, English; Nepali in the hills",
+  "highCourt": "Calcutta High Court (Kolkata)",
+  "alias": [
+   "Bengal",
+   "Calcutta"
+  ],
+  "from": []
+ },
+ {
+  "id": "andaman-and-nicobar-islands",
+  "name": "Andaman and Nicobar Islands",
+  "native": "अण्डमान और निकोबार द्वीपसमूह",
+  "lang": "hi",
+  "kind": "ut",
+  "code": "AN",
+  "region": "Islands",
+  "capital": "Sri Vijaya Puram (Port Blair)",
+  "formed": "1956-11-01",
+  "formedNote": "A Chief Commissioner's province, then a Part D territory in 1950 and a Union Territory from 1956.",
+  "ls": 1,
+  "rs": 0,
+  "assembly": 0,
+  "council": 0,
+  "districts": 3,
+  "area": 8249,
+  "pop": 380581,
+  "languages": "Hindi, English",
+  "highCourt": "Calcutta High Court (Port Blair circuit bench)",
+  "alias": [
+   "A&N",
+   "Port Blair"
+  ],
+  "from": []
+ },
+ {
+  "id": "chandigarh",
+  "name": "Chandigarh",
+  "native": "ਚੰਡੀਗੜ੍ਹ",
+  "lang": "pa",
+  "kind": "ut",
+  "code": "CH",
+  "region": "North",
+  "capital": "Chandigarh",
+  "formed": "1966-11-01",
+  "formedNote": "Made a Union Territory at the reorganisation of Punjab. Serves as the shared capital of Punjab and Haryana.",
+  "ls": 1,
+  "rs": 0,
+  "assembly": 0,
+  "council": 0,
+  "districts": 1,
+  "area": 114,
+  "pop": 1055450,
+  "languages": "English",
+  "highCourt": "Punjab and Haryana High Court (Chandigarh)",
+  "from": [
+   "punjab"
+  ],
+  "alias": []
+ },
+ {
+  "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "native": "દાદરા અને નગર હવેલી અને દમણ અને દીવ",
+  "lang": "gu",
+  "kind": "ut",
+  "code": "DH",
+  "region": "West",
+  "capital": "Daman",
+  "formed": "2020-01-26",
+  "formedNote": "Formed by merging two Union Territories, Dadra and Nagar Haveli, and Daman and Diu.",
+  "ls": 2,
+  "rs": 0,
+  "assembly": 0,
+  "council": 0,
+  "districts": 3,
+  "area": 603,
+  "pop": 587106,
+  "languages": "Hindi, English, Gujarati",
+  "highCourt": "Bombay High Court (Mumbai)",
+  "from": [
+   "dadra-and-nagar-haveli",
+   "daman-and-diu"
+  ],
+  "alias": [
+   "DNHDD"
+  ]
+ },
+ {
+  "id": "delhi",
+  "name": "Delhi",
+  "native": "दिल्ली",
+  "lang": "hi",
+  "kind": "ut",
+  "code": "DL",
+  "region": "North",
+  "capital": "New Delhi",
+  "formed": "1956-11-01",
+  "formedNote": "A Part C state with an Assembly from 1952, a Union Territory from 1956 and the National Capital Territory with an Assembly under Article 239AA since the 1993 election.",
+  "ls": 7,
+  "rs": 3,
+  "assembly": 70,
+  "council": 0,
+  "districts": 13,
+  "area": 1484,
+  "pop": 16787941,
+  "languages": "Hindi, English; Urdu, Punjabi",
+  "highCourt": "Delhi High Court (New Delhi)",
+  "alias": [
+   "NCT",
+   "New Delhi"
+  ],
+  "from": []
+ },
+ {
+  "id": "jammu-and-kashmir",
+  "name": "Jammu and Kashmir",
+  "native": "جموں و کشمیر",
+  "lang": "ur",
+  "kind": "ut",
+  "code": "JK",
+  "region": "North",
+  "capital": "Srinagar (summer), Jammu (winter)",
+  "formed": "2019-10-31",
+  "formedNote": "A princely state that acceded on 26 October 1947 and a state with special status under Article 370 until August 2019. Reorganised as a Union Territory with an Assembly.",
+  "ls": 5,
+  "rs": 4,
+  "assembly": 90,
+  "council": 0,
+  "districts": 20,
+  "area": 42241,
+  "pop": 12258433,
+  "languages": "Kashmiri, Dogri, Urdu, Hindi, English",
+  "highCourt": "High Court of Jammu & Kashmir and Ladakh",
+  "alias": [
+   "J&K",
+   "Kashmir"
+  ],
+  "from": []
+ },
+ {
+  "id": "ladakh",
+  "name": "Ladakh",
+  "native": "ལ་དྭགས",
+  "lang": "bo",
+  "kind": "ut",
+  "code": "LA",
+  "region": "North",
+  "capital": "Leh, Kargil",
+  "formed": "2019-10-31",
+  "formedNote": "Separated from the state of Jammu and Kashmir as a Union Territory without an Assembly.",
+  "ls": 1,
+  "rs": 0,
+  "assembly": 0,
+  "council": 0,
+  "districts": 7,
+  "area": 59146,
+  "pop": 290492,
+  "languages": "Hindi, English",
+  "highCourt": "High Court of Jammu & Kashmir and Ladakh",
+  "from": [
+   "jammu-and-kashmir"
+  ],
+  "alias": []
+ },
+ {
+  "id": "lakshadweep",
+  "name": "Lakshadweep",
+  "native": "ലക്ഷദ്വീപ്",
+  "lang": "ml",
+  "kind": "ut",
+  "code": "LD",
+  "region": "Islands",
+  "capital": "Kavaratti",
+  "formed": "1956-11-01",
+  "formedNote": "The Laccadive, Minicoy and Amindivi Islands, formerly part of Madras. Renamed on 1 November 1973.",
+  "ls": 1,
+  "rs": 0,
+  "assembly": 0,
+  "council": 0,
+  "districts": 1,
+  "area": 32,
+  "pop": 64473,
+  "languages": "English, Malayalam",
+  "highCourt": "Kerala High Court (Kochi)",
+  "from": [
+   "madras-state"
+  ],
+  "alias": [
+   "Laccadive Islands"
+  ]
+ },
+ {
+  "id": "puducherry",
+  "name": "Puducherry",
+  "native": "புதுச்சேரி",
+  "lang": "ta",
+  "kind": "ut",
+  "code": "PY",
+  "region": "South",
+  "capital": "Puducherry",
+  "formed": "1962-08-16",
+  "formedNote": "French settlements handed over in practice on 1 November 1954 and in law on 16 August 1962. Has had an Assembly since 1963. Renamed from Pondicherry in 2006.",
+  "ls": 1,
+  "rs": 1,
+  "assembly": 30,
+  "council": 0,
+  "districts": 4,
+  "area": 479,
+  "pop": 1247953,
+  "languages": "Tamil, Telugu, Malayalam, French, English",
+  "highCourt": "Madras High Court (Chennai)",
+  "alias": [
+   "Pondicherry"
+  ],
+  "from": []
+ },
+ {
+  "id": "ajmer",
+  "name": "Ajmer State",
+  "kind": "former",
+  "code": "AJ",
+  "region": "North",
+  "capital": "Ajmer",
+  "formed": "1950-01-26",
+  "formedNote": "Part C state, merged into Rajasthan.",
+  "area": 6262,
+  "pop": 693372,
+  "from": [],
+  "alias": [],
+  "ended": "1956-11-01",
+  "into": [
+   "rajasthan"
+  ]
+ },
+ {
+  "id": "andhra-state",
+  "name": "Andhra State",
+  "native": "ఆంధ్ర రాష్ట్రం",
+  "lang": "te",
+  "kind": "former",
+  "code": "AD",
+  "region": "South",
+  "capital": "Kurnool",
+  "formed": "1953-10-01",
+  "formedNote": "The first state formed on a linguistic basis, from the Telugu districts of Madras. Merged into Andhra Pradesh.",
+  "highCourt": "Guntur",
+  "from": [
+   "madras-state"
+  ],
+  "alias": [
+   "Andhra"
+  ],
+  "ended": "1956-11-01",
+  "into": [
+   "andhra-pradesh"
+  ]
+ },
+ {
+  "id": "bhopal",
+  "name": "Bhopal State",
+  "kind": "former",
+  "code": "BP",
+  "region": "Central",
+  "capital": "Bhopal",
+  "formed": "1949-06-01",
+  "formedNote": "Part C state, merged into Madhya Pradesh.",
+  "area": 17801,
+  "pop": 836474,
+  "from": [],
+  "alias": [],
+  "ended": "1956-11-01",
+  "into": [
+   "madhya-pradesh"
+  ]
+ },
+ {
+  "id": "bilaspur",
+  "name": "Bilaspur State",
+  "kind": "former",
+  "code": "BS",
+  "region": "North",
+  "capital": "Bilaspur",
+  "formed": "1948-10-12",
+  "formedNote": "Part C state, merged into Himachal Pradesh on 1 July 1954.",
+  "area": 1173,
+  "pop": 126099,
+  "from": [],
+  "alias": [],
+  "ended": "1954-07-01",
+  "into": [
+   "himachal-pradesh"
+  ]
+ },
+ {
+  "id": "bombay-state",
+  "name": "Bombay State",
+  "kind": "former",
+  "code": "BY",
+  "region": "West",
+  "capital": "Bombay",
+  "formed": "1950-01-26",
+  "formedNote": "A province before the Constitution. Enlarged on 1 November 1956 as a bilingual state and divided into Maharashtra and Gujarat on 1 May 1960.",
+  "highCourt": "Bombay High Court",
+  "alias": [
+   "Bombay Presidency",
+   "Bombay Province"
+  ],
+  "from": [],
+  "ended": "1960-05-01",
+  "into": [
+   "maharashtra",
+   "gujarat",
+   "karnataka"
+  ]
+ },
+ {
+  "id": "coorg",
+  "name": "Coorg State",
+  "native": "ಕೊಡಗು",
+  "lang": "kn",
+  "kind": "former",
+  "code": "CO",
+  "region": "South",
+  "capital": "Mercara (Madikeri)",
+  "formed": "1950-01-26",
+  "formedNote": "Part C state, merged into Mysore.",
+  "area": 4108,
+  "pop": 229405,
+  "alias": [
+   "Kodagu"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "karnataka"
+  ]
+ },
+ {
+  "id": "hyderabad-state",
+  "name": "Hyderabad State",
+  "native": "حیدرآباد",
+  "lang": "ur",
+  "kind": "former",
+  "code": "HY",
+  "region": "South",
+  "capital": "Hyderabad",
+  "formed": "1948-09-18",
+  "formedNote": "Princely state integrated after military action in September 1948. A Part B state from 1950. Divided among Andhra Pradesh, Bombay and Mysore.",
+  "area": 212000,
+  "pop": 18655108,
+  "alias": [
+   "Nizam's Dominions"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "andhra-pradesh",
+   "telangana",
+   "karnataka",
+   "maharashtra"
+  ]
+ },
+ {
+  "id": "kutch",
+  "name": "Kutch State",
+  "native": "કચ્છ",
+  "lang": "gu",
+  "kind": "former",
+  "code": "KT",
+  "region": "West",
+  "capital": "Bhuj",
+  "formed": "1948-06-01",
+  "formedNote": "Part C state, merged into Bombay State.",
+  "area": 45674,
+  "pop": 567606,
+  "alias": [
+   "Cutch"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "gujarat"
+  ]
+ },
+ {
+  "id": "madhya-bharat",
+  "name": "Madhya Bharat",
+  "native": "मध्य भारत",
+  "lang": "hi",
+  "kind": "former",
+  "code": "MB",
+  "region": "Central",
+  "capital": "Gwalior (winter), Indore (summer)",
+  "formed": "1948-05-28",
+  "formedNote": "Union of 25 princely states, a Part B state from 1950. Merged into Madhya Pradesh.",
+  "area": 120370,
+  "pop": 7954154,
+  "from": [],
+  "alias": [],
+  "ended": "1956-11-01",
+  "into": [
+   "madhya-pradesh"
+  ]
+ },
+ {
+  "id": "madras-state",
+  "name": "Madras State",
+  "native": "சென்னை மாநிலம்",
+  "lang": "ta",
+  "kind": "former",
+  "code": "MS",
+  "region": "South",
+  "capital": "Madras",
+  "formed": "1950-01-26",
+  "formedNote": "A province before the Constitution. Lost its Telugu districts in 1953 and its Malabar and South Canara districts in 1956. Renamed Tamil Nadu in 1969.",
+  "pop": 57016002,
+  "highCourt": "Madras High Court",
+  "alias": [
+   "Madras Presidency"
+  ],
+  "from": [],
+  "ended": "1969-01-14",
+  "into": [
+   "tamil-nadu",
+   "andhra-pradesh",
+   "kerala",
+   "karnataka"
+  ]
+ },
+ {
+  "id": "mysore-state",
+  "name": "Mysore State",
+  "native": "ಮೈಸೂರು",
+  "lang": "kn",
+  "kind": "former",
+  "code": "MY",
+  "region": "South",
+  "capital": "Bangalore",
+  "formed": "1947-10-25",
+  "formedNote": "Princely state, a Part B state from 1950. Enlarged in 1956 and renamed Karnataka in 1973. Listed here for the period before 1 November 1956.",
+  "highCourt": "Mysore High Court",
+  "from": [],
+  "alias": [],
+  "ended": "1956-11-01",
+  "into": [
+   "karnataka"
+  ]
+ },
+ {
+  "id": "pepsu",
+  "name": "Patiala and East Punjab States Union",
+  "native": "ਪੈਪਸੂ",
+  "lang": "pa",
+  "kind": "former",
+  "code": "PE",
+  "region": "North",
+  "capital": "Patiala",
+  "formed": "1948-07-15",
+  "formedNote": "Union of eight princely states known as PEPSU, a Part B state from 1950. Merged into Punjab.",
+  "area": 26208,
+  "pop": 3493685,
+  "alias": [
+   "PEPSU"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "punjab",
+   "haryana"
+  ]
+ },
+ {
+  "id": "saurashtra",
+  "name": "Saurashtra",
+  "native": "સૌરાષ્ટ્ર",
+  "lang": "gu",
+  "kind": "former",
+  "code": "SA",
+  "region": "West",
+  "capital": "Rajkot",
+  "formed": "1948-02-15",
+  "formedNote": "Union of more than 200 states and estates of Kathiawar, a Part B state from 1950. Merged into Bombay State.",
+  "area": 56980,
+  "pop": 4137359,
+  "alias": [
+   "Kathiawar"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "gujarat"
+  ]
+ },
+ {
+  "id": "travancore-cochin",
+  "name": "Travancore-Cochin",
+  "native": "തിരുവിതാംകൂർ-കൊച്ചി",
+  "lang": "ml",
+  "kind": "former",
+  "code": "TC",
+  "region": "South",
+  "capital": "Trivandrum",
+  "formed": "1949-07-01",
+  "formedNote": "Union of the princely states of Travancore and Cochin, a Part B state from 1950. Most of it became Kerala.",
+  "pop": 9280425,
+  "alias": [
+   "Thiru-Kochi"
+  ],
+  "from": [],
+  "ended": "1956-11-01",
+  "into": [
+   "kerala",
+   "tamil-nadu"
+  ]
+ },
+ {
+  "id": "vindhya-pradesh",
+  "name": "Vindhya Pradesh",
+  "native": "विंध्य प्रदेश",
+  "lang": "hi",
+  "kind": "former",
+  "code": "VP",
+  "region": "Central",
+  "capital": "Rewa",
+  "formed": "1948-04-04",
+  "formedNote": "Union of 35 princely states, a Part C state from 1950. Merged into Madhya Pradesh.",
+  "area": 61151,
+  "pop": 3574690,
+  "from": [],
+  "alias": [],
+  "ended": "1956-11-01",
+  "into": [
+   "madhya-pradesh"
+  ]
+ },
+ {
+  "id": "goa-daman-and-diu",
+  "name": "Goa, Daman and Diu",
+  "kind": "former",
+  "code": "GD",
+  "region": "West",
+  "capital": "Panaji",
+  "formed": "1961-12-19",
+  "formedNote": "Union Territory formed after the end of Portuguese rule. Goa became a state on 30 May 1987.",
+  "highCourt": "Bombay High Court",
+  "from": [],
+  "alias": [],
+  "ended": "1987-05-30",
+  "into": [
+   "goa"
+  ]
+ },
+ {
+  "id": "daman-and-diu",
+  "name": "Daman and Diu",
+  "kind": "former",
+  "code": "DD",
+  "region": "West",
+  "capital": "Daman",
+  "formed": "1987-05-30",
+  "formedNote": "Union Territory until its merger with Dadra and Nagar Haveli.",
+  "ls": 1,
+  "area": 112,
+  "pop": 243247,
+  "from": [
+   "goa-daman-and-diu"
+  ],
+  "alias": [],
+  "ended": "2020-01-26",
+  "into": [
+   "dadra-and-nagar-haveli-and-daman-and-diu"
+  ]
+ },
+ {
+  "id": "dadra-and-nagar-haveli",
+  "name": "Dadra and Nagar Haveli",
+  "kind": "former",
+  "code": "DN",
+  "region": "West",
+  "capital": "Silvassa",
+  "formed": "1961-08-11",
+  "formedNote": "Free of Portuguese control from 1954 and a Union Territory from 1961 until its merger with Daman and Diu.",
+  "ls": 1,
+  "area": 491,
+  "pop": 343709,
+  "from": [],
+  "alias": [],
+  "ended": "2020-01-26",
+  "into": [
+   "dadra-and-nagar-haveli-and-daman-and-diu"
+  ]
+ }
+]

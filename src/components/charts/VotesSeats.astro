@@ -1,0 +1,43 @@
+---
+/** Share of votes (thin line) and share of seats (columns' tops joined as a line) over all general elections. */
+import { scaleLinear } from 'd3-scale';
+import { line } from 'd3-shape';
+import { geLabel } from '@/lib/format';
+interface Props { title: string; color: string; data: { year: number; seats: number; votes: number; won: number }[]; note?: string }
+const { title, color, data, note } = Astro.props;
+const W = 560, H = 250, L = 34, R = 74, T = 14, B = 30;
+const x = scaleLinear([1951, 2024], [L, W - R]);
+const top = Math.max(20, Math.ceil(Math.max(...data.map((d) => Math.max(d.seats, d.votes))) / 20) * 20);
+const y = scaleLinear([0, top], [H - B, T]);
+const live = data.filter((d) => d.votes > 0 || d.won > 0);
+const mk = (k: 'seats' | 'votes') => line<any>((d) => x(d.year), (d) => y(d[k]))(live) ?? '';
+const last = live[live.length - 1];
+let ys = y(last.seats), yv = y(last.votes);
+if (Math.abs(ys - yv) < 15) { const m = (ys + yv) / 2; if (ys < yv) { ys = m - 7.5; yv = m + 7.5; } else { ys = m + 7.5; yv = m - 7.5; } }
+const ticks = y.ticks(4).filter((t) => t % 20 === 0);
+---
+<figure>
+  <figcaption><h3>{title}</h3></figcaption>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${title}: share of votes and of seats at each general election. The table below has the numbers.`}>
+    {ticks.map((t) => <g><line x1={L} x2={W - R} y1={y(t)} y2={y(t)} class="g" /><text x={L - 8} y={y(t) + 4} text-anchor="end">{t}{t === ticks[ticks.length - 1] ? '%' : ''}</text></g>)}
+    {[1951, 1971, 1989, 2004, 2024].map((v) => <text x={x(v)} y={H - 8} text-anchor="middle">{geLabel(v).slice(0, 4)}</text>)}
+    <path d={mk('seats')} stroke={color} stroke-width="2.6" fill="none" stroke-linejoin="round" />
+    <path d={mk('votes')} stroke="var(--ink-2)" stroke-width="1.8" stroke-dasharray="5 4" fill="none" stroke-linejoin="round" />
+    {live.map((d) => <g class="pt"><circle cx={x(d.year)} cy={y(d.seats)} r="4.2" fill={color} stroke="var(--ivory)" stroke-width="1.6" /><rect x={x(d.year) - 11} y={T} width="22" height={H - T - B} fill="transparent"><title>{`${geLabel(d.year)}: ${d.won} seats (${d.seats.toFixed(1)}% of seats) on ${d.votes.toFixed(1)}% of votes`}</title></rect></g>)}
+    <text x={x(last.year) + 9} y={ys + 4} class="e">Seats {last.seats.toFixed(0)}%</text>
+    <text x={x(last.year) + 9} y={yv + 4} class="e v">Votes {last.votes.toFixed(0)}%</text>
+  </svg>
+  {note && <p class="label">{note}</p>}
+  <details><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Election</th><th scope="col" class="r">Seats won</th><th scope="col" class="r">Share of seats</th><th scope="col" class="r">Share of votes</th></tr></thead><tbody>{live.map((d) => <tr><th scope="row">{geLabel(d.year)}</th><td class="r">{d.won}</td><td class="r">{d.seats.toFixed(1)}%</td><td class="r">{d.votes.toFixed(1)}%</td></tr>)}</tbody></table></div></details>
+</figure>
+<style>
+  figure { margin: 0; }
+  h3 { margin-bottom: .6rem; font-size: 1.35rem; }
+  svg { width: 100%; height: auto; overflow: visible; }
+  .g { stroke: var(--rule); stroke-width: 1; }
+  text { font-family: var(--cond); font-size: 13px; font-weight: 500; fill: var(--ink-3); font-variant-numeric: lining-nums tabular-nums; }
+  .e { font-weight: 650; fill: var(--ink); } .v { font-weight: 550; fill: var(--ink-2); }
+  .pt:hover circle { r: 6; }
+  .label { margin: .3rem 0 .4rem; }
+  summary { cursor: pointer; font-family: var(--cond); font-weight: 600; color: var(--indigo); font-size: 1rem; padding: .25rem 0; }
+</style>

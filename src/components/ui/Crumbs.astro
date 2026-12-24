@@ -1,0 +1,17 @@
+---
+interface Props { items: { title: string; href?: string }[] }
+const { items } = Astro.props;
+const all = [{ title: 'Home', href: '/' }, ...items];
+const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: all.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.title, item: new URL(c.href ?? Astro.url.pathname, Astro.site).href })) };
+---
+<nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore>
+  <ol>{all.map((c, i) => <li>{c.href && i < all.length - 1 ? <a href={c.href}>{c.title}</a> : <span aria-current="page">{c.title}</span>}</li>)}</ol>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+</nav>
+<style>
+  ol { list-style: none; display: flex; flex-wrap: wrap; margin: 0; padding: 0; font-family: var(--cond); font-stretch: 92%; font-size: 1rem; line-height: 1.35; }
+  li { display: inline-flex; padding: .3rem 0; }
+  li + li::before { content: '/'; margin: 0 .55em; opacity: .5; }
+  a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+  span { opacity: .8; }
+</style>

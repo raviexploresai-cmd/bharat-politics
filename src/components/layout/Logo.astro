@@ -1,0 +1,8 @@
+---
+/** Mark: three rows of seats, the chamber the whole site is about. */
+const rows = [[11, 5], [18, 8], [25, 11]];
+const dots = rows.flatMap(([R, n]) => Array.from({ length: n }, (_, j) => { const a = Math.PI - (Math.PI * j) / (n - 1); return [28 + R * Math.cos(a), 29 - R * Math.sin(a)]; }));
+---
+<svg class="logo" viewBox="0 0 56 33" aria-hidden="true">
+  <path d={dots.map(([x, y]) => `M${x.toFixed(1)} ${y.toFixed(1)}h0`).join('')} stroke="currentColor" stroke-width="4.6" stroke-linecap="round" fill="none" />
+</svg>

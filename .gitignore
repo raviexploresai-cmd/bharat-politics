@@ -3,4 +3,7 @@ dist/
 .astro/
 .DS_Store
 *.log
-.env*
+.env
+.env.*
+__pycache__/
+*.pyc

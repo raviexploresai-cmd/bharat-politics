@@ -1,0 +1,21 @@
+---
+import type { Link } from '@/lib/links';
+interface Props { links: Link[]; title?: string }
+const { links, title = 'Related pages' } = Astro.props;
+---
+{links.length > 0 && (
+  <section class="rel" aria-labelledby="related" data-pagefind-ignore>
+    <h2 id="related">{title}</h2>
+    <ul>{links.map((l) => <li><a href={l.href}><b>{l.title}</b>{l.summary && <span>{l.summary}</span>}</a><span class="label">{l.kind}</span></li>)}</ul>
+  </section>
+)}
+<style>
+  .rel { margin-top: 3.5rem; border-top: 3px double var(--gold); padding-top: 1.6rem; }
+  h2 { font-size: var(--step-3); }
+  ul { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem 2.2rem; }
+  li { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .15rem; }
+  a { text-decoration: none; color: var(--ink); }
+  b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; line-height: 1.2; display: block; }
+  a:hover b { color: var(--terracotta); }
+  a span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: 1rem; line-height: 1.45; color: var(--ink-2); margin-top: .25rem; }
+</style>

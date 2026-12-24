@@ -1,0 +1,18 @@
+{
+  "note": "Seats missing from the source dataset, added by hand. Each entry says where its numbers come from.",
+  "general": [
+    {
+      "year": "1967", "state": "Delhi", "pc_no": "1", "pc_name": "NEW DELHI", "electors": "208750", "voters": "148359", "turnout": "71.07",
+      "source": "https://en.wikipedia.org/wiki/New_Delhi_Lok_Sabha_constituency",
+      "note": "Votes from the constituency table on Wikipedia, which follows the Election Commission report. Electors worked out from voters and turnout.",
+      "candidates": [["Manohar Lal Sondhi", "BJS", 82173, 1], ["Mehr Chand Khanna", "INC", 57313, 0], ["D. Singh", "IND", 2668, 0], ["Shital A. K. Dar", "IND", 2439, 0], ["R. Dass", "IND", 2074, 0]]
+    },
+    {
+      "year": "1967", "state": "Delhi", "pc_no": "2", "pc_name": "SOUTH DELHI", "electors": "298704", "voters": "", "turnout": "",
+      "source": "https://en.wikipedia.org/wiki/1967_Indian_general_election",
+      "note": "Winner from the list of members. Party votes are the Election Commission's national totals minus the 519 seats already recorded, so they are derived figures. Turnout is left out.",
+      "candidates": [["Balraj Madhok", "BJS", 105611, 1], ["Congress candidate (name not recorded in the source)", "INC", 69290, 0], ["Other candidates", "IND", 20519, 0]]
+    }
+  ],
+  "official": { "1967": { "electors": 250207401, "turnout": 61.04 } }
+}

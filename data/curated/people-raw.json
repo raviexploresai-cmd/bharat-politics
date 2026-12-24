@@ -1,0 +1,5362 @@
+{
+"tanguturi-prakasam": {
+"id": "tanguturi-prakasam",
+"name": "Tanguturi Prakasam",
+"article": "Tanguturi Prakasam"
+},
+"bezawada-gopala-reddy": {
+"id": "bezawada-gopala-reddy",
+"name": "Bezawada Gopala Reddy",
+"article": "Bezawada Gopala Reddy"
+},
+"neelam-sanjiva-reddy": {
+"id": "neelam-sanjiva-reddy",
+"name": "Neelam Sanjiva Reddy",
+"article": "Neelam Sanjiva Reddy"
+},
+"damodaram-sanjivayya": {
+"id": "damodaram-sanjivayya",
+"name": "Damodaram Sanjivayya",
+"article": "Damodaram Sanjivayya"
+},
+"kasu-brahmananda-reddy": {
+"id": "kasu-brahmananda-reddy",
+"name": "Kasu Brahmananda Reddy",
+"article": "Kasu Brahmananda Reddy"
+},
+"p-v-narasimha-rao": {
+"id": "p-v-narasimha-rao",
+"name": "P. V. Narasimha Rao",
+"article": "P. V. Narasimha Rao"
+},
+"jalagam-vengala-rao": {
+"id": "jalagam-vengala-rao",
+"name": "Jalagam Vengala Rao",
+"article": "Jalagam Vengala Rao"
+},
+"marri-chenna-reddy": {
+"id": "marri-chenna-reddy",
+"name": "Marri Chenna Reddy",
+"article": "Marri Chenna Reddy"
+},
+"t-anjaiah": {
+"id": "t-anjaiah",
+"name": "T. Anjaiah",
+"article": "T. Anjaiah"
+},
+"bhavanam-venkatarami-reddy": {
+"id": "bhavanam-venkatarami-reddy",
+"name": "Bhavanam Venkatarami Reddy",
+"article": "Bhavanam Venkatarami Reddy"
+},
+"kotla-vijaya-bhaskara-reddy": {
+"id": "kotla-vijaya-bhaskara-reddy",
+"name": "Kotla Vijaya Bhaskara Reddy",
+"article": "Kotla Vijaya Bhaskara Reddy"
+},
+"n-t-rama-rao": {
+"id": "n-t-rama-rao",
+"name": "N. T. Rama Rao",
+"article": "N. T. Rama Rao"
+},
+"n-bhaskara-rao": {
+"id": "n-bhaskara-rao",
+"name": "N. Bhaskara Rao",
+"article": "N. Bhaskara Rao"
+},
+"n-janardhana-reddy": {
+"id": "n-janardhana-reddy",
+"name": "N. Janardhana Reddy",
+"article": "N. Janardhana Reddy"
+},
+"n-chandrababu-naidu": {
+"id": "n-chandrababu-naidu",
+"name": "N. Chandrababu Naidu",
+"article": "N. Chandrababu Naidu"
+},
+"y-s-rajasekhara-reddy": {
+"id": "y-s-rajasekhara-reddy",
+"name": "Y. S. Rajasekhara Reddy",
+"article": "Y. S. Rajasekhara Reddy"
+},
+"konijeti-rosaiah": {
+"id": "konijeti-rosaiah",
+"name": "Konijeti Rosaiah",
+"article": "Konijeti Rosaiah"
+},
+"kiran-kumar-reddy": {
+"id": "kiran-kumar-reddy",
+"name": "Kiran Kumar Reddy",
+"article": "Kiran Kumar Reddy"
+},
+"y-s-jagan-mohan-reddy": {
+"id": "y-s-jagan-mohan-reddy",
+"name": "Y. S. Jagan Mohan Reddy",
+"article": "Y. S. Jagan Mohan Reddy"
+},
+"prem-khandu-thungan": {
+"id": "prem-khandu-thungan",
+"name": "Prem Khandu Thungan",
+"article": "Prem Khandu Thungan"
+},
+"tomo-riba": {
+"id": "tomo-riba",
+"name": "Tomo Riba",
+"article": "Tomo Riba"
+},
+"gegong-apang": {
+"id": "gegong-apang",
+"name": "Gegong Apang",
+"article": "Gegong Apang"
+},
+"mukut-mithi": {
+"id": "mukut-mithi",
+"name": "Mukut Mithi",
+"article": "Mukut Mithi"
+},
+"dorjee-khandu": {
+"id": "dorjee-khandu",
+"name": "Dorjee Khandu",
+"article": "Dorjee Khandu"
+},
+"jarbom-gamlin": {
+"id": "jarbom-gamlin",
+"name": "Jarbom Gamlin",
+"article": "Jarbom Gamlin"
+},
+"nabam-tuki": {
+"id": "nabam-tuki",
+"name": "Nabam Tuki",
+"article": "Nabam Tuki"
+},
+"kalikho-pul": {
+"id": "kalikho-pul",
+"name": "Kalikho Pul",
+"article": "Kalikho Pul"
+},
+"pema-khandu": {
+"id": "pema-khandu",
+"name": "Pema Khandu",
+"article": "Pema Khandu"
+},
+"gopinath-bordoloi": {
+"id": "gopinath-bordoloi",
+"name": "Gopinath Bordoloi",
+"article": "Gopinath Bordoloi"
+},
+"bishnuram-medhi": {
+"id": "bishnuram-medhi",
+"name": "Bishnuram Medhi",
+"article": "Bishnuram Medhi"
+},
+"bimala-prasad-chaliha": {
+"id": "bimala-prasad-chaliha",
+"name": "Bimala Prasad Chaliha",
+"article": "Bimala Prasad Chaliha"
+},
+"mahendra-mohan-choudhry": {
+"id": "mahendra-mohan-choudhry",
+"name": "Mahendra Mohan Choudhry",
+"article": "Mahendra Mohan Choudhry"
+},
+"sarat-chandra-sinha": {
+"id": "sarat-chandra-sinha",
+"name": "Sarat Chandra Sinha",
+"article": "Sarat Chandra Sinha"
+},
+"golap-borbora": {
+"id": "golap-borbora",
+"name": "Golap Borbora",
+"article": "Golap Borbora"
+},
+"jogendra-nath-hazarika": {
+"id": "jogendra-nath-hazarika",
+"name": "Jogendra Nath Hazarika",
+"article": "Jogendra Nath Hazarika"
+},
+"anwara-taimur": {
+"id": "anwara-taimur",
+"name": "Anwara Taimur",
+"article": "Anwara Taimur"
+},
+"kesab-chandra-gogoi": {
+"id": "kesab-chandra-gogoi",
+"name": "Kesab Chandra Gogoi",
+"article": "Kesab Chandra Gogoi"
+},
+"hiteswar-saikia": {
+"id": "hiteswar-saikia",
+"name": "Hiteswar Saikia",
+"article": "Hiteswar Saikia"
+},
+"prafulla-kumar-mahanta": {
+"id": "prafulla-kumar-mahanta",
+"name": "Prafulla Kumar Mahanta",
+"article": "Prafulla Kumar Mahanta"
+},
+"bhumidhar-barman": {
+"id": "bhumidhar-barman",
+"name": "Bhumidhar Barman",
+"article": "Bhumidhar Barman"
+},
+"tarun-gogoi": {
+"id": "tarun-gogoi",
+"name": "Tarun Gogoi",
+"article": "Tarun Gogoi"
+},
+"sarbananda-sonowal": {
+"id": "sarbananda-sonowal",
+"name": "Sarbananda Sonowal",
+"article": "Sarbananda Sonowal"
+},
+"himanta-biswa-sarma": {
+"id": "himanta-biswa-sarma",
+"name": "Himanta Biswa Sarma",
+"article": "Himanta Biswa Sarma"
+},
+"shri-krishna-sinha": {
+"id": "shri-krishna-sinha",
+"name": "Shri Krishna Sinha",
+"article": "Shri Krishna Sinha"
+},
+"deep-narayan-singh": {
+"id": "deep-narayan-singh",
+"name": "Deep Narayan Singh",
+"article": "Deep Narayan Singh"
+},
+"binodanand-jha": {
+"id": "binodanand-jha",
+"name": "Binodanand Jha",
+"article": "Binodanand Jha"
+},
+"krishna-ballabh-sahay": {
+"id": "krishna-ballabh-sahay",
+"name": "Krishna Ballabh Sahay",
+"article": "Krishna Ballabh Sahay"
+},
+"mahamaya-prasad-sinha": {
+"id": "mahamaya-prasad-sinha",
+"name": "Mahamaya Prasad Sinha",
+"article": "Mahamaya Prasad Sinha"
+},
+"satish-prasad-singh": {
+"id": "satish-prasad-singh",
+"name": "Satish Prasad Singh",
+"article": "Satish Prasad Singh"
+},
+"b-p-mandal": {
+"id": "b-p-mandal",
+"name": "B. P. Mandal",
+"article": "B. P. Mandal"
+},
+"bhola-paswan-shastri": {
+"id": "bhola-paswan-shastri",
+"name": "Bhola Paswan Shastri",
+"article": "Bhola Paswan Shastri"
+},
+"harihar-singh": {
+"id": "harihar-singh",
+"name": "Harihar Singh",
+"article": "Harihar Singh"
+},
+"daroga-prasad-rai": {
+"id": "daroga-prasad-rai",
+"name": "Daroga Prasad Rai",
+"article": "Daroga Prasad Rai"
+},
+"karpoori-thakur": {
+"id": "karpoori-thakur",
+"name": "Karpoori Thakur",
+"article": "Karpoori Thakur"
+},
+"kedar-pandey": {
+"id": "kedar-pandey",
+"name": "Kedar Pandey",
+"article": "Kedar Pandey"
+},
+"abdul-ghafoor": {
+"id": "abdul-ghafoor",
+"name": "Abdul Ghafoor",
+"article": "Abdul Ghafoor (politician, born 1918)"
+},
+"jagannath-mishra": {
+"id": "jagannath-mishra",
+"name": "Jagannath Mishra",
+"article": "Jagannath Mishra"
+},
+"ram-sundar-das": {
+"id": "ram-sundar-das",
+"name": "Ram Sundar Das",
+"article": "Ram Sundar Das"
+},
+"chandrashekhar-singh": {
+"id": "chandrashekhar-singh",
+"name": "Chandrashekhar Singh",
+"article": "Chandrashekhar Singh"
+},
+"bindeshwari-dubey": {
+"id": "bindeshwari-dubey",
+"name": "Bindeshwari Dubey",
+"article": "Bindeshwari Dubey"
+},
+"bhagwat-jha-azad": {
+"id": "bhagwat-jha-azad",
+"name": "Bhagwat Jha Azad",
+"article": "Bhagwat Jha Azad"
+},
+"satyendra-narayan-sinha": {
+"id": "satyendra-narayan-sinha",
+"name": "Satyendra Narayan Sinha",
+"article": "Satyendra Narayan Sinha"
+},
+"lalu-prasad-yadav": {
+"id": "lalu-prasad-yadav",
+"name": "Lalu Prasad Yadav",
+"article": "Lalu Prasad Yadav"
+},
+"rabri-devi": {
+"id": "rabri-devi",
+"name": "Rabri Devi",
+"article": "Rabri Devi"
+},
+"nitish-kumar": {
+"id": "nitish-kumar",
+"name": "Nitish Kumar",
+"article": "Nitish Kumar"
+},
+"jitan-ram-manjhi": {
+"id": "jitan-ram-manjhi",
+"name": "Jitan Ram Manjhi",
+"article": "Jitan Ram Manjhi"
+},
+"samrat-choudhary": {
+"id": "samrat-choudhary",
+"name": "Samrat Choudhary",
+"article": "Samrat Choudhary"
+},
+"ajit-jogi": {
+"id": "ajit-jogi",
+"name": "Ajit Jogi",
+"article": "Ajit Jogi"
+},
+"raman-singh": {
+"id": "raman-singh",
+"name": "Raman Singh",
+"article": "Raman Singh"
+},
+"bhupesh-baghel": {
+"id": "bhupesh-baghel",
+"name": "Bhupesh Baghel",
+"article": "Bhupesh Baghel"
+},
+"vishnu-deo-sai": {
+"id": "vishnu-deo-sai",
+"name": "Vishnu Deo Sai",
+"article": "Vishnu Deo Sai"
+},
+"dayanand-bandodkar": {
+"id": "dayanand-bandodkar",
+"name": "Dayanand Bandodkar",
+"article": "Dayanand Bandodkar"
+},
+"shashikala-kakodkar": {
+"id": "shashikala-kakodkar",
+"name": "Shashikala Kakodkar",
+"article": "Shashikala Kakodkar"
+},
+"pratapsingh-rane": {
+"id": "pratapsingh-rane",
+"name": "Pratapsingh Rane",
+"article": "Pratapsingh Rane"
+},
+"churchill-alemao": {
+"id": "churchill-alemao",
+"name": "Churchill Alemao",
+"article": "Churchill Alemao"
+},
+"luis-proto-barbosa": {
+"id": "luis-proto-barbosa",
+"name": "Luis Proto Barbosa",
+"article": "Luis Proto Barbosa"
+},
+"ravi-naik": {
+"id": "ravi-naik",
+"name": "Ravi Naik",
+"article": "Ravi Naik"
+},
+"wilfred-de-souza": {
+"id": "wilfred-de-souza",
+"name": "Wilfred de Souza",
+"article": "Wilfred de Souza"
+},
+"luizinho-faleiro": {
+"id": "luizinho-faleiro",
+"name": "Luizinho Faleiro",
+"article": "Luizinho Faleiro"
+},
+"francisco-sardinha": {
+"id": "francisco-sardinha",
+"name": "Francisco Sardinha",
+"article": "Francisco Sardinha"
+},
+"manohar-parrikar": {
+"id": "manohar-parrikar",
+"name": "Manohar Parrikar",
+"article": "Manohar Parrikar"
+},
+"digambar-kamat": {
+"id": "digambar-kamat",
+"name": "Digambar Kamat",
+"article": "Digambar Kamat"
+},
+"laxmikant-parsekar": {
+"id": "laxmikant-parsekar",
+"name": "Laxmikant Parsekar",
+"article": "Laxmikant Parsekar"
+},
+"pramod-sawant": {
+"id": "pramod-sawant",
+"name": "Pramod Sawant",
+"article": "Pramod Sawant"
+},
+"u-n-dhebar": {
+"id": "u-n-dhebar",
+"name": "U. N. Dhebar",
+"article": "U. N. Dhebar"
+},
+"rasiklal-umedchand-parikh": {
+"id": "rasiklal-umedchand-parikh",
+"name": "Rasiklal Umedchand Parikh",
+"article": "Rasiklal Umedchand Parikh"
+},
+"jivraj-narayan-mehta": {
+"id": "jivraj-narayan-mehta",
+"name": "Jivraj Narayan Mehta",
+"article": "Jivraj Narayan Mehta"
+},
+"balwantrai-mehta": {
+"id": "balwantrai-mehta",
+"name": "Balwantrai Mehta",
+"article": "Balwantrai Mehta"
+},
+"hitendra-kanaiyalal-desai": {
+"id": "hitendra-kanaiyalal-desai",
+"name": "Hitendra Kanaiyalal Desai",
+"article": "Hitendra Kanaiyalal Desai"
+},
+"ghanshyam-oza": {
+"id": "ghanshyam-oza",
+"name": "Ghanshyam Oza",
+"article": "Ghanshyam Oza"
+},
+"chimanbhai-patel": {
+"id": "chimanbhai-patel",
+"name": "Chimanbhai Patel",
+"article": "Chimanbhai Patel"
+},
+"babubhai-patel": {
+"id": "babubhai-patel",
+"name": "Babubhai Patel",
+"article": "Babubhai Patel (politician)"
+},
+"madhav-singh-solanki": {
+"id": "madhav-singh-solanki",
+"name": "Madhav Singh Solanki",
+"article": "Madhav Singh Solanki"
+},
+"amarsinh-chaudhary": {
+"id": "amarsinh-chaudhary",
+"name": "Amarsinh Chaudhary",
+"article": "Amarsinh Chaudhary"
+},
+"chhabildas-mehta": {
+"id": "chhabildas-mehta",
+"name": "Chhabildas Mehta",
+"article": "Chhabildas Mehta"
+},
+"keshubhai-patel": {
+"id": "keshubhai-patel",
+"name": "Keshubhai Patel",
+"article": "Keshubhai Patel"
+},
+"suresh-mehta": {
+"id": "suresh-mehta",
+"name": "Suresh Mehta",
+"article": "Suresh Mehta"
+},
+"shankersinh-vaghela": {
+"id": "shankersinh-vaghela",
+"name": "Shankersinh Vaghela",
+"article": "Shankersinh Vaghela"
+},
+"dilip-parikh": {
+"id": "dilip-parikh",
+"name": "Dilip Parikh",
+"article": "Dilip Parikh"
+},
+"narendra-modi": {
+"id": "narendra-modi",
+"name": "Narendra Modi",
+"article": "Narendra Modi"
+},
+"anandiben-patel": {
+"id": "anandiben-patel",
+"name": "Anandiben Patel",
+"article": "Anandiben Patel"
+},
+"vijay-rupani": {
+"id": "vijay-rupani",
+"name": "Vijay Rupani",
+"article": "Vijay Rupani"
+},
+"bhupendrabhai-patel": {
+"id": "bhupendrabhai-patel",
+"name": "Bhupendrabhai Patel",
+"article": "Bhupendrabhai Patel"
+},
+"b-d-sharma": {
+"id": "b-d-sharma",
+"name": "B. D. Sharma",
+"article": "B. D. Sharma"
+},
+"birender-singh": {
+"id": "birender-singh",
+"name": "Birender Singh",
+"article": "Birender Singh (politician, born 1921)"
+},
+"bansi-lal": {
+"id": "bansi-lal",
+"name": "Bansi Lal",
+"article": "Bansi Lal"
+},
+"banarsi-das-gupta": {
+"id": "banarsi-das-gupta",
+"name": "Banarsi Das Gupta",
+"article": "Banarsi Das Gupta"
+},
+"devi-lal": {
+"id": "devi-lal",
+"name": "Devi Lal",
+"article": "Devi Lal"
+},
+"bhajan-lal": {
+"id": "bhajan-lal",
+"name": "Bhajan Lal",
+"article": "Bhajan Lal"
+},
+"om-prakash-chautala": {
+"id": "om-prakash-chautala",
+"name": "Om Prakash Chautala",
+"article": "Om Prakash Chautala"
+},
+"hukam-singh": {
+"id": "hukam-singh",
+"name": "Hukam Singh",
+"article": "Hukam Singh (Punjab politician)"
+},
+"bhupinder-singh-hooda": {
+"id": "bhupinder-singh-hooda",
+"name": "Bhupinder Singh Hooda",
+"article": "Bhupinder Singh Hooda"
+},
+"manohar-lal-khattar": {
+"id": "manohar-lal-khattar",
+"name": "Manohar Lal Khattar",
+"article": "Manohar Lal Khattar"
+},
+"nayab-singh-saini": {
+"id": "nayab-singh-saini",
+"name": "Nayab Singh Saini",
+"article": "Nayab Singh Saini"
+},
+"yashwant-singh-parmar": {
+"id": "yashwant-singh-parmar",
+"name": "Yashwant Singh Parmar",
+"article": "Yashwant Singh Parmar"
+},
+"thakur-ram-lal": {
+"id": "thakur-ram-lal",
+"name": "Thakur Ram Lal",
+"article": "Thakur Ram Lal"
+},
+"shanta-kumar": {
+"id": "shanta-kumar",
+"name": "Shanta Kumar",
+"article": "Shanta Kumar"
+},
+"virbhadra-singh": {
+"id": "virbhadra-singh",
+"name": "Virbhadra Singh",
+"article": "Virbhadra Singh"
+},
+"prem-kumar-dhumal": {
+"id": "prem-kumar-dhumal",
+"name": "Prem Kumar Dhumal",
+"article": "Prem Kumar Dhumal"
+},
+"jai-ram-thakur": {
+"id": "jai-ram-thakur",
+"name": "Jai Ram Thakur",
+"article": "Jai Ram Thakur"
+},
+"sukhvinder-singh-sukhu": {
+"id": "sukhvinder-singh-sukhu",
+"name": "Sukhvinder Singh Sukhu",
+"article": "Sukhvinder Singh Sukhu"
+},
+"babulal-marandi": {
+"id": "babulal-marandi",
+"name": "Babulal Marandi",
+"article": "Babulal Marandi"
+},
+"arjun-munda": {
+"id": "arjun-munda",
+"name": "Arjun Munda",
+"article": "Arjun Munda"
+},
+"shibu-soren": {
+"id": "shibu-soren",
+"name": "Shibu Soren",
+"article": "Shibu Soren"
+},
+"madhu-koda": {
+"id": "madhu-koda",
+"name": "Madhu Koda",
+"article": "Madhu Koda"
+},
+"hemant-soren": {
+"id": "hemant-soren",
+"name": "Hemant Soren",
+"article": "Hemant Soren"
+},
+"raghubar-das": {
+"id": "raghubar-das",
+"name": "Raghubar Das",
+"article": "Raghubar Das"
+},
+"champai-soren": {
+"id": "champai-soren",
+"name": "Champai Soren",
+"article": "Champai Soren"
+},
+"k-chengalaraya-reddy": {
+"id": "k-chengalaraya-reddy",
+"name": "K. Chengalaraya Reddy",
+"article": "K. Chengalaraya Reddy"
+},
+"kengal-hanumanthaiah": {
+"id": "kengal-hanumanthaiah",
+"name": "Kengal Hanumanthaiah",
+"article": "Kengal Hanumanthaiah"
+},
+"kadidal-manjappa": {
+"id": "kadidal-manjappa",
+"name": "Kadidal Manjappa",
+"article": "Kadidal Manjappa"
+},
+"s-nijalingappa": {
+"id": "s-nijalingappa",
+"name": "S. Nijalingappa",
+"article": "S. Nijalingappa"
+},
+"b-d-jatti": {
+"id": "b-d-jatti",
+"name": "B. D. Jatti",
+"article": "B. D. Jatti"
+},
+"s-r-kanthi": {
+"id": "s-r-kanthi",
+"name": "S. R. Kanthi",
+"article": "S. R. Kanthi"
+},
+"veerendra-patil": {
+"id": "veerendra-patil",
+"name": "Veerendra Patil",
+"article": "Veerendra Patil"
+},
+"d-devaraj-urs": {
+"id": "d-devaraj-urs",
+"name": "D. Devaraj Urs",
+"article": "D. Devaraj Urs"
+},
+"r-gundu-rao": {
+"id": "r-gundu-rao",
+"name": "R. Gundu Rao",
+"article": "R. Gundu Rao"
+},
+"ramakrishna-hegde": {
+"id": "ramakrishna-hegde",
+"name": "Ramakrishna Hegde",
+"article": "Ramakrishna Hegde"
+},
+"s-r-bommai": {
+"id": "s-r-bommai",
+"name": "S. R. Bommai",
+"article": "S. R. Bommai"
+},
+"sarekoppa-bangarappa": {
+"id": "sarekoppa-bangarappa",
+"name": "Sarekoppa Bangarappa",
+"article": "Sarekoppa Bangarappa"
+},
+"veerappa-moily": {
+"id": "veerappa-moily",
+"name": "Veerappa Moily",
+"article": "Veerappa Moily"
+},
+"h-d-deve-gowda": {
+"id": "h-d-deve-gowda",
+"name": "H. D. Deve Gowda",
+"article": "H. D. Deve Gowda"
+},
+"j-h-patel": {
+"id": "j-h-patel",
+"name": "J. H. Patel",
+"article": "J. H. Patel"
+},
+"s-m-krishna": {
+"id": "s-m-krishna",
+"name": "S. M. Krishna",
+"article": "S. M. Krishna"
+},
+"dharam-singh": {
+"id": "dharam-singh",
+"name": "Dharam Singh",
+"article": "Dharam Singh"
+},
+"h-d-kumaraswamy": {
+"id": "h-d-kumaraswamy",
+"name": "H. D. Kumaraswamy",
+"article": "H. D. Kumaraswamy"
+},
+"b-s-yediyurappa": {
+"id": "b-s-yediyurappa",
+"name": "B. S. Yediyurappa",
+"article": "B. S. Yediyurappa"
+},
+"sadananda-gowda": {
+"id": "sadananda-gowda",
+"name": "Sadananda Gowda",
+"article": "Sadananda Gowda"
+},
+"jagadish-shettar": {
+"id": "jagadish-shettar",
+"name": "Jagadish Shettar",
+"article": "Jagadish Shettar"
+},
+"siddaramaiah": {
+"id": "siddaramaiah",
+"name": "Siddaramaiah",
+"article": "Siddaramaiah"
+},
+"basavaraj-bommai": {
+"id": "basavaraj-bommai",
+"name": "Basavaraj Bommai",
+"article": "Basavaraj Bommai"
+},
+"paravoor-t-k-narayana-pillai": {
+"id": "paravoor-t-k-narayana-pillai",
+"name": "Paravoor T. K. Narayana Pillai",
+"article": "Paravoor T. K. Narayana Pillai"
+},
+"c-kesavan": {
+"id": "c-kesavan",
+"name": "C. Kesavan",
+"article": "C. Kesavan"
+},
+"a-j-john": {
+"id": "a-j-john",
+"name": "A. J. John",
+"article": "A. J. John"
+},
+"pattom-a-thanu-pillai": {
+"id": "pattom-a-thanu-pillai",
+"name": "Pattom A. Thanu Pillai",
+"article": "Pattom A. Thanu Pillai"
+},
+"panampilly-govinda-menon": {
+"id": "panampilly-govinda-menon",
+"name": "Panampilly Govinda Menon",
+"article": "Panampilly Govinda Menon"
+},
+"e-m-s-namboodiripad": {
+"id": "e-m-s-namboodiripad",
+"name": "E. M. S. Namboodiripad",
+"article": "E. M. S. Namboodiripad"
+},
+"r-sankar": {
+"id": "r-sankar",
+"name": "R. Sankar",
+"article": "R. Sankar"
+},
+"c-achutha-menon": {
+"id": "c-achutha-menon",
+"name": "C. Achutha Menon",
+"article": "C. Achutha Menon"
+},
+"k-karunakaran": {
+"id": "k-karunakaran",
+"name": "K. Karunakaran",
+"article": "K. Karunakaran"
+},
+"a-k-antony": {
+"id": "a-k-antony",
+"name": "A. K. Antony",
+"article": "A. K. Antony"
+},
+"p-k-vasudevan-nair": {
+"id": "p-k-vasudevan-nair",
+"name": "P. K. Vasudevan Nair",
+"article": "P. K. Vasudevan Nair"
+},
+"c-h-mohammed-koya": {
+"id": "c-h-mohammed-koya",
+"name": "C. H. Mohammed Koya",
+"article": "C. H. Mohammed Koya"
+},
+"e-k-nayanar": {
+"id": "e-k-nayanar",
+"name": "E. K. Nayanar",
+"article": "E. K. Nayanar"
+},
+"oommen-chandy": {
+"id": "oommen-chandy",
+"name": "Oommen Chandy",
+"article": "Oommen Chandy"
+},
+"v-s-achuthanandan": {
+"id": "v-s-achuthanandan",
+"name": "V. S. Achuthanandan",
+"article": "V. S. Achuthanandan"
+},
+"pinarayi-vijayan": {
+"id": "pinarayi-vijayan",
+"name": "Pinarayi Vijayan",
+"article": "Pinarayi Vijayan"
+},
+"shambhu-nath-shukla": {
+"id": "shambhu-nath-shukla",
+"name": "Shambhu Nath Shukla",
+"article": ""
+},
+"liladhar-joshi": {
+"id": "liladhar-joshi",
+"name": "Liladhar Joshi",
+"article": "Liladhar Joshi"
+},
+"gopikrishna-vijayvargiya": {
+"id": "gopikrishna-vijayvargiya",
+"name": "Gopikrishna Vijayvargiya",
+"article": ""
+},
+"takhatmal-jain": {
+"id": "takhatmal-jain",
+"name": "Takhatmal Jain",
+"article": ""
+},
+"mishrilal-gangwal": {
+"id": "mishrilal-gangwal",
+"name": "Mishrilal Gangwal",
+"article": "Mishrilal Gangwal"
+},
+"shankar-dayal-sharma": {
+"id": "shankar-dayal-sharma",
+"name": "Shankar Dayal Sharma",
+"article": "Shankar Dayal Sharma"
+},
+"ravishankar-shukla": {
+"id": "ravishankar-shukla",
+"name": "Ravishankar Shukla",
+"article": "Ravishankar Shukla"
+},
+"bhagwantrao-mandloi": {
+"id": "bhagwantrao-mandloi",
+"name": "Bhagwantrao Mandloi",
+"article": "Bhagwantrao Mandloi"
+},
+"kailash-nath-katju": {
+"id": "kailash-nath-katju",
+"name": "Kailash Nath Katju",
+"article": "Kailash Nath Katju"
+},
+"dwarka-prasad-mishra": {
+"id": "dwarka-prasad-mishra",
+"name": "Dwarka Prasad Mishra",
+"article": "Dwarka Prasad Mishra"
+},
+"govind-narayan-singh": {
+"id": "govind-narayan-singh",
+"name": "Govind Narayan Singh",
+"article": "Govind Narayan Singh"
+},
+"nareshchandra-singh": {
+"id": "nareshchandra-singh",
+"name": "Nareshchandra Singh",
+"article": "Nareshchandra Singh"
+},
+"shyama-charan-shukla": {
+"id": "shyama-charan-shukla",
+"name": "Shyama Charan Shukla",
+"article": "Shyama Charan Shukla"
+},
+"prakash-chandra-sethi": {
+"id": "prakash-chandra-sethi",
+"name": "Prakash Chandra Sethi",
+"article": "Prakash Chandra Sethi"
+},
+"kailash-chandra-joshi": {
+"id": "kailash-chandra-joshi",
+"name": "Kailash Chandra Joshi",
+"article": "Kailash Chandra Joshi"
+},
+"virendra-kumar-sakhlecha": {
+"id": "virendra-kumar-sakhlecha",
+"name": "Virendra Kumar Sakhlecha",
+"article": "Virendra Kumar Sakhlecha"
+},
+"sunder-lal-patwa": {
+"id": "sunder-lal-patwa",
+"name": "Sunder Lal Patwa",
+"article": "Sunder Lal Patwa"
+},
+"arjun-singh": {
+"id": "arjun-singh",
+"name": "Arjun Singh",
+"article": "Arjun Singh (Congress politician)"
+},
+"motilal-vora": {
+"id": "motilal-vora",
+"name": "Motilal Vora",
+"article": "Motilal Vora"
+},
+"digvijaya-singh": {
+"id": "digvijaya-singh",
+"name": "Digvijaya Singh",
+"article": "Digvijaya Singh"
+},
+"uma-bharti": {
+"id": "uma-bharti",
+"name": "Uma Bharti",
+"article": "Uma Bharti"
+},
+"babulal-gaur": {
+"id": "babulal-gaur",
+"name": "Babulal Gaur",
+"article": "Babulal Gaur"
+},
+"shivraj-singh-chouhan": {
+"id": "shivraj-singh-chouhan",
+"name": "Shivraj Singh Chouhan",
+"article": "Shivraj Singh Chouhan"
+},
+"kamal-nath": {
+"id": "kamal-nath",
+"name": "Kamal Nath",
+"article": "Kamal Nath"
+},
+"mohan-yadav": {
+"id": "mohan-yadav",
+"name": "Mohan Yadav",
+"article": "Mohan Yadav"
+},
+"b-g-kher": {
+"id": "b-g-kher",
+"name": "B. G. Kher",
+"article": "B. G. Kher"
+},
+"morarji-desai": {
+"id": "morarji-desai",
+"name": "Morarji Desai",
+"article": "Morarji Desai"
+},
+"yashwantrao-chavan": {
+"id": "yashwantrao-chavan",
+"name": "Yashwantrao Chavan",
+"article": "Yashwantrao Chavan"
+},
+"marotrao-kannamwar": {
+"id": "marotrao-kannamwar",
+"name": "Marotrao Kannamwar",
+"article": "Marotrao Kannamwar"
+},
+"p-k-sawant": {
+"id": "p-k-sawant",
+"name": "P. K. Sawant",
+"article": "P. K. Sawant"
+},
+"vasantrao-naik": {
+"id": "vasantrao-naik",
+"name": "Vasantrao Naik",
+"article": "Vasantrao Naik"
+},
+"shankarrao-chavan": {
+"id": "shankarrao-chavan",
+"name": "Shankarrao Chavan",
+"article": "Shankarrao Chavan"
+},
+"vasantdada-patil": {
+"id": "vasantdada-patil",
+"name": "Vasantdada Patil",
+"article": "Vasantdada Patil"
+},
+"sharad-pawar": {
+"id": "sharad-pawar",
+"name": "Sharad Pawar",
+"article": "Sharad Pawar"
+},
+"a-r-antulay": {
+"id": "a-r-antulay",
+"name": "A. R. Antulay",
+"article": "A. R. Antulay"
+},
+"babasaheb-bhosale": {
+"id": "babasaheb-bhosale",
+"name": "Babasaheb Bhosale",
+"article": "Babasaheb Bhosale"
+},
+"shivajirao-patil-nilangekar": {
+"id": "shivajirao-patil-nilangekar",
+"name": "Shivajirao Patil Nilangekar",
+"article": "Shivajirao Patil Nilangekar"
+},
+"sudhakarrao-naik": {
+"id": "sudhakarrao-naik",
+"name": "Sudhakarrao Naik",
+"article": "Sudhakarrao Naik"
+},
+"manohar-joshi": {
+"id": "manohar-joshi",
+"name": "Manohar Joshi",
+"article": "Manohar Joshi"
+},
+"narayan-rane": {
+"id": "narayan-rane",
+"name": "Narayan Rane",
+"article": "Narayan Rane"
+},
+"vilasrao-deshmukh": {
+"id": "vilasrao-deshmukh",
+"name": "Vilasrao Deshmukh",
+"article": "Vilasrao Deshmukh"
+},
+"sushilkumar-shinde": {
+"id": "sushilkumar-shinde",
+"name": "Sushilkumar Shinde",
+"article": "Sushilkumar Shinde"
+},
+"ashok-chavan": {
+"id": "ashok-chavan",
+"name": "Ashok Chavan",
+"article": "Ashok Chavan"
+},
+"prithviraj-chavan": {
+"id": "prithviraj-chavan",
+"name": "Prithviraj Chavan",
+"article": "Prithviraj Chavan"
+},
+"devendra-fadnavis": {
+"id": "devendra-fadnavis",
+"name": "Devendra Fadnavis",
+"article": "Devendra Fadnavis"
+},
+"uddhav-thackeray": {
+"id": "uddhav-thackeray",
+"name": "Uddhav Thackeray",
+"article": "Uddhav Thackeray"
+},
+"eknath-shinde": {
+"id": "eknath-shinde",
+"name": "Eknath Shinde",
+"article": "Eknath Shinde"
+},
+"mairembam-koireng-singh": {
+"id": "mairembam-koireng-singh",
+"name": "Mairembam Koireng Singh",
+"article": "Mairembam Koireng Singh"
+},
+"longjam-thambou-singh": {
+"id": "longjam-thambou-singh",
+"name": "Longjam Thambou Singh",
+"article": "Longjam Thambou Singh"
+},
+"mohammed-alimuddin": {
+"id": "mohammed-alimuddin",
+"name": "Mohammed Alimuddin",
+"article": "Mohammed Alimuddin"
+},
+"yangmaso-shaiza": {
+"id": "yangmaso-shaiza",
+"name": "Yangmaso Shaiza",
+"article": "Yangmaso Shaiza"
+},
+"rajkumar-dorendra-singh": {
+"id": "rajkumar-dorendra-singh",
+"name": "Rajkumar Dorendra Singh",
+"article": "Rajkumar Dorendra Singh"
+},
+"rishang-keishing": {
+"id": "rishang-keishing",
+"name": "Rishang Keishing",
+"article": "Rishang Keishing"
+},
+"rajkumar-jaichandra-singh": {
+"id": "rajkumar-jaichandra-singh",
+"name": "Rajkumar Jaichandra Singh",
+"article": "Rajkumar Jaichandra Singh"
+},
+"rajkumar-ranbir-singh": {
+"id": "rajkumar-ranbir-singh",
+"name": "Rajkumar Ranbir Singh",
+"article": "Rajkumar Ranbir Singh"
+},
+"wahengbam-nipamacha-singh": {
+"id": "wahengbam-nipamacha-singh",
+"name": "Wahengbam Nipamacha Singh",
+"article": "Wahengbam Nipamacha Singh"
+},
+"radhabinod-koijam": {
+"id": "radhabinod-koijam",
+"name": "Radhabinod Koijam",
+"article": "Radhabinod Koijam"
+},
+"okram-ibobi-singh": {
+"id": "okram-ibobi-singh",
+"name": "Okram Ibobi Singh",
+"article": "Okram Ibobi Singh"
+},
+"n-biren-singh": {
+"id": "n-biren-singh",
+"name": "N. Biren Singh",
+"article": "N. Biren Singh"
+},
+"yumnam-khemchand-singh": {
+"id": "yumnam-khemchand-singh",
+"name": "Yumnam Khemchand Singh",
+"article": "Yumnam Khemchand Singh"
+},
+"williamson-a-sangma": {
+"id": "williamson-a-sangma",
+"name": "Williamson A. Sangma",
+"article": "Williamson A. Sangma"
+},
+"darwin-diengdoh-pugh": {
+"id": "darwin-diengdoh-pugh",
+"name": "Darwin Diengdoh Pugh",
+"article": "Darwin Diengdoh Pugh"
+},
+"b-b-lyngdoh": {
+"id": "b-b-lyngdoh",
+"name": "B. B. Lyngdoh",
+"article": "B. B. Lyngdoh"
+},
+"p-a-sangma": {
+"id": "p-a-sangma",
+"name": "P. A. Sangma",
+"article": "P. A. Sangma"
+},
+"d-d-lapang": {
+"id": "d-d-lapang",
+"name": "D. D. Lapang",
+"article": "D. D. Lapang"
+},
+"s-c-marak": {
+"id": "s-c-marak",
+"name": "S. C. Marak",
+"article": "S. C. Marak"
+},
+"e-k-mawlong": {
+"id": "e-k-mawlong",
+"name": "E. K. Mawlong",
+"article": "E. K. Mawlong"
+},
+"flinder-anderson-khonglam": {
+"id": "flinder-anderson-khonglam",
+"name": "Flinder Anderson Khonglam",
+"article": "Flinder Anderson Khonglam"
+},
+"j-d-rymbai": {
+"id": "j-d-rymbai",
+"name": "J. D. Rymbai",
+"article": "J. D. Rymbai"
+},
+"donkupar-roy": {
+"id": "donkupar-roy",
+"name": "Donkupar Roy",
+"article": "Donkupar Roy"
+},
+"mukul-sangma": {
+"id": "mukul-sangma",
+"name": "Mukul Sangma",
+"article": "Mukul Sangma"
+},
+"conrad-sangma": {
+"id": "conrad-sangma",
+"name": "Conrad Sangma",
+"article": "Conrad Sangma"
+},
+"ch-chhunga": {
+"id": "ch-chhunga",
+"name": "Ch. Chhunga",
+"article": "Ch. Chhunga"
+},
+"t-sailo": {
+"id": "t-sailo",
+"name": "T. Sailo",
+"article": "T. Sailo"
+},
+"lal-thanhawla": {
+"id": "lal-thanhawla",
+"name": "Lal Thanhawla",
+"article": "Lal Thanhawla"
+},
+"laldenga": {
+"id": "laldenga",
+"name": "Laldenga",
+"article": "Laldenga"
+},
+"zoramthanga": {
+"id": "zoramthanga",
+"name": "Zoramthanga",
+"article": "Zoramthanga"
+},
+"lalduhoma": {
+"id": "lalduhoma",
+"name": "Lalduhoma",
+"article": "Lalduhoma"
+},
+"p-shilu-ao": {
+"id": "p-shilu-ao",
+"name": "P. Shilu Ao",
+"article": "P. Shilu Ao"
+},
+"t-n-angami": {
+"id": "t-n-angami",
+"name": "T. N. Angami",
+"article": "T. N. Angami"
+},
+"hokishe-sema": {
+"id": "hokishe-sema",
+"name": "Hokishe Sema",
+"article": "Hokishe Sema"
+},
+"vizol-angami": {
+"id": "vizol-angami",
+"name": "Vizol Angami",
+"article": "Vizol Angami"
+},
+"john-bosco-jasokie": {
+"id": "john-bosco-jasokie",
+"name": "John Bosco Jasokie",
+"article": "John Bosco Jasokie"
+},
+"s-c-jamir": {
+"id": "s-c-jamir",
+"name": "S. C. Jamir",
+"article": "S. C. Jamir"
+},
+"k-l-chishi": {
+"id": "k-l-chishi",
+"name": "K. L. Chishi",
+"article": "K. L. Chishi"
+},
+"vamuzo-phesao": {
+"id": "vamuzo-phesao",
+"name": "Vamüzo Phesao",
+"article": "Vamüzo Phesao"
+},
+"neiphiu-rio": {
+"id": "neiphiu-rio",
+"name": "Neiphiu Rio",
+"article": "Neiphiu Rio"
+},
+"t-r-zeliang": {
+"id": "t-r-zeliang",
+"name": "T. R. Zeliang",
+"article": "T. R. Zeliang"
+},
+"shurhozelie-liezietsu": {
+"id": "shurhozelie-liezietsu",
+"name": "Shürhozelie Liezietsu",
+"article": "Shürhozelie Liezietsu"
+},
+"harekrushna-mahatab": {
+"id": "harekrushna-mahatab",
+"name": "Harekrushna Mahatab",
+"article": "Harekrushna Mahatab"
+},
+"nabakrushna-choudhuri": {
+"id": "nabakrushna-choudhuri",
+"name": "Nabakrushna Choudhuri",
+"article": "Nabakrushna Choudhuri"
+},
+"biju-patnaik": {
+"id": "biju-patnaik",
+"name": "Biju Patnaik",
+"article": "Biju Patnaik"
+},
+"biren-mitra": {
+"id": "biren-mitra",
+"name": "Biren Mitra",
+"article": "Biren Mitra"
+},
+"sadashiva-tripathy": {
+"id": "sadashiva-tripathy",
+"name": "Sadashiva Tripathy",
+"article": "Sadashiva Tripathy"
+},
+"rajendra-narayan-singh-deo": {
+"id": "rajendra-narayan-singh-deo",
+"name": "Rajendra Narayan Singh Deo",
+"article": "Rajendra Narayan Singh Deo"
+},
+"bishwanath-das": {
+"id": "bishwanath-das",
+"name": "Bishwanath Das",
+"article": "Bishwanath Das"
+},
+"nandini-satpathy": {
+"id": "nandini-satpathy",
+"name": "Nandini Satpathy",
+"article": "Nandini Satpathy"
+},
+"binayak-acharya": {
+"id": "binayak-acharya",
+"name": "Binayak Acharya",
+"article": "Binayak Acharya"
+},
+"nilamani-routray": {
+"id": "nilamani-routray",
+"name": "Nilamani Routray",
+"article": "Nilamani Routray"
+},
+"janaki-ballabh-patnaik": {
+"id": "janaki-ballabh-patnaik",
+"name": "Janaki Ballabh Patnaik",
+"article": "Janaki Ballabh Patnaik"
+},
+"hemananda-biswal": {
+"id": "hemananda-biswal",
+"name": "Hemananda Biswal",
+"article": "Hemananda Biswal"
+},
+"giridhar-gamang": {
+"id": "giridhar-gamang",
+"name": "Giridhar Gamang",
+"article": "Giridhar Gamang"
+},
+"naveen-patnaik": {
+"id": "naveen-patnaik",
+"name": "Naveen Patnaik",
+"article": "Naveen Patnaik"
+},
+"mohan-charan-majhi": {
+"id": "mohan-charan-majhi",
+"name": "Mohan Charan Majhi",
+"article": "Mohan Charan Majhi"
+},
+"gian-singh-rarewala": {
+"id": "gian-singh-rarewala",
+"name": "Gian Singh Rarewala",
+"article": "Gian Singh Rarewala"
+},
+"raghbir-singh": {
+"id": "raghbir-singh",
+"name": "Raghbir Singh",
+"article": "Raghbir Singh (politician)"
+},
+"brish-bhan": {
+"id": "brish-bhan",
+"name": "Brish Bhan",
+"article": "Brish Bhan"
+},
+"gopi-chand-bhargava": {
+"id": "gopi-chand-bhargava",
+"name": "Gopi Chand Bhargava",
+"article": "Gopi Chand Bhargava"
+},
+"bhim-sen-sachar": {
+"id": "bhim-sen-sachar",
+"name": "Bhim Sen Sachar",
+"article": "Bhim Sen Sachar"
+},
+"partap-singh-kairon": {
+"id": "partap-singh-kairon",
+"name": "Partap Singh Kairon",
+"article": "Partap Singh Kairon"
+},
+"ram-kishan": {
+"id": "ram-kishan",
+"name": "Ram Kishan",
+"article": "Ram Kishan"
+},
+"gurmukh-singh-musafir": {
+"id": "gurmukh-singh-musafir",
+"name": "Gurmukh Singh Musafir",
+"article": "Gurmukh Singh Musafir"
+},
+"gurnam-singh": {
+"id": "gurnam-singh",
+"name": "Gurnam Singh",
+"article": "Gurnam Singh"
+},
+"lachhman-singh-gill": {
+"id": "lachhman-singh-gill",
+"name": "Lachhman Singh Gill",
+"article": "Lachhman Singh Gill"
+},
+"parkash-singh-badal": {
+"id": "parkash-singh-badal",
+"name": "Parkash Singh Badal",
+"article": "Parkash Singh Badal"
+},
+"zail-singh": {
+"id": "zail-singh",
+"name": "Zail Singh",
+"article": "Zail Singh"
+},
+"darbara-singh": {
+"id": "darbara-singh",
+"name": "Darbara Singh",
+"article": "Darbara Singh"
+},
+"surjit-singh-barnala": {
+"id": "surjit-singh-barnala",
+"name": "Surjit Singh Barnala",
+"article": "Surjit Singh Barnala"
+},
+"beant-singh": {
+"id": "beant-singh",
+"name": "Beant Singh",
+"article": "Beant Singh (politician)"
+},
+"harcharan-singh-brar": {
+"id": "harcharan-singh-brar",
+"name": "Harcharan Singh Brar",
+"article": "Harcharan Singh Brar"
+},
+"rajinder-kaur-bhattal": {
+"id": "rajinder-kaur-bhattal",
+"name": "Rajinder Kaur Bhattal",
+"article": "Rajinder Kaur Bhattal"
+},
+"amarinder-singh": {
+"id": "amarinder-singh",
+"name": "Amarinder Singh",
+"article": "Amarinder Singh"
+},
+"charanjit-singh-channi": {
+"id": "charanjit-singh-channi",
+"name": "Charanjit Singh Channi",
+"article": "Charanjit Singh Channi"
+},
+"bhagwant-mann": {
+"id": "bhagwant-mann",
+"name": "Bhagwant Mann",
+"article": "Bhagwant Mann"
+},
+"gokul-lal-asawa": {
+"id": "gokul-lal-asawa",
+"name": "Gokul Lal Asawa",
+"article": ""
+},
+"manikya-lal-verma": {
+"id": "manikya-lal-verma",
+"name": "Manikya Lal Verma",
+"article": "Manikya Lal Verma"
+},
+"hiralal-shastri": {
+"id": "hiralal-shastri",
+"name": "Hiralal Shastri",
+"article": "Hiralal Shastri"
+},
+"c-s-venkatachar": {
+"id": "c-s-venkatachar",
+"name": "C. S. Venkatachar",
+"article": "C. S. Venkatachar"
+},
+"jai-narayan-vyas": {
+"id": "jai-narayan-vyas",
+"name": "Jai Narayan Vyas",
+"article": "Jai Narayan Vyas"
+},
+"tika-ram-paliwal": {
+"id": "tika-ram-paliwal",
+"name": "Tika Ram Paliwal",
+"article": "Tika Ram Paliwal"
+},
+"mohan-lal-sukhadia": {
+"id": "mohan-lal-sukhadia",
+"name": "Mohan Lal Sukhadia",
+"article": "Mohan Lal Sukhadia"
+},
+"barkatullah-khan": {
+"id": "barkatullah-khan",
+"name": "Barkatullah Khan",
+"article": "Barkatullah Khan"
+},
+"hari-dev-joshi": {
+"id": "hari-dev-joshi",
+"name": "Hari Dev Joshi",
+"article": "Hari Dev Joshi"
+},
+"bhairon-singh-shekhawat": {
+"id": "bhairon-singh-shekhawat",
+"name": "Bhairon Singh Shekhawat",
+"article": "Bhairon Singh Shekhawat"
+},
+"jagannath-pahadia": {
+"id": "jagannath-pahadia",
+"name": "Jagannath Pahadia",
+"article": "Jagannath Pahadia"
+},
+"shiv-charan-mathur": {
+"id": "shiv-charan-mathur",
+"name": "Shiv Charan Mathur",
+"article": "Shiv Charan Mathur"
+},
+"hira-lal-devpura": {
+"id": "hira-lal-devpura",
+"name": "Hira Lal Devpura",
+"article": "Hira Lal Devpura"
+},
+"ashok-gehlot": {
+"id": "ashok-gehlot",
+"name": "Ashok Gehlot",
+"article": "Ashok Gehlot"
+},
+"vasundhara-raje": {
+"id": "vasundhara-raje",
+"name": "Vasundhara Raje",
+"article": "Vasundhara Raje"
+},
+"bhajan-lal-sharma": {
+"id": "bhajan-lal-sharma",
+"name": "Bhajan Lal Sharma",
+"article": "Bhajan Lal Sharma"
+},
+"haribhau-upadhyaya": {
+"id": "haribhau-upadhyaya",
+"name": "Haribhau Upadhyaya",
+"article": "Haribhau Upadhyaya"
+},
+"kazi-lhendup-dorjee": {
+"id": "kazi-lhendup-dorjee",
+"name": "Kazi Lhendup Dorjee",
+"article": "Kazi Lhendup Dorjee"
+},
+"nar-bahadur-bhandari": {
+"id": "nar-bahadur-bhandari",
+"name": "Nar Bahadur Bhandari",
+"article": "Nar Bahadur Bhandari"
+},
+"b-b-gurung": {
+"id": "b-b-gurung",
+"name": "B. B. Gurung",
+"article": "B. B. Gurung"
+},
+"sanchaman-limboo": {
+"id": "sanchaman-limboo",
+"name": "Sanchaman Limboo",
+"article": ""
+},
+"pawan-kumar-chamling": {
+"id": "pawan-kumar-chamling",
+"name": "Pawan Kumar Chamling",
+"article": "Pawan Kumar Chamling"
+},
+"prem-singh-tamang": {
+"id": "prem-singh-tamang",
+"name": "Prem Singh Tamang",
+"article": "Prem Singh Tamang"
+},
+"o-p-ramaswamy-reddiyar": {
+"id": "o-p-ramaswamy-reddiyar",
+"name": "O. P. Ramaswamy Reddiyar",
+"article": "O. P. Ramaswamy Reddiyar"
+},
+"p-s-kumaraswamy-raja": {
+"id": "p-s-kumaraswamy-raja",
+"name": "P. S. Kumaraswamy Raja",
+"article": "P. S. Kumaraswamy Raja"
+},
+"c-rajagopalachari": {
+"id": "c-rajagopalachari",
+"name": "C. Rajagopalachari",
+"article": "C. Rajagopalachari"
+},
+"k-kamaraj": {
+"id": "k-kamaraj",
+"name": "K. Kamaraj",
+"article": "K. Kamaraj"
+},
+"m-bhaktavatsalam": {
+"id": "m-bhaktavatsalam",
+"name": "M. Bhaktavatsalam",
+"article": "M. Bhaktavatsalam"
+},
+"c-n-annadurai": {
+"id": "c-n-annadurai",
+"name": "C. N. Annadurai",
+"article": "C. N. Annadurai"
+},
+"v-r-nedunchezhiyan": {
+"id": "v-r-nedunchezhiyan",
+"name": "V. R. Nedunchezhiyan",
+"article": "V. R. Nedunchezhiyan"
+},
+"m-karunanidhi": {
+"id": "m-karunanidhi",
+"name": "M. Karunanidhi",
+"article": "M. Karunanidhi"
+},
+"m-g-ramachandran": {
+"id": "m-g-ramachandran",
+"name": "M. G. Ramachandran",
+"article": "M. G. Ramachandran"
+},
+"v-n-janaki": {
+"id": "v-n-janaki",
+"name": "V. N. Janaki",
+"article": "V. N. Janaki"
+},
+"j-jayalalithaa": {
+"id": "j-jayalalithaa",
+"name": "J. Jayalalithaa",
+"article": "J. Jayalalithaa"
+},
+"o-panneerselvam": {
+"id": "o-panneerselvam",
+"name": "O. Panneerselvam",
+"article": "O. Panneerselvam"
+},
+"edappadi-k-palaniswami": {
+"id": "edappadi-k-palaniswami",
+"name": "Edappadi K. Palaniswami",
+"article": "Edappadi K. Palaniswami"
+},
+"m-k-stalin": {
+"id": "m-k-stalin",
+"name": "M. K. Stalin",
+"article": "M. K. Stalin"
+},
+"c-joseph-vijay": {
+"id": "c-joseph-vijay",
+"name": "C. Joseph Vijay",
+"article": "C. Joseph Vijay"
+},
+"k-chandrashekar-rao": {
+"id": "k-chandrashekar-rao",
+"name": "K. Chandrashekar Rao",
+"article": "K. Chandrashekar Rao"
+},
+"revanth-reddy": {
+"id": "revanth-reddy",
+"name": "Revanth Reddy",
+"article": "Revanth Reddy"
+},
+"sachindra-lal-singh": {
+"id": "sachindra-lal-singh",
+"name": "Sachindra Lal Singh",
+"article": "Sachindra Lal Singh"
+},
+"sukhamoy-sen-gupta": {
+"id": "sukhamoy-sen-gupta",
+"name": "Sukhamoy Sen Gupta",
+"article": "Sukhamoy Sen Gupta"
+},
+"prafulla-kumar-das": {
+"id": "prafulla-kumar-das",
+"name": "Prafulla Kumar Das",
+"article": "Prafulla Kumar Das"
+},
+"radhika-ranjan-gupta": {
+"id": "radhika-ranjan-gupta",
+"name": "Radhika Ranjan Gupta",
+"article": "Radhika Ranjan Gupta"
+},
+"nripen-chakraborty": {
+"id": "nripen-chakraborty",
+"name": "Nripen Chakraborty",
+"article": "Nripen Chakraborty"
+},
+"sudhir-ranjan-majumdar": {
+"id": "sudhir-ranjan-majumdar",
+"name": "Sudhir Ranjan Majumdar",
+"article": "Sudhir Ranjan Majumdar"
+},
+"samir-ranjan-barman": {
+"id": "samir-ranjan-barman",
+"name": "Samir Ranjan Barman",
+"article": "Samir Ranjan Barman"
+},
+"dasarath-deb": {
+"id": "dasarath-deb",
+"name": "Dasarath Deb",
+"article": "Dasarath Deb"
+},
+"manik-sarkar": {
+"id": "manik-sarkar",
+"name": "Manik Sarkar",
+"article": "Manik Sarkar"
+},
+"biplab-kumar-deb": {
+"id": "biplab-kumar-deb",
+"name": "Biplab Kumar Deb",
+"article": "Biplab Kumar Deb"
+},
+"manik-saha": {
+"id": "manik-saha",
+"name": "Manik Saha",
+"article": "Manik Saha"
+},
+"govind-ballabh-pant": {
+"id": "govind-ballabh-pant",
+"name": "Govind Ballabh Pant",
+"article": "Govind Ballabh Pant"
+},
+"sampurnanand": {
+"id": "sampurnanand",
+"name": "Sampurnanand",
+"article": "Sampurnanand"
+},
+"chandra-bhanu-gupta": {
+"id": "chandra-bhanu-gupta",
+"name": "Chandra Bhanu Gupta",
+"article": "Chandra Bhanu Gupta"
+},
+"sucheta-kripalani": {
+"id": "sucheta-kripalani",
+"name": "Sucheta Kripalani",
+"article": "Sucheta Kripalani"
+},
+"charan-singh": {
+"id": "charan-singh",
+"name": "Charan Singh",
+"article": "Charan Singh"
+},
+"tribhuvan-narain-singh": {
+"id": "tribhuvan-narain-singh",
+"name": "Tribhuvan Narain Singh",
+"article": "Tribhuvan Narain Singh"
+},
+"kamalapati-tripathi": {
+"id": "kamalapati-tripathi",
+"name": "Kamalapati Tripathi",
+"article": "Kamalapati Tripathi"
+},
+"hemwati-nandan-bahuguna": {
+"id": "hemwati-nandan-bahuguna",
+"name": "Hemwati Nandan Bahuguna",
+"article": "Hemwati Nandan Bahuguna"
+},
+"n-d-tiwari": {
+"id": "n-d-tiwari",
+"name": "N. D. Tiwari",
+"article": "N. D. Tiwari"
+},
+"ram-naresh-yadav": {
+"id": "ram-naresh-yadav",
+"name": "Ram Naresh Yadav",
+"article": "Ram Naresh Yadav"
+},
+"banarasi-das": {
+"id": "banarasi-das",
+"name": "Banarasi Das",
+"article": "Banarasi Das"
+},
+"v-p-singh": {
+"id": "v-p-singh",
+"name": "V. P. Singh",
+"article": "V. P. Singh"
+},
+"sripati-mishra": {
+"id": "sripati-mishra",
+"name": "Sripati Mishra",
+"article": "Sripati Mishra"
+},
+"vir-bahadur-singh": {
+"id": "vir-bahadur-singh",
+"name": "Vir Bahadur Singh",
+"article": "Vir Bahadur Singh"
+},
+"mulayam-singh-yadav": {
+"id": "mulayam-singh-yadav",
+"name": "Mulayam Singh Yadav",
+"article": "Mulayam Singh Yadav"
+},
+"kalyan-singh": {
+"id": "kalyan-singh",
+"name": "Kalyan Singh",
+"article": "Kalyan Singh"
+},
+"mayawati": {
+"id": "mayawati",
+"name": "Mayawati",
+"article": "Mayawati"
+},
+"ram-prakash-gupta": {
+"id": "ram-prakash-gupta",
+"name": "Ram Prakash Gupta",
+"article": "Ram Prakash Gupta"
+},
+"rajnath-singh": {
+"id": "rajnath-singh",
+"name": "Rajnath Singh",
+"article": "Rajnath Singh"
+},
+"akhilesh-yadav": {
+"id": "akhilesh-yadav",
+"name": "Akhilesh Yadav",
+"article": "Akhilesh Yadav"
+},
+"yogi-adityanath": {
+"id": "yogi-adityanath",
+"name": "Yogi Adityanath",
+"article": "Yogi Adityanath"
+},
+"nityanand-swami": {
+"id": "nityanand-swami",
+"name": "Nityanand Swami",
+"article": "Nityanand Swami (politician)"
+},
+"bhagat-singh-koshyari": {
+"id": "bhagat-singh-koshyari",
+"name": "Bhagat Singh Koshyari",
+"article": "Bhagat Singh Koshyari"
+},
+"b-c-khanduri": {
+"id": "b-c-khanduri",
+"name": "B. C. Khanduri",
+"article": "B. C. Khanduri"
+},
+"ramesh-pokhriyal": {
+"id": "ramesh-pokhriyal",
+"name": "Ramesh Pokhriyal",
+"article": "Ramesh Pokhriyal"
+},
+"vijay-bahuguna": {
+"id": "vijay-bahuguna",
+"name": "Vijay Bahuguna",
+"article": "Vijay Bahuguna"
+},
+"harish-rawat": {
+"id": "harish-rawat",
+"name": "Harish Rawat",
+"article": "Harish Rawat"
+},
+"trivendra-singh-rawat": {
+"id": "trivendra-singh-rawat",
+"name": "Trivendra Singh Rawat",
+"article": "Trivendra Singh Rawat"
+},
+"tirath-singh-rawat": {
+"id": "tirath-singh-rawat",
+"name": "Tirath Singh Rawat",
+"article": "Tirath Singh Rawat"
+},
+"pushkar-singh-dhami": {
+"id": "pushkar-singh-dhami",
+"name": "Pushkar Singh Dhami",
+"article": "Pushkar Singh Dhami"
+},
+"prafulla-chandra-ghosh": {
+"id": "prafulla-chandra-ghosh",
+"name": "Prafulla Chandra Ghosh",
+"article": "Prafulla Chandra Ghosh"
+},
+"bidhan-chandra-roy": {
+"id": "bidhan-chandra-roy",
+"name": "Bidhan Chandra Roy",
+"article": "Bidhan Chandra Roy"
+},
+"prafulla-chandra-sen": {
+"id": "prafulla-chandra-sen",
+"name": "Prafulla Chandra Sen",
+"article": "Prafulla Chandra Sen"
+},
+"ajoy-mukherjee": {
+"id": "ajoy-mukherjee",
+"name": "Ajoy Mukherjee",
+"article": "Ajoy Mukherjee"
+},
+"siddhartha-shankar-ray": {
+"id": "siddhartha-shankar-ray",
+"name": "Siddhartha Shankar Ray",
+"article": "Siddhartha Shankar Ray"
+},
+"jyoti-basu": {
+"id": "jyoti-basu",
+"name": "Jyoti Basu",
+"article": "Jyoti Basu"
+},
+"buddhadeb-bhattacharjee": {
+"id": "buddhadeb-bhattacharjee",
+"name": "Buddhadeb Bhattacharjee",
+"article": "Buddhadeb Bhattacharjee"
+},
+"mamata-banerjee": {
+"id": "mamata-banerjee",
+"name": "Mamata Banerjee",
+"article": "Mamata Banerjee"
+},
+"suvendu-adhikari": {
+"id": "suvendu-adhikari",
+"name": "Suvendu Adhikari",
+"article": "Suvendu Adhikari"
+},
+"brahm-prakash": {
+"id": "brahm-prakash",
+"name": "Brahm Prakash",
+"article": "Brahm Prakash (politician)"
+},
+"gurmukh-nihal-singh": {
+"id": "gurmukh-nihal-singh",
+"name": "Gurmukh Nihal Singh",
+"article": "Gurmukh Nihal Singh"
+},
+"madan-lal-khurana": {
+"id": "madan-lal-khurana",
+"name": "Madan Lal Khurana",
+"article": "Madan Lal Khurana"
+},
+"sahib-singh-verma": {
+"id": "sahib-singh-verma",
+"name": "Sahib Singh Verma",
+"article": "Sahib Singh Verma"
+},
+"sushma-swaraj": {
+"id": "sushma-swaraj",
+"name": "Sushma Swaraj",
+"article": "Sushma Swaraj"
+},
+"sheila-dikshit": {
+"id": "sheila-dikshit",
+"name": "Sheila Dikshit",
+"article": "Sheila Dikshit"
+},
+"arvind-kejriwal": {
+"id": "arvind-kejriwal",
+"name": "Arvind Kejriwal",
+"article": "Arvind Kejriwal"
+},
+"atishi-marlena": {
+"id": "atishi-marlena",
+"name": "Atishi Marlena",
+"article": "Atishi Marlena"
+},
+"rekha-gupta": {
+"id": "rekha-gupta",
+"name": "Rekha Gupta",
+"article": "Rekha Gupta"
+},
+"mehr-chand-mahajan": {
+"id": "mehr-chand-mahajan",
+"name": "Mehr Chand Mahajan",
+"article": "Mehr Chand Mahajan"
+},
+"sheikh-abdullah": {
+"id": "sheikh-abdullah",
+"name": "Sheikh Abdullah",
+"article": "Sheikh Abdullah"
+},
+"bakshi-ghulam-mohammad": {
+"id": "bakshi-ghulam-mohammad",
+"name": "Bakshi Ghulam Mohammad",
+"article": "Bakshi Ghulam Mohammad"
+},
+"khwaja-shams-ud-din": {
+"id": "khwaja-shams-ud-din",
+"name": "Khwaja Shams-ud-Din",
+"article": "Khwaja Shams-ud-Din"
+},
+"ghulam-mohammed-sadiq": {
+"id": "ghulam-mohammed-sadiq",
+"name": "Ghulam Mohammed Sadiq",
+"article": "Ghulam Mohammed Sadiq"
+},
+"syed-mir-qasim": {
+"id": "syed-mir-qasim",
+"name": "Syed Mir Qasim",
+"article": "Syed Mir Qasim"
+},
+"farooq-abdullah": {
+"id": "farooq-abdullah",
+"name": "Farooq Abdullah",
+"article": "Farooq Abdullah"
+},
+"ghulam-mohammad-shah": {
+"id": "ghulam-mohammad-shah",
+"name": "Ghulam Mohammad Shah",
+"article": "Ghulam Mohammad Shah"
+},
+"mufti-mohammad-sayeed": {
+"id": "mufti-mohammad-sayeed",
+"name": "Mufti Mohammad Sayeed",
+"article": "Mufti Mohammad Sayeed"
+},
+"ghulam-nabi-azad": {
+"id": "ghulam-nabi-azad",
+"name": "Ghulam Nabi Azad",
+"article": "Ghulam Nabi Azad"
+},
+"omar-abdullah": {
+"id": "omar-abdullah",
+"name": "Omar Abdullah",
+"article": "Omar Abdullah"
+},
+"mehbooba-mufti": {
+"id": "mehbooba-mufti",
+"name": "Mehbooba Mufti",
+"article": "Mehbooba Mufti"
+},
+"edouard-goubert": {
+"id": "edouard-goubert",
+"name": "Édouard Goubert",
+"article": "Édouard Goubert"
+},
+"v-venkatasubba-reddiar": {
+"id": "v-venkatasubba-reddiar",
+"name": "V. Venkatasubba Reddiar",
+"article": "V. Venkatasubba Reddiar"
+},
+"m-o-h-farook": {
+"id": "m-o-h-farook",
+"name": "M. O. H. Farook",
+"article": "M. O. H. Farook"
+},
+"s-ramassamy": {
+"id": "s-ramassamy",
+"name": "S. Ramassamy",
+"article": "S. Ramassamy"
+},
+"m-d-r-ramachandran": {
+"id": "m-d-r-ramachandran",
+"name": "M. D. R. Ramachandran",
+"article": "M. D. R. Ramachandran"
+},
+"v-vaithilingam": {
+"id": "v-vaithilingam",
+"name": "V. Vaithilingam",
+"article": "V. Vaithilingam"
+},
+"r-v-janakiraman": {
+"id": "r-v-janakiraman",
+"name": "R. V. Janakiraman",
+"article": "R. V. Janakiraman"
+},
+"p-shanmugam-pondicherry-politician": {
+"id": "p-shanmugam-pondicherry-politician",
+"name": "P. Shanmugam",
+"article": "P. Shanmugam (Pondicherry politician)"
+},
+"n-rangaswamy": {
+"id": "n-rangaswamy",
+"name": "N. Rangaswamy",
+"article": "N. Rangaswamy"
+},
+"v-narayanasamy": {
+"id": "v-narayanasamy",
+"name": "V. Narayanasamy",
+"article": "V. Narayanasamy"
+},
+"m-k-vellodi": {
+"id": "m-k-vellodi",
+"name": "M. K. Vellodi",
+"article": "M. K. Vellodi"
+},
+"burgula-ramakrishna-rao": {
+"id": "burgula-ramakrishna-rao",
+"name": "Burgula Ramakrishna Rao",
+"article": "Burgula Ramakrishna Rao"
+},
+"chandulal-madhavlal-trivedi": {
+"id": "chandulal-madhavlal-trivedi",
+"name": "Chandulal Madhavlal Trivedi",
+"article": "Chandulal Madhavlal Trivedi"
+},
+"s-m-shrinagesh": {
+"id": "s-m-shrinagesh",
+"name": "S. M. Shrinagesh",
+"article": "S. M. Shrinagesh"
+},
+"khandubhai-kasanji-desai": {
+"id": "khandubhai-kasanji-desai",
+"name": "Khandubhai Kasanji Desai",
+"article": "Khandubhai Kasanji Desai"
+},
+"s-obul-reddy": {
+"id": "s-obul-reddy",
+"name": "S. Obul Reddy",
+"article": "S. Obul Reddy"
+},
+"ramchandra-dhondiba-bhandare": {
+"id": "ramchandra-dhondiba-bhandare",
+"name": "Ramchandra Dhondiba Bhandare",
+"article": "Ramchandra Dhondiba Bhandare"
+},
+"b-j-divan": {
+"id": "b-j-divan",
+"name": "B. J. Divan",
+"article": "B. J. Divan"
+},
+"sharda-mukherjee": {
+"id": "sharda-mukherjee",
+"name": "Sharda Mukherjee",
+"article": "Sharda Mukherjee"
+},
+"k-c-abraham": {
+"id": "k-c-abraham",
+"name": "K. C. Abraham",
+"article": "K. C. Abraham"
+},
+"kumudben-joshi": {
+"id": "kumudben-joshi",
+"name": "Kumudben Joshi",
+"article": "Kumudben Joshi"
+},
+"krishan-kant": {
+"id": "krishan-kant",
+"name": "Krishan Kant",
+"article": "Krishan Kant"
+},
+"gopala-ramanujam": {
+"id": "gopala-ramanujam",
+"name": "Gopala Ramanujam",
+"article": "Gopala Ramanujam"
+},
+"c-rangarajan": {
+"id": "c-rangarajan",
+"name": "C. Rangarajan",
+"article": "C. Rangarajan"
+},
+"rameshwar-thakur": {
+"id": "rameshwar-thakur",
+"name": "Rameshwar Thakur",
+"article": "Rameshwar Thakur"
+},
+"e-s-l-narasimhan": {
+"id": "e-s-l-narasimhan",
+"name": "E. S. L. Narasimhan",
+"article": "E. S. L. Narasimhan"
+},
+"biswabhusan-harichandan": {
+"id": "biswabhusan-harichandan",
+"name": "Biswabhusan Harichandan",
+"article": "Biswabhusan Harichandan"
+},
+"syed-abdul-nazeer": {
+"id": "syed-abdul-nazeer",
+"name": "S. Abdul Nazeer",
+"article": "Syed Abdul Nazeer"
+},
+"k-a-a-raja": {
+"id": "k-a-a-raja",
+"name": "K. A. A. Raja",
+"article": ""
+},
+"manohar-lal-kampani": {
+"id": "manohar-lal-kampani",
+"name": "Manohar Lal Kampani",
+"article": "Manohar Lal Kampani"
+},
+"r-n-haldipur": {
+"id": "r-n-haldipur",
+"name": "R. N. Haldipur",
+"article": ""
+},
+"h-s-dubey": {
+"id": "h-s-dubey",
+"name": "H. S. Dubey",
+"article": ""
+},
+"t-v-rajeswar": {
+"id": "t-v-rajeswar",
+"name": "T. V. Rajeswar",
+"article": "T. V. Rajeswar"
+},
+"shiva-swaroop": {
+"id": "shiva-swaroop",
+"name": "Shiva Swaroop",
+"article": "Shiva Swaroop"
+},
+"bhishma-narain-singh": {
+"id": "bhishma-narain-singh",
+"name": "Bhishma Narain Singh",
+"article": "Bhishma Narain Singh"
+},
+"r-d-pradhan": {
+"id": "r-d-pradhan",
+"name": "R. D. Pradhan",
+"article": "R. D. Pradhan"
+},
+"gopal-singh": {
+"id": "gopal-singh",
+"name": "Gopal Singh",
+"article": "Gopal Singh (politician)"
+},
+"devi-das-thakur": {
+"id": "devi-das-thakur",
+"name": "Devi Das Thakur",
+"article": "Devi Das Thakur"
+},
+"lokanath-misra": {
+"id": "lokanath-misra",
+"name": "Lokanath Misra",
+"article": "Lokanath Misra"
+},
+"surendranath-dwivedy": {
+"id": "surendranath-dwivedy",
+"name": "Surendranath Dwivedy",
+"article": "Surendranath Dwivedy"
+},
+"madhukar-dighe": {
+"id": "madhukar-dighe",
+"name": "Madhukar Dighe",
+"article": "Madhukar Dighe"
+},
+"mata-prasad": {
+"id": "mata-prasad",
+"name": "Mata Prasad",
+"article": "Mata Prasad"
+},
+"srinivas-kumar-sinha": {
+"id": "srinivas-kumar-sinha",
+"name": "Srinivas Kumar Sinha",
+"article": "Srinivas Kumar Sinha"
+},
+"arvind-dave": {
+"id": "arvind-dave",
+"name": "Arvind Dave",
+"article": "Arvind Dave"
+},
+"v-c-pande": {
+"id": "v-c-pande",
+"name": "V. C. Pande",
+"article": "V. C. Pande"
+},
+"shilendra-kumar-singh": {
+"id": "shilendra-kumar-singh",
+"name": "Shilendra Kumar Singh",
+"article": "Shilendra Kumar Singh"
+},
+"m-m-jacob": {
+"id": "m-m-jacob",
+"name": "M. M. Jacob",
+"article": "M. M. Jacob"
+},
+"k-sankaranarayanan": {
+"id": "k-sankaranarayanan",
+"name": "K. Sankaranarayanan",
+"article": "K. Sankaranarayanan"
+},
+"joginder-jaswant-singh": {
+"id": "joginder-jaswant-singh",
+"name": "Joginder Jaswant Singh",
+"article": "Joginder Jaswant Singh"
+},
+"nirbhay-sharma": {
+"id": "nirbhay-sharma",
+"name": "Nirbhay Sharma",
+"article": "Nirbhay Sharma"
+},
+"jyoti-prasad-rajkhowa": {
+"id": "jyoti-prasad-rajkhowa",
+"name": "Jyoti Prasad Rajkhowa",
+"article": "Jyoti Prasad Rajkhowa"
+},
+"tathagata-roy": {
+"id": "tathagata-roy",
+"name": "Tathagata Roy",
+"article": "Tathagata Roy"
+},
+"v-shanmuganathan": {
+"id": "v-shanmuganathan",
+"name": "V. Shanmuganathan",
+"article": "V. Shanmuganathan"
+},
+"padmanabha-acharya": {
+"id": "padmanabha-acharya",
+"name": "Padmanabha Acharya",
+"article": "Padmanabha Acharya"
+},
+"b-d-mishra": {
+"id": "b-d-mishra",
+"name": "B. D. Mishra",
+"article": "B. D. Mishra"
+},
+"kaiwalya-trivikram-parnaik": {
+"id": "kaiwalya-trivikram-parnaik",
+"name": "Kaiwalya Trivikram Parnaik",
+"article": "Kaiwalya Trivikram Parnaik"
+},
+"muhammad-saleh-akbar-hydari": {
+"id": "muhammad-saleh-akbar-hydari",
+"name": "Muhammad Saleh Akbar Hydari",
+"article": "Muhammad Saleh Akbar Hydari"
+},
+"ronald-lodge": {
+"id": "ronald-lodge",
+"name": "Ronald Lodge",
+"article": "Ronald Lodge"
+},
+"sri-prakasa": {
+"id": "sri-prakasa",
+"name": "Sri Prakasa",
+"article": "Sri Prakasa"
+},
+"jairamdas-daulatram": {
+"id": "jairamdas-daulatram",
+"name": "Jairamdas Daulatram",
+"article": "Jairamdas Daulatram"
+},
+"chandreswar-prasad-sinha": {
+"id": "chandreswar-prasad-sinha",
+"name": "Chandreswar Prasad Sinha",
+"article": "Chandreswar Prasad Sinha"
+},
+"vishnu-sahay": {
+"id": "vishnu-sahay",
+"name": "Vishnu Sahay",
+"article": "Vishnu Sahay"
+},
+"braj-kumar-nehru": {
+"id": "braj-kumar-nehru",
+"name": "Braj Kumar Nehru",
+"article": "Braj Kumar Nehru"
+},
+"parbati-kumar-goswami": {
+"id": "parbati-kumar-goswami",
+"name": "Parbati Kumar Goswami",
+"article": "Parbati Kumar Goswami"
+},
+"lallan-prasad-singh": {
+"id": "lallan-prasad-singh",
+"name": "Lallan Prasad Singh",
+"article": "Lallan Prasad Singh"
+},
+"prakash-mehrotra": {
+"id": "prakash-mehrotra",
+"name": "Prakash Mehrotra",
+"article": "Prakash Mehrotra"
+},
+"tribeni-sahai-misra": {
+"id": "tribeni-sahai-misra",
+"name": "Tribeni Sahai Misra",
+"article": "Tribeni Sahai Misra"
+},
+"anisetti-raghuvir": {
+"id": "anisetti-raghuvir",
+"name": "Anisetti Raghuvir",
+"article": "Anisetti Raghuvir"
+},
+"ajai-singh": {
+"id": "ajai-singh",
+"name": "Ajai Singh",
+"article": "Ajai Singh"
+},
+"syed-sibtey-razi": {
+"id": "syed-sibtey-razi",
+"name": "Syed Sibtey Razi",
+"article": "Syed Sibtey Razi"
+},
+"banwarilal-purohit": {
+"id": "banwarilal-purohit",
+"name": "Banwarilal Purohit",
+"article": "Banwarilal Purohit"
+},
+"jagdish-mukhi": {
+"id": "jagdish-mukhi",
+"name": "Jagdish Mukhi",
+"article": "Jagdish Mukhi"
+},
+"gulab-chand-kataria": {
+"id": "gulab-chand-kataria",
+"name": "Gulab Chand Kataria",
+"article": "Gulab Chand Kataria"
+},
+"lakshman-acharya": {
+"id": "lakshman-acharya",
+"name": "Lakshman Acharya",
+"article": "Lakshman Acharya"
+},
+"madhav-shrihari-aney": {
+"id": "madhav-shrihari-aney",
+"name": "Madhav Shrihari Aney",
+"article": "Madhav Shrihari Aney"
+},
+"ranganath-ramachandra-diwakar": {
+"id": "ranganath-ramachandra-diwakar",
+"name": "Ranganath Ramachandra Diwakar",
+"article": "Ranganath Ramachandra Diwakar"
+},
+"zakir-husain": {
+"id": "zakir-husain",
+"name": "Zakir Husain",
+"article": "Zakir Husain"
+},
+"m-a-ayyangar": {
+"id": "m-a-ayyangar",
+"name": "M. A. Ayyangar",
+"article": "M. A. Ayyangar"
+},
+"nityanand-kanungo": {
+"id": "nityanand-kanungo",
+"name": "Nityanand Kanungo",
+"article": "Nityanand Kanungo"
+},
+"ujjal-narayan-sinha": {
+"id": "ujjal-narayan-sinha",
+"name": "Ujjal Narayan Sinha",
+"article": "Ujjal Narayan Sinha"
+},
+"d-k-barooah": {
+"id": "d-k-barooah",
+"name": "D. K. Barooah",
+"article": "D. K. Barooah"
+},
+"jagannath-kaushal": {
+"id": "jagannath-kaushal",
+"name": "Jagannath Kaushal",
+"article": "Jagannath Kaushal"
+},
+"k-b-n-singh": {
+"id": "k-b-n-singh",
+"name": "K.B.N. Singh",
+"article": "K.B.N. Singh"
+},
+"akhlaqur-rahman-kidwai": {
+"id": "akhlaqur-rahman-kidwai",
+"name": "Akhlaqur Rahman Kidwai",
+"article": "Akhlaqur Rahman Kidwai"
+},
+"pendekanti-venkatasubbaiah": {
+"id": "pendekanti-venkatasubbaiah",
+"name": "Pendekanti Venkatasubbaiah",
+"article": "Pendekanti Venkatasubbaiah"
+},
+"dipak-kumar-sen": {
+"id": "dipak-kumar-sen",
+"name": "Dipak Kumar Sen",
+"article": "Dipak Kumar Sen"
+},
+"gangadhar-ganesh-sohani": {
+"id": "gangadhar-ganesh-sohani",
+"name": "Gangadhar Ganesh Sohani",
+"article": "Gangadhar Ganesh Sohani"
+},
+"mohammad-yunus-saleem": {
+"id": "mohammad-yunus-saleem",
+"name": "Mohammad Yunus Saleem",
+"article": "Mohammad Yunus Saleem"
+},
+"b-satya-narayan-reddy": {
+"id": "b-satya-narayan-reddy",
+"name": "B. Satya Narayan Reddy",
+"article": "B. Satya Narayan Reddy"
+},
+"mohammad-shafi-qureshi": {
+"id": "mohammad-shafi-qureshi",
+"name": "Mohammad Shafi Qureshi",
+"article": "Mohammad Shafi Qureshi"
+},
+"sunder-singh-bhandari": {
+"id": "sunder-singh-bhandari",
+"name": "Sunder Singh Bhandari",
+"article": "Sunder Singh Bhandari"
+},
+"brij-mohan-lal": {
+"id": "brij-mohan-lal",
+"name": "Brij Mohan Lal",
+"article": ""
+},
+"suraj-bhan": {
+"id": "suraj-bhan",
+"name": "Suraj Bhan",
+"article": "Suraj Bhan"
+},
+"ved-marwah": {
+"id": "ved-marwah",
+"name": "Ved Marwah",
+"article": "Ved Marwah"
+},
+"buta-singh": {
+"id": "buta-singh",
+"name": "Buta Singh",
+"article": "Buta Singh"
+},
+"gopalkrishna-gandhi": {
+"id": "gopalkrishna-gandhi",
+"name": "Gopalkrishna Gandhi",
+"article": "Gopalkrishna Gandhi"
+},
+"r-s-gavai": {
+"id": "r-s-gavai",
+"name": "R. S. Gavai",
+"article": "R. S. Gavai"
+},
+"r-l-bhatia": {
+"id": "r-l-bhatia",
+"name": "R. L. Bhatia",
+"article": "R. L. Bhatia"
+},
+"devanand-konwar": {
+"id": "devanand-konwar",
+"name": "Devanand Konwar",
+"article": "Devanand Konwar"
+},
+"d-y-patil": {
+"id": "d-y-patil",
+"name": "D. Y. Patil",
+"article": "D. Y. Patil"
+},
+"keshari-nath-tripathi": {
+"id": "keshari-nath-tripathi",
+"name": "Keshari Nath Tripathi",
+"article": "Keshari Nath Tripathi"
+},
+"ram-nath-kovind": {
+"id": "ram-nath-kovind",
+"name": "Ram Nath Kovind",
+"article": "Ram Nath Kovind"
+},
+"satya-pal-malik": {
+"id": "satya-pal-malik",
+"name": "Satya Pal Malik",
+"article": "Satya Pal Malik"
+},
+"lalji-tandon": {
+"id": "lalji-tandon",
+"name": "Lalji Tandon",
+"article": "Lalji Tandon"
+},
+"phagu-chauhan": {
+"id": "phagu-chauhan",
+"name": "Phagu Chauhan",
+"article": "Phagu Chauhan"
+},
+"rajendra-arlekar": {
+"id": "rajendra-arlekar",
+"name": "Rajendra Arlekar",
+"article": "Rajendra Arlekar"
+},
+"arif-mohammad-khan": {
+"id": "arif-mohammad-khan",
+"name": "Arif Mohammad Khan",
+"article": "Arif Mohammad Khan"
+},
+"syed-ata-hasnain": {
+"id": "syed-ata-hasnain",
+"name": "Syed Ata Hasnain",
+"article": "Syed Ata Hasnain"
+},
+"dinesh-nandan-sahay": {
+"id": "dinesh-nandan-sahay",
+"name": "Dinesh Nandan Sahay",
+"article": "Dinesh Nandan Sahay"
+},
+"krishna-mohan-seth": {
+"id": "krishna-mohan-seth",
+"name": "Krishna Mohan Seth",
+"article": "Krishna Mohan Seth"
+},
+"shekhar-dutt": {
+"id": "shekhar-dutt",
+"name": "Shekhar Dutt",
+"article": "Shekhar Dutt"
+},
+"balram-das-tandon": {
+"id": "balram-das-tandon",
+"name": "Balram Das Tandon",
+"article": "Balram Das Tandon"
+},
+"anusuiya-uikey": {
+"id": "anusuiya-uikey",
+"name": "Anusuiya Uikey",
+"article": "Anusuiya Uikey"
+},
+"ramen-deka": {
+"id": "ramen-deka",
+"name": "Ramen Deka",
+"article": "Ramen Deka"
+},
+"kunhiraman-palat-candeth": {
+"id": "kunhiraman-palat-candeth",
+"name": "Kunhiraman Palat Candeth",
+"article": "Kunhiraman Palat Candeth"
+},
+"tumkur-sivasankar": {
+"id": "tumkur-sivasankar",
+"name": "Tumkur Sivasankar",
+"article": ""
+},
+"m-r-sachdev": {
+"id": "m-r-sachdev",
+"name": "M. R. Sachdev",
+"article": "M. R. Sachdev"
+},
+"hari-sharma": {
+"id": "hari-sharma",
+"name": "Hari Sharma",
+"article": "Hari Sharma"
+},
+"k-r-damle": {
+"id": "k-r-damle",
+"name": "K. R. Damle",
+"article": ""
+},
+"nakul-sen": {
+"id": "nakul-sen",
+"name": "Nakul Sen",
+"article": ""
+},
+"s-k-banerji": {
+"id": "s-k-banerji",
+"name": "S. K. Banerji",
+"article": ""
+},
+"p-s-gill": {
+"id": "p-s-gill",
+"name": "P. S. Gill",
+"article": ""
+},
+"jagmohan": {
+"id": "jagmohan",
+"name": "Jagmohan",
+"article": "Jagmohan"
+},
+"idris-hasan-latif": {
+"id": "idris-hasan-latif",
+"name": "Idris Hasan Latif",
+"article": "Idris Hasan Latif"
+},
+"kershasp-tehmurasp-satarawala": {
+"id": "kershasp-tehmurasp-satarawala",
+"name": "Kershasp Tehmurasp Satarawala",
+"article": "Kershasp Tehmurasp Satarawala"
+},
+"khurshed-alam-khan": {
+"id": "khurshed-alam-khan",
+"name": "Khurshed Alam Khan",
+"article": "Khurshed Alam Khan"
+},
+"bhanu-prakash-singh": {
+"id": "bhanu-prakash-singh",
+"name": "Bhanu Prakash Singh",
+"article": "Bhanu Prakash Singh"
+},
+"b-rachaiah": {
+"id": "b-rachaiah",
+"name": "B. Rachaiah",
+"article": "B. Rachaiah"
+},
+"romesh-bhandari": {
+"id": "romesh-bhandari",
+"name": "Romesh Bhandari",
+"article": "Romesh Bhandari"
+},
+"p-c-alexander": {
+"id": "p-c-alexander",
+"name": "P. C. Alexander",
+"article": "P. C. Alexander"
+},
+"t-r-satishchandran": {
+"id": "t-r-satishchandran",
+"name": "T. R. Satishchandran",
+"article": "T. R. Satishchandran"
+},
+"j-f-r-jacob": {
+"id": "j-f-r-jacob",
+"name": "J. F. R. Jacob",
+"article": "J. F. R. Jacob"
+},
+"mohammed-fazal": {
+"id": "mohammed-fazal",
+"name": "Mohammed Fazal",
+"article": "Mohammed Fazal"
+},
+"kidar-nath-sahani": {
+"id": "kidar-nath-sahani",
+"name": "Kidar Nath Sahani",
+"article": "Kidar Nath Sahani"
+},
+"shivinder-singh-sidhu": {
+"id": "shivinder-singh-sidhu",
+"name": "Shivinder Singh Sidhu",
+"article": "Shivinder Singh Sidhu"
+},
+"b-v-wanchoo": {
+"id": "b-v-wanchoo",
+"name": "B. V. Wanchoo",
+"article": "B. V. Wanchoo"
+},
+"margaret-alva": {
+"id": "margaret-alva",
+"name": "Margaret Alva",
+"article": "Margaret Alva"
+},
+"om-prakash-kohli": {
+"id": "om-prakash-kohli",
+"name": "Om Prakash Kohli",
+"article": "Om Prakash Kohli"
+},
+"mridula-sinha": {
+"id": "mridula-sinha",
+"name": "Mridula Sinha",
+"article": "Mridula Sinha"
+},
+"p-s-sreedharan-pillai": {
+"id": "p-s-sreedharan-pillai",
+"name": "P. S. Sreedharan Pillai",
+"article": "P. S. Sreedharan Pillai"
+},
+"ashok-gajapathi-raju": {
+"id": "ashok-gajapathi-raju",
+"name": "Ashok Gajapathi Raju",
+"article": "Ashok Gajapathi Raju"
+},
+"mehdi-nawaz-jung": {
+"id": "mehdi-nawaz-jung",
+"name": "Mehdi Nawaz Jung",
+"article": "Mehdi Nawaz Jung"
+},
+"p-n-bhagwati": {
+"id": "p-n-bhagwati",
+"name": "P. N. Bhagwati",
+"article": "P. N. Bhagwati"
+},
+"shriman-narayan": {
+"id": "shriman-narayan",
+"name": "Shriman Narayan",
+"article": "Shriman Narayan"
+},
+"k-k-viswanathan": {
+"id": "k-k-viswanathan",
+"name": "K. K. Viswanathan",
+"article": "K. K. Viswanathan"
+},
+"k-m-chandy": {
+"id": "k-m-chandy",
+"name": "K. M. Chandy",
+"article": "K. M. Chandy"
+},
+"r-k-trivedi": {
+"id": "r-k-trivedi",
+"name": "R. K. Trivedi",
+"article": "R. K. Trivedi"
+},
+"mahipal-shastri": {
+"id": "mahipal-shastri",
+"name": "Mahipal Shastri",
+"article": "Mahipal Shastri"
+},
+"sarup-singh": {
+"id": "sarup-singh",
+"name": "Sarup Singh",
+"article": "Sarup Singh"
+},
+"naresh-chandra": {
+"id": "naresh-chandra",
+"name": "Naresh Chandra",
+"article": "Naresh Chandra"
+},
+"krishna-pal-singh": {
+"id": "krishna-pal-singh",
+"name": "Krishna Pal Singh",
+"article": "Krishna Pal Singh"
+},
+"k-g-balakrishnan": {
+"id": "k-g-balakrishnan",
+"name": "K. G. Balakrishnan",
+"article": "K. G. Balakrishnan"
+},
+"kailashpati-mishra": {
+"id": "kailashpati-mishra",
+"name": "Kailashpati Mishra",
+"article": "Kailashpati Mishra"
+},
+"balram-jakhar": {
+"id": "balram-jakhar",
+"name": "Balram Jakhar",
+"article": "Balram Jakhar"
+},
+"nawal-kishore-sharma": {
+"id": "nawal-kishore-sharma",
+"name": "Nawal Kishore Sharma",
+"article": "Nawal Kishore Sharma"
+},
+"kamla-beniwal": {
+"id": "kamla-beniwal",
+"name": "Kamla Beniwal",
+"article": "Kamla Beniwal"
+},
+"acharya-devvrat": {
+"id": "acharya-devvrat",
+"name": "Acharya Devvrat",
+"article": "Acharya Devvrat"
+},
+"dharma-vira": {
+"id": "dharma-vira",
+"name": "Dharma Vira",
+"article": "Dharma Vira"
+},
+"birendra-narayan-chakraborty": {
+"id": "birendra-narayan-chakraborty",
+"name": "Birendra Narayan Chakraborty",
+"article": "Birendra Narayan Chakraborty"
+},
+"ranjit-singh-narula": {
+"id": "ranjit-singh-narula",
+"name": "Ranjit Singh Narula",
+"article": "Ranjit Singh Narula"
+},
+"jaisukhlal-hathi": {
+"id": "jaisukhlal-hathi",
+"name": "Jaisukhlal Hathi",
+"article": "Jaisukhlal Hathi"
+},
+"surjit-singh-sandhawalia": {
+"id": "surjit-singh-sandhawalia",
+"name": "Surjit Singh Sandhawalia",
+"article": "Surjit Singh Sandhawalia"
+},
+"ganpatrao-devji-tapase": {
+"id": "ganpatrao-devji-tapase",
+"name": "Ganpatrao Devji Tapase",
+"article": "Ganpatrao Devji Tapase"
+},
+"s-m-h-burney": {
+"id": "s-m-h-burney",
+"name": "S. M. H. Burney",
+"article": "S. M. H. Burney"
+},
+"hari-anand-barari": {
+"id": "hari-anand-barari",
+"name": "Hari Anand Barari",
+"article": "Hari Anand Barari"
+},
+"dhanik-lal-mandal": {
+"id": "dhanik-lal-mandal",
+"name": "Dhanik Lal Mandal",
+"article": "Dhanik Lal Mandal"
+},
+"mahaveer-prasad": {
+"id": "mahaveer-prasad",
+"name": "Mahaveer Prasad",
+"article": "Mahaveer Prasad"
+},
+"babu-parmanand": {
+"id": "babu-parmanand",
+"name": "Babu Parmanand",
+"article": "Babu Parmanand"
+},
+"kaptan-singh-solanki": {
+"id": "kaptan-singh-solanki",
+"name": "Kaptan Singh Solanki",
+"article": "Kaptan Singh Solanki"
+},
+"satyadev-narayan-arya": {
+"id": "satyadev-narayan-arya",
+"name": "Satyadev Narayan Arya",
+"article": "Satyadev Narayan Arya"
+},
+"bandaru-dattatreya": {
+"id": "bandaru-dattatreya",
+"name": "Bandaru Dattatreya",
+"article": "Bandaru Dattatreya"
+},
+"ashim-kumar-ghosh": {
+"id": "ashim-kumar-ghosh",
+"name": "Ashim Kumar Ghosh",
+"article": "Ashim Kumar Ghosh"
+},
+"himmatsinhji": {
+"id": "himmatsinhji",
+"name": "K. S. Himmatsinhji",
+"article": "Himmatsinhji (general)"
+},
+"bajrang-bahadur-singh": {
+"id": "bajrang-bahadur-singh",
+"name": "Bajrang Bahadur Singh",
+"article": "Bajrang Bahadur Singh"
+},
+"bhagwan-sahay": {
+"id": "bhagwan-sahay",
+"name": "Bhagwan Sahay",
+"article": "Bhagwan Sahay"
+},
+"v-viswanathan": {
+"id": "v-viswanathan",
+"name": "V. Viswanathan",
+"article": "V. Viswanathan"
+},
+"om-prakash": {
+"id": "om-prakash",
+"name": "Om Prakash",
+"article": ""
+},
+"k-bahadur-singh": {
+"id": "k-bahadur-singh",
+"name": "K. Bahadur Singh",
+"article": ""
+},
+"s-chakravarti": {
+"id": "s-chakravarti",
+"name": "S. Chakravarti",
+"article": ""
+},
+"amin-ud-din-ahmad-khan": {
+"id": "amin-ud-din-ahmad-khan",
+"name": "Amin ud-din Ahmad Khan",
+"article": "Amin ud-din Ahmad Khan"
+},
+"ashoknath-banerji": {
+"id": "ashoknath-banerji",
+"name": "Ashoknath Banerji",
+"article": "Ashoknath Banerji"
+},
+"prabodh-dinkarrao-desai": {
+"id": "prabodh-dinkarrao-desai",
+"name": "Prabodh Dinkarrao Desai",
+"article": "Prabodh Dinkarrao Desai"
+},
+"rustom-k-s-ghandhi": {
+"id": "rustom-k-s-ghandhi",
+"name": "Rustom K. S. Ghandhi",
+"article": "Rustom K. S. Ghandhi"
+},
+"virendra-verma": {
+"id": "virendra-verma",
+"name": "Virendra Verma",
+"article": "Virendra Verma"
+},
+"surendra-nath": {
+"id": "surendra-nath",
+"name": "Surendra Nath",
+"article": "Surendra Nath"
+},
+"bali-ram-bhagat": {
+"id": "bali-ram-bhagat",
+"name": "Bali Ram Bhagat",
+"article": "Bali Ram Bhagat"
+},
+"gulsher-ahmad": {
+"id": "gulsher-ahmad",
+"name": "Gulsher Ahmad",
+"article": "Gulsher Ahmad"
+},
+"viswanathan-ratnam": {
+"id": "viswanathan-ratnam",
+"name": "Viswanathan Ratnam",
+"article": "Viswanathan Ratnam"
+},
+"sheila-kaul": {
+"id": "sheila-kaul",
+"name": "Sheila Kaul",
+"article": "Sheila Kaul"
+},
+"v-s-ramadevi": {
+"id": "v-s-ramadevi",
+"name": "V. S. Ramadevi",
+"article": "V. S. Ramadevi"
+},
+"vishnu-kant-shastri": {
+"id": "vishnu-kant-shastri",
+"name": "Vishnu Kant Shastri",
+"article": "Vishnu Kant Shastri"
+},
+"prabha-rau": {
+"id": "prabha-rau",
+"name": "Prabha Rau",
+"article": "Prabha Rau"
+},
+"urmila-singh": {
+"id": "urmila-singh",
+"name": "Urmila Singh",
+"article": "Urmila Singh"
+},
+"kalraj-mishra": {
+"id": "kalraj-mishra",
+"name": "Kalraj Mishra",
+"article": "Kalraj Mishra"
+},
+"shiv-pratap-shukla": {
+"id": "shiv-pratap-shukla",
+"name": "Shiv Pratap Shukla",
+"article": "Shiv Pratap Shukla"
+},
+"kavinder-gupta": {
+"id": "kavinder-gupta",
+"name": "Kavinder Gupta",
+"article": "Kavinder Gupta"
+},
+"prabhat-kumar": {
+"id": "prabhat-kumar",
+"name": "Prabhat Kumar",
+"article": "Prabhat Kumar"
+},
+"syed-ahmed": {
+"id": "syed-ahmed",
+"name": "Syed Ahmed",
+"article": "Syed Ahmed (politician)"
+},
+"droupadi-murmu": {
+"id": "droupadi-murmu",
+"name": "Droupadi Murmu",
+"article": "Droupadi Murmu"
+},
+"ramesh-bais": {
+"id": "ramesh-bais",
+"name": "Ramesh Bais",
+"article": "Ramesh Bais"
+},
+"c-p-radhakrishnan": {
+"id": "c-p-radhakrishnan",
+"name": "C. P. Radhakrishnan",
+"article": "C. P. Radhakrishnan"
+},
+"santosh-gangwar": {
+"id": "santosh-gangwar",
+"name": "Santosh Gangwar",
+"article": "Santosh Gangwar"
+},
+"jayachamarajendra-wadiyar": {
+"id": "jayachamarajendra-wadiyar",
+"name": "Jayachamarajendra Wadiyar",
+"article": "Jayachamarajendra Wadiyar"
+},
+"v-v-giri": {
+"id": "v-v-giri",
+"name": "V. V. Giri",
+"article": "V. V. Giri"
+},
+"gopal-swarup-pathak": {
+"id": "gopal-swarup-pathak",
+"name": "Gopal Swarup Pathak",
+"article": "Gopal Swarup Pathak"
+},
+"a-r-somanath-iyer": {
+"id": "a-r-somanath-iyer",
+"name": "A. R. Somanath Iyer",
+"article": "A. R. Somanath Iyer"
+},
+"uma-shankar-dikshit": {
+"id": "uma-shankar-dikshit",
+"name": "Uma Shankar Dikshit",
+"article": "Uma Shankar Dikshit"
+},
+"govind-narain": {
+"id": "govind-narain",
+"name": "Govind Narain",
+"article": "Govind Narain"
+},
+"shanmughasundaram-mohan": {
+"id": "shanmughasundaram-mohan",
+"name": "Shanmughasundaram Mohan",
+"article": "Shanmughasundaram Mohan"
+},
+"bhanu-pratap-singh": {
+"id": "bhanu-pratap-singh",
+"name": "Bhanu Pratap Singh",
+"article": "Bhanu Pratap Singh"
+},
+"t-n-chaturvedi": {
+"id": "t-n-chaturvedi",
+"name": "T. N. Chaturvedi",
+"article": "T. N. Chaturvedi"
+},
+"h-r-bhardwaj": {
+"id": "h-r-bhardwaj",
+"name": "H. R. Bhardwaj",
+"article": "H. R. Bhardwaj"
+},
+"vajubhai-vala": {
+"id": "vajubhai-vala",
+"name": "Vajubhai Vala",
+"article": "Vajubhai Vala"
+},
+"thawar-chand-gehlot": {
+"id": "thawar-chand-gehlot",
+"name": "Thawar Chand Gehlot",
+"article": "Thawar Chand Gehlot"
+},
+"p-s-rao": {
+"id": "p-s-rao",
+"name": "P. S. Rao",
+"article": ""
+},
+"ajit-prasad-jain": {
+"id": "ajit-prasad-jain",
+"name": "Ajit Prasad Jain",
+"article": "Ajit Prasad Jain"
+},
+"n-n-wanchoo": {
+"id": "n-n-wanchoo",
+"name": "N. N. Wanchoo",
+"article": "N. N. Wanchoo"
+},
+"jothi-venkatachalam": {
+"id": "jothi-venkatachalam",
+"name": "Jothi Venkatachalam",
+"article": "Jothi Venkatachalam"
+},
+"p-ramachandran": {
+"id": "p-ramachandran",
+"name": "P. Ramachandran",
+"article": "P. Ramachandran"
+},
+"ram-dulari-sinha": {
+"id": "ram-dulari-sinha",
+"name": "Ram Dulari Sinha",
+"article": "Ram Dulari Sinha"
+},
+"p-shiv-shankar": {
+"id": "p-shiv-shankar",
+"name": "P. Shiv Shankar",
+"article": "P. Shiv Shankar"
+},
+"sikander-bakht": {
+"id": "sikander-bakht",
+"name": "Sikander Bakht",
+"article": "Sikander Bakht"
+},
+"nikhil-kumar-governor": {
+"id": "nikhil-kumar-governor",
+"name": "Nikhil Kumar",
+"article": "Nikhil Kumar (governor)"
+},
+"bhogaraju-pattabhi-sitaramayya": {
+"id": "bhogaraju-pattabhi-sitaramayya",
+"name": "Bhogaraju Pattabhi Sitaramayya",
+"article": "Bhogaraju Pattabhi Sitaramayya"
+},
+"hari-vinayak-pataskar": {
+"id": "hari-vinayak-pataskar",
+"name": "Hari Vinayak Pataskar",
+"article": "Hari Vinayak Pataskar"
+},
+"p-v-dixit": {
+"id": "p-v-dixit",
+"name": "P. V. Dixit",
+"article": "P. V. Dixit"
+},
+"satya-narayan-sinha": {
+"id": "satya-narayan-sinha",
+"name": "Satya Narayan Sinha",
+"article": "Satya Narayan Sinha"
+},
+"c-m-poonacha": {
+"id": "c-m-poonacha",
+"name": "C. M. Poonacha",
+"article": "C. M. Poonacha"
+},
+"g-p-singh": {
+"id": "g-p-singh",
+"name": "G. P. Singh",
+"article": "G. P. Singh"
+},
+"narayan-dutta-ojha": {
+"id": "narayan-dutta-ojha",
+"name": "Narayan Dutta Ojha",
+"article": "Narayan Dutta Ojha"
+},
+"sarla-grewal": {
+"id": "sarla-grewal",
+"name": "Sarla Grewal",
+"article": "Sarla Grewal"
+},
+"mahmud-ali-khan": {
+"id": "mahmud-ali-khan",
+"name": "Mahmud Ali Khan",
+"article": ""
+},
+"bhai-mahavir": {
+"id": "bhai-mahavir",
+"name": "Bhai Mahavir",
+"article": "Bhai Mahavir"
+},
+"mangubhai-c-patel": {
+"id": "mangubhai-c-patel",
+"name": "Mangubhai C. Patel",
+"article": "Mangubhai C. Patel"
+},
+"raja-maharaj-singh": {
+"id": "raja-maharaj-singh",
+"name": "Raja Maharaj Singh",
+"article": "Raja Maharaj Singh"
+},
+"girija-shankar-bajpai": {
+"id": "girija-shankar-bajpai",
+"name": "Girija Shankar Bajpai",
+"article": "Girija Shankar Bajpai"
+},
+"m-c-chagla": {
+"id": "m-c-chagla",
+"name": "M. C. Chagla",
+"article": "M. C. Chagla"
+},
+"p-subbarayan": {
+"id": "p-subbarayan",
+"name": "P. Subbarayan",
+"article": "P. Subbarayan"
+},
+"vijaya-lakshmi-pandit": {
+"id": "vijaya-lakshmi-pandit",
+"name": "Vijaya Lakshmi Pandit",
+"article": "Vijaya Lakshmi Pandit"
+},
+"h-k-chainani": {
+"id": "h-k-chainani",
+"name": "H. K. Chainani",
+"article": "H. K. Chainani"
+},
+"p-v-cherian": {
+"id": "p-v-cherian",
+"name": "P. V. Cherian",
+"article": "P. V. Cherian"
+},
+"s-p-kotval": {
+"id": "s-p-kotval",
+"name": "S. P. Kotval",
+"article": "S. P. Kotval"
+},
+"ali-yavar-jung": {
+"id": "ali-yavar-jung",
+"name": "Ali Yavar Jung",
+"article": "Ali Yavar Jung"
+},
+"r-m-kantawala": {
+"id": "r-m-kantawala",
+"name": "R. M. Kantawala",
+"article": "R. M. Kantawala"
+},
+"sadiq-ali": {
+"id": "sadiq-ali",
+"name": "Sadiq Ali",
+"article": "Sadiq Ali (freedom fighter)"
+},
+"om-prakash-mehra": {
+"id": "om-prakash-mehra",
+"name": "Om Prakash Mehra",
+"article": "Om Prakash Mehra"
+},
+"konda-madhava-reddy": {
+"id": "konda-madhava-reddy",
+"name": "Konda Madhava Reddy",
+"article": "Konda Madhava Reddy"
+},
+"kona-prabhakara-rao": {
+"id": "kona-prabhakara-rao",
+"name": "Kona Prabhakara Rao",
+"article": "Kona Prabhakara Rao"
+},
+"s-k-desai": {
+"id": "s-k-desai",
+"name": "S. K. Desai",
+"article": ""
+},
+"chittatosh-mookerjee": {
+"id": "chittatosh-mookerjee",
+"name": "Chittatosh Mookerjee",
+"article": "Chittatosh Mookerjee"
+},
+"chidambaram-subramaniam": {
+"id": "chidambaram-subramaniam",
+"name": "Chidambaram Subramaniam",
+"article": "Chidambaram Subramaniam"
+},
+"c-k-thakker": {
+"id": "c-k-thakker",
+"name": "C. K. Thakker",
+"article": "C. K. Thakker"
+},
+"c-vidyasagar-rao": {
+"id": "c-vidyasagar-rao",
+"name": "C. Vidyasagar Rao",
+"article": "C. Vidyasagar Rao"
+},
+"jishnu-dev-varma": {
+"id": "jishnu-dev-varma",
+"name": "Jishnu Dev Varma",
+"article": "Jishnu Dev Varma"
+},
+"k-v-krishna-rao": {
+"id": "k-v-krishna-rao",
+"name": "K. V. Krishna Rao",
+"article": "K. V. Krishna Rao"
+},
+"chintamani-panigrahi": {
+"id": "chintamani-panigrahi",
+"name": "Chintamani Panigrahi",
+"article": "Chintamani Panigrahi"
+},
+"k-v-raghunatha-reddy": {
+"id": "k-v-raghunatha-reddy",
+"name": "K. V. Raghunatha Reddy",
+"article": "K. V. Raghunatha Reddy"
+},
+"v-k-nayar": {
+"id": "v-k-nayar",
+"name": "V. K. Nayar",
+"article": "V. K. Nayar"
+},
+"oudh-narayan-shrivastava": {
+"id": "oudh-narayan-shrivastava",
+"name": "Oudh Narayan Shrivastava",
+"article": "Oudh Narayan Shrivastava"
+},
+"gurbachan-jagat": {
+"id": "gurbachan-jagat",
+"name": "Gurbachan Jagat",
+"article": "Gurbachan Jagat"
+},
+"ashwani-kumar-police-officer": {
+"id": "ashwani-kumar-police-officer",
+"name": "Ashwani Kumar",
+"article": "Ashwani Kumar (police officer)"
+},
+"vinod-kumar-duggal": {
+"id": "vinod-kumar-duggal",
+"name": "Vinod Kumar Duggal",
+"article": "Vinod Kumar Duggal"
+},
+"krishan-kant-paul": {
+"id": "krishan-kant-paul",
+"name": "Krishan Kant Paul",
+"article": "Krishan Kant Paul"
+},
+"najma-heptulla": {
+"id": "najma-heptulla",
+"name": "Najma Heptulla",
+"article": "Najma Heptulla"
+},
+"ganga-prasad": {
+"id": "ganga-prasad",
+"name": "Ganga Prasad",
+"article": "Ganga Prasad"
+},
+"la-ganesan": {
+"id": "la-ganesan",
+"name": "La. Ganesan",
+"article": "La. Ganesan"
+},
+"ajay-kumar-bhalla": {
+"id": "ajay-kumar-bhalla",
+"name": "Ajay Kumar Bhalla",
+"article": "Ajay Kumar Bhalla"
+},
+"a-a-rahim": {
+"id": "a-a-rahim",
+"name": "A. A. Rahim",
+"article": "A. A. Rahim"
+},
+"banwari-lal-joshi": {
+"id": "banwari-lal-joshi",
+"name": "Banwari Lal Joshi",
+"article": "Banwari Lal Joshi"
+},
+"ranjit-shekhar-mooshahary": {
+"id": "ranjit-shekhar-mooshahary",
+"name": "Ranjit Shekhar Mooshahary",
+"article": "Ranjit Shekhar Mooshahary"
+},
+"r-n-ravi": {
+"id": "r-n-ravi",
+"name": "R. N. Ravi",
+"article": "R. N. Ravi"
+},
+"c-h-vijayashankar": {
+"id": "c-h-vijayashankar",
+"name": "C. H. Vijayashankar",
+"article": "C. H. Vijayashankar"
+},
+"s-p-mukherjee": {
+"id": "s-p-mukherjee",
+"name": "S. P. Mukherjee (administrator)",
+"article": ""
+},
+"s-k-chibber": {
+"id": "s-k-chibber",
+"name": "S. K. Chibber",
+"article": ""
+},
+"n-p-mathur": {
+"id": "n-p-mathur",
+"name": "N. P. Mathur",
+"article": ""
+},
+"sourendra-nath-kohli": {
+"id": "sourendra-nath-kohli",
+"name": "Sourendra Nath Kohli",
+"article": "Sourendra Nath Kohli"
+},
+"swaraj-kaushal": {
+"id": "swaraj-kaushal",
+"name": "Swaraj Kaushal",
+"article": "Swaraj Kaushal"
+},
+"paty-ripple-kyndiah": {
+"id": "paty-ripple-kyndiah",
+"name": "Paty Ripple Kyndiah",
+"article": "Paty Ripple Kyndiah"
+},
+"siddheshwar-prasad": {
+"id": "siddheshwar-prasad",
+"name": "Siddheshwar Prasad",
+"article": "Siddheshwar Prasad"
+},
+"arun-prasad-mukherjee": {
+"id": "arun-prasad-mukherjee",
+"name": "Arun Prasad Mukherjee",
+"article": "Arun Prasad Mukherjee"
+},
+"a-padmanabhan": {
+"id": "a-padmanabhan",
+"name": "A. Padmanabhan",
+"article": "A. Padmanabhan"
+},
+"amolak-rattan-kohli": {
+"id": "amolak-rattan-kohli",
+"name": "Amolak Rattan Kohli",
+"article": "Amolak Rattan Kohli"
+},
+"madan-mohan-lakhera": {
+"id": "madan-mohan-lakhera",
+"name": "Madan Mohan Lakhera",
+"article": "Madan Mohan Lakhera"
+},
+"vakkom-purushothaman": {
+"id": "vakkom-purushothaman",
+"name": "Vakkom Purushothaman",
+"article": "Vakkom Purushothaman"
+},
+"aziz-qureshi": {
+"id": "aziz-qureshi",
+"name": "Aziz Qureshi",
+"article": "Aziz Qureshi"
+},
+"kummanam-rajasekharan": {
+"id": "kummanam-rajasekharan",
+"name": "Kummanam Rajasekharan",
+"article": "Kummanam Rajasekharan"
+},
+"kambhampati-hari-babu": {
+"id": "kambhampati-hari-babu",
+"name": "Kambhampati Hari Babu",
+"article": "Kambhampati Hari Babu"
+},
+"n-indrasena-reddy": {
+"id": "n-indrasena-reddy",
+"name": "N. Indrasena Reddy",
+"article": "N. Indrasena Reddy"
+},
+"v-k-singh": {
+"id": "v-k-singh",
+"name": "V. K. Singh",
+"article": "V. K. Singh"
+},
+"m-m-thomas": {
+"id": "m-m-thomas",
+"name": "M. M. Thomas",
+"article": "M. M. Thomas"
+},
+"om-prakash-sharma-nagaland-politician": {
+"id": "om-prakash-sharma-nagaland-politician",
+"name": "Om Prakash Sharma",
+"article": "Om Prakash Sharma (Nagaland politician)"
+},
+"shyamal-datta": {
+"id": "shyamal-datta",
+"name": "Shyamal Datta",
+"article": "Shyamal Datta"
+},
+"nand-kishore-yadav": {
+"id": "nand-kishore-yadav",
+"name": "Nand Kishore Yadav",
+"article": "Nand Kishore Yadav"
+},
+"asaf-ali": {
+"id": "asaf-ali",
+"name": "Asaf Ali",
+"article": "Asaf Ali"
+},
+"v-p-menon": {
+"id": "v-p-menon",
+"name": "V. P. Menon",
+"article": "V. P. Menon"
+},
+"y-n-sukthankar": {
+"id": "y-n-sukthankar",
+"name": "Y. N. Sukthankar",
+"article": ""
+},
+"ajudhiya-nath-khosla": {
+"id": "ajudhiya-nath-khosla",
+"name": "Ajudhiya Nath Khosla",
+"article": "Ajudhiya Nath Khosla"
+},
+"khaleel-ahmed": {
+"id": "khaleel-ahmed",
+"name": "Khaleel Ahmed",
+"article": "Khaleel Ahmed (judge)"
+},
+"shaukatullah-shah-ansari": {
+"id": "shaukatullah-shah-ansari",
+"name": "Shaukatullah Shah Ansari",
+"article": "Shaukatullah Shah Ansari"
+},
+"jogendra-singh": {
+"id": "jogendra-singh",
+"name": "Jogendra Singh",
+"article": "Jogendra Singh (politician)"
+},
+"gati-krushna-misra": {
+"id": "gati-krushna-misra",
+"name": "Gati Krushna Misra",
+"article": "Gati Krushna Misra"
+},
+"akbar-ali-khan": {
+"id": "akbar-ali-khan",
+"name": "Akbar Ali Khan",
+"article": "Akbar Ali Khan (politician)"
+},
+"siba-narain-sankar": {
+"id": "siba-narain-sankar",
+"name": "Siba Narain Sankar",
+"article": "Siba Narain Sankar"
+},
+"sukanta-kishore-ray": {
+"id": "sukanta-kishore-ray",
+"name": "Sukanta Kishore Ray",
+"article": "Sukanta Kishore Ray"
+},
+"ranganath-misra": {
+"id": "ranganath-misra",
+"name": "Ranganath Misra",
+"article": "Ranganath Misra"
+},
+"bishambhar-nath-pande": {
+"id": "bishambhar-nath-pande",
+"name": "Bishambhar Nath Pande",
+"article": "Bishambhar Nath Pande"
+},
+"saiyid-nurul-hasan": {
+"id": "saiyid-nurul-hasan",
+"name": "Saiyid Nurul Hasan",
+"article": "Saiyid Nurul Hasan"
+},
+"yagya-dutt-sharma": {
+"id": "yagya-dutt-sharma",
+"name": "Yagya Dutt Sharma",
+"article": "Yagya Dutt Sharma (Punjab politician)"
+},
+"m-m-rajendran": {
+"id": "m-m-rajendran",
+"name": "M. M. Rajendran",
+"article": "M. M. Rajendran"
+},
+"murlidhar-chandrakant-bhandare": {
+"id": "murlidhar-chandrakant-bhandare",
+"name": "Murlidhar Chandrakant Bhandare",
+"article": "Murlidhar Chandrakant Bhandare"
+},
+"ganeshi-lal": {
+"id": "ganeshi-lal",
+"name": "Ganeshi Lal",
+"article": "Ganeshi Lal"
+},
+"chandeshwar-prasad-narayan-singh": {
+"id": "chandeshwar-prasad-narayan-singh",
+"name": "Chandeshwar Prasad Narayan Singh",
+"article": "Chandeshwar Prasad Narayan Singh"
+},
+"narhar-vishnu-gadgil": {
+"id": "narhar-vishnu-gadgil",
+"name": "Narhar Vishnu Gadgil",
+"article": "Narhar Vishnu Gadgil"
+},
+"hafiz-mohamad-ibrahim": {
+"id": "hafiz-mohamad-ibrahim",
+"name": "Hafiz Mohamad Ibrahim",
+"article": "Hafiz Mohamad Ibrahim"
+},
+"ujjal-singh": {
+"id": "ujjal-singh",
+"name": "Ujjal Singh",
+"article": "Ujjal Singh"
+},
+"mehar-singh-commodore": {
+"id": "mehar-singh-commodore",
+"name": "Mehar Singh",
+"article": "Mehar Singh (commodore)"
+},
+"d-c-pavate": {
+"id": "d-c-pavate",
+"name": "D. C. Pavate",
+"article": "D. C. Pavate"
+},
+"anant-sharma": {
+"id": "anant-sharma",
+"name": "Anant Sharma",
+"article": "Anant Sharma"
+},
+"b-d-pande": {
+"id": "b-d-pande",
+"name": "B. D. Pande",
+"article": "B. D. Pande"
+},
+"nirmal-kumar-mukarji": {
+"id": "nirmal-kumar-mukarji",
+"name": "Nirmal Kumar Mukarji",
+"article": "Nirmal Kumar Mukarji"
+},
+"om-prakash-malhotra": {
+"id": "om-prakash-malhotra",
+"name": "Om Prakash Malhotra",
+"article": "Om Prakash Malhotra"
+},
+"sudhakar-panditrao-kurdukar": {
+"id": "sudhakar-panditrao-kurdukar",
+"name": "Sudhakar Panditrao Kurdukar",
+"article": "Sudhakar Panditrao Kurdukar"
+},
+"b-k-n-chhibber": {
+"id": "b-k-n-chhibber",
+"name": "B. K. N. Chhibber",
+"article": "B. K. N. Chhibber"
+},
+"sunith-francis-rodrigues": {
+"id": "sunith-francis-rodrigues",
+"name": "Sunith Francis Rodrigues",
+"article": "Sunith Francis Rodrigues"
+},
+"shivraj-patil": {
+"id": "shivraj-patil",
+"name": "Shivraj Patil",
+"article": "Shivraj Patil"
+},
+"v-p-singh-badnore": {
+"id": "v-p-singh-badnore",
+"name": "V. P. Singh Badnore",
+"article": "V. P. Singh Badnore"
+},
+"bhim-singh-ii-of-kota": {
+"id": "bhim-singh-ii-of-kota",
+"name": "Bhim Singh II of Kota",
+"article": ""
+},
+"bhupal-singh": {
+"id": "bhupal-singh",
+"name": "Bhupal Singh",
+"article": "Bhupal Singh"
+},
+"man-singh-ii": {
+"id": "man-singh-ii",
+"name": "Man Singh II",
+"article": "Man Singh II"
+},
+"jagat-narain": {
+"id": "jagat-narain",
+"name": "Jagat Narain",
+"article": ""
+},
+"vedpal-tyagi": {
+"id": "vedpal-tyagi",
+"name": "Vedpal Tyagi",
+"article": "Vedpal Tyagi"
+},
+"raghukul-tilak": {
+"id": "raghukul-tilak",
+"name": "Raghukul Tilak",
+"article": ""
+},
+"k-d-sharma": {
+"id": "k-d-sharma",
+"name": "K. D. Sharma",
+"article": "K. D. Sharma"
+},
+"p-k-banerjee-diplomat": {
+"id": "p-k-banerjee-diplomat",
+"name": "P. K. Banerjee",
+"article": "P. K. Banerjee (diplomat)"
+},
+"d-p-gupta": {
+"id": "d-p-gupta",
+"name": "D. P. Gupta",
+"article": ""
+},
+"j-s-verma": {
+"id": "j-s-verma",
+"name": "J. S. Verma",
+"article": "J. S. Verma"
+},
+"sukhdev-prasad": {
+"id": "sukhdev-prasad",
+"name": "Sukhdev Prasad",
+"article": "Sukhdev Prasad"
+},
+"milap-chand-jain": {
+"id": "milap-chand-jain",
+"name": "Milap Chand Jain",
+"article": "Milap Chand Jain"
+},
+"d-p-chattopadhyaya": {
+"id": "d-p-chattopadhyaya",
+"name": "D. P. Chattopadhyaya",
+"article": "D. P. Chattopadhyaya"
+},
+"navrang-lal-tibrewal": {
+"id": "navrang-lal-tibrewal",
+"name": "Navrang Lal Tibrewal",
+"article": "Navrang Lal Tibrewal"
+},
+"nirmal-chandra-jain": {
+"id": "nirmal-chandra-jain",
+"name": "Nirmal Chandra Jain",
+"article": "Nirmal Chandra Jain"
+},
+"pratibha-patil": {
+"id": "pratibha-patil",
+"name": "Pratibha Patil",
+"article": "Pratibha Patil"
+},
+"ram-naik": {
+"id": "ram-naik",
+"name": "Ram Naik",
+"article": "Ram Naik"
+},
+"haribhau-bagade": {
+"id": "haribhau-bagade",
+"name": "Haribhau Bagade",
+"article": "Haribhau Bagade"
+},
+"b-b-lal-governor": {
+"id": "b-b-lal-governor",
+"name": "B. B. Lal",
+"article": "B. B. Lal (governor)"
+},
+"homi-j-h-taleyarkhan": {
+"id": "homi-j-h-taleyarkhan",
+"name": "Homi J. H. Taleyarkhan",
+"article": "Homi J. H. Taleyarkhan"
+},
+"s-k-bhatnagar": {
+"id": "s-k-bhatnagar",
+"name": "S. K. Bhatnagar",
+"article": "S. K. Bhatnagar"
+},
+"radhakrishna-hariram-tahiliani": {
+"id": "radhakrishna-hariram-tahiliani",
+"name": "Radhakrishna Hariram Tahiliani",
+"article": "Radhakrishna Hariram Tahiliani"
+},
+"chaudhary-randhir-singh": {
+"id": "chaudhary-randhir-singh",
+"name": "Chaudhary Randhir Singh",
+"article": "Chaudhary Randhir Singh"
+},
+"v-rama-rao": {
+"id": "v-rama-rao",
+"name": "V. Rama Rao",
+"article": "V. Rama Rao"
+},
+"sudarshan-agarwal": {
+"id": "sudarshan-agarwal",
+"name": "Sudarshan Agarwal",
+"article": "Sudarshan Agarwal"
+},
+"balmiki-prasad-singh": {
+"id": "balmiki-prasad-singh",
+"name": "Balmiki Prasad Singh",
+"article": "Balmiki Prasad Singh"
+},
+"m-k-narayanan": {
+"id": "m-k-narayanan",
+"name": "M. K. Narayanan",
+"article": "M. K. Narayanan"
+},
+"shriniwas-patil": {
+"id": "shriniwas-patil",
+"name": "Shriniwas Patil",
+"article": "Shriniwas Patil"
+},
+"om-prakash-mathur": {
+"id": "om-prakash-mathur",
+"name": "Om Prakash Mathur",
+"article": "Om Prakash Mathur"
+},
+"archibald-nye": {
+"id": "archibald-nye",
+"name": "Archibald Nye",
+"article": "Archibald Nye"
+},
+"krishna-kumarsinhji-bhavsinhji": {
+"id": "krishna-kumarsinhji-bhavsinhji",
+"name": "Krishna Kumarsinhji Bhavsinhji",
+"article": "Krishna Kumarsinhji Bhavsinhji"
+},
+"p-v-rajamannar": {
+"id": "p-v-rajamannar",
+"name": "P. V. Rajamannar",
+"article": "P. V. Rajamannar"
+},
+"p-chandra-reddy": {
+"id": "p-chandra-reddy",
+"name": "P. Chandra Reddy",
+"article": "P. Chandra Reddy"
+},
+"kodardas-kalidas-shah": {
+"id": "kodardas-kalidas-shah",
+"name": "Kodardas Kalidas Shah",
+"article": "Kodardas Kalidas Shah"
+},
+"p-govindan-nair": {
+"id": "p-govindan-nair",
+"name": "P. Govindan Nair",
+"article": ""
+},
+"prabhudas-patwari": {
+"id": "prabhudas-patwari",
+"name": "Prabhudas Patwari",
+"article": "Prabhudas Patwari"
+},
+"m-m-ismail": {
+"id": "m-m-ismail",
+"name": "M. M. Ismail",
+"article": "M. M. Ismail"
+},
+"sundar-lal-khurana": {
+"id": "sundar-lal-khurana",
+"name": "Sundar Lal Khurana",
+"article": "Sundar Lal Khurana"
+},
+"fathima-beevi": {
+"id": "fathima-beevi",
+"name": "Fathima Beevi",
+"article": "Fathima Beevi"
+},
+"p-s-ramamohan-rao": {
+"id": "p-s-ramamohan-rao",
+"name": "P. S. Ramamohan Rao",
+"article": "P. S. Ramamohan Rao"
+},
+"tamilisai-soundararajan": {
+"id": "tamilisai-soundararajan",
+"name": "Tamilisai Soundararajan",
+"article": "Tamilisai Soundararajan"
+},
+"sultan-singh": {
+"id": "sultan-singh",
+"name": "Sultan Singh",
+"article": "Sultan Singh"
+},
+"homi-mody": {
+"id": "homi-mody",
+"name": "Homi Mody",
+"article": "Homi Mody"
+},
+"kanaiyalal-maneklal-munshi": {
+"id": "kanaiyalal-maneklal-munshi",
+"name": "Kanaiyalal Maneklal Munshi",
+"article": "Kanaiyalal Maneklal Munshi"
+},
+"shashi-kanta-verma": {
+"id": "shashi-kanta-verma",
+"name": "Shashi Kanta Verma",
+"article": ""
+},
+"mohammed-usman-arif": {
+"id": "mohammed-usman-arif",
+"name": "Mohammed Usman Arif",
+"article": "Mohammed Usman Arif"
+},
+"baby-rani-maurya": {
+"id": "baby-rani-maurya",
+"name": "Baby Rani Maurya",
+"article": "Baby Rani Maurya"
+},
+"gurmit-singh": {
+"id": "gurmit-singh",
+"name": "Gurmit Singh",
+"article": "Gurmit Singh (general)"
+},
+"harendra-coomar-mookerjee": {
+"id": "harendra-coomar-mookerjee",
+"name": "Harendra Coomar Mookerjee",
+"article": "Harendra Coomar Mookerjee"
+},
+"phani-bhusan-chakravartti": {
+"id": "phani-bhusan-chakravartti",
+"name": "Phani Bhusan Chakravartti",
+"article": "Phani Bhusan Chakravartti"
+},
+"padmaja-naidu": {
+"id": "padmaja-naidu",
+"name": "Padmaja Naidu",
+"article": "Padmaja Naidu"
+},
+"deep-narayan-sinha": {
+"id": "deep-narayan-sinha",
+"name": "Deep Narayan Sinha",
+"article": "Deep Narayan Sinha"
+},
+"shanti-swaroop-dhavan": {
+"id": "shanti-swaroop-dhavan",
+"name": "Shanti Swaroop Dhavan",
+"article": "Shanti Swaroop Dhavan"
+},
+"anthony-lancelot-dias": {
+"id": "anthony-lancelot-dias",
+"name": "Anthony Lancelot Dias",
+"article": "Anthony Lancelot Dias"
+},
+"satish-chandra": {
+"id": "satish-chandra",
+"name": "Satish Chandra (judge)",
+"article": ""
+},
+"shyamal-kumar-sen": {
+"id": "shyamal-kumar-sen",
+"name": "Shyamal Kumar Sen",
+"article": "Shyamal Kumar Sen"
+},
+"viren-j-shah": {
+"id": "viren-j-shah",
+"name": "Viren J. Shah",
+"article": "Viren J. Shah"
+},
+"jagdeep-dhankhar": {
+"id": "jagdeep-dhankhar",
+"name": "Jagdeep Dhankhar",
+"article": "Jagdeep Dhankhar"
+},
+"c-v-ananda-bose": {
+"id": "c-v-ananda-bose",
+"name": "C. V. Ananda Bose",
+"article": "C. V. Ananda Bose"
+},
+"karan-singh": {
+"id": "karan-singh",
+"name": "Karan Singh",
+"article": "Karan Singh"
+},
+"lakshmi-kant-jha": {
+"id": "lakshmi-kant-jha",
+"name": "Lakshmi Kant Jha",
+"article": "Lakshmi Kant Jha"
+},
+"girish-chandra-saxena": {
+"id": "girish-chandra-saxena",
+"name": "Girish Chandra Saxena",
+"article": "Girish Chandra Saxena"
+},
+"narinder-nath-vohra": {
+"id": "narinder-nath-vohra",
+"name": "Narinder Nath Vohra",
+"article": "Narinder Nath Vohra"
+},
+"g-c-murmu": {
+"id": "g-c-murmu",
+"name": "G. C. Murmu",
+"article": "G. C. Murmu"
+},
+"manoj-sinha": {
+"id": "manoj-sinha",
+"name": "Manoj Sinha",
+"article": "Manoj Sinha"
+},
+"aditya-nath-jha": {
+"id": "aditya-nath-jha",
+"name": "Aditya Nath Jha",
+"article": "Aditya Nath Jha"
+},
+"m-c-pimputkar": {
+"id": "m-c-pimputkar",
+"name": "M. C. Pimputkar",
+"article": ""
+},
+"baleshwar-prasad": {
+"id": "baleshwar-prasad",
+"name": "Baleshwar Prasad",
+"article": ""
+},
+"krishan-chand": {
+"id": "krishan-chand",
+"name": "Krishan Chand",
+"article": ""
+},
+"d-r-kohli": {
+"id": "d-r-kohli",
+"name": "D. R. Kohli",
+"article": ""
+},
+"p-g-gavai": {
+"id": "p-g-gavai",
+"name": "P. G. Gavai",
+"article": ""
+},
+"m-m-k-wali": {
+"id": "m-m-k-wali",
+"name": "M. M. K. Wali",
+"article": ""
+},
+"h-l-kapur": {
+"id": "h-l-kapur",
+"name": "H. L. Kapur",
+"article": "H. L. Kapur"
+},
+"arjan-singh": {
+"id": "arjan-singh",
+"name": "Arjan Singh",
+"article": "Arjan Singh"
+},
+"martand-singh": {
+"id": "martand-singh",
+"name": "Martand Singh",
+"article": "Martand Singh"
+},
+"p-k-dave": {
+"id": "p-k-dave",
+"name": "P. K. Dave",
+"article": ""
+},
+"tejendra-khanna": {
+"id": "tejendra-khanna",
+"name": "Tejendra Khanna",
+"article": "Tejendra Khanna"
+},
+"vijai-kapoor": {
+"id": "vijai-kapoor",
+"name": "Vijai Kapoor",
+"article": ""
+},
+"najeeb-jung": {
+"id": "najeeb-jung",
+"name": "Najeeb Jung",
+"article": "Najeeb Jung"
+},
+"anil-baijal": {
+"id": "anil-baijal",
+"name": "Anil Baijal",
+"article": "Anil Baijal"
+},
+"vinai-kumar-saxena": {
+"id": "vinai-kumar-saxena",
+"name": "Vinai Kumar Saxena",
+"article": "Vinai Kumar Saxena"
+},
+"taranjit-singh-sandhu": {
+"id": "taranjit-singh-sandhu",
+"name": "Taranjit Singh Sandhu",
+"article": "Taranjit Singh Sandhu"
+},
+"s-l-silam": {
+"id": "s-l-silam",
+"name": "S. L. Silam",
+"article": "S. L. Silam"
+},
+"chhedi-lal": {
+"id": "chhedi-lal",
+"name": "Chhedi Lal",
+"article": ""
+},
+"bidesh-tukaram-kulkarni": {
+"id": "bidesh-tukaram-kulkarni",
+"name": "Bidesh Tukaram Kulkarni",
+"article": "Bidesh Tukaram Kulkarni"
+},
+"ram-kishore-vyas": {
+"id": "ram-kishore-vyas",
+"name": "Ram Kishore Vyas",
+"article": "Ram Kishore Vyas"
+},
+"tribhuvan-prasad-tewary": {
+"id": "tribhuvan-prasad-tewary",
+"name": "Tribhuvan Prasad Tewary",
+"article": ""
+},
+"ranjit-singh-dyal": {
+"id": "ranjit-singh-dyal",
+"name": "Ranjit Singh Dyal",
+"article": "Ranjit Singh Dyal"
+},
+"chandrawati": {
+"id": "chandrawati",
+"name": "Chandrawati",
+"article": "Chandrawati"
+},
+"har-swarup-singh": {
+"id": "har-swarup-singh",
+"name": "Har Swarup Singh",
+"article": ""
+},
+"rajendra-kumari-bajpai": {
+"id": "rajendra-kumari-bajpai",
+"name": "Rajendra Kumari Bajpai",
+"article": "Rajendra Kumari Bajpai"
+},
+"rajani-rai": {
+"id": "rajani-rai",
+"name": "Rajani Rai",
+"article": "Rajani Rai"
+},
+"k-r-malkani": {
+"id": "k-r-malkani",
+"name": "K. R. Malkani",
+"article": "K. R. Malkani"
+},
+"nagendra-nath-jha": {
+"id": "nagendra-nath-jha",
+"name": "Nagendra Nath Jha",
+"article": ""
+},
+"bhopinder-singh": {
+"id": "bhopinder-singh",
+"name": "Bhopinder Singh",
+"article": ""
+},
+"govind-singh-gurjar": {
+"id": "govind-singh-gurjar",
+"name": "Govind Singh Gurjar",
+"article": "Govind Singh Gurjar"
+},
+"iqbal-singh": {
+"id": "iqbal-singh",
+"name": "Iqbal Singh",
+"article": "Iqbal Singh (politician, born 1945)"
+},
+"virendra-kataria": {
+"id": "virendra-kataria",
+"name": "Virendra Kataria",
+"article": "Virendra Kataria"
+},
+"a-k-singh": {
+"id": "a-k-singh",
+"name": "A. K. Singh",
+"article": "A. K. Singh"
+},
+"kiran-bedi": {
+"id": "kiran-bedi",
+"name": "Kiran Bedi",
+"article": "Kiran Bedi"
+},
+"kuniyil-kailashnathan": {
+"id": "kuniyil-kailashnathan",
+"name": "Kuniyil Kailashnathan",
+"article": "Kuniyil Kailashnathan"
+},
+"r-k-mathur": {
+"id": "r-k-mathur",
+"name": "R. K. Mathur",
+"article": "R. K. Mathur"
+},
+"mohinder-singh-randhawa": {
+"id": "mohinder-singh-randhawa",
+"name": "Mohinder Singh Randhawa",
+"article": "Mohinder Singh Randhawa"
+},
+"damodar-das": {
+"id": "damodar-das",
+"name": "Damodar Das",
+"article": ""
+},
+"b-p-bagchi": {
+"id": "b-p-bagchi",
+"name": "B. P. Bagchi",
+"article": ""
+},
+"mohan-prakash-mathur": {
+"id": "mohan-prakash-mathur",
+"name": "Mohan Prakash Mathur",
+"article": ""
+},
+"g-p-gupta": {
+"id": "g-p-gupta",
+"name": "G. P. Gupta",
+"article": ""
+},
+"j-c-agrawal": {
+"id": "j-c-agrawal",
+"name": "J. C. Agrawal",
+"article": ""
+},
+"b-s-sarao": {
+"id": "b-s-sarao",
+"name": "B. S. Sarao",
+"article": ""
+},
+"krishna-banerjee": {
+"id": "krishna-banerjee",
+"name": "Krishna Banerjee",
+"article": ""
+},
+"o-p-verma": {
+"id": "o-p-verma",
+"name": "O. P. Verma",
+"article": "O. P. Verma"
+},
+"r-v-mudras": {
+"id": "r-v-mudras",
+"name": "R. V. Mudras",
+"article": ""
+},
+"jayantibhai-desai": {
+"id": "jayantibhai-desai",
+"name": "Jayantibhai Desai",
+"article": ""
+},
+"vishwanath-lawande": {
+"id": "vishwanath-lawande",
+"name": "Vishwanath Lawande",
+"article": "Vishwanath Lawande"
+},
+"appasaheb-karmalkar": {
+"id": "appasaheb-karmalkar",
+"name": "Appasaheb Karmalkar",
+"article": ""
+},
+"antoni-furtado": {
+"id": "antoni-furtado",
+"name": "Antoni Furtado",
+"article": ""
+},
+"kishinchand-gobindram-badlani": {
+"id": "kishinchand-gobindram-badlani",
+"name": "Kishinchand Gobindram Badlani",
+"article": ""
+},
+"k-s-baidwan": {
+"id": "k-s-baidwan",
+"name": "K. S. Baidwan",
+"article": ""
+},
+"ramesh-chandra": {
+"id": "ramesh-chandra",
+"name": "Ramesh Chandra (administrator)",
+"article": ""
+},
+"s-p-aggarwal": {
+"id": "s-p-aggarwal",
+"name": "S. P. Aggarwal",
+"article": ""
+},
+"ramesh-negi": {
+"id": "ramesh-negi",
+"name": "Ramesh Negi",
+"article": ""
+},
+"sanat-kaul": {
+"id": "sanat-kaul",
+"name": "Sanat Kaul",
+"article": ""
+},
+"o-p-kelkar": {
+"id": "o-p-kelkar",
+"name": "O. P. Kelkar",
+"article": ""
+},
+"arjun-mathur": {
+"id": "arjun-mathur",
+"name": "Arjun Mathur",
+"article": "Arjun Mathur"
+},
+"r-k-verma": {
+"id": "r-k-verma",
+"name": "R. K. Verma",
+"article": ""
+},
+"satya-gopal": {
+"id": "satya-gopal",
+"name": "Satya Gopal",
+"article": ""
+},
+"narendra-kumar": {
+"id": "narendra-kumar",
+"name": "Narendra Kumar",
+"article": "Narendra Kumar (politician)"
+},
+"b-s-bhalla": {
+"id": "b-s-bhalla",
+"name": "B. S. Bhalla",
+"article": ""
+},
+"ashish-kundra": {
+"id": "ashish-kundra",
+"name": "Ashish Kundra",
+"article": ""
+},
+"vikram-dev-dutt": {
+"id": "vikram-dev-dutt",
+"name": "Vikram Dev Dutt",
+"article": ""
+},
+"madhup-vyas": {
+"id": "madhup-vyas",
+"name": "Madhup Vyas",
+"article": ""
+},
+"praful-khoda-patel": {
+"id": "praful-khoda-patel",
+"name": "Praful Khoda Patel",
+"article": "Praful Khoda Patel"
+},
+"jawaharlal-nehru": {
+"id": "jawaharlal-nehru",
+"name": "Jawaharlal Nehru",
+"article": "Jawaharlal Nehru"
+},
+"gulzarilal-nanda": {
+"id": "gulzarilal-nanda",
+"name": "Gulzarilal Nanda",
+"article": "Gulzarilal Nanda"
+},
+"lal-bahadur-shastri": {
+"id": "lal-bahadur-shastri",
+"name": "Lal Bahadur Shastri",
+"article": "Lal Bahadur Shastri"
+},
+"indira-gandhi": {
+"id": "indira-gandhi",
+"name": "Indira Gandhi",
+"article": "Indira Gandhi"
+},
+"rajiv-gandhi": {
+"id": "rajiv-gandhi",
+"name": "Rajiv Gandhi",
+"article": "Rajiv Gandhi"
+},
+"chandra-shekhar": {
+"id": "chandra-shekhar",
+"name": "Chandra Shekhar",
+"article": "Chandra Shekhar"
+},
+"atal-bihari-vajpayee": {
+"id": "atal-bihari-vajpayee",
+"name": "Atal Bihari Vajpayee",
+"article": "Atal Bihari Vajpayee"
+},
+"inder-kumar-gujral": {
+"id": "inder-kumar-gujral",
+"name": "Inder Kumar Gujral",
+"article": "Inder Kumar Gujral"
+},
+"manmohan-singh": {
+"id": "manmohan-singh",
+"name": "Manmohan Singh",
+"article": "Manmohan Singh"
+},
+"rajendra-prasad": {
+"id": "rajendra-prasad",
+"name": "Rajendra Prasad",
+"article": "Rajendra Prasad"
+},
+"sarvepalli-radhakrishnan": {
+"id": "sarvepalli-radhakrishnan",
+"name": "Sarvepalli Radhakrishnan",
+"article": "Sarvepalli Radhakrishnan"
+},
+"mohammad-hidayatullah": {
+"id": "mohammad-hidayatullah",
+"name": "Mohammad Hidayatullah",
+"article": "Mohammad Hidayatullah"
+},
+"fakhruddin-ali-ahmed": {
+"id": "fakhruddin-ali-ahmed",
+"name": "Fakhruddin Ali Ahmed",
+"article": "Fakhruddin Ali Ahmed"
+},
+"ramaswamy-venkataraman": {
+"id": "ramaswamy-venkataraman",
+"name": "Ramaswamy Venkataraman",
+"article": "Ramaswamy Venkataraman"
+},
+"k-r-narayanan": {
+"id": "k-r-narayanan",
+"name": "K. R. Narayanan",
+"article": "K. R. Narayanan"
+},
+"a-p-j-abdul-kalam": {
+"id": "a-p-j-abdul-kalam",
+"name": "A. P. J. Abdul Kalam",
+"article": "A. P. J. Abdul Kalam"
+},
+"pranab-mukherjee": {
+"id": "pranab-mukherjee",
+"name": "Pranab Mukherjee",
+"article": "Pranab Mukherjee"
+},
+"mohammad-hamid-ansari": {
+"id": "mohammad-hamid-ansari",
+"name": "Mohammad Hamid Ansari",
+"article": "Mohammad Hamid Ansari"
+},
+"venkaiah-naidu": {
+"id": "venkaiah-naidu",
+"name": "Venkaiah Naidu",
+"article": "Venkaiah Naidu"
+},
+"vallabhbhai-patel": {
+"id": "vallabhbhai-patel",
+"name": "Vallabhbhai Patel",
+"article": "Vallabhbhai Patel"
+},
+"jagjivan-ram": {
+"id": "jagjivan-ram",
+"name": "Jagjivan Ram",
+"article": "Jagjivan Ram"
+},
+"l-k-advani": {
+"id": "l-k-advani",
+"name": "L. K. Advani",
+"article": "L. K. Advani"
+},
+"hirubhai-m-patel": {
+"id": "hirubhai-m-patel",
+"name": "Hirubhai M. Patel",
+"article": "Hirubhai M. Patel"
+},
+"murli-manohar-joshi": {
+"id": "murli-manohar-joshi",
+"name": "Murli Manohar Joshi",
+"article": "Murli Manohar Joshi"
+},
+"indrajit-gupta": {
+"id": "indrajit-gupta",
+"name": "Indrajit Gupta",
+"article": "Indrajit Gupta"
+},
+"p-chidambaram": {
+"id": "p-chidambaram",
+"name": "P. Chidambaram",
+"article": "P. Chidambaram"
+},
+"amit-shah": {
+"id": "amit-shah",
+"name": "Amit Shah",
+"article": "Amit Shah"
+},
+"r-k-shanmukham-chetty": {
+"id": "r-k-shanmukham-chetty",
+"name": "R. K. Shanmukham Chetty",
+"article": "R. K. Shanmukham Chetty"
+},
+"kshitish-chandra-neogy": {
+"id": "kshitish-chandra-neogy",
+"name": "Kshitish Chandra Neogy",
+"article": "Kshitish Chandra Neogy"
+},
+"john-matthai": {
+"id": "john-matthai",
+"name": "John Matthai",
+"article": "John Matthai"
+},
+"c-d-deshmukh": {
+"id": "c-d-deshmukh",
+"name": "C. D. Deshmukh",
+"article": "C. D. Deshmukh"
+},
+"t-t-krishnamachari": {
+"id": "t-t-krishnamachari",
+"name": "T. T. Krishnamachari",
+"article": "T. T. Krishnamachari"
+},
+"sachindra-chaudhuri": {
+"id": "sachindra-chaudhuri",
+"name": "Sachindra Chaudhuri",
+"article": "Sachindra Chaudhuri"
+},
+"madhu-dandavate": {
+"id": "madhu-dandavate",
+"name": "Madhu Dandavate",
+"article": "Madhu Dandavate"
+},
+"yashwant-sinha": {
+"id": "yashwant-sinha",
+"name": "Yashwant Sinha",
+"article": "Yashwant Sinha"
+},
+"jaswant-singh": {
+"id": "jaswant-singh",
+"name": "Jaswant Singh",
+"article": "Jaswant Singh"
+},
+"arun-jaitley": {
+"id": "arun-jaitley",
+"name": "Arun Jaitley",
+"article": "Arun Jaitley"
+},
+"piyush-goyal": {
+"id": "piyush-goyal",
+"name": "Piyush Goyal",
+"article": "Piyush Goyal"
+},
+"nirmala-sitharaman": {
+"id": "nirmala-sitharaman",
+"name": "Nirmala Sitharaman",
+"article": "Nirmala Sitharaman"
+},
+"swaran-singh": {
+"id": "swaran-singh",
+"name": "Swaran Singh",
+"article": "Swaran Singh"
+},
+"dinesh-singh": {
+"id": "dinesh-singh",
+"name": "Dinesh Singh",
+"article": "Dinesh Singh (politician, born 1925)"
+},
+"shyam-nandan-prasad-mishra": {
+"id": "shyam-nandan-prasad-mishra",
+"name": "Shyam Nandan Prasad Mishra",
+"article": "Shyam Nandan Prasad Mishra"
+},
+"vidya-charan-shukla": {
+"id": "vidya-charan-shukla",
+"name": "Vidya Charan Shukla",
+"article": "Vidya Charan Shukla"
+},
+"natwar-singh": {
+"id": "natwar-singh",
+"name": "Natwar Singh",
+"article": "Natwar Singh"
+},
+"salman-khurshid": {
+"id": "salman-khurshid",
+"name": "Salman Khurshid",
+"article": "Salman Khurshid"
+},
+"s-jaishankar": {
+"id": "s-jaishankar",
+"name": "S. Jaishankar",
+"article": "S. Jaishankar"
+},
+"baldev-singh": {
+"id": "baldev-singh",
+"name": "Baldev Singh",
+"article": "Baldev Singh"
+},
+"n-gopalaswami-ayyangar": {
+"id": "n-gopalaswami-ayyangar",
+"name": "N. Gopalaswami Ayyangar",
+"article": "N. Gopalaswami Ayyangar"
+},
+"v-k-krishna-menon": {
+"id": "v-k-krishna-menon",
+"name": "V. K. Krishna Menon",
+"article": "V. K. Krishna Menon"
+},
+"k-c-pant": {
+"id": "k-c-pant",
+"name": "K. C. Pant",
+"article": "K. C. Pant"
+},
+"pramod-mahajan": {
+"id": "pramod-mahajan",
+"name": "Pramod Mahajan",
+"article": "Pramod Mahajan"
+},
+"george-fernandes": {
+"id": "george-fernandes",
+"name": "George Fernandes",
+"article": "George Fernandes"
+},
+"ganesh-vasudev-mavalankar": {
+"id": "ganesh-vasudev-mavalankar",
+"name": "Ganesh Vasudev Mavalankar",
+"article": "Ganesh Vasudev Mavalankar"
+},
+"gurdial-singh-dhillon": {
+"id": "gurdial-singh-dhillon",
+"name": "Gurdial Singh Dhillon",
+"article": "Gurdial Singh Dhillon"
+},
+"k-s-hegde": {
+"id": "k-s-hegde",
+"name": "K. S. Hegde",
+"article": "K. S. Hegde"
+},
+"rabi-ray": {
+"id": "rabi-ray",
+"name": "Rabi Ray",
+"article": "Rabi Ray"
+},
+"g-m-c-balayogi": {
+"id": "g-m-c-balayogi",
+"name": "G. M. C. Balayogi",
+"article": "G. M. C. Balayogi"
+},
+"somnath-chatterjee": {
+"id": "somnath-chatterjee",
+"name": "Somnath Chatterjee",
+"article": "Somnath Chatterjee"
+},
+"meira-kumar": {
+"id": "meira-kumar",
+"name": "Meira Kumar",
+"article": "Meira Kumar"
+},
+"sumitra-mahajan": {
+"id": "sumitra-mahajan",
+"name": "Sumitra Mahajan",
+"article": "Sumitra Mahajan"
+},
+"om-birla": {
+"id": "om-birla",
+"name": "Om Birla",
+"article": "Om Birla"
+},
+"s-v-krishnamoorthy-rao": {
+"id": "s-v-krishnamoorthy-rao",
+"name": "S. V. Krishnamoorthy Rao",
+"article": "S. V. Krishnamoorthy Rao"
+},
+"raghunath-keshav-khadilkar": {
+"id": "raghunath-keshav-khadilkar",
+"name": "Raghunath Keshav Khadilkar",
+"article": "Raghunath Keshav Khadilkar"
+},
+"george-gilbert-swell": {
+"id": "george-gilbert-swell",
+"name": "George Gilbert Swell",
+"article": "George Gilbert Swell"
+},
+"godey-murahari": {
+"id": "godey-murahari",
+"name": "Godey Murahari",
+"article": "Godey Murahari"
+},
+"g-lakshmanan": {
+"id": "g-lakshmanan",
+"name": "G. Lakshmanan",
+"article": "G. Lakshmanan"
+},
+"m-thambidurai": {
+"id": "m-thambidurai",
+"name": "M. Thambidurai",
+"article": "M. Thambidurai"
+},
+"s-mallikarjunaiah": {
+"id": "s-mallikarjunaiah",
+"name": "S. Mallikarjunaiah",
+"article": "S. Mallikarjunaiah"
+},
+"p-m-sayeed": {
+"id": "p-m-sayeed",
+"name": "P. M. Sayeed",
+"article": "P. M. Sayeed"
+},
+"charanjit-singh-atwal": {
+"id": "charanjit-singh-atwal",
+"name": "Charanjit Singh Atwal",
+"article": "Charanjit Singh Atwal"
+},
+"kariya-munda": {
+"id": "kariya-munda",
+"name": "Kariya Munda",
+"article": "Kariya Munda"
+},
+"ram-subhag-singh": {
+"id": "ram-subhag-singh",
+"name": "Ram Subhag Singh",
+"article": "Ram Subhag Singh"
+},
+"c-m-stephen": {
+"id": "c-m-stephen",
+"name": "C. M. Stephen",
+"article": "C. M. Stephen"
+},
+"sonia-gandhi": {
+"id": "sonia-gandhi",
+"name": "Sonia Gandhi",
+"article": "Sonia Gandhi"
+},
+"rahul-gandhi": {
+"id": "rahul-gandhi",
+"name": "Rahul Gandhi",
+"article": "Rahul Gandhi"
+},
+"m-s-gurupadaswamy": {
+"id": "m-s-gurupadaswamy",
+"name": "M. S. Gurupadaswamy",
+"article": "M. S. Gurupadaswamy"
+},
+"jaipal-reddy": {
+"id": "jaipal-reddy",
+"name": "Jaipal Reddy",
+"article": "Jaipal Reddy"
+},
+"mallikarjun-kharge": {
+"id": "mallikarjun-kharge",
+"name": "Mallikarjun Kharge",
+"article": "Mallikarjun Kharge"
+},
+"violet-alva": {
+"id": "violet-alva",
+"name": "Violet Alva",
+"article": "Violet Alva"
+},
+"b-d-khobragade": {
+"id": "b-d-khobragade",
+"name": "B. D. Khobragade",
+"article": "B. D. Khobragade"
+},
+"ram-niwas-mirdha": {
+"id": "ram-niwas-mirdha",
+"name": "Ram Niwas Mirdha",
+"article": "Ram Niwas Mirdha"
+},
+"shyam-lal-yadav": {
+"id": "shyam-lal-yadav",
+"name": "Shyam Lal Yadav",
+"article": "Shyam Lal Yadav"
+},
+"k-rahman-khan": {
+"id": "k-rahman-khan",
+"name": "K. Rahman Khan",
+"article": "K. Rahman Khan"
+},
+"p-j-kurien": {
+"id": "p-j-kurien",
+"name": "P. J. Kurien",
+"article": "P. J. Kurien"
+},
+"harivansh-narayan-singh": {
+"id": "harivansh-narayan-singh",
+"name": "Harivansh",
+"article": "Harivansh Narayan Singh"
+},
+"sukumar-sen-civil-servant": {
+"id": "sukumar-sen-civil-servant",
+"name": "Sukumar Sen",
+"article": "Sukumar Sen (civil servant)"
+},
+"kalyan-sundaram": {
+"id": "kalyan-sundaram",
+"name": "Kalyan Sundaram",
+"article": "Kalyan Sundaram"
+},
+"s-p-sen-verma": {
+"id": "s-p-sen-verma",
+"name": "S. P. Sen Verma",
+"article": "S. P. Sen Verma"
+},
+"nagendra-singh": {
+"id": "nagendra-singh",
+"name": "Nagendra Singh",
+"article": "Nagendra Singh"
+},
+"t-swaminathan": {
+"id": "t-swaminathan",
+"name": "T. Swaminathan",
+"article": "T. Swaminathan"
+},
+"s-l-shakdhar": {
+"id": "s-l-shakdhar",
+"name": "S. L. Shakdhar",
+"article": "S. L. Shakdhar"
+},
+"r-v-s-peri-sastri": {
+"id": "r-v-s-peri-sastri",
+"name": "R. V. S. Peri Sastri",
+"article": "R. V. S. Peri Sastri"
+},
+"t-n-seshan": {
+"id": "t-n-seshan",
+"name": "T. N. Seshan",
+"article": "T. N. Seshan"
+},
+"m-s-gill": {
+"id": "m-s-gill",
+"name": "M. S. Gill",
+"article": "M. S. Gill"
+},
+"james-michael-lyngdoh": {
+"id": "james-michael-lyngdoh",
+"name": "J. M. Lyngdoh",
+"article": "James Michael Lyngdoh"
+},
+"t-s-krishnamurthy": {
+"id": "t-s-krishnamurthy",
+"name": "T. S. Krishnamurthy",
+"article": "T. S. Krishnamurthy"
+},
+"b-b-tandon": {
+"id": "b-b-tandon",
+"name": "B. B. Tandon",
+"article": "B. B. Tandon"
+},
+"n-gopalaswami": {
+"id": "n-gopalaswami",
+"name": "N. Gopalaswami",
+"article": "N. Gopalaswami"
+},
+"navin-chawla": {
+"id": "navin-chawla",
+"name": "Navin Chawla",
+"article": "Navin Chawla"
+},
+"s-y-quraishi": {
+"id": "s-y-quraishi",
+"name": "S. Y. Quraishi",
+"article": "S. Y. Quraishi"
+},
+"v-s-sampath": {
+"id": "v-s-sampath",
+"name": "V. S. Sampath",
+"article": "V. S. Sampath"
+},
+"harishankar-brahma": {
+"id": "harishankar-brahma",
+"name": "Harishankar Brahma",
+"article": "Harishankar Brahma"
+},
+"syed-nasim-ahmad-zaidi": {
+"id": "syed-nasim-ahmad-zaidi",
+"name": "Syed Nasim Ahmad Zaidi",
+"article": "Syed Nasim Ahmad Zaidi"
+},
+"achal-kumar-jyoti": {
+"id": "achal-kumar-jyoti",
+"name": "Achal Kumar Jyoti",
+"article": "Achal Kumar Jyoti"
+},
+"om-prakash-rawat": {
+"id": "om-prakash-rawat",
+"name": "Om Prakash Rawat",
+"article": "Om Prakash Rawat"
+},
+"sunil-arora": {
+"id": "sunil-arora",
+"name": "Sunil Arora",
+"article": "Sunil Arora"
+},
+"sushil-chandra": {
+"id": "sushil-chandra",
+"name": "Sushil Chandra",
+"article": "Sushil Chandra"
+},
+"rajiv-kumar-civil-servant": {
+"id": "rajiv-kumar-civil-servant",
+"name": "Rajiv Kumar",
+"article": "Rajiv Kumar (civil servant)"
+},
+"gyanesh-kumar": {
+"id": "gyanesh-kumar",
+"name": "Gyanesh Kumar",
+"article": "Gyanesh Kumar"
+},
+"h-j-kania": {
+"id": "h-j-kania",
+"name": "H. J. Kania",
+"article": "H. J. Kania"
+},
+"m-patanjali-sastri": {
+"id": "m-patanjali-sastri",
+"name": "M. Patanjali Sastri",
+"article": "M. Patanjali Sastri"
+},
+"bijan-kumar-mukherjea": {
+"id": "bijan-kumar-mukherjea",
+"name": "Bijan Kumar Mukherjea",
+"article": "Bijan Kumar Mukherjea"
+},
+"sudhi-ranjan-das": {
+"id": "sudhi-ranjan-das",
+"name": "Sudhi Ranjan Das",
+"article": "Sudhi Ranjan Das"
+},
+"bhuvaneshwar-prasad-sinha": {
+"id": "bhuvaneshwar-prasad-sinha",
+"name": "Bhuvaneshwar Prasad Sinha",
+"article": "Bhuvaneshwar Prasad Sinha"
+},
+"p-b-gajendragadkar": {
+"id": "p-b-gajendragadkar",
+"name": "P. B. Gajendragadkar",
+"article": "P. B. Gajendragadkar"
+},
+"amal-kumar-sarkar": {
+"id": "amal-kumar-sarkar",
+"name": "Amal Kumar Sarkar",
+"article": "Amal Kumar Sarkar"
+},
+"koka-subba-rao": {
+"id": "koka-subba-rao",
+"name": "Koka Subba Rao",
+"article": "Koka Subba Rao"
+},
+"kailas-nath-wanchoo": {
+"id": "kailas-nath-wanchoo",
+"name": "Kailas Nath Wanchoo",
+"article": "Kailas Nath Wanchoo"
+},
+"jayantilal-chhotalal-shah": {
+"id": "jayantilal-chhotalal-shah",
+"name": "Jayantilal Chhotalal Shah",
+"article": "Jayantilal Chhotalal Shah"
+},
+"s-m-sikri": {
+"id": "s-m-sikri",
+"name": "S. M. Sikri",
+"article": ""
+},
+"a-n-ray": {
+"id": "a-n-ray",
+"name": "A. N. Ray",
+"article": "A. N. Ray"
+},
+"mirza-hameedullah-beg": {
+"id": "mirza-hameedullah-beg",
+"name": "Mirza Hameedullah Beg",
+"article": "Mirza Hameedullah Beg"
+},
+"y-v-chandrachud": {
+"id": "y-v-chandrachud",
+"name": "Y. V. Chandrachud",
+"article": "Y. V. Chandrachud"
+},
+"r-s-pathak": {
+"id": "r-s-pathak",
+"name": "R. S. Pathak",
+"article": ""
+},
+"e-s-venkataramiah": {
+"id": "e-s-venkataramiah",
+"name": "E. S. Venkataramiah",
+"article": "E. S. Venkataramiah"
+},
+"sabyasachi-mukharji": {
+"id": "sabyasachi-mukharji",
+"name": "Sabyasachi Mukharji",
+"article": "Sabyasachi Mukharji"
+},
+"kamal-narain-singh": {
+"id": "kamal-narain-singh",
+"name": "Kamal Narain Singh",
+"article": "Kamal Narain Singh"
+},
+"m-h-kania": {
+"id": "m-h-kania",
+"name": "M. H. Kania",
+"article": "M. H. Kania"
+},
+"lalit-mohan-sharma": {
+"id": "lalit-mohan-sharma",
+"name": "Lalit Mohan Sharma",
+"article": "Lalit Mohan Sharma"
+},
+"m-n-venkatachaliah": {
+"id": "m-n-venkatachaliah",
+"name": "M. N. Venkatachaliah",
+"article": "M. N. Venkatachaliah"
+},
+"aziz-mushabber-ahmadi": {
+"id": "aziz-mushabber-ahmadi",
+"name": "Aziz Mushabber Ahmadi",
+"article": "Aziz Mushabber Ahmadi"
+},
+"madan-mohan-punchhi": {
+"id": "madan-mohan-punchhi",
+"name": "Madan Mohan Punchhi",
+"article": "Madan Mohan Punchhi"
+},
+"adarsh-sein-anand": {
+"id": "adarsh-sein-anand",
+"name": "Adarsh Sein Anand",
+"article": "Adarsh Sein Anand"
+},
+"sam-piroj-bharucha": {
+"id": "sam-piroj-bharucha",
+"name": "Sam Piroj Bharucha",
+"article": "Sam Piroj Bharucha"
+},
+"bhupinder-nath-kirpal": {
+"id": "bhupinder-nath-kirpal",
+"name": "Bhupinder Nath Kirpal",
+"article": "Bhupinder Nath Kirpal"
+},
+"gopal-ballav-pattanaik": {
+"id": "gopal-ballav-pattanaik",
+"name": "Gopal Ballav Pattanaik",
+"article": "Gopal Ballav Pattanaik"
+},
+"v-n-khare": {
+"id": "v-n-khare",
+"name": "V. N. Khare",
+"article": "V. N. Khare"
+},
+"s-rajendra-babu": {
+"id": "s-rajendra-babu",
+"name": "S. Rajendra Babu",
+"article": "S. Rajendra Babu"
+},
+"ramesh-chandra-lahoti": {
+"id": "ramesh-chandra-lahoti",
+"name": "Ramesh Chandra Lahoti",
+"article": "Ramesh Chandra Lahoti"
+},
+"yogesh-kumar-sabharwal": {
+"id": "yogesh-kumar-sabharwal",
+"name": "Yogesh Kumar Sabharwal",
+"article": "Yogesh Kumar Sabharwal"
+},
+"s-h-kapadia": {
+"id": "s-h-kapadia",
+"name": "S. H. Kapadia",
+"article": "S. H. Kapadia"
+},
+"altamas-kabir": {
+"id": "altamas-kabir",
+"name": "Altamas Kabir",
+"article": "Altamas Kabir"
+},
+"p-sathasivam": {
+"id": "p-sathasivam",
+"name": "P. Sathasivam",
+"article": "P. Sathasivam"
+},
+"rajendra-mal-lodha": {
+"id": "rajendra-mal-lodha",
+"name": "Rajendra Mal Lodha",
+"article": "Rajendra Mal Lodha"
+},
+"h-l-dattu": {
+"id": "h-l-dattu",
+"name": "H. L. Dattu",
+"article": "H. L. Dattu"
+},
+"t-s-thakur": {
+"id": "t-s-thakur",
+"name": "T. S. Thakur",
+"article": "T. S. Thakur"
+},
+"jagdish-singh-khehar": {
+"id": "jagdish-singh-khehar",
+"name": "Jagdish Singh Khehar",
+"article": "Jagdish Singh Khehar"
+},
+"dipak-misra": {
+"id": "dipak-misra",
+"name": "Dipak Misra",
+"article": "Dipak Misra"
+},
+"ranjan-gogoi": {
+"id": "ranjan-gogoi",
+"name": "Ranjan Gogoi",
+"article": "Ranjan Gogoi"
+},
+"sharad-bobde": {
+"id": "sharad-bobde",
+"name": "Sharad Bobde",
+"article": "Sharad Bobde"
+},
+"n-v-ramana": {
+"id": "n-v-ramana",
+"name": "N. V. Ramana",
+"article": "N. V. Ramana"
+},
+"uday-umesh-lalit": {
+"id": "uday-umesh-lalit",
+"name": "Uday Umesh Lalit",
+"article": "Uday Umesh Lalit"
+},
+"dhananjaya-y-chandrachud": {
+"id": "dhananjaya-y-chandrachud",
+"name": "Dhananjaya Y. Chandrachud",
+"article": "Dhananjaya Y. Chandrachud"
+},
+"sanjiv-khanna": {
+"id": "sanjiv-khanna",
+"name": "Sanjiv Khanna",
+"article": "Sanjiv Khanna"
+},
+"b-r-gavai": {
+"id": "b-r-gavai",
+"name": "B. R. Gavai",
+"article": "B. R. Gavai"
+},
+"surya-kant": {
+"id": "surya-kant",
+"name": "Surya Kant",
+"article": "Surya Kant"
+},
+"m-c-setalvad": {
+"id": "m-c-setalvad",
+"name": "M. C. Setalvad",
+"article": "M. C. Setalvad"
+},
+"c-k-daphtary": {
+"id": "c-k-daphtary",
+"name": "C. K. Daphtary",
+"article": "C. K. Daphtary"
+},
+"niren-de": {
+"id": "niren-de",
+"name": "Niren De",
+"article": "Niren De"
+},
+"s-v-gupte": {
+"id": "s-v-gupte",
+"name": "S. V. Gupte",
+"article": ""
+},
+"lal-narayan-sinha": {
+"id": "lal-narayan-sinha",
+"name": "Lal Narayan Sinha",
+"article": "Lal Narayan Sinha"
+},
+"k-parasaran": {
+"id": "k-parasaran",
+"name": "K. Parasaran",
+"article": "K. Parasaran"
+},
+"soli-sorabjee": {
+"id": "soli-sorabjee",
+"name": "Soli Sorabjee",
+"article": "Soli Sorabjee"
+},
+"g-ramaswamy": {
+"id": "g-ramaswamy",
+"name": "G. Ramaswamy",
+"article": ""
+},
+"milon-k-banerji": {
+"id": "milon-k-banerji",
+"name": "Milon K. Banerji",
+"article": "Milon K. Banerji"
+},
+"ashok-desai": {
+"id": "ashok-desai",
+"name": "Ashok Desai",
+"article": "Ashok Desai"
+},
+"goolam-essaji-vahanvati": {
+"id": "goolam-essaji-vahanvati",
+"name": "Goolam Essaji Vahanvati",
+"article": "Goolam Essaji Vahanvati"
+},
+"mukul-rohatgi": {
+"id": "mukul-rohatgi",
+"name": "Mukul Rohatgi",
+"article": "Mukul Rohatgi"
+},
+"k-k-venugopal": {
+"id": "k-k-venugopal",
+"name": "K. K. Venugopal",
+"article": "K. K. Venugopal"
+},
+"r-venkataramani": {
+"id": "r-venkataramani",
+"name": "R. Venkataramani",
+"article": "R. Venkataramani"
+},
+"lord-mountbatten": {
+"id": "lord-mountbatten",
+"name": "Lord Mountbatten",
+"article": "Lord Mountbatten"
+},
+"tirath-singh-oberoi": {
+"id": "tirath-singh-oberoi",
+"name": "Tirath Singh Oberoi",
+"article": ""
+},
+"ishwari-prasad-gupta": {
+"id": "ishwari-prasad-gupta",
+"name": "Ishwari Prasad Gupta",
+"article": ""
+},
+"ram-kapse": {
+"id": "ram-kapse",
+"name": "Ram Kapse",
+"article": "Ram Kapse"
+},
+"devendra-kumar-joshi": {
+"id": "devendra-kumar-joshi",
+"name": "Devendra Kumar Joshi",
+"article": "Devendra Kumar Joshi"
+},
+"dinesh-sharma": {
+"id": "dinesh-sharma",
+"name": "Dinesh Sharma",
+"article": "Dinesh Sharma (politician)"
+},
+"u-r-panicker": {
+"id": "u-r-panicker",
+"name": "U. R. Panicker",
+"article": ""
+},
+"s-mony": {
+"id": "s-mony",
+"name": "S. Mony",
+"article": ""
+},
+"c-k-balakrishna-nair": {
+"id": "c-k-balakrishna-nair",
+"name": "C. K. Balakrishna Nair",
+"article": ""
+},
+"m-ramunni": {
+"id": "m-ramunni",
+"name": "M. Ramunni",
+"article": ""
+},
+"c-h-naire": {
+"id": "c-h-naire",
+"name": "C. H. Naire",
+"article": ""
+},
+"k-d-menon": {
+"id": "k-d-menon",
+"name": "K. D. Menon",
+"article": ""
+},
+"w-shaiza": {
+"id": "w-shaiza",
+"name": "W. Shaiza",
+"article": ""
+},
+"m-c-verma": {
+"id": "m-c-verma",
+"name": "M. C. Verma",
+"article": ""
+},
+"s-d-lakhar": {
+"id": "s-d-lakhar",
+"name": "S. D. Lakhar",
+"article": ""
+},
+"p-m-nair": {
+"id": "p-m-nair",
+"name": "P. M. Nair",
+"article": ""
+},
+"pradip-mehra": {
+"id": "pradip-mehra",
+"name": "Pradip Mehra",
+"article": ""
+},
+"omesh-saigal": {
+"id": "omesh-saigal",
+"name": "Omesh Saigal",
+"article": ""
+},
+"j-sagar": {
+"id": "j-sagar",
+"name": "J. Sagar",
+"article": ""
+},
+"wajahat-habibullah": {
+"id": "wajahat-habibullah",
+"name": "Wajahat Habibullah",
+"article": "Wajahat Habibullah"
+},
+"pradip-singh": {
+"id": "pradip-singh",
+"name": "Pradip Singh",
+"article": ""
+},
+"g-s-chima": {
+"id": "g-s-chima",
+"name": "G. S. Chima",
+"article": ""
+},
+"rajeev-talwar": {
+"id": "rajeev-talwar",
+"name": "Rajeev Talwar",
+"article": ""
+},
+"chaman-lal": {
+"id": "chaman-lal",
+"name": "Chaman Lal",
+"article": ""
+},
+"k-s-mehra": {
+"id": "k-s-mehra",
+"name": "K. S. Mehra",
+"article": ""
+},
+"s-p-singh": {
+"id": "s-p-singh",
+"name": "S. P. Singh",
+"article": ""
+},
+"parimal-rai": {
+"id": "parimal-rai",
+"name": "Parimal Rai",
+"article": ""
+},
+"rajendra-kumar": {
+"id": "rajendra-kumar",
+"name": "Rajendra Kumar",
+"article": ""
+},
+"b-v-selvaraj": {
+"id": "b-v-selvaraj",
+"name": "B. V. Selvaraj",
+"article": ""
+},
+"j-k-dadoo": {
+"id": "j-k-dadoo",
+"name": "J. K. Dadoo",
+"article": ""
+},
+"amar-nath": {
+"id": "amar-nath",
+"name": "Amar Nath",
+"article": ""
+},
+"h-rajesh-prasad": {
+"id": "h-rajesh-prasad",
+"name": "H. Rajesh Prasad",
+"article": ""
+},
+"vijay-kumar": {
+"id": "vijay-kumar",
+"name": "Vijay Kumar (administrator)",
+"article": ""
+},
+"farooq-khan": {
+"id": "farooq-khan",
+"name": "Farooq Khan",
+"article": ""
+},
+"mihir-vardhan": {
+"id": "mihir-vardhan",
+"name": "Mihir Vardhan",
+"article": ""
+},
+"dineshwar-sharma": {
+"id": "dineshwar-sharma",
+"name": "Dineshwar Sharma",
+"article": "Dineshwar Sharma"
+},
+"d-k-shivakumar": {
+"id": "d-k-shivakumar",
+"name": "D. K. Shivakumar",
+"article": "D. K. Shivakumar"
+},
+"v-d-satheesan": {
+"id": "v-d-satheesan",
+"name": "V. D. Satheesan",
+"article": "V. D. Satheesan"
+},
+"sudha-yadav": {
+"id": "sudha-yadav",
+"name": "Sudha Yadav",
+"article": "Sudha Yadav"
+},
+"braj-mohan-ram": {
+"id": "braj-mohan-ram",
+"name": "Braj Mohan Ram",
+"article": "Braj Mohan Ram"
+},
+"dushyant-kumar-gautam": {
+"id": "dushyant-kumar-gautam",
+"name": "Dushyant Kumar Gautam",
+"article": "Dushyant Kumar Gautam"
+},
+"dhal-singh-bisen": {
+"id": "dhal-singh-bisen",
+"name": "Dhal Singh Bisen",
+"article": "Dhal Singh Bisen"
+}
+}

@@ -1,0 +1,19 @@
+.chamber .stage svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chamber circle { transition: fill .5s ease, transform .5s ease, opacity .2s; }
+.chamber .yr { font-family: var(--cond); font-stretch: 76%; font-weight: 700; font-size: 29px; fill: currentColor; letter-spacing: -.02em; }
+.chamber .sub { font-family: var(--cond); font-weight: 500; font-size: 6.6px; fill: currentColor; opacity: .8; }
+.chamber .ctl { display: flex; align-items: flex-start; gap: .9rem; margin-top: 1rem; }
+.chamber .ctl > button { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 0; background: var(--gold-light); color: var(--midnight); cursor: pointer; display: grid; place-items: center; }
+.chamber .ctl > button svg { width: 1.1rem; fill: currentColor; }
+.chamber .ctl > button:hover { background: #fff; }
+.chamber .track { flex: 1; min-width: 0; padding-top: .35rem; }
+.chamber input[type=range] { width: 100%; margin: 0; accent-color: var(--gold-light); height: 1.6rem; cursor: pointer; }
+.chamber .ticks { display: flex; justify-content: space-between; margin-inline: -.35rem; }
+.chamber .ticks button { background: none; border: 0; padding: .15rem 0 .3rem; width: 2rem; text-align: center; font-family: var(--cond); font-stretch: 80%; font-size: .9rem; font-weight: 500; color: inherit; opacity: .72; cursor: pointer; font-variant-numeric: lining-nums; }
+.chamber .ticks button.on { opacity: 1; color: var(--gold-light); font-weight: 700; }
+.chamber .leg { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; font-size: 1rem; line-height: 1.4; min-height: 3.2rem; }
+.chamber .leg li { display: inline-flex; align-items: center; cursor: default; }
+.chamber .leg i { width: .72rem; height: .72rem; border-radius: 50%; margin-right: .5rem; box-shadow: 0 0 0 1px rgb(255 255 255 / .25); }
+.chamber .leg b { font-family: var(--cond); font-weight: 650; margin-left: .5rem; font-variant-numeric: tabular-nums lining-nums; }
+.chamber .say { margin: .8rem 0 0; font-size: 1.0625rem; line-height: 1.5; min-height: 4.6em; }
+@media (max-width: 40rem) { .chamber .ticks button:nth-child(even) { visibility: hidden; } .chamber .ticks { margin-inline: -.6rem; } }

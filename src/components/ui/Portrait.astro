@@ -1,0 +1,24 @@
+---
+/** A licensed portrait, or the person's initials when no freely licensed photograph was found. */
+import { person, hasImage, image } from '@/lib/data';
+interface Props { id: string; size?: 's' | 'm' | 'l'; credit?: boolean; eager?: boolean }
+const { id, size = 'm', credit = false, eager = false } = Astro.props;
+const p = person(id);
+const im = p.img && hasImage('p-' + id) ? image('p-' + id) : null;
+const initials = p.name.replace(/\(.*\)/, '').split(/[\s.]+/).filter(Boolean).map((w) => w[0]).filter((c) => /[A-Z]/i.test(c)).slice(0, 3).join('');
+---
+<figure class:list={['po', size]}>
+  {im ? <img src={im.src} alt={`Portrait of ${p.name}`} width="400" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <span class="mono" role="img" aria-label={`${p.name}. No freely licensed photograph found`}>{initials}</span>}
+  {credit && (im
+    ? <figcaption class="label">{/stamp/i.test(im.file) ? 'Portrait on a postage stamp' : 'Photograph'}: {im.artist || 'author not recorded'}{im.date ? `, ${im.date.replace(/^\s*(\d{4}-\d\d-\d\d).*$/, '$1')}` : ''}. <a href={im.page}>{im.licence}</a></figcaption>
+    : <figcaption class="label">No freely licensed photograph found.</figcaption>)}
+</figure>
+<style>
+  .po { margin: 0; }
+  img, .mono { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; background: var(--parchment-deep); }
+  img { filter: saturate(.85) contrast(1.02); }
+  .mono { display: grid; place-items: center; font-family: var(--serif); font-size: 2.6rem; color: var(--gold-text); box-shadow: inset 0 0 0 .55rem var(--parchment-deep), inset 0 0 0 calc(.55rem + 1px) color-mix(in srgb, var(--gold) 55%, transparent); }
+  .s .mono { font-size: 1.1rem; }
+  .l .mono { font-size: 4.5rem; }
+  figcaption { margin-top: .5rem; overflow-wrap: anywhere; }
+</style>

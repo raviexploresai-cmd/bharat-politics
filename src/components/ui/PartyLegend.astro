@@ -1,0 +1,9 @@
+---
+import { party } from '@/lib/data';
+interface Props { ids: string[]; rule?: boolean }
+const { ids, rule = false } = Astro.props;
+---
+<ul class="pl">{ids.map((i) => <li><i class="swatch" style={`--c:${party(i).color}`}></i>{party(i).name}</li>)}{rule && <li><i class="swatch hatch"></i>President's Rule or Governor's rule</li>}</ul>
+<style>
+  .pl { list-style: none; padding: 0; margin: .8rem 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; font-size: 1rem; }
+</style>

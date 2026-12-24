@@ -1,0 +1,104 @@
+---
+import Logo from './Logo.astro';
+import { groups, about } from '@/lib/nav';
+const path = Astro.url.pathname;
+const on = (items: { href: string }[]) => items.some((i) => path.startsWith(i.href));
+---
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Bharat Politics, home"><Logo /><span>Bharat Politics</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="lines" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      {groups.map((g) => (
+        <details name="site-menu" class="grp">
+          <summary class:list={{ on: on(g.items) }}>{g.title}</summary>
+          <div class="panel">
+            <ul>
+              {g.items.map((i) => (
+                <li><a href={i.href} aria-current={path === i.href ? 'page' : undefined}><b>{i.title}</b><span>{i.about}</span></a></li>
+              ))}
+            </ul>
+          </div>
+        </details>
+      ))}
+      <a class="plain" href={about[0].href} aria-current={path.startsWith('/about/') ? 'page' : undefined}>About</a>
+    </nav>
+    <a class="search" href="/search/" data-search><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg><span>Search</span></a>
+  </div>
+</header>
+<noscript><style>#site-nav { display: flex !important; }.menu-btn { display: none !important; }</style></noscript>
+<script>
+  const head = document.querySelector<HTMLElement>('.site-head')!;
+  const btn = head.querySelector<HTMLButtonElement>('.menu-btn')!;
+  const nav = head.querySelector<HTMLElement>('#site-nav')!;
+  const groups = [...nav.querySelectorAll('details')];
+  const wide = matchMedia('(min-width: 70rem)');
+  const close = () => groups.forEach((d) => (d.open = false));
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('open', open);
+    document.documentElement.classList.toggle('nav-open', open);
+  });
+  document.addEventListener('click', (e) => { if (wide.matches && !nav.contains(e.target as Node)) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const d = groups.find((g) => g.open);
+    if (d) { d.open = false; d.querySelector('summary')!.focus(); }
+    else if (nav.classList.contains('open')) { btn.click(); btn.focus(); }
+  });
+  // With a mouse, panels follow the pointer once one of them is open.
+  groups.forEach((d) => d.addEventListener('pointerenter', (e) => { if (wide.matches && e.pointerType === 'mouse' && groups.some((g) => g.open && g !== d)) d.open = true; }));
+</script>
+<style>
+  .site-head { background: var(--midnight); color: var(--on-dark); position: relative; z-index: 50; border-bottom: 3px double var(--gold); }
+  .bar { display: flex; align-items: center; gap: 1.5rem; min-height: 4.5rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--on-dark); text-decoration: none; font-family: var(--serif); font-weight: 500; font-size: 1.5rem; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+  .brand span { padding-top: .22em; }
+  .brand :global(.logo) { width: 2.9rem; color: var(--gold-light); }
+  .brand:hover { color: #fff; }
+  nav { display: flex; align-items: stretch; margin-left: auto; align-self: stretch; }
+  .grp { display: flex; }
+  summary, .plain { display: flex; align-items: center; list-style: none; cursor: pointer; padding: .3rem .72rem 0; font-family: var(--cond); font-stretch: 92%; font-weight: 550; font-size: 1.0625rem; color: var(--on-dark); text-decoration: none; white-space: nowrap; border-bottom: 3px solid transparent; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover, .plain:hover { color: var(--gold-light); }
+  summary.on, .plain[aria-current] { border-bottom-color: var(--gold-light); }
+  .grp[open] > summary { background: var(--parchment); color: var(--ink); border-bottom-color: var(--parchment); }
+  .panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--parchment); color: var(--ink); border-bottom: 3px double var(--gold); box-shadow: 0 24px 40px -24px rgb(14 18 48 / .5); }
+  .panel ul { list-style: none; margin: 0 auto; max-width: calc(var(--wrap) + 2 * var(--gut)); padding: 1.8rem var(--gut) 2rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; }
+  .panel a { display: block; color: var(--ink); text-decoration: none; border-top: 1.5px solid var(--rule-strong); padding-top: .8rem; height: 100%; }
+  .panel b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.3rem; line-height: 1.15; margin-bottom: .3rem; }
+  .panel span { font-size: .98rem; line-height: 1.4; color: var(--ink-2); display: block; }
+  .panel a:hover { border-top-color: var(--terracotta); }
+  .panel a:hover b { color: var(--terracotta); }
+  .search { display: inline-flex; align-items: center; gap: .5rem; color: var(--on-dark); text-decoration: none; font-family: var(--cond); font-weight: 550; border: 1.5px solid var(--on-dark-3); border-radius: 3px; padding: .5rem .85rem .42rem; line-height: 1.2; }
+  .search svg { width: 1.05rem; height: 1.05rem; margin-top: -.15rem; }
+  .search:hover { border-color: var(--gold-light); color: var(--gold-light); }
+  .menu-btn { display: none; }
+
+  @media (max-width: 69.99rem) {
+    .bar { min-height: 4rem; gap: .7rem; flex-wrap: wrap; }
+    .menu-btn { display: inline-flex; align-items: center; gap: .55rem; margin-left: auto; background: none; border: 1.5px solid var(--on-dark-3); border-radius: 3px; color: var(--on-dark); font-family: var(--cond); font-weight: 550; padding: .55rem .8rem .45rem; line-height: 1.2; min-height: 2.75rem; }
+    .search { min-height: 2.75rem; order: 1; }
+    .menu-btn { order: 2; margin-left: 0; }
+    .brand { margin-right: auto; }
+    .lines, .lines::before, .lines::after { display: block; width: 1.1rem; height: 2px; background: currentColor; position: relative; }
+    .lines::before, .lines::after { content: ''; position: absolute; top: -6px; }
+    .lines::after { top: 6px; }
+    nav { display: none; order: 3; flex-direction: column; width: 100%; margin: 0; padding-bottom: 1.2rem; }
+    nav.open { display: flex; }
+    .grp { display: block; border-top: 1px solid var(--midnight-3); }
+    summary, .plain { padding: .95rem .1rem .8rem; font-size: 1.2rem; border-bottom: 0; }
+    summary::after { content: ''; margin-left: auto; width: .6rem; height: .6rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-3px, -3px); }
+    .grp[open] > summary { background: none; color: var(--gold-light); }
+    .grp[open] > summary::after { transform: rotate(-135deg) translate(-3px, -3px); }
+    .plain { border-top: 1px solid var(--midnight-3); }
+    .panel { position: static; background: none; color: var(--on-dark); border: 0; box-shadow: none; }
+    .panel ul { display: block; padding: 0 0 .8rem .1rem; }
+    .panel a { color: var(--on-dark); border-top: 0; padding: .55rem 0 .55rem 1rem; border-left: 2px solid var(--gold); }
+    .panel b { font-size: 1.15rem; margin: 0; }
+    .panel span { color: var(--on-dark-2); }
+    .panel a:hover b { color: var(--gold-light); }
+  }
+  @media (max-width: 30rem) { .search span { display: none; } .search { padding-inline: .75rem; } .brand { font-size: 1.28rem; gap: .5rem; } .brand :global(.logo) { width: 2.4rem; } }
+</style>

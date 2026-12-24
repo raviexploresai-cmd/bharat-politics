@@ -1,0 +1,13 @@
+---
+import { party } from '@/lib/data';
+interface Props { id: string; full?: boolean; link?: boolean }
+const { id, full = false, link = true } = Astro.props;
+const p = party(id);
+const text = full ? p.name : p.abbr || p.name;
+const live = link && !p.auto;
+---
+<span class="pt"><i class="swatch" style={`--c:${p.color}`}></i>{live ? <a href={`/parties/${id}/`} title={full ? undefined : p.name}>{text}</a> : <span title={full ? undefined : p.name}>{text}</span>}</span>
+<style>
+  .pt { white-space: nowrap; }
+  .pt a { color: inherit; text-decoration-color: var(--rule-strong); }
+</style>

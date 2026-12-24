@@ -1,0 +1,75 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import PartyLegend from '@/components/ui/PartyLegend.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { getCollection } from 'astro:content';
+import { terms, person, party, VERIFIED, TODAY } from '@/lib/data';
+import { span, partyColor, lifespan } from '@/lib/people';
+import { fmtDate, days, geLabel, duration } from '@/lib/format';
+
+const ts = terms('prime-minister');
+const bios = new Map((await getCollection('people')).map((e) => [e.id, e.data]));
+const ids = [...new Set(ts.map((t) => t.person))];
+const total = (id: string) => ts.filter((t) => t.person === id).reduce((a, t) => a + days(t.start, t.end ?? TODAY), 0);
+const rows = ids.map((id) => ({ id, ts: ts.filter((t) => t.person === id), d: total(id), bio: bios.get(id) }));
+const max = Math.max(...rows.map((r) => r.d));
+const yd = (n: number) => { const y = Math.floor(n / 365.25), d = Math.round(n - y * 365.25); return y ? `${y} years, ${d} days` : `${d} days`; };
+const LAST: Record<string, string> = { 'jawaharlal-nehru': 'Nehru', 'gulzarilal-nanda': 'Nanda', 'lal-bahadur-shastri': 'Shastri', 'indira-gandhi': 'Indira Gandhi', 'morarji-desai': 'Desai', 'charan-singh': 'C. Singh', 'rajiv-gandhi': 'Rajiv Gandhi', 'v-p-singh': 'V. P. Singh', 'chandra-shekhar': 'C. Shekhar', 'p-v-narasimha-rao': 'Rao', 'atal-bihari-vajpayee': 'Vajpayee', 'h-d-deve-gowda': 'Gowda', 'inder-kumar-gujral': 'Gujral', 'manmohan-singh': 'Manmohan Singh', 'narendra-modi': 'Modi' };
+const parties = [...new Set(ts.flatMap((t) => t.party ?? []))];
+---
+<Base title="Prime Ministers of India" description="Every Prime Minister since 1947, with dates, parties, the elections behind each term, how each term ended, and a sourced biography." kind="People" aliases={['PM of India', 'list of prime ministers']} weight={4}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Prime Ministers of India', itemListElement: ids.map((id, i) => ({ '@type': 'ListItem', position: i + 1, name: person(id).name, url: new URL(`/people/${id}/`, Astro.site).href })) }}>
+  <PageHead title="Prime Ministers" lead="Fourteen people have been chosen to lead the Union government since 1947. A fifteenth, Gulzarilal Nanda, held the office twice for thirteen days while a successor was found." crumbs={[{ title: 'People and parties' }, { title: 'Prime Ministers' }]} />
+  <div class="wrap">
+    <section class="rib">
+      <Ribbon rows={[{ bars: ts.map((t) => ({ start: t.start, end: t.end, color: partyColor(t), title: person(t.person).name, text: LAST[t.person], href: `#${t.person}` })) }]} height="3.4rem" min={3.2} />
+      <PartyLegend ids={parties} />
+    </section>
+
+    <ol class="pms">
+      {rows.map((r) => (
+        <li id={r.id}>
+          <a class="ph" href={`/people/${r.id}/`} tabindex="-1" aria-hidden="true"><Portrait id={r.id} /></a>
+          <div class="tx">
+            <h2><a href={`/people/${r.id}/`}>{person(r.id).name}</a></h2>
+            <p class="label">{lifespan(r.id)}</p>
+            <p class="sum">{r.bio?.summary}</p>
+            <ul class="tt">
+              {r.ts.map((t) => (
+                <li><span class="year">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</span>
+                  <span class="m">{t.party?.map((p) => <PartyTag id={p} />)} {t.acting ? 'acting, ' : ''}{span(t)}{t.asm?.length ? <>. Won in {t.asm.map((y, i) => <>{i > 0 && ', '}<a href={`/elections/general/${y}/`}>{geLabel(y)}</a></>)}</> : ''}</span>
+                  {t.exit && <span class="x">{t.exit}</span>}</li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <section class="sec">
+      <h2>Time in office</h2>
+      <p class="intro">All terms added together, up to {fmtDate(TODAY)}. Time as caretaker is included.</p>
+      <table class="data"><caption class="sr">Total time in office</caption><thead><tr><th scope="col">Prime Minister</th><th scope="col"><span class="sr">Bar</span></th><th scope="col" class="r">Total</th></tr></thead>
+        <tbody>{[...rows].sort((a, b) => b.d - a.d).map((r) => <tr><th scope="row"><a href={`/people/${r.id}/`}>{person(r.id).name}</a></th><td class="b"><i style={`width:${(100 * r.d) / max}%;background:${partyColor(r.ts[0])}`}></i></td><td class="r">{yd(r.d)}</td></tr>)}</tbody></table>
+    </section>
+    <Sources cites={['w:List of prime ministers of India', 'w:Lok Sabha']} verified={VERIFIED} extra="Each biography has its own sources." />
+  </div>
+</Base>
+<style>
+  .rib { padding-top: 2.6rem; }
+  .pms { list-style: none; padding: 0; margin: 3.5rem 0 0; border-top: 3px double var(--gold); }
+  .pms > li { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 1.4rem 2.6rem; padding: 2rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  h2 a { color: var(--ink); text-decoration: none; } h2 a:hover { color: var(--terracotta); text-decoration: underline; }
+  .tx > .label { margin: .35rem 0 .7rem; font-size: 1rem; }
+  .sum { max-width: 44rem; font-size: 1.15rem; line-height: 1.55; }
+  .tt { list-style: none; padding: 0; margin: 1rem 0 0; }
+  .tt li { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 0 1.5rem; padding: .5rem 0; border-top: 1px solid var(--rule); font-size: 1rem; line-height: 1.45; }
+  .tt .year { color: var(--indigo); font-size: 1.05rem; } .x { grid-column: 2; color: var(--ink-2); }
+  .sec { padding-top: var(--sec); max-width: 56rem; } .intro { margin: .6rem 0 1rem; }
+  .b { width: 48%; } .b i { display: block; height: .72rem; border-radius: 0 3px 3px 0; margin-top: .25rem; min-width: 2px; }
+  @media (max-width: 48rem) { .pms > li { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem 1.1rem; } .tt li { grid-template-columns: 1fr; } .x { grid-column: 1; } h2 { font-size: 1.6rem; } .sum { font-size: 1.0625rem; } .b { width: 30%; } }
+</style>

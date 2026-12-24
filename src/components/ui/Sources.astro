@@ -1,0 +1,42 @@
+---
+import { source, KIND, type Source } from '@/lib/sources';
+import { fmtDate } from '@/lib/format';
+interface Props { cites: string[]; further?: string[]; verified: string; extra?: string }
+const { cites, further = [], verified, extra } = Astro.props;
+const list = cites.map(source);
+const more = further.filter((f) => !cites.includes(f)).map(source);
+const host = (u?: string) => (u ? new URL(u).hostname.replace(/^www\./, '') : '');
+const when = (d?: string) => (d ? (/^\d{4}(-\d\d)*$/.test(d) ? fmtDate(d) : d) : '');
+const tail = (s: Source) => [KIND[s.kind] ?? s.kind, s.url && s.kind !== 'encyclopedia' ? host(s.url) : '', s.accessed ? `read ${fmtDate(s.accessed)}` : ''].filter(Boolean).join(', ') + (s.note ? `. ${s.note}` : '');
+---
+<section class="src" aria-labelledby="sources" data-pagefind-ignore>
+  <h2 id="sources">Sources consulted</h2>
+  <p class="label">Last checked {fmtDate(verified)}. Numbers match the references in the text. {extra}</p>
+  <ol class="srclist">
+    {list.map((s, i) => (
+      <li id={`s${i + 1}`}>
+        {s.author && `${s.author}, `}{s.url ? <a href={s.url}>{s.title}</a> : <cite>{s.title}</cite>}{s.publisher && `. ${s.publisher}`}{s.date && `, ${when(s.date)}`}.
+        <span class="label">{tail(s)}</span>
+      </li>
+    ))}
+  </ol>
+  {more.length > 0 && (
+    <>
+      <h3>Further reading and primary records</h3>
+      <ul class="srclist plain">
+        {more.map((s) => (
+          <li>{s.author && `${s.author}, `}{s.url ? <a href={s.url}>{s.title}</a> : <cite>{s.title}</cite>}{s.publisher && `. ${s.publisher}`}{s.date && `, ${when(s.date)}`}. <span class="label">{tail(s)}</span></li>
+        ))}
+      </ul>
+    </>
+  )}
+</section>
+<style>
+  .src { margin-top: 3.5rem; max-width: 46rem; }
+  h2 { font-size: var(--step-3); }
+  h3 { margin: 2rem 0 .6rem; font-size: 1.3rem; }
+  .src > .label { margin: .5rem 0 1rem; }
+  li .label { display: block; margin-top: .15rem; }
+  .plain li { padding-left: 0; }
+  .plain li::before { content: none; }
+</style>

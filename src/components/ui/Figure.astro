@@ -1,0 +1,19 @@
+---
+/** Archival picture with its caption, credit and licence. */
+import { image } from '@/lib/data';
+interface Props { id: string; caption?: string; eager?: boolean; class?: string; sizes?: string }
+const { id, caption, eager = false, class: cls } = Astro.props;
+const im = image(id);
+---
+<figure class:list={['fig', cls]}>
+  <img src={im.src} alt={im.alt || im.subject} width={im.w} height={im.h} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  <figcaption><span set:html={caption ?? im.caption ?? im.subject} /> <span class="label"><a href={`/archive/${im.id}/`}>{im.artist ? im.artist : 'Photographer not recorded'}, {im.licence}</a></span></figcaption>
+</figure>
+<style>
+  .fig { margin: 0; }
+  .fig img { width: 100%; height: auto; background: var(--parchment-deep); }
+  figcaption { font-size: 1rem; line-height: 1.45; padding-top: .6rem; color: var(--ink-2); max-width: 44rem; }
+  :global(.dark) figcaption { color: var(--on-dark-2); }
+  .label { display: block; margin-top: .15rem; }
+  .label a { color: inherit; }
+</style>

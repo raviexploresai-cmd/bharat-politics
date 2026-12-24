@@ -1,0 +1,50 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+
+interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; jsonld?: Record<string, unknown> | Record<string, unknown>[]; noindex?: boolean; kind?: string; aliases?: string[]; weight?: number }
+const { title, description, image = '/img/og.png', type = 'article', jsonld, noindex, kind, aliases = [], weight } = Astro.props;
+const home = Astro.url.pathname === '/';
+const full = home ? 'Bharat Politics: The Complete Political History of India' : `${title} | Bharat Politics`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const img = new URL(image, Astro.site).href;
+const ld = [
+  ...(home ? [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Bharat Politics', alternateName: 'The Complete Political History of India', url: canonical, inLanguage: 'en-IN', potentialAction: { '@type': 'SearchAction', target: `${canonical}search/?q={query}`, 'query-input': 'required name=query' } }] : []),
+  ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : []),
+];
+---
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content="Bharat Politics" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={home ? full : title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={img} />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0e1230" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {ld.map((j) => <script is:inline type="application/ld+json" set:html={JSON.stringify(j).replace(/</g, '\\u003c')} />)}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main" data-pagefind-body={noindex ? undefined : ''} data-pagefind-weight={weight}>
+      {kind && <span hidden data-pagefind-filter="type">{kind}</span>}
+      {aliases.length > 0 && <span hidden data-pagefind-weight="8">{aliases.join(', ')}</span>}
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

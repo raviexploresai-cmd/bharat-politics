@@ -1,0 +1,27 @@
+---
+/** A chamber drawn as one dot per seat. Parties run from largest to smallest, left to right. */
+import { seats as layout } from '@/lib/hemicycle';
+interface Props { groups: { label: string; color: string; seats: number }[]; title: string; class?: string; majority?: boolean; centre?: string; sub?: string }
+const { groups, title, class: cls, majority = true, centre, sub } = Astro.props;
+const n = groups.reduce((a, g) => a + g.seats, 0);
+const { pts, r } = layout(n);
+let i = 0;
+const paths = groups.filter((g) => g.seats > 0).map((g) => {
+  const d = pts.slice(i, (i += g.seats)).map((p) => `M${p.x.toFixed(1)} ${p.y.toFixed(1)}h0`).join('');
+  return { ...g, d };
+});
+const id = 'h' + Math.random().toString(36).slice(2, 8);
+---
+<svg class:list={['hemi', cls]} viewBox="-106 -106 212 116" role="img" aria-labelledby={id}>
+  <title id={id}>{title}</title>
+  {majority && <line x1="0" x2="0" y1="-104" y2="-38" class="mid" />}
+  {paths.map((p) => <path d={p.d} stroke={p.color} stroke-width={(r * 2).toFixed(2)} stroke-linecap="round" fill="none"><title>{`${p.label}: ${p.seats}`}</title></path>)}
+  {centre && <text x="0" y="-13" text-anchor="middle" class="c">{centre}</text>}
+  {sub && <text x="0" y="0" text-anchor="middle" class="s">{sub}</text>}
+</svg>
+<style>
+  .hemi { width: 100%; height: auto; display: block; overflow: visible; }
+  .mid { stroke: currentColor; stroke-width: .6; stroke-dasharray: 2 2; opacity: .55; }
+  .c { font-family: var(--cond); font-stretch: 78%; font-weight: 650; font-size: 25px; fill: currentColor; }
+  .s { font-family: var(--cond); font-weight: 500; font-size: 7.6px; fill: currentColor; opacity: .8; }
+</style>

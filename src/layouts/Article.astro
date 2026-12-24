@@ -1,0 +1,67 @@
+---
+import Base from './Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import Figure from '@/components/ui/Figure.astro';
+import { resolve } from '@/lib/links';
+import { hasImage, hasPerson, hasParty } from '@/lib/data';
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  data: { title: string; summary: string; verified: string; image?: string; aliases: string[]; people: string[]; parties: string[]; units: string[]; related: string[]; further: string[] };
+  crumbs: { title: string; href?: string }[]; mark?: string; markLang?: string; kind: string; headings: MarkdownHeading[]; cites: string[]; facts?: [string, string][]; meta?: string; jsonld?: Record<string, unknown>; tone?: 'light' | 'dark';
+}
+const { data, crumbs, mark, markLang, kind, headings, cites, facts = [], meta, jsonld, tone } = Astro.props;
+const h2 = headings.filter((h) => h.depth === 2);
+const rel = await resolve(data.related);
+const ppl = await resolve(data.people.filter(hasPerson).map((i) => 'people/' + i));
+const par = await resolve(data.parties.filter(hasParty).map((i) => 'parties/' + i));
+const uni = await resolve(data.units.map((i) => 'states/' + i));
+const ld = jsonld ?? { '@context': 'https://schema.org', '@type': 'Article', headline: data.title, description: data.summary, dateModified: data.verified, inLanguage: 'en-IN', author: { '@type': 'Organization', name: 'Bharat Politics' }, publisher: { '@type': 'Organization', name: 'Bharat Politics' }, mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
+const plain = data.summary.replace(/<[^>]+>/g, '');
+---
+<Base title={data.title} description={plain} kind={kind} aliases={data.aliases} jsonld={ld}>
+  <PageHead title={data.title} lead={data.summary} crumbs={crumbs} mark={mark} markLang={markLang} meta={meta} tone={tone}><slot name="head-extra" /></PageHead>
+  <div class="wrap art">
+    <div class="main">
+      <slot name="before" />
+      {data.image && hasImage(data.image) && <div class="lead-fig"><Figure id={data.image} eager /></div>}
+      <div class="prose"><slot /></div>
+      <slot name="after" />
+      <Sources cites={cites} further={data.further} verified={data.verified} />
+    </div>
+    <aside>
+      {facts.length > 0 && <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd set:html={v} /></div>)}</dl>}
+      <slot name="aside" />
+      {h2.length > 2 && (
+        <nav class="toc" aria-label="On this page" data-pagefind-ignore><p class="label">On this page</p><ol>{h2.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
+      )}
+      {[['People', ppl], ['Parties', par], ['States', uni]].map(([t, l]: any) => l.length > 0 && <div class="ents" data-pagefind-ignore><p class="label">{t}</p><ul>{l.map((x: any) => <li><a href={x.href}>{x.title}</a></li>)}</ul></div>)}
+    </aside>
+  </div>
+  <div class="wrap"><Related links={rel} /></div>
+</Base>
+<style>
+  .art { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 2.5rem 4.5rem; padding-top: clamp(2rem, 4vw, 3.5rem); }
+  .main { min-width: 0; }
+  .lead-fig { margin-bottom: 2.4rem; max-width: 46rem; }
+  aside { font-size: 1rem; line-height: 1.45; }
+  .facts { margin: 0 0 2rem; border-top: 3px double var(--gold); }
+  .facts div { padding: .7rem 0; border-bottom: 1px solid var(--rule); }
+  dt { font-family: var(--cond); font-stretch: 88%; font-weight: 600; font-size: .9rem; color: var(--ink-3); }
+  dd { margin: .1rem 0 0; }
+  .toc { position: sticky; top: 1.5rem; margin-bottom: 2rem; }
+  .toc ol { list-style: none; padding: 0; margin: .4rem 0 0; border-left: 1.5px solid var(--rule); }
+  .toc a { display: block; padding: .32rem 0 .32rem 1rem; text-decoration: none; color: var(--ink-2); line-height: 1.3; }
+  .toc a:hover { color: var(--terracotta); }
+  .ents { margin-bottom: 1.5rem; }
+  .ents ul { list-style: none; padding: 0; margin: .3rem 0 0; }
+  .ents li { padding: .18rem 0; }
+  @media (max-width: 62rem) {
+    .art { grid-template-columns: minmax(0, 1fr); }
+    aside { order: -1; }
+    .toc, .ents { display: none; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); column-gap: 2rem; margin-bottom: 0; }
+  }
+</style>

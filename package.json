@@ -1,0 +1,53 @@
+{
+  "name": "bharat-politics",
+  "version": "1.0.0",
+  "description": "Bharat Politics: The Complete Political History of India. A sourced, static encyclopaedia of Indian politics since 1947.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist --silent",
+    "check": "astro check",
+    "validate": "node scripts/validate.mjs",
+    "links": "node scripts/check-links.mjs dist",
+    "test": "node --test tests/",
+    "preview": "astro preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/react": "^7.1.11",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "@fontsource-variable/eczar": "^5.3.1",
+    "@fontsource/mukta": "^5.3.1",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.1",
+    "astro": "^7.5.3",
+    "d3-array": "^3.2.5",
+    "d3-geo": "^3.1.2",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "mdast-util-to-string": "^4.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "topojson-client": "^3.1.0",
+    "unist-util-visit": "^5.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-geo": "^3.1.1",
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "pagefind": "^1.6.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3"
+  },
+  "private": true,
+  "type": "module"
+}

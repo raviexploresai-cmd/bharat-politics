@@ -1,0 +1,95 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import SeatStrip from '@/components/charts/SeatStrip.astro';
+import VotesSeats from '@/components/charts/VotesSeats.astro';
+import ChamberScrubber from '@/islands/ChamberScrubber';
+import Sources from '@/components/ui/Sources.astro';
+import { general, VERIFIED, party } from '@/lib/data';
+import { chamber, GE_META, primeMinisters, groups, effective } from '@/lib/ge';
+import { geLabel, crore, pct, num } from '@/lib/format';
+
+const rows = general.map((g) => ({ g, m: GE_META[g.year], pms: primeMinisters(g.year), lead: g.parties.find((p) => p[0] !== 'ind')! }));
+const series = (ids: string[]) => general.map((g) => { const r = g.parties.filter((p) => ids.includes(p[0])); return { year: g.year, seats: (100 * r.reduce((a, p) => a + p[2], 0)) / g.seats, votes: r.reduce((a, p) => a + p[4], 0), won: r.reduce((a, p) => a + p[2], 0) }; });
+const electors = general.map((g) => ({ y: g.year, v: g.electors }));
+const max = Math.max(...electors.map((e) => e.v));
+---
+<Base title="General elections" description="All 18 Lok Sabha elections from 1951–52 to 2024: seats, votes, turnout, governments formed and results for every constituency." kind="Elections" aliases={['Lok Sabha elections', 'parliamentary elections', 'national elections']} weight={3}>
+  <PageHead tone="dark" title="General elections" lead="Eighteen times since 1951 the whole country has chosen a Lok Sabha. Move the slider to see each house, one dot for each seat." crumbs={[{ title: 'Elections' }, { title: 'General elections' }]}>
+    <p class="jump"><a class="btn" href="#all">All 18 elections</a> <a class="btn ghost" href="/elections/compare/">Compare two elections</a></p>
+    <ChamberScrubber slot="side" client:load data={general.map((g) => chamber(g))} start={2024} />
+  </PageHead>
+
+  <div class="wrap">
+    <section id="all" class="sec">
+      <h2>Every general election</h2>
+      <p class="intro">Seats are counted as at the general election, including polls held later in the same cycle (Punjab and Assam in 1985, Punjab in 1992). Shares are of valid votes for candidates; “None of the Above” is left out.</p>
+      <ol class="list">
+        {rows.map(({ g, m, pms, lead }) => (
+          <li>
+            <a class="yr year" href={`/elections/general/${g.year}/`}>{geLabel(g.year)}</a>
+            <div class="mid">
+              <p class="t"><b>{party(lead[0]).name}</b> <span class="num">{lead[2]}</span> of {g.seats} seats, {pct(lead[4])} of the vote</p>
+              <SeatStrip groups={groups(g)} total={g.seats} />
+            </div>
+            <dl>
+              <div><dt>Voted</dt><dd>{m.polls}</dd></div>
+              <div><dt>Electors</dt><dd>{crore(g.electors)}</dd></div>
+              <div><dt>Turnout</dt><dd>{g.turnout == null ? <a href={`/elections/general/${g.year}/#how-to-read-the-figures`}>about 45%</a> : pct(g.turnout)}</dd></div>
+              <div class="w"><dt>Prime Minister</dt><dd>{pms.map((p, i) => <>{i > 0 && ', '}<a href={`/people/${p.person}/`}>{p.name}</a>{p.acting && ' (acting)'}</>)}</dd></div>
+            </dl>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="sec">
+      <h2>Votes against seats</h2>
+      <p class="intro">Under first past the post, a party's share of seats can be far from its share of votes. The gap between the two lines is the bonus or the penalty.</p>
+      <div class="charts">
+        <VotesSeats title="Indian National Congress" color={party('inc').color} data={series(['inc'])} note="Counts Congress (R) in 1971 and Congress (I) from 1980, which the Election Commission recognised as the party." />
+        <VotesSeats title="Bharatiya Jana Sangh, then BJP" color={party('bjp').color} data={series(['bjs', 'bjp'])} note="The Jana Sangh merged into Janata in 1977. The BJP first contested in 1984." />
+        <VotesSeats title="Communist parties: CPI and CPI(M)" color={party('cpim').color} data={series(['cpi', 'cpim'])} note="The two have been separate parties since 1964. Other Left parties are not counted." />
+        <VotesSeats title="Socialist and Janata family" color={party('janata-dal').color} data={series(['socialist', 'kmpp', 'psp', 'ssp', 'bld', 'bkd', 'janata', 'janata-secular', 'lok-dal', 'janata-dal', 'sjp-r', 'samata', 'jdu', 'rjd', 'sp', 'jds', 'bjd', 'inld', 'rld', 'ljp'].filter((i) => general.some((g) => g.parties.some((p) => p[0] === i))))} note="A line of descent rather than one party. It runs from the 1951 Socialists to the parties that came out of the Janata Dal." />
+      </div>
+    </section>
+
+    <section class="sec two">
+      <div>
+        <h2>A growing electorate</h2>
+        <p class="intro">The roll grew from 17.3 crore names in 1951 to 97.8 crore in 2024. The voting age fell from 21 to 18 in 1989.</p>
+        <table class="data bars"><caption class="sr">Electors at each general election</caption><thead><tr><th scope="col">Election</th><th scope="col"><span class="sr">Bar</span></th><th scope="col" class="r">Electors</th><th scope="col" class="r">Turnout</th></tr></thead>
+          <tbody>{general.map((g) => <tr><th scope="row" class="year">{geLabel(g.year)}</th><td class="b"><i style={`width:${(100 * g.electors) / max}%`}></i></td><td class="r">{crore(g.electors)}</td><td class="r">{g.turnout == null ? '–' : pct(g.turnout)}</td></tr>)}</tbody></table>
+      </div>
+      <div>
+        <h2>How many parties count?</h2>
+        <p class="intro">The “effective number of parties” weighs each party by its size, so that tiny ones hardly register. A result near 1 means one party dominates. Votes have always been spread more widely than seats.</p>
+        <table class="data"><caption class="sr">Effective number of parties</caption><thead><tr><th scope="col">Election</th><th scope="col" class="r">By votes</th><th scope="col" class="r">By seats</th><th scope="col" class="r">Candidates</th></tr></thead>
+          <tbody>{general.map((g) => <tr><th scope="row" class="year">{geLabel(g.year)}</th><td class="r">{effective(g, 'votes').toFixed(1)}</td><td class="r">{effective(g, 'seats').toFixed(1)}</td><td class="r">{num(g.candidates)}</td></tr>)}</tbody></table>
+        <p class="label">Laakso–Taagepera index, worked out for this site from party totals. Independents are left out of the sum, so the true spread of votes is slightly wider.</p>
+      </div>
+    </section>
+    <Sources cites={['eci-ge-1951', 'eci-ge-2024', 'w:Lok Sabha']} verified={VERIFIED} extra="Each election's own page cites its report." />
+  </div>
+</Base>
+<style>
+  .jump { margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .8rem; }
+  .sec { padding-top: var(--sec); }
+  .intro { max-width: 42rem; margin: .8rem 0 1.8rem; }
+  .list { list-style: none; margin: 0; padding: 0; border-top: 3px double var(--gold); }
+  .list li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) minmax(0, 25rem); gap: .6rem 2.2rem; padding: 1.15rem 0 1.1rem; border-bottom: 1px solid var(--rule); align-items: center; }
+  .yr { font-size: 2.7rem; line-height: 1; color: var(--indigo); text-decoration: none; }
+  .yr:hover { color: var(--terracotta); }
+  .t { margin: 0 0 .5rem; }
+  .t b { font-weight: 600; }
+  dl { margin: 0; display: grid; grid-template-columns: repeat(3, auto); gap: .35rem 1.4rem; font-size: 1rem; line-height: 1.35; }
+  .w { grid-column: 1 / -1; }
+  dt { font-family: var(--cond); font-weight: 600; font-size: .9rem; color: var(--ink-3); }
+  dd { margin: 0; }
+  .charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 2.6rem 3.5rem; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 3rem 4rem; }
+  .bars .b { width: 45%; padding-right: 1.2rem; }
+  .bars i { display: block; height: .72rem; background: var(--indigo); border-radius: 0 3px 3px 0; margin-top: .25rem; min-width: 2px; }
+  @media (max-width: 60rem) { .list li { grid-template-columns: 1fr; gap: .7rem; } .yr { font-size: 2.3rem; } }
+</style>

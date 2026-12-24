@@ -1,0 +1,40 @@
+---
+import { groups, about } from '@/lib/nav';
+import { VERIFIED } from '@/lib/data';
+import { fmtDate } from '@/lib/format';
+import Logo from './Logo.astro';
+---
+<footer class="site-foot dark">
+  <div class="block" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <div class="id">
+        <a href="/" class="brand"><Logo />Bharat Politics</a>
+        <p>The Complete Political History of India. Understanding India's democracy, governments, states, elections and political transformations since 1947.</p>
+        <p class="label">Records checked to {fmtDate(VERIFIED)}</p>
+      </div>
+      <nav aria-label="All sections">
+        {groups.map((g) => (
+          <div><h2>{g.title}</h2><ul>{g.items.map((i) => <li><a href={i.href}>{i.title}</a></li>)}</ul></div>
+        ))}
+        <div><h2>About</h2><ul>{about.map((i) => <li><a href={i.href}>{i.title}</a></li>)}</ul></div>
+      </nav>
+    </div>
+    <p class="fine">An independent educational project with no link to any political party, government body or the Election Commission of India. It carries no advertising and takes no position between parties. Text draws on Wikipedia contributors under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> and is offered under the same licence; photographs keep the licences shown with them.</p>
+  </div>
+</footer>
+<style>
+  .site-foot { margin-top: var(--sec); padding-bottom: 2.5rem; }
+  .block { height: 22px; background-color: var(--gold); -webkit-mask: url('/img/jaali.svg') repeat-x 0 0 / 44px 22px; mask: url('/img/jaali.svg') repeat-x 0 0 / 44px 22px; }
+  .top { display: grid; grid-template-columns: minmax(14rem, 1fr) 3fr; gap: 3rem; padding-block: 3rem 2.5rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; font-family: var(--serif); font-size: 1.6rem; font-weight: 500; text-decoration: none; color: var(--on-dark) !important; margin-bottom: 1rem; }
+  .brand :global(.logo) { width: 3rem; color: var(--gold-light); }
+  .id p { color: var(--on-dark-2); line-height: 1.5; max-width: 24rem; }
+  nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 2rem 1.5rem; }
+  h2 { font-family: var(--cond); font-size: 1rem; font-weight: 600; letter-spacing: 0; color: var(--gold-light); margin-bottom: .6rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: inline-block; color: var(--on-dark); text-decoration: none; padding: .22rem 0; line-height: 1.35; font-size: 1rem; }
+  li a:hover { text-decoration: underline; }
+  .fine { border-top: 1px solid var(--midnight-3); padding-top: 1.4rem; font-size: .95rem; line-height: 1.5; color: var(--on-dark-2); max-width: 60rem; margin: 0; }
+  @media (max-width: 56rem) { .top { grid-template-columns: 1fr; gap: 2rem; } }
+</style>
