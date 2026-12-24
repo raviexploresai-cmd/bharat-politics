@@ -49,7 +49,7 @@ def eci(code, year, state=''):
     if code=='JSP': return 'jana-sena' if s=='Andhra Pradesh' or s=='Telangana' else 'x-jsp'
     if code=='NPP': return 'npc-nagaland' if s=='Nagaland' and y<2000 else 'npp' if y>=2013 else 'x-npp-'+re.sub('[^a-z]','',s.lower())
     if code=='CPI(ML)': return 'cpiml' if y>=2000 else 'x-cpiml'
-    if code=='RPI(A)': return 'x-rpi-a'
+    if code in('RPI(A)','RPPRINAT'): return 'rpi-a'
     if code=='DM': return 'x-dm'
     if code=='IND' or code=='Independent': return 'ind'
     if code in('KEC(M)',) and s and s!='Kerala': return 'x-kecm'

@@ -1,0 +1,93 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Compare from '@/islands/Compare';
+import GovCharts from '@/islands/GovCharts';
+import { KINDS } from '@/lib/compare';
+import { facts, governments, indicators as ind } from '@/lib/governments';
+import { VERIFIED, TODAY, party } from '@/lib/data';
+import { decYear, duration, fmtDate, geLabel } from '@/lib/format';
+const all = governments.map((g) => ({ g, f: facts(g) }));
+const bands = all.map(({ g, f }) => ({ a: decYear(g.start), b: decYear(g.end || TODAY), color: f.color, label: g.name }));
+const leads = [...new Set(all.map(({ f }) => f.lead))];
+const cites = [...new Set(['w:Economy of India', 'w:Demographics of India', 'w:Literacy in India', 'w:Five-Year Plans of India', 'w:Hindu rate of growth', 'w:1991 Indian economic crisis', 'w:Economic history of India', 'w:Drought in India', 'w:Economic impact of the COVID-19 pandemic in India', 'w:Economic liberalisation in India', 'w:NITI Aayog', 'w:Seventh Schedule to the Constitution of India', ...governments.flatMap((g) => g.cites)])];
+const top = Math.max(...ind.plans.flatMap((p) => [p[3], p[4]]));
+const one = (n: number | null) => (n == null ? '–' : `${n.toFixed(1)}%`);
+---
+<Base title="Union governments compared" description="All eighteen Union governments since 1947 on the same measures: period, partners, priorities, laws, institutions, challenges, results, growth, prices, life expectancy and infant deaths." kind="Data" aliases={['compare governments', 'government comparison', 'UPA vs NDA', 'Congress governments', 'BJP governments']}>
+  <PageHead title="Union governments compared" lead="Eighteen governments have held office since 1947. This page sets out what each one inherited, promised, passed and faced. It does not rank them." crumbs={[{ title: 'Data', href: '/data/' }, { title: 'Governments' }]} />
+  <div class="wrap t">
+    <nav class="jump" aria-label="On this page"><a href="#pair">Compare two</a><a href="#charts">Economy and society</a><a href="#plans">Plans and results</a><a href="#all">All eighteen</a><a href="#fair">How to read the numbers</a></nav>
+    <section id="pair" aria-label="Compare two governments">
+      <Compare client:load kinds={KINDS} fixed="governments" />
+      <noscript><p>Comparing two governments side by side needs JavaScript. The table further down this page lists all eighteen.</p></noscript>
+    </section>
+    <section id="charts">
+      <h2>Economy and society across governments</h2>
+      <p class="lead">Shading shows the party of the Prime Minister. Move over a chart to see the year, the figure and the government.</p>
+      <ul class="key">{leads.map((p) => <li><i style={`background:${party(p).color}`} />{party(p).name}</li>)}</ul>
+      <GovCharts client:visible growth={ind.growth} inflation={ind.inflation} life={ind.life} infant={ind.infant} literacy={ind.literacy} women={ind.literacyWomen} population={ind.population} bands={bands} />
+      <details class="tv"><summary>Show the averages for each government as a table</summary>
+        <div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Government</th><th scope="col">Calendar years counted</th><th scope="col" class="r">Growth</th><th scope="col" class="r">Inflation</th><th scope="col" class="r">Life expectancy</th><th scope="col" class="r">Infant deaths per 1,000</th></tr></thead>
+          <tbody>{all.map(({ g, f }) => <tr><th scope="row">{g.name}</th><td>{f.years.length ? (f.years.length > 1 ? `${f.years[0]} to ${f.years.at(-1)}` : f.years[0]) : 'None'}</td><td class="r">{one(f.growth)}</td><td class="r">{one(f.inflation)}</td><td class="r">{f.life[0] && f.life[1] ? `${f.life[0].toFixed(1)} to ${f.life[1].toFixed(1)}` : '–'}</td><td class="r">{f.infant[0] && f.infant[1] ? `${f.infant[0].toFixed(0)} to ${f.infant[1].toFixed(0)}` : '–'}</td></tr>)}</tbody></table></div>
+        <p class="note">A calendar year counts for the government in office on 1 July. Growth and inflation are plain averages of those years, from 1980. The last two columns give the figure in the first and last year of the term, to 2023.</p>
+      </details>
+    </section>
+    <section id="plans">
+      <h2>What the Five-Year Plans aimed for</h2>
+      <p class="lead">Yearly growth set as the target, and the growth recorded, for each national plan from 1951 to 1997. The Planning Commission that wrote the plans was <a href="/history/planning-commission/">replaced by NITI Aayog</a> in 2015.</p>
+      <ul class="key"><li><i style="background:var(--rule-strong)" />Target</li><li><i style="background:var(--indigo)" />Recorded</li></ul>
+      <table class="plans"><caption class="sr">Target and recorded growth in each Five-Year Plan</caption><thead class="sr"><tr><th scope="col">Plan</th><th scope="col">Target</th><th scope="col">Recorded</th></tr></thead><tbody>
+        {ind.plans.map(([n, a, b, t, r]) => <tr><th scope="row">{n}<small>{a}–{b}</small></th><td><i style={`width:${(80 * t) / top}%`} class="q" /><b>{t.toFixed(1)}%</b></td><td><i style={`width:${(80 * r) / top}%`} /><b>{r.toFixed(1)}%</b></td></tr>)}
+      </tbody></table>
+    </section>
+    <section id="all">
+      <h2>All eighteen governments</h2>
+      <ol class="govs">
+        {all.map(({ g, f }) => (
+          <li id={g.id} style={`--c:${f.color}`}>
+            <h3>{g.name}</h3>
+            <p class="when">{fmtDate(g.start)} to {g.end ? fmtDate(g.end) : 'today'}, {duration(g.start, g.end || TODAY)}</p>
+            <p>{g.type}. {g.priorities}</p>
+            <dl>
+              <div><dt>Prime Minister</dt><dd>{f.pms.map((p, i) => <>{i > 0 && ', '}<a href={`/people/${p.id}/`}>{p.name}</a></>)}</dd></div>
+              <div><dt>Seats won by the {f.leadName}</dt><dd>{f.houses.map((h, i) => <>{i > 0 && '; '}{h.seats == null ? 'not on the ballot under this name' : <><b>{h.seats}</b> of {h.of}{h.note && `, ${h.note},`}</>} in <a href={`/elections/general/${h.year}/`}>{geLabel(h.year)}</a></>)}</dd></div>
+              <div><dt>Main challenges</dt><dd>{g.challenges}</dd></div>
+              <div><dt>How it ended</dt><dd>{g.outcome}</dd></div>
+            </dl>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section id="fair" class="prose">
+      <h2>How to read the numbers</h2>
+      <p>It is tempting to give a government the credit or the blame for every figure recorded while it was in office. The figures cannot support that.</p>
+      <h3>Terms are of very different lengths</h3>
+      <p>The shortest of these governments lasted 16 days and the longest more than 16 years. A count of laws or amendments means little until it is set against the time available and the majority the government had.</p>
+      <h3>Every government starts from what it was left</h3>
+      <p>The first government took over a country being divided, where life expectancy was about 42 years and fewer than one person in five could read. In 1991 a new government found that reserves of foreign money would barely pay for three weeks of imports, and it brought in <a href="/history/economic-liberalisation/">economic reforms</a> partly as conditions of a loan. Schools, clinics, roads and laws take years to show results, which often arrive under someone else.</p>
+      <h3>Much comes from outside</h3>
+      <p>Wars in 1962, 1965 and 1971, the drought of 1965–66, the oil price rise of 1979 and the closing of the economy during Covid-19 all moved these lines. In April to June 2020, with the country locked down, output was 24% lower than a year before. A fall or a recovery of that kind says little about the skill of one government.</p>
+      <h3>States share the work</h3>
+      <p>Police, public health and farming are State subjects under the <a href="/centre-state/division-of-powers/">Seventh Schedule</a>, and education is shared. National averages add up what the Union and every state did, and they hide wide gaps between states.</p>
+      <h3>The figures have limits</h3>
+      <p>The growth and price series start in 1980. For earlier years only plan totals are shown. Life expectancy and infant deaths are estimates, and the last census with published results was in 2011. Growth figures are revised when statisticians change the base year, and economists have argued about recent revisions. Treat a gap of a few tenths of a point as no gap at all.</p>
+    </section>
+  </div>
+  <div class="wrap"><Sources cites={cites} verified={VERIFIED} /></div>
+</Base>
+<style>
+  .t { padding-top: 1.6rem; } section + section { margin-top: var(--sec); } section { scroll-margin-top: 1.5rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; padding-bottom: 1.6rem; } .jump a { padding-block: .3rem; }
+  .lead { max-width: 46rem; } .note { color: var(--ink-3); max-width: 46rem; margin-top: .8rem; }
+  .key { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; padding: 0; margin: 1rem 0 1.6rem; } .key li { display: flex; align-items: center; gap: .5rem; margin: 0; } .key i { width: 1rem; height: 1rem; border-radius: 2px; }
+  :global(.gcs) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.6rem 3rem; } :global(.gcs .gc > p) { color: var(--ink-2); max-width: 34rem; margin-bottom: .6rem; } :global(.gcs h3) { margin: 0 0 .2rem; } :global(.gcs figure) { margin: 0; }
+  .tv { margin-top: 1.6rem; }
+  .plans { width: 100%; border-collapse: collapse; } .plans th { text-align: left; font-weight: 600; width: 13rem; padding: .55rem 1rem .5rem 0; } .plans small { display: block; font-weight: 400; color: var(--ink-3); font-size: 1rem; } .plans td { padding: .55rem 0; width: 42%; } .plans tbody tr { border-top: 1px solid var(--rule); } .plans i { display: inline-block; height: .8rem; border-radius: 0 3px 3px 0; background: var(--indigo); vertical-align: middle; } .plans i.q { background: var(--rule-strong); } .plans b { margin-left: .6rem; font-family: var(--cond); font-weight: 650; font-size: 1.15rem; vertical-align: middle; }
+  .govs { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: 2.6rem 3rem; } .govs > li { margin: 0; border-top: 5px solid var(--c); padding-top: .9rem; scroll-margin-top: 1.5rem; } .govs h3 { margin: 0; } .when { font-family: var(--cond); font-size: 1.08rem; color: var(--ink-2); margin: .15rem 0 .7rem; }
+  .govs dl { margin: .8rem 0 0; } .govs dl div { border-top: 1px solid var(--rule); padding: .55rem 0 .5rem; } .govs dt { font-size: .98rem; color: var(--ink-3); } .govs dd { margin: 0; }
+  .prose h3 { margin-top: 1.6rem; }
+  @media (max-width: 60rem) { :global(.gcs) { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 40rem) { .plans, .plans tbody { display: block; } .plans tbody tr { display: grid; grid-template-columns: minmax(0, 1fr); padding: .6rem 0; } .plans th, .plans td { width: auto; padding: .1rem 0; } .plans th { padding-bottom: .3rem; } }
+</style>

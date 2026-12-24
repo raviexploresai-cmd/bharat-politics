@@ -1,0 +1,18 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Compare from '@/islands/Compare';
+import { KINDS } from '@/lib/compare';
+import { VERIFIED } from '@/lib/data';
+---
+<Base title="Compare" description="Put two elections, states, parties, Prime Ministers, Chief Ministers, governments, policies or periods side by side, with the same measures and definitions for both." kind="Data" aliases={['comparison tool', 'compare states', 'compare parties', 'compare prime ministers', 'compare chief ministers']}>
+  <PageHead title="Compare" lead="Choose a subject, then two examples. Both columns always use the same measures, worked out from the same tables on the same day." crumbs={[{ title: 'Data', href: '/data/' }, { title: 'Compare' }]} />
+  <div class="wrap t">
+    <Compare client:load kinds={KINDS} />
+    <noscript><p>This tool needs JavaScript. The figures come from the <a href="/elections/general/">election</a>, <a href="/states/">state</a>, <a href="/parties/">party</a> and <a href="/people/">people</a> pages, which work without it.</p></noscript>
+    <p class="more">Two general elections can be compared in more depth, party by party and state by state, on the <a href="/elections/compare/">election comparison page</a>. For votes over time, see <a href="/data/parties/">party performance</a>.</p>
+  </div>
+  <div class="wrap"><Sources cites={['india-election-data', 'eci-ge-2024', 'w:Prime Minister of India', 'w:Chief minister (India)', "w:President's rule", 'w:Economy of India', 'w:Demographics of India']} verified={VERIFIED} /></div>
+</Base>
+<style>.t { padding-top: 2rem; } .more { margin-top: 2rem; max-width: 46rem; color: var(--ink-2); }</style>

@@ -1,0 +1,215 @@
+id: nehru
+name: Nehru governments
+start: 1947-08-15
+end: 1964-05-27
+type: Congress majority; other parties had ministers until 1951
+priorities: National unity after Partition, a planned economy led by public industry, land reform, and a foreign policy outside the two Cold War blocs.
+laws: The Constitution > constitution/making; Hindu Code laws > policies/hindu-code-bills; States Reorganisation Act, 1956 > history/states-reorganisation; Land reform laws > policies/land-reform; Industrial Policy Resolution, 1956 > policies/industrial-policy
+institutions: Parliament, the Supreme Court, the Election Commission and the Planning Commission began work, and states were redrawn by language.
+challenges: Partition refugees, war in Kashmir, food shortages, language agitations and defeat by China in 1962.
+outcome: Congress won about three seats in four in 1951–52, 1957 and 1962. Nehru died in office.
+cites: First Nehru ministry; Jawaharlal Nehru; States Reorganisation Act, 1956
+
+id: shastri
+name: Shastri government
+start: 1964-06-09
+end: 1966-01-11
+type: Congress majority
+priorities: Food supply, prices and defence. The slogan was "Jai Jawan, Jai Kisan".
+laws: Food Corporations Act, 1964 > policies/green-revolution; National Dairy Development Board > policies/white-revolution
+institutions: The Food Corporation of India and a commission on farm prices were set up in 1965.
+challenges: Drought, rioting over Hindi in Madras State and the war with Pakistan in 1965.
+outcome: Lal Bahadur Shastri died in Tashkent after signing a peace declaration. Gulzarilal Nanda acted as Prime Minister before and after this term.
+cites: Shastri ministry; Lal Bahadur Shastri; Food Corporation of India
+
+id: indira-1
+name: Indira Gandhi, first period
+start: 1966-01-24
+end: 1977-03-24
+type: Congress majority; a minority from November 1969 to March 1971
+priorities: Food self-sufficiency, state control of banks and key industries, and a programme against poverty.
+laws: Bank nationalisation, 1969 > history/bank-nationalisation; Abolition of privy purses, 1971 > history/privy-purses; Preventive detention under MISA, 1971 > policies/anti-terror-law; Forty-second Amendment, 1976 > history/emergency
+institutions: Power moved from the party and the Cabinet to the Prime Minister. Courts and Parliament fought over the power to amend the Constitution.
+challenges: Devaluation and drought, the Congress split, the Bangladesh war, the oil shock, the JP movement and the Emergency.
+outcome: Congress won in 1967 and 1971 and lost office in 1977, its first national defeat.
+cites: Second Indira Gandhi ministry; Third Indira Gandhi ministry; Indira Gandhi; The Emergency (India)
+
+id: janata
+name: Janata Party government
+start: 1977-03-24
+end: 1979-07-28
+type: One new party made of five older ones, with the Akali Dal
+priorities: Restoring civil liberties, and support for villages and small industry.
+laws: Forty-third and Forty-fourth Amendments > history/janata-government; Leaders of the Opposition Act, 1977 > parliament/opposition
+institutions: The Shah Commission examined the Emergency. The Mandal Commission was appointed.
+challenges: Rivalry between Morarji Desai, Charan Singh and Jagjivan Ram, and failed attempts to prosecute Indira Gandhi.
+outcome: The party split in July 1979 and the government resigned before a confidence vote.
+cites: Desai ministry; Janata Party; Shah Commission
+
+id: charan-singh
+name: Charan Singh government
+start: 1979-07-28
+end: 1980-01-14
+type: Minority coalition of Janata (Secular) and Congress (U)
+priorities: None could be carried out, because the government never faced the Lok Sabha.
+laws: No major law
+institutions: The President's choice of Prime Minister and his decision to dissolve the house were both disputed.
+challenges: Congress (I) withdrew support after 23 days. The ministry stayed as a caretaker through the election.
+outcome: Congress (I) won the election of January 1980.
+cites: Charan Singh ministry; Charan Singh
+
+id: indira-2
+name: Indira Gandhi, second period
+start: 1980-01-14
+end: 1984-10-31
+type: Congress (I) majority
+priorities: Recovery from the shocks of 1979, a loan from the IMF and the first easing of industrial controls.
+laws: Nationalisation of six more banks, 1980 > policies/banking; National Security Act, 1980 > policies/anti-terror-law; Forest (Conservation) Act, 1980 > policies/environment-protection
+institutions: The Sarkaria Commission was asked in 1983 to review relations between the Centre and the states.
+challenges: The Assam movement, militancy in Punjab and Operation Blue Star.
+outcome: Indira Gandhi was assassinated by two of her bodyguards on 31 October 1984.
+cites: Fourth Indira Gandhi ministry; Indira Gandhi; Sarkaria Commission; India and the International Monetary Fund
+
+id: rajiv
+name: Rajiv Gandhi government
+start: 1984-10-31
+end: 1989-12-02
+type: Congress (I) majority, the largest ever
+priorities: Computers and telephones, lighter licensing, and accords in Punjab, Assam and Mizoram.
+laws: Anti-defection law, 1985 > history/anti-defection-law; Environment (Protection) Act, 1986 > policies/environment-protection; Voting age lowered to 18, 1988 > constitution/elections; Law against atrocities, 1989 > policies/atrocities-act
+institutions: A new education policy was adopted in 1986. A bill to give panchayats constitutional status failed in the Rajya Sabha.
+challenges: The Shah Bano case, the Bofors allegations, troops in Sri Lanka and the start of insurgency in Kashmir.
+outcome: Congress stayed the largest party in 1989 but fell far short of a majority.
+cites: Second Rajiv Gandhi ministry; Rajiv Gandhi; Anti-defection law (India)
+
+id: vp-singh
+name: National Front government
+start: 1989-12-02
+end: 1990-11-10
+type: Minority coalition supported by the BJP and the Left
+priorities: Clean government, a fairer balance with the states and social justice.
+laws: Reservation for other backward classes > history/mandal-commission; Inter-State Council order, 1990 > centre-state/inter-state-councils
+institutions: The Inter-State Council was set up. B. R. Ambedkar was given the Bharat Ratna and his portrait placed in Parliament.
+challenges: Insurgency in Kashmir, protests over the Mandal report and the BJP's march to Ayodhya.
+outcome: The BJP withdrew support and the government lost a confidence vote on 7 November 1990.
+cites: V. P. Singh ministry; V. P. Singh; Mandal Commission
+
+id: chandra-shekhar
+name: Chandra Shekhar government
+start: 1990-11-10
+end: 1991-06-21
+type: Minority with outside support from Congress
+priorities: Keeping up payments on foreign debt as reserves ran out.
+laws: No major law
+institutions: The full budget could not be presented. A caretaker government pledged gold to raise foreign exchange.
+challenges: The balance of payments crisis, the Gulf War and the assassination of Rajiv Gandhi during the campaign.
+outcome: The Prime Minister resigned in March 1991 when Congress turned against him, and stayed until the election.
+cites: Chandra Shekhar ministry; Chandra Shekhar; 1991 Indian economic crisis
+
+id: rao
+name: Narasimha Rao government
+start: 1991-06-21
+end: 1996-05-16
+type: Congress minority
+priorities: Opening the economy to competition, trade and foreign investment.
+laws: New industrial policy, 1991 > policies/economic-reforms; Panchayat and municipal amendments, 1992 > constitution/local-government; Places of Worship Act, 1991 > history/ayodhya
+institutions: Elected panchayats and municipalities gained constitutional status. The securities regulator got legal powers and a human rights commission was formed.
+challenges: The payments crisis, the demolition of the Babri Masjid and the riots that followed, and a stock market fraud.
+outcome: Congress lost the election of 1996.
+cites: Rao ministry; P. V. Narasimha Rao; Economic liberalisation in India; National Human Rights Commission of India
+
+id: vajpayee-1996
+name: Vajpayee government of 1996
+start: 1996-05-16
+end: 1996-06-01
+type: BJP minority
+priorities: None could be carried out in 16 days.
+laws: No law
+institutions: The President invited the leader of the largest party, although it was far from a majority.
+challenges: Only a few allies backed it, and no other party would join.
+outcome: Atal Bihari Vajpayee resigned without a vote.
+cites: First Vajpayee ministry; Atal Bihari Vajpayee
+
+id: united-front
+name: United Front governments
+start: 1996-06-01
+end: 1998-03-19
+type: Minority coalition of thirteen parties with outside support from Congress
+priorities: A common programme that kept up economic reform, cut tax rates and gave states a larger voice.
+laws: Panchayats in tribal areas, 1996 > constitution/scheduled-areas; Telecom regulator, 1997 > policies/telecom
+institutions: Regional parties held major ministries, among them defence. H. D. Deve Gowda and I. K. Gujral each led for less than a year.
+challenges: Dependence on Congress, the fodder scam charges in Bihar and the fall of growth in 1997.
+outcome: Congress withdrew support twice and an early election followed.
+cites: Deve Gowda ministry; Gujral ministry; United Front (India, 1996)
+
+id: vajpayee
+name: Vajpayee governments, 1998 to 2004
+start: 1998-03-19
+end: 2004-05-22
+type: Coalition led by the BJP
+priorities: Highways, telephones, sale of state companies, nuclear deterrence and primary schooling.
+laws: Three new states, 2000 > history/new-states-2000; Prevention of Terrorism Act, 2002 > policies/anti-terror-law; Electricity Act, 2003 > policies/electricity; Right to education added to the Constitution, 2002 > policies/right-to-education
+institutions: A commission reviewed the working of the Constitution. The size of ministries was capped in 2003. A new pension system began in 2004.
+challenges: The Kargil war, the attack on Parliament, the violence in Gujarat in 2002 and pressure from allies.
+outcome: It fell by one vote in April 1999, won the election that followed and lost in 2004.
+cites: Second Vajpayee ministry; Third Vajpayee ministry; Atal Bihari Vajpayee
+
+id: upa-1
+name: First UPA government
+start: 2004-05-22
+end: 2009-05-22
+type: Coalition led by Congress, with outside support from the Left until 2008
+priorities: Rural jobs, public health and the right to information, alongside high growth and a nuclear agreement with the United States.
+laws: Right to Information Act, 2005 > policies/right-to-information; Rural employment guarantee, 2005 > policies/mgnrega; Forest Rights Act, 2006 > policies/forest-rights; Protection from domestic violence, 2005 > policies/women-safety
+institutions: Information commissions were formed. An advisory council led by Sonia Gandhi shaped welfare laws.
+challenges: The break with the Left, farm distress, terrorist attacks including Mumbai in 2008 and the world financial crisis.
+outcome: The alliance was re-elected in 2009 with more seats.
+cites: First Manmohan Singh ministry; Manmohan Singh; United Progressive Alliance
+
+id: upa-2
+name: Second UPA government
+start: 2009-05-22
+end: 2014-05-26
+type: Coalition led by Congress
+priorities: Schooling, food, land and digital identity.
+laws: Right to Education Act, 2009 > policies/right-to-education; Food Security Act, 2013 > policies/food-security; Lokpal Act, 2013 > policies/lokpal; Telangana, 2014 > history/telangana
+institutions: The Aadhaar authority and the National Green Tribunal began work.
+challenges: Corruption cases over telecom licences and coal blocks, the Anna Hazare movement, high inflation and protest over sexual violence.
+outcome: Congress fell to 44 seats in 2014, its lowest number.
+cites: Second Manmohan Singh ministry; Manmohan Singh; 2G spectrum case
+
+id: modi-1
+name: First Modi government
+start: 2014-05-26
+end: 2019-05-30
+type: Coalition led by the BJP, which had a majority of its own
+priorities: Bank accounts, toilets, cooking gas, manufacturing and a single market for taxes.
+laws: Goods and Services Tax, 2017 > policies/gst; Insolvency code, 2016 > policies/insolvency-code; Aadhaar Act, 2016 > policies/aadhaar; Reservation for poorer people, 2019 > policies/reservations
+institutions: NITI Aayog replaced the Planning Commission. A law on appointing judges was struck down in 2015.
+challenges: The shock of demonetisation, farm distress, violence by cow protection groups, the dispute over the Rafale contract and the Pulwama attack.
+outcome: The BJP was re-elected in 2019 with 303 seats.
+cites: First Modi ministry; Narendra Modi; 2016 Indian banknote demonetisation; National Judicial Appointments Commission
+
+id: modi-2
+name: Second Modi government
+start: 2019-05-30
+end: 2024-06-09
+type: Coalition led by the BJP, which had a majority of its own
+priorities: The status of Jammu and Kashmir, citizenship, relief during the pandemic, public works and incentives for industry.
+laws: Article 370 and the division of Jammu and Kashmir, 2019 > history/article-370; Citizenship (Amendment) Act, 2019 > history/citizenship-amendment; Farm laws, 2020, repealed 2021 > history/farm-laws; New criminal codes, 2023 > policies/criminal-law-2023
+institutions: A new Parliament building opened. Seats for women in the Lok Sabha and assemblies were approved for a later date. A new law changed how Election Commissioners are chosen.
+challenges: Covid-19, the farmers' protest, the border clash with China in 2020, violence in Manipur and the ruling against electoral bonds.
+outcome: The BJP fell to 240 seats in 2024 and stayed in office with allies.
+cites: Second Modi ministry; Narendra Modi; COVID-19 pandemic in India; Electoral bonds
+
+id: modi-3
+name: Third Modi government
+start: 2024-06-09
+end:
+type: Coalition led by the BJP, which depends on its allies
+priorities: New constituencies and a larger Lok Sabha, new labour and rural jobs laws, and trade agreements.
+laws: Waqf (Amendment) Act, 2025 > contemporary/waqf-law; Income-tax Act, 2025 > policies/income-tax; 107th Amendment and Delimitation Act, 2026 > contemporary/delimitation; Labour codes in force, 2025 > policies/labour-codes
+institutions: A revision of voter rolls and the conduct of the Election Commission are in dispute. A census that counts caste is planned.
+challenges: The conflict with Pakistan in May 2025, American tariffs, leaked examinations and the protests of July 2026.
+outcome: In office.
+cites: Third Modi ministry; 2025 India–Pakistan conflict; Waqf (Amendment) Act, 2025

@@ -1,0 +1,30 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import CompareGE from '@/islands/CompareGE';
+import { general, person, VERIFIED } from '@/lib/data';
+import { GE_META, groups, primeMinisters } from '@/lib/ge';
+import { geLabel } from '@/lib/format';
+const years = [...general].reverse().map((g) => {
+  const gs = groups(g, 9), top = gs[0], half = Math.floor(g.seats / 2) + 1;
+  return { year: g.year, label: geLabel(g.year), seats: g.seats, groups: gs, first: GE_META[g.year].first, polls: GE_META[g.year].polls,
+    note: top.seats >= half ? `${top.name} had a majority of its own, by ${top.seats - half + 1} seat${top.seats - half ? 's' : ''}.` : `No party had a majority. ${top.name} was ${half - top.seats} seat${half - top.seats > 1 ? 's' : ''} short.`,
+    pm: primeMinisters(g.year).map((t) => [person(t.person).name, `/people/${t.person}/`] as [string, string]) };
+});
+---
+<Base title="Compare two general elections" description="Put any two Lok Sabha elections side by side: seats in the house, votes and seats for every party, the leading party in each state on two maps, and the constituencies that changed hands." kind="Elections" aliases={['compare elections', '1984 vs 1989', '2004 vs 2014', '2014 vs 2019', '2019 vs 2024', 'swing']}>
+  <PageHead title="Compare two general elections" lead="Seats, votes and maps for any two of the eighteen Lok Sabha elections since 1951." crumbs={[{ title: 'Elections', href: '/elections/general/' }, { title: 'Compare' }]} />
+  <div class="wrap t">
+    <CompareGE client:load years={years} />
+    <noscript><p>This comparison needs JavaScript. Every <a href="/elections/general/">general election</a> has its own page with full tables.</p></noscript>
+    <section class="prose">
+      <h2>Definitions</h2>
+      <p>Shares of votes are shares of valid votes for candidates, without “None of the Above”. Turnout is votes cast as a share of registered voters. Parties are counted by the name on the ballot, so allies appear separately and a new party formed by a split starts from nothing.</p>
+      <p>State results are filed under the state as it was at the time. Uttar Pradesh in 1999, for example, includes the districts that became Uttarakhand in 2000. State outlines before 2000 are rebuilt from present districts and are approximate.</p>
+      <p>State elections can be compared on the <a href="/data/compare/?type=state-elections">general comparison page</a>, and one party can be followed over time under <a href="/data/parties/">party performance</a>.</p>
+    </section>
+  </div>
+  <div class="wrap"><Sources cites={['india-election-data', 'eci-ge-2024', 'constituency-maps', 'datameet-maps', 'w:Lok Sabha', 'w:List of Indian general elections']} verified={VERIFIED} /></div>
+</Base>
+<style>.t { padding-top: 2rem; } .prose { margin-top: var(--sec); }</style>

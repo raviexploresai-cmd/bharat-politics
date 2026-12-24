@@ -14,6 +14,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
   const { data, error } = useJson<File>(src);
   const P = useParties();
   const [shapes, setShapes] = useState<Shape[][]>();
+  const [adm, setAdm] = useState<Shape[]>([]);
   const [mode, setMode] = useState<keyof typeof MODES>('party');
   const [state, setState] = useState(unit);
   const [on, setOn] = useState<number>();
@@ -21,14 +22,16 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
   const box = useRef<HTMLDivElement>(null);
 
   useEffect(() => { if (data?.map) Promise.all(data.map.map(loadLayer)).then(setShapes).catch(() => setShapes([])); }, [data]);
+  const north = !!data?.map && (data.pcs ? !state || state === 'jammu-and-kashmir' || state === 'ladakh' : unit === 'jammu-and-kashmir');
+  useEffect(() => { if (north) loadLayer('administered').then(setAdm, () => {}); }, [north]);
   const seats = useMemo(() => (data?.pcs ? data.pcs.map(([u, s]) => ({ ...s, u })) : (data?.acs ?? []).map((s) => ({ ...s, u: '' }))), [data]);
   const byShape = useMemo(() => new Map(seats.filter((s) => s.g != null).map((s) => [s.g!, s])), [seats]);
   const all = useMemo(() => (shapes ?? []).flatMap((l, li) => l.map((s) => ({ ...s, id: li * 1000 + s.i }))), [shapes]);
   const view = useMemo(() => {
     if (!all.length) return undefined;
     const pick = state ? all.filter((s) => byShape.get(s.id)?.u === state) : all;
-    return pad(union((pick.length ? pick : all).map((s) => s.box)));
-  }, [all, state, byShape]);
+    return pad(union([...(pick.length ? pick : all), ...(north ? adm : [])].map((s) => s.box)));
+  }, [all, state, byShape, north, adm]);
   const legend = useMemo(() => {
     const c = new Map<string, number>();
     seats.filter((s) => !state || s.u === state).forEach((s) => s.w.forEach((w) => c.set(w[1], (c.get(w[1]) ?? 0) + 1)));
@@ -63,6 +66,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
         <div className="canvas" ref={box} onPointerMove={move} onPointerLeave={() => setHot(undefined)} onClick={(e) => { const t = (e.target as Element).getAttribute('data-i'); setOn(t ? Number(t) : undefined); }}>
           <svg viewBox={view.map((n) => n.toFixed(1)).join(' ')} role="img" aria-label={`${title}: map coloured by ${MODES[mode].toLowerCase()}. The table below lists every seat.`}>
             {all.map((s) => { const r = byShape.get(s.id); const dim = state && r?.u !== state; return <path key={s.id} d={s.d} data-i={s.id} fill={pick(r)} opacity={dim ? 0.16 : 1} stroke="var(--ivory)" strokeWidth={sw} />; })}
+            {north && <g pointerEvents="none"><defs><pattern id="adm-h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--ivory)" /><path d="M0 0v5" stroke="var(--ink-3)" strokeWidth="1.5" /></pattern></defs>{adm.map((s) => <path key={s.i} d={s.d} fill="url(#adm-h)" stroke="var(--ivory)" strokeWidth={sw} />)}</g>}
             {(hot?.i ?? on) != null && <path d={all.find((s) => s.id === (hot?.i ?? on))?.d} fill="none" stroke="var(--ink)" strokeWidth={sw * 3.2} pointerEvents="none" />}
           </svg>
           {hot && byShape.get(hot.i) && <p className="tip" style={{ left: Math.min(hot.x + 14, (box.current?.clientWidth ?? 400) - 210), top: hot.y + 14 }}><b>{byShape.get(hot.i)!.name}</b>{P[byShape.get(hot.i)!.w[0][1]]?.[0]}, {byShape.get(hot.i)!.w[0][0]}</p>}
@@ -85,7 +89,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
           </div>
         </div>
       </div>
-      <p className="label">Boundaries: india-constituency-maps (MIT licence), simplified and approximate.{missing ? ` ${missing} ${missing === 1 ? 'seat is' : 'seats are'} not drawn because no open boundary was found.` : ''}</p>
+      <p className="label">Boundaries: india-constituency-maps (MIT licence), simplified and approximate, not for legal use.{north && ' Hatched areas are claimed by India and administered by Pakistan or China. No Indian election is held there.'}{missing ? ` ${missing} ${missing === 1 ? 'seat is' : 'seats are'} not drawn because no open boundary was found.` : ''}</p>
     </div>
   );
 }

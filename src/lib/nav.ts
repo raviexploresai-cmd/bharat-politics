@@ -53,7 +53,7 @@ export const groups: Group[] = [
     items: [
       { title: 'Government Policies', href: '/policies/', about: 'What was announced, enacted and carried out' },
       { title: 'Political Movements', href: '/movements/', about: 'Language, land, caste, labour and rights' },
-      { title: 'Political ideologies', href: '/ideologies/', about: 'Sixteen currents of thought and their critics' },
+      { title: 'Political ideologies', href: '/ideologies/', about: 'Currents of political thought, their claims and their critics' },
       { title: 'Compare governments', href: '/data/governments/', about: 'Terms, majorities, laws and economy side by side' },
     ],
   },

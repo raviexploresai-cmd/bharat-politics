@@ -737,6 +737,15 @@
 "ended": null,
 "family": "ambedkarite"
 },
+"rpi-a": {
+"id": "rpi-a",
+"abbr": "RPI(A)",
+"name": "Republican Party of India (Athawale)",
+"color": "#4c7fc4",
+"founded": "1999",
+"ended": null,
+"family": "ambedkarite"
+},
 "bsp": {
 "id": "bsp",
 "abbr": "BSP",
@@ -3874,16 +3883,6 @@
 "id": "x-jem",
 "abbr": "JEM",
 "name": "Jan Ekta Morcha",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-rpi-a": {
-"id": "x-rpi-a",
-"abbr": "RPI(A)",
-"name": "Republican Party of India (A)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -15364,16 +15363,6 @@
 "id": "x-lbcp",
 "abbr": "LBCP",
 "name": "Liberation Congress Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-rpprinat": {
-"id": "x-rpprinat",
-"abbr": "RPPRINAT",
-"name": "Republican Party of India (Athawale)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,

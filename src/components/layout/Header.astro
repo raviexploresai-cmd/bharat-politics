@@ -2,7 +2,8 @@
 import Logo from './Logo.astro';
 import { groups, about } from '@/lib/nav';
 const path = Astro.url.pathname;
-const on = (items: { href: string }[]) => items.some((i) => path.startsWith(i.href));
+// The menu group that holds the closest match is marked, so /data/parties/ lights up one group and not two.
+const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }))).filter((i) => path.startsWith(i.href)).sort((a, b) => b.href.length - a.href.length)[0]?.g;
 ---
 <header class="site-head">
   <div class="wrap bar">
@@ -11,7 +12,7 @@ const on = (items: { href: string }[]) => items.some((i) => path.startsWith(i.hr
     <nav id="site-nav" aria-label="Main">
       {groups.map((g) => (
         <details name="site-menu" class="grp">
-          <summary class:list={{ on: on(g.items) }}>{g.title}</summary>
+          <summary class:list={{ on: g.id === best }}>{g.title}</summary>
           <div class="panel">
             <ul>
               {g.items.map((i) => (

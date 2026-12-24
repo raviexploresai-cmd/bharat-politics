@@ -169,3 +169,5 @@ PERSON.update({'Mohan M.K. Wali, IAS': ('M. M. K. Wali', '')})
 FIX.update({(GV, 'karnataka', 'v-s-ramadevi', '1999-12-02'): dict(end='2002-08-20')})
 FIX.update({(GV, 'himachal-pradesh', 'surendra-nath', '1993-01-30'): dict(end='1993-02-10')})
 ADD += [dict(office=GV, unit='himachal-pradesh', title=G, name='Surendra Nath', start='1993-11-27', end='1994-07-09', acting=True)]
+# The list of external affairs ministers repeats his next post, defence, as a row of its own.
+FIX.update({('external-affairs', None, 'shankarrao-chavan', '1984-07-19'): None})

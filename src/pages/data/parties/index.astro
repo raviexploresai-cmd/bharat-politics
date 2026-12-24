@@ -1,0 +1,29 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import PartyExplorer from '@/islands/PartyExplorer';
+import { general, assembly, tenures, party, parties, VERIFIED } from '@/lib/data';
+const best = new Map<string, number>();
+for (const g of general) for (const p of g.parties) if (p[2] > 0) best.set(p[0], Math.max(best.get(p[0]) ?? 0, p[2]));
+const states = new Set<string>();
+for (const a of assembly) for (const p of a.parties) if (p[2] >= 5) states.add(p[0]);
+for (const t of tenures) if (t.office === 'chief-minister') t.party?.forEach((p) => states.add(p));
+const options = parties.filter((p) => !['ind', 'oth', 'nota'].includes(p.id) && ((best.get(p.id) ?? 0) >= 2 || (states.has(p.id) && !p.auto))).sort((a, b) => a.name.localeCompare(b.name)).map((p) => p.id);
+---
+<Base title="Party performance" description="Choose up to four parties and compare their seats and votes at every general election, their strength in each state, and their years in government and outside it." kind="Data" aliases={['party results', 'party performance explorer', 'vote share by party']}>
+  <PageHead title="Party performance" lead="Follow a party from its first election to its latest: votes, seats, the states behind them, and the governments it led or joined." crumbs={[{ title: 'Data', href: '/data/' }, { title: 'Party performance' }]} />
+  <div class="wrap t">
+    <PartyExplorer client:load options={options} />
+    <noscript><p>This explorer needs JavaScript. Every <a href="/parties/">party page</a> has the same results as tables, for example <a href="/parties/inc/">{party('inc').name}</a> and <a href="/parties/bjp/">{party('bjp').name}</a>.</p></noscript>
+    <section class="prose">
+      <h2>Four different questions</h2>
+      <p><b>Electoral performance</b> is what voters gave a party: votes, vote share, seats contested and seats won. These figures come from the results published by the Election Commission of India, read from open data sets that are named in the sources below.</p>
+      <p><b>Alliance performance</b> is different. A party that leaves seats to its partners will have a lower national vote share than its real support. A change of partners can move the numbers as much as a change of mood. The <a href="/elections/general/">election pages</a> list alliances and their joint totals.</p>
+      <p><b>Government participation</b> depends on what happens after the count. A party can win many seats and stay out of office, or win few and hold a ministry.</p>
+      <p><b>Continuity</b> is also a choice. When a party splits, the results stay with the side that kept the name or was recognised by the Commission, and the other side starts a new line. The <a href="/parties/family-tree/">family tree</a> shows each break. In 1977 and 1980 the Jana Sangh fought inside the Janata Party, so neither it nor the BJP has a line for those years.</p>
+    </section>
+  </div>
+  <div class="wrap"><Sources cites={['eci-ge-1951', 'eci-ge-2024', 'india-election-data', 'w:List of political parties in India']} verified={VERIFIED} /></div>
+</Base>
+<style>.t { padding-top: 2rem; } .prose { margin-top: var(--sec); }</style>

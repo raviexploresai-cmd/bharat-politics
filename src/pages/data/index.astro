@@ -1,0 +1,166 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Lane from '@/components/data/Lane.astro';
+import { getCollection } from 'astro:content';
+import { amendments, counts, FROM, GROUPS, houses, ministries, presidents, primeMinisters, stack, states, TO, x } from '@/lib/dashboard';
+import { lsRecord } from '@/lib/party';
+import { national } from '@/lib/events';
+import { registry } from '@/lib/links';
+import { party, general, VERIFIED, TODAY, assembly, people, tenures } from '@/lib/data';
+import { crore, fmtDate, num, pct, yearOf } from '@/lib/format';
+
+const years = Array.from({ length: 8 }, (_, i) => 1950 + 10 * i);
+const inside = (b: { w: number; text: string }) => b.w * 10.8 > b.text.length * 7.8 + 10;
+const out = (bs: typeof primeMinisters) => { const bare = bs.filter((b) => !inside(b)); return stack(bare.map((b) => ({ ...b, l: b.l + b.w / 2 }))); };
+const pmOut = out(primeMinisters), prOut = out(presidents);
+const lum = (h: string) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.66 ? '#1b1c2b' : '#fff'; };
+const topN = Math.max(...ministries.map((m) => m.n));
+const maxE = 100;
+const line = (id: string) => houses.map((h, i) => `${i ? 'L' : 'M'}${(h.mid * 10).toFixed(1)} ${(100 - h.votes[id] * 2).toFixed(2)}`).join('');
+const lines = GROUPS.filter((g) => ['inc', 'sangh', 'janata', 'left'].includes(g.id));
+const KEY: Record<number, string> = { 1: 'speech and land reform', 7: 'states reorganised', 24: 'power to amend', 42: 'Emergency changes', 44: 'checks restored', 52: 'anti-defection', 61: 'voting at 18', 73: 'panchayats', 86: 'right to education', 101: 'GST', 103: 'income-based quota', 106: 'seats for women', 107: 'larger Lok Sabha' };
+const am = stack(amendments.filter((a) => KEY[a.no]).map((a) => ({ ...a, text: `${a.no}: ${KEY[a.no]}` })));
+const reg = await registry();
+const PICK = ['1949-11-26-constitution-adopted', '1950-01-26-india-becomes-a-republic', '1962-10-26-first-national-emergency-proclaimed', '1970-09-06-president-withdraws-recognition-of-the-princes', '1975-06-25-emergency-declared', '1989-03-28-voting-age-lowered-to-18', '1993-04-24-panchayats-given-constitutional-status', '2019-08-05-special-status-of-jammu-and-kashmir-revoked', '2026-04-16-women-s-reservation-amendment-is-brought-into-force', '2026-12-12-constitution-107th-amendment-act-comes-into-force'];
+const cases: [string, string][] = [['1967-02-27', 'golaknath'], ['1973-04-24', 'kesavananda-bharati'], ['1980-07-31', 'minerva-mills'], ['1994-03-11', 's-r-bommai'], ['2017-08-24', 'puttaswamy']];
+const ev = [...national.filter((e) => PICK.includes(e.id)).map((e) => ({ d: e.date, text: e.title, href: (e.link && reg.get(e.link)?.href) || '/timeline/#y' + yearOf(e.date) })), ...(await getCollection('cases')).filter((c) => cases.some((k) => k[1] === c.id)).map((c) => ({ d: c.data.decided!, text: c.data.title.replace(/ v\. .*/, '') + ' judgment', href: `/judiciary/cases/${c.id}/` }))].sort((a, b) => a.d.localeCompare(b.d));
+const con = stack(ev.map((e) => ({ ...e, l: x(e.d) })), 1080, 7.2);
+const POL: [string, 'announced' | 'enacted' | 'inForce', string][] = [['industrial-policy', 'announced', 'First industrial policy'], ['five-year-plans', 'announced', 'First Five-Year Plan'], ['hindu-code-bills', 'enacted', 'Hindu marriage law'], ['green-revolution', 'announced', 'High-yield seeds'], ['white-revolution', 'announced', 'Operation Flood'], ['environment-protection', 'enacted', 'Environment Act'], ['economic-reforms', 'announced', 'Industry freed from licences'], ['midday-meals', 'announced', 'School meals'], ['right-to-information', 'enacted', 'Right to Information'], ['mgnrega', 'enacted', 'Rural job guarantee'], ['right-to-education', 'enacted', 'Right to Education'], ['food-security', 'enacted', 'Food Security Act'], ['jan-dhan', 'announced', 'Jan Dhan accounts'], ['insolvency-code', 'enacted', 'Insolvency Code'], ['gst', 'inForce', 'Goods and Services Tax'], ['health-insurance', 'inForce', 'Ayushman Bharat'], ['criminal-law-2023', 'inForce', 'New criminal codes'], ['labour-codes', 'inForce', 'Labour codes']];
+const pols = new Map((await getCollection('policies')).map((p) => [p.id, p]));
+const pol = stack(POL.map(([id, k, text]) => { const p = pols.get(id); if (!p?.data[k]) throw new Error(`dashboard: ${id}.${k} missing`); return { id, k, text, d: p.data[k]!, title: p.data.title, l: x(p.data[k]!) }; }).sort((a, b) => a.d.localeCompare(b.d)), 1080, 7.2);
+const h = (rows: { row: number }[]) => Math.max(0, ...rows.map((r) => r.row + 1));
+const SP = ['inc', 'bjp', 'cpim', 'cpi', 'bsp', 'sp', 'dmk', 'aiadmk', 'aitc', 'tdp', 'shs', 'jdu'];
+const small = SP.map((id) => { const r = lsRecord(id); return { p: party(id), r, max: Math.max(...r.map((q) => Math.max(q.share, (100 * q.won) / q.seats))), best: [...r].sort((a, b) => b.won - a.won)[0] }; });
+const readout = { pm: primeMinisters.map((b) => [b.l, b.text]), pr: presidents.map((b) => [b.l, b.text]), hs: houses.map((q, i) => [q.l, i + 1]), ct: counts.map((c) => [x(c.d), c.states, c.uts]), am: amendments.map((a) => a.l), mi: ministries.map((m) => [m.l, m.n]) };
+const last = counts.at(-1)!;
+const files: [string, string, string][] = [['/data/results.json', 'Election totals', `Seats, votes and turnout by party for ${general.length} general and ${assembly.length} state elections`], ['/data/atlas.json', 'Governments and maps', `Ministries, central rule, coalitions and dated events for every state`], ['/data/parties.json', 'Parties', 'Names, abbreviations and the colours used on this site'], ['/data/ge/2024.json', 'One general election', 'Seat-by-seat results. Change the year in the address for any election'], ['/data/ae/kerala-2026.json', 'One state election', 'Seat-by-seat results of an assembly election'], ['/data/compare/governments.json', 'Union governments', 'The figures behind the comparison of eighteen governments']];
+---
+<Base title="National dashboard" description="India’s politics since 1947 on one time axis: Prime Ministers, Presidents, coalitions, Lok Sabha seats, votes, turnout, state governments, states, amendments and policies, with definitions and sources for each chart." kind="Data" aliases={['dashboard', 'political data explorer', 'data', 'charts', 'statistics']}>
+  <PageHead title="Eighty years on one axis" lead={`Read across for one subject. Read down for one moment. Every chart below shares the same scale, from ${FROM} to ${yearOf(TODAY)}.`} crumbs={[{ title: 'Data' }]} />
+  <div class="wrap">
+    <nav class="tools" aria-label="Data tools">
+      <a href="/data/tenures/"><b>Who governed when</b><span>Every state on any day</span></a><a href="/data/parties/"><b>Party performance</b><span>Votes and seats over time</span></a><a href="/data/governments/"><b>Union governments</b><span>Eighteen terms compared</span></a><a href="/elections/compare/"><b>Two elections</b><span>Seats, swings and maps</span></a><a href="/data/compare/"><b>Compare anything</b><span>States, leaders, laws, periods</span></a><a href="/atlas/"><b>Political atlas</b><span>The map on any date</span></a>
+    </nav>
+    <div class="wall" id="wall">
+      <p class="read" aria-hidden="true"><span>Move over the charts to read down one moment.</span></p>
+      <div class="scroll" tabindex="0" role="group" aria-label="Charts on a shared time axis. On small screens they scroll sideways together."><div class="in">
+        <div class="axis" aria-hidden="true">{years.map((y) => <span style={`left:${x(`${y}-01-01`)}%`}>{y}</span>)}</div>
+        <div class="grid" aria-hidden="true">{years.map((y) => <i style={`left:${x(`${y}-01-01`)}%`}></i>)}<i class="cur"></i></div>
+
+        <Lane id="prime-ministers" title="Prime Ministers" def="Each bar is a term, in the colour of the Prime Minister’s party. Hatched bars are acting Prime Ministers." source="Source: tables of office holders, checked against Wikipedia." href="/prime-ministers/" more="All Prime Ministers" height={`${3 + 1.35 * h(pmOut)}rem`}>
+          {primeMinisters.map((b) => <a class:list={['bar', { act: b.acting }]} href={b.href} style={`left:${b.l}%;width:${b.w}%;background-color:${b.color};color:${lum(b.color)}`} title={b.title} aria-label={b.title}>{inside(b) && <span>{b.text}</span>}</a>)}
+          {pmOut.map((b) => <span class:list={['lbl', { rt: b.right }]} style={`left:${b.l}%;top:${2.75 + 1.35 * b.row}rem`}>{b.text}</span>)}
+        </Lane>
+
+        <Lane id="presidents" title="Presidents" def="From 26 January 1950. Hatched bars are people who acted as President until an election." source="Source: tables of office holders, checked against Wikipedia." href="/presidents/" more="All Presidents and how they were elected" height={`${3 + 1.35 * h(prOut)}rem`}>
+          {presidents.map((b, i) => <a class:list={['bar', { act: b.acting }]} href={b.href} style={`left:${b.l}%;width:${b.w}%;background-color:${i % 2 ? '#5a5f93' : '#3b417c'};color:#fff`} title={b.title} aria-label={b.title}>{inside(b) && <span>{b.text}</span>}</a>)}
+          {prOut.map((b) => <span class:list={['lbl', { rt: b.right }]} style={`left:${b.l}%;top:${2.75 + 1.35 * b.row}rem`}>{b.text}</span>)}
+        </Lane>
+
+        <Lane id="coalitions" title="Coalitions at the Centre" def="Height is the number of parties with ministers in the Union government at any time in the term. Colour is the party that led it. Parties that gave support from outside are not counted." source="Source: lists of ministers." href="/data/governments/" more="Compare Union governments" height="11rem">
+          {ministries.map((m) => <span class="col" style={`left:${m.l}%;width:${m.w}%;height:${(78 * m.n) / topN}%;background:${m.color}`} title={`${m.name}, ${fmtDate(m.start)} to ${m.end === TODAY ? 'today' : fmtDate(m.end)}: ${m.n} ${m.n > 1 ? 'parties' : 'party'}. ${m.note}`}><b>{m.w > 0.9 || m.n > 1 ? m.n : ''}</b></span>)}
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Government</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Parties with ministers</th><th scope="col">Notes</th></tr></thead><tbody>{ministries.map((m) => <tr><th scope="row">{m.name}</th><td>{fmtDate(m.start)}</td><td>{m.end === TODAY ? 'In office' : fmtDate(m.end)}</td><td>{m.parties.map((p) => party(p).abbr).join(', ')}</td><td>{m.note}</td></tr>)}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="seats" title="Seats in the Lok Sabha" def="Each column is one house, as wide as its life, split by the share of elected seats. The dashed line is half." source="Source: constituency results." href="/elections/general/" more="All general elections" height="15rem">
+          {houses.map((q) => <a class="stk" href={`/elections/general/${q.year}/`} style={`left:${q.l}%;width:${q.w}%`} title={`${q.label}: ${GROUPS.map((g) => `${g.name} ${q.seats[g.id]}`).join(', ')}`} aria-label={`${q.label}: ${GROUPS.map((g) => `${g.name} ${q.seats[g.id]}`).join(', ')}`}>{GROUPS.map((g) => q.seats[g.id] > 0 && <i style={`height:${(100 * q.seats[g.id]) / q.total}%;background:${g.color}`} />)}</a>)}
+          <span class="half" aria-hidden="true"></span>
+          <ul slot="key" class="key">{GROUPS.map((g) => <li><i style={`background:${g.color}`} />{g.name}</li>)}</ul>
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Election</th>{GROUPS.map((g) => <th scope="col" class="r">{g.name}</th>)}<th scope="col" class="r">All</th></tr></thead><tbody>{houses.map((q) => <tr><th scope="row"><a href={`/elections/general/${q.year}/`}>{q.label}</a></th>{GROUPS.map((g) => <td class="r">{q.seats[g.id]}</td>)}<td class="r">{q.total}</td></tr>)}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="votes" title="Shares of the vote" def="Valid votes for each group of parties at general elections, from 0 to 50%. Regional parties and independents make up the rest." source="Source: constituency results." href="/data/parties/" more="Follow any party" height="15rem">
+          {[0, 10, 20, 30, 40, 50].map((v) => <span class="tick" style={`top:${100 - v * 2}%`}><em>{v}%</em></span>)}
+          <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">{lines.map((g) => <path d={line(g.id)} fill="none" stroke={g.color} stroke-width="2.6" vector-effect="non-scaling-stroke" stroke-linejoin="round" />)}</svg>
+          {houses.flatMap((q) => lines.map((g) => <i class="pt" style={`left:${q.mid}%;top:${100 - q.votes[g.id] * 2}%;background:${g.color}`} title={`${q.label}, ${g.name}: ${pct(q.votes[g.id])}`} />))}
+          <ul slot="key" class="key">{lines.map((g) => <li><i style={`background:${g.color}`} />{g.name}</li>)}</ul>
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Election</th>{GROUPS.map((g) => <th scope="col" class="r">{g.name}</th>)}</tr></thead><tbody>{houses.map((q) => <tr><th scope="row"><a href={`/elections/general/${q.year}/`}>{q.label}</a></th>{GROUPS.map((g) => <td class="r">{pct(q.votes[g.id])}</td>)}</tr>)}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="turnout" title="Voters and turnout" def="Column height is the number of registered voters. The dark part is those who voted, with the turnout printed above. No turnout can be worked out for the first two elections, when some seats had two or three members." source="Source: Election Commission statistical reports." href="/elections/general/" more="All general elections" height="14rem">
+          {houses.map((q, i) => <a class="vot" href={`/elections/general/${q.year}/`} style={`left:${q.mid}%;height:${(80 * q.electors) / 1e7 / maxE}%`} title={`${q.label}: ${crore(q.electors)} registered${q.turnout ? `, ${pct(q.turnout)} voted` : ''}`} aria-label={`${q.label}: ${crore(q.electors)} registered${q.turnout ? `, ${pct(q.turnout)} voted` : ''}`}><i style={`height:${q.turnout ?? 0}%`} /><b>{q.turnout && !(i && q.mid - houses[i - 1].mid < 2.6) ? Math.round(q.turnout) + '%' : ''}</b></a>)}
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Election</th><th scope="col" class="r">Registered voters</th><th scope="col" class="r">Turnout</th><th scope="col" class="r">Seats</th></tr></thead><tbody>{houses.map((q) => <tr><th scope="row"><a href={`/elections/general/${q.year}/`}>{q.label}</a></th><td class="r">{num(q.electors)}</td><td class="r">{q.turnout ? pct(q.turnout) : 'Not available'}</td><td class="r">{q.total}</td></tr>)}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="state-governments" title="Who ran the states" def={`Number of states and territories with a Chief Minister from each group of parties, sampled every three months. In a coalition the Chief Minister’s party is counted. Full height is ${states.max}.`} source="Source: lists of Chief Ministers and of central rule." href="/data/tenures/" more="See every state on any day" height="17rem">
+          <svg viewBox={`0 0 1000 100`} preserveAspectRatio="none" role="img" aria-label="State governments by group of parties, 1950 to today. The table gives five-yearly counts."><defs><pattern id="pr" width="7" height="3" patternUnits="userSpaceOnUse"><rect width="7" height="3" fill="#d8cfba" /><rect width="7" height="1.2" fill="#8d877b" /></pattern></defs>{states.areas.map((a) => <path d={a.d} fill={a.k === 'rule' ? 'url(#pr)' : GROUPS.find((g) => g.id === a.k)!.color} stroke="var(--ivory)" stroke-width="1" vector-effect="non-scaling-stroke" />)}</svg>
+          <ul slot="key" class="key">{GROUPS.filter((g) => g.id !== 'ind').map((g) => <li><i style={`background:${g.color}`} />{g.name}</li>)}<li><i class="ru" />President’s Rule or similar</li></ul>
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">On</th>{GROUPS.filter((g) => g.id !== 'ind').map((g) => <th scope="col" class="r">{g.name}</th>)}<th scope="col" class="r">Central rule</th></tr></thead><tbody>{Array.from({ length: 17 }, (_, i) => (i < 16 ? `${1950 + 5 * i}-02-15` : TODAY)).filter((d) => d <= TODAY).map((d) => { const n = states.at.filter((a) => a.d <= d).at(-1)!.n; return <tr><th scope="row">{fmtDate(d)}</th>{['inc', 'sangh', 'janata', 'left', 'rest', 'rule'].map((k) => <td class="r">{n[k]}</td>)}</tr>; })}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="states" title="States and Union Territories" def="States, dark, and Union Territories, light, at each change of the map. Until 1956 the count of states includes Part A, B and C states." source="Source: the reorganisation Acts." href="/centre-state/creating-states/" more="How states are created" height="9rem">
+          {counts.map((c, i) => { const l = x(c.d), r = x(counts[i + 1]?.d ?? TODAY); return <span class="cnt" style={`left:${l}%;width:${r - l}%`} title={`From ${fmtDate(c.d)}: ${c.states} states and ${c.uts} Union Territories`}><i style={`height:${(100 * c.uts) / 42}%`} class="u" /><i style={`height:${(100 * c.states) / 42}%`} />{r - l > 2.6 && <b>{c.states}</b>}</span>; })}
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">From</th><th scope="col" class="r">States</th><th scope="col" class="r">Union Territories</th></tr></thead><tbody>{counts.map((c) => <tr><th scope="row"><a href={`/atlas/?date=${c.d}`}>{fmtDate(c.d)}</a></th><td class="r">{c.states}</td><td class="r">{c.uts}</td></tr>)}</tbody></table></div></details>
+        </Lane>
+
+        <Lane id="constitution" title="Constitutional turning points" def="Events and Supreme Court judgments that changed how the Constitution works." source="Source: each linked page." href="/constitution/" more="The Constitution" height={`${1.2 + 1.55 * h(con)}rem`}>
+          {con.map((e) => <a class:list={['mk', { rt: e.right }]} href={e.href} style={`left:${e.l}%;top:${0.3 + 1.55 * e.row}rem`} title={`${e.text}, ${fmtDate(e.d)}`}>{e.text}</a>)}
+        </Lane>
+
+        <Lane id="amendments" title="Amendments to the Constitution" def={`Each line is one of ${amendments.length} amendments, on the day it became law. Tall lines are named.`} source="Source: the text of each amending Act." href="/constitution/amendments/" more="All amendments" height={`${3.6 + 1.4 * h(am)}rem`}>
+          {amendments.map((a) => <a class:list={['am', { k: KEY[a.no] }]} href={`/constitution/amendments/#a${a.no}`} style={`left:${a.l}%`} title={`Amendment ${a.no}, ${fmtDate(a.date)}`} aria-label={`Amendment ${a.no}, ${fmtDate(a.date)}`} tabindex={KEY[a.no] ? 0 : -1} />)}
+          {am.map((a) => <span class:list={['lbl', { rt: a.right }]} style={`left:${a.l}%;top:${3.4 + 1.4 * a.row}rem`}>{a.text}</span>)}
+        </Lane>
+
+        <Lane id="policies" title="Policy milestones" def="When eighteen national policies were announced, passed or brought into force. The date used is given on hover and in the table." source="Source: each policy’s page." href="/policies/" more="All policies" height={`${1.2 + 1.55 * h(pol)}rem`}>
+          {pol.map((e) => <a class:list={['mk', 'g', { rt: e.right }]} href={`/policies/${e.id}/`} style={`left:${e.l}%;top:${0.3 + 1.55 * e.row}rem`} title={`${e.title}: ${{ announced: 'announced', enacted: 'became law', inForce: 'in force' }[e.k]} ${fmtDate(e.d)}`}>{e.text}</a>)}
+          <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Policy</th><th scope="col">Date shown</th><th scope="col">What happened</th></tr></thead><tbody>{pol.map((e) => <tr><th scope="row"><a href={`/policies/${e.id}/`}>{e.title}</a></th><td>{fmtDate(e.d)}</td><td>{{ announced: 'Announced', enacted: 'Became law', inForce: 'Came into force' }[e.k]}</td></tr>)}</tbody></table></div></details>
+        </Lane>
+      </div></div>
+    </div>
+
+    <section class="sm">
+      <h2>Party performance over time</h2>
+      <p class="def">Twelve parties at the general elections they contested, 1951 to 2024. The filled area is the share of seats and the line is the share of valid votes. Each chart has its own height, printed at its top. <a href="/data/parties/">Follow any party, nationally or in a state</a>.</p>
+      <div class="gridp">{small.map(({ p, r, max, best }) => { const X = (y: number) => 2 + (96 * (y - 1951)) / 73, Y = (v: number) => 58 - (54 * v) / max; return (
+        <a href={`/data/parties/?party=${p.id}`}><b>{p.abbr}</b><span class="mx">{pct(max, 0)}</span>
+          <svg viewBox="0 0 100 60" preserveAspectRatio="none" role="img" aria-label={`${p.name}: most seats ${best.won} in ${best.year}`}><path d={`M${X(r[0].year)} 58${r.map((q) => `L${X(q.year).toFixed(1)} ${Y((100 * q.won) / q.seats).toFixed(1)}`).join('')}L${X(r.at(-1)!.year)} 58Z`} fill={p.color} opacity=".38" /><path d={r.map((q, i) => `${i ? 'L' : 'M'}${X(q.year).toFixed(1)} ${Y(q.share).toFixed(1)}`).join('')} fill="none" stroke={p.color} stroke-width="2.2" vector-effect="non-scaling-stroke" /><path d="M0 58H100" stroke="var(--rule-strong)" vector-effect="non-scaling-stroke" /></svg>
+          <small>{p.name}. Most seats: {best.won} in {best.year}.</small></a>); })}</div>
+      <p class="src">Source: constituency results compiled from Election Commission reports.</p>
+    </section>
+    <section class="dl">
+      <h2>Download the data</h2>
+      <p class="def">Every figure on this site comes from files that anyone can reuse under <a href="/about/licences/">CC BY-SA 4.0</a>. They hold {num(general.length)} general elections, {num(assembly.length)} state elections, {num(tenures.length)} terms of office and {num(people.length)} people.</p>
+      <ul>{files.map(([u, t, d]) => <li><a href={u}>{t}</a><span>{d}. JSON.</span></li>)}</ul>
+    </section>
+  </div>
+  <div class="wrap"><Sources cites={['india-election-data', 'eci-ge-2024', 'eci-results', 'w:Prime Minister of India', 'w:List of presidents of India', "w:President's rule", 'w:List of amendments of the Constitution of India', 'w:National Democratic Alliance', 'w:United Progressive Alliance']} verified={VERIFIED} /></div>
+  <script type="application/json" id="wall-data" set:html={JSON.stringify(readout)} />
+</Base>
+<script>
+  const wall = document.getElementById('wall')!, inn = wall.querySelector<HTMLElement>('.in')!, cur = wall.querySelector<HTMLElement>('.cur')!, read = wall.querySelector<HTMLElement>('.read')!;
+  const D = JSON.parse(document.getElementById('wall-data')!.textContent!), MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const at = (l: any[], x: number) => l.filter((r) => r[0] <= x).at(-1);
+  const ord = (n: number) => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
+  const box = inn.querySelector<HTMLElement>('.grid')!;
+  inn.addEventListener('pointermove', (e) => {
+    const r = box.getBoundingClientRect(), x = Math.min(99.96, Math.max(0.8, (100 * (e.clientX - r.left)) / r.width)), y = 1947 + (x * 80) / 100;
+    cur.style.left = `${x}%`; cur.style.opacity = '1';
+    const c = at(D.ct, x), h = at(D.hs, x), p = at(D.pr, x), n = D.am.filter((a: number) => a <= x).length;
+    const parts = [`${MON[Math.floor((y % 1) * 12)]} ${Math.floor(y)}`, at(D.pm, x)?.[1], p ? `President ${p[1]}` : 'Before the Republic', h ? `${ord(h[1])} Lok Sabha` : 'Before the first Lok Sabha', c ? `${c[1]} states, ${c[2]} Union ${c[2] === 1 ? 'Territory' : 'Territories'}` : '', `${n} amendment${n === 1 ? '' : 's'} so far`].filter(Boolean);
+    read.replaceChildren(...parts.map((t, i) => { const s = document.createElement(i ? 'span' : 'b'); s.textContent = t!; return s; }));
+  });
+  inn.addEventListener('pointerleave', () => { cur.style.opacity = '0'; });
+</script>
+<style>
+  .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: 0 1.8rem; margin: 1.4rem 0 2.6rem; border-bottom: 1px solid var(--rule); } .tools a { padding: .9rem 0 .8rem; text-decoration: none; color: var(--ink); } .tools b { display: block; color: var(--indigo); font-weight: 600; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; } .tools span { color: var(--ink-2); font-size: 1rem; }
+  .wall { position: relative; } .read { position: sticky; top: 0; z-index: 6; margin: 0 0 .4rem; padding: .65rem 1rem .55rem; background: var(--midnight); color: var(--on-dark); font-family: var(--cond); font-size: 1.08rem; display: flex; flex-wrap: wrap; gap: .1rem 1.6rem; min-height: 2.9rem; } .read :global(b) { color: var(--gold-light); font-weight: 650; min-width: 9rem; }
+  .in { position: relative; } .axis { position: relative; height: 1.9rem; font-family: var(--cond); font-weight: 600; color: var(--ink-3); } .axis span { position: absolute; transform: translateX(-50%); top: .35rem; }
+  .grid { position: absolute; inset: 1.9rem 0 0; pointer-events: none; } .grid i { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--rule); } .grid .cur { border-left: 1.5px solid var(--maroon); opacity: 0; z-index: 5; }
+  .in :global(.lane) { position: relative; padding: 1.6rem 0 1.3rem; border-top: 1px solid var(--rule-strong); } .in :global(.hd) { max-width: 44rem; margin-bottom: 1rem; } .in :global(.hd h2) { font-size: 1.65rem; margin: 0; background: var(--ivory); display: inline-block; padding-right: .8rem; } .in :global(.hd p) { margin: .1rem 0 0; color: var(--ink-2); background: var(--ivory); } .in :global(.plot) { position: relative; } .in :global(.ft) { margin-top: .7rem; } .in :global(.src), .sm .src { font-size: 1rem; color: var(--ink-3); margin: .3rem 0 0; background: var(--ivory); width: fit-content; } .in :global(.tv) { background: var(--ivory); width: fit-content; max-width: 100%; } .in :global(.tv[open]) { width: auto; position: relative; z-index: 6; }
+  .bar { position: absolute; top: 0; height: 2.5rem; display: flex; align-items: center; justify-content: center; font-family: var(--cond); font-weight: 600; font-size: 1.05rem; white-space: nowrap; text-decoration: none; box-shadow: inset -1.5px 0 0 var(--ivory); } .bar:hover { filter: brightness(1.12); outline: 2px solid var(--ink); z-index: 2; } .bar.act { background-image: repeating-linear-gradient(135deg, rgb(255 255 255 / .55) 0 3px, transparent 3px 6px); }
+  .lbl { position: absolute; font-family: var(--cond); font-size: 1rem; line-height: 1.3; white-space: nowrap; color: var(--ink-2); background: var(--ivory); padding-right: .3rem; border-left: 1.5px solid var(--rule-strong); padding-left: .35rem; } .lbl.rt { transform: translateX(-100%); border-left: 0; border-right: 1.5px solid var(--rule-strong); padding: 0 .35rem 0 .3rem; }
+  .col { position: absolute; bottom: 0; box-shadow: inset -1.5px 0 0 var(--ivory); } .col b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-family: var(--cond); font-weight: 650; font-size: 1.12rem; line-height: 1.25; } .col:hover { filter: brightness(1.12); }
+  .stk { position: absolute; inset-block: 0; display: flex; flex-direction: column-reverse; padding-right: 2px; } .stk i { display: block; box-shadow: inset 0 1px 0 var(--ivory); } .stk:hover { outline: 2px solid var(--ink); } .half { position: absolute; left: 0; right: 0; top: 50%; border-top: 1.5px dashed var(--ink); opacity: .6; pointer-events: none; }
+  .key { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; padding: 0; margin: 0; background: var(--ivory); width: fit-content; } .key li { display: flex; align-items: center; gap: .45rem; margin: 0; font-family: var(--cond); font-size: 1.06rem; } .key i { width: .95rem; height: .95rem; border-radius: 2px; } .key .ru { background: repeating-linear-gradient(0deg, #8d877b 0 2px, #d8cfba 2px 5px); }
+  .in :global(.plot > svg) { position: absolute; inset: 0; width: 100%; height: 100%; } .tick { position: absolute; left: 0; right: 0; border-top: 1px solid var(--rule); } .tick em { position: absolute; left: 0; top: -.75rem; font: normal 500 .95rem/1.4 var(--cond); color: var(--ink-3); background: var(--ivory); padding-right: .3rem; } .pt { position: absolute; width: 9px; height: 9px; border-radius: 50%; margin: -4.5px 0 0 -4.5px; box-shadow: 0 0 0 2px var(--ivory); } .pt:hover { transform: scale(1.4); }
+  .vot { position: absolute; bottom: 0; width: 1.15rem; margin-left: -.575rem; background: #c9c3d6; } .vot i { position: absolute; bottom: 0; left: 0; right: 0; background: var(--indigo); } .vot b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-family: var(--cond); font-weight: 600; font-size: 1rem; color: var(--ink-2); } .vot:hover { outline: 2px solid var(--ink); }
+  .cnt { position: absolute; bottom: 0; top: 0; display: flex; flex-direction: column; justify-content: flex-end; } .cnt i { display: block; background: var(--forest); box-shadow: inset 0 1px 0 var(--ivory); } .cnt i.u { background: #a9c0a8; } .cnt b { position: absolute; bottom: .3rem; left: .35rem; color: #fff; font-family: var(--cond); font-weight: 650; }
+  .mk { position: absolute; font-family: var(--cond); font-size: 1rem; line-height: 1.35; white-space: nowrap; color: var(--ink); text-decoration: none; background: var(--ivory); border-left: 4px solid var(--maroon); padding: 0 .3rem 0 .4rem; } .mk.g { border-color: var(--forest); } .mk.rt { transform: translateX(-100%); border-left: 0; border-right: 4px solid var(--maroon); } .mk.g.rt { border-color: var(--forest); } .mk:hover { text-decoration: underline; z-index: 3; }
+  .am { position: absolute; top: .9rem; height: 2.2rem; width: 2px; background: #b98d8a; } .am.k { top: 0; height: 3.1rem; width: 3px; background: var(--maroon); } .am::after { content: ''; position: absolute; inset: -2px -3px; }
+  .sm, .dl { margin-top: var(--sec); } .def { max-width: 46rem; color: var(--ink-2); } .gridp { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 2rem 2.4rem; margin-top: 1.6rem; } .gridp a { color: var(--ink); text-decoration: none; position: relative; } .gridp b { font-family: var(--cond); font-weight: 650; font-size: 1.25rem; } .gridp .mx { float: right; font-family: var(--cond); color: var(--ink-3); } .gridp svg { width: 100%; height: 6.4rem; display: block; margin-top: .2rem; } .gridp small { display: block; font-size: 1rem; line-height: 1.4; color: var(--ink-2); margin-top: .4rem; } .gridp a:hover b { text-decoration: underline; }
+  .dl ul { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0 2.4rem; } .dl li { margin: 0; border-top: 1px solid var(--rule); padding: .8rem 0 .7rem; } .dl li a { font-weight: 600; } .dl li span { display: block; color: var(--ink-2); }
+  @media (max-width: 78rem) { .scroll { overflow-x: auto; } .in { width: 70rem; } .in :global(.hd), .in :global(.ft) { position: sticky; left: 0; width: min(calc(100vw - 2.6rem), 44rem); } .read { display: none; } }
+</style>

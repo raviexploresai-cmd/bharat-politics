@@ -1,4 +1,4 @@
-"""Coalition and outside-support arrangements in the states: data/curated/coalitions.tsv -> src/data/coalitions.json.
+"""Coalition and outside-support arrangements in the Union ("india") and the states: data/curated/coalitions.tsv -> src/data/coalitions.json.
 
     build_coalitions.py [wiki.duckdb]
 
@@ -15,7 +15,8 @@ for n, r in enumerate(R, 2):
     ps = [p for p in r['parties'].split(',') if p]; w = f"{n} {r['unit']} {r['start']}"
     bad += [f'{w}: unknown party {p}' for p in ps if p not in P]
     if r['end'] and r['end'] <= r['start']: bad.append(w + ': ends before it starts')
-    days = {d for t in T if t['office'] == 'chief-minister' and t.get('unit') == r['unit'] for d in (t['start'], t.get('end'))} | {d for x in PR if x['unit'] == r['unit'] for d in (x['start'], x['end'])}
+    head = (lambda t: t['office'] == 'prime-minister') if r['unit'] == 'india' else (lambda t: t['office'] == 'chief-minister' and t.get('unit') == r['unit'])
+    days = {d for t in T if head(t) for d in (t['start'], t.get('end'))} | {d for x in PR if x['unit'] == r['unit'] for d in (x['start'], x['end'])}
     for e in ('start', 'end'):
         if r[e] and r[e] not in days: warn.append(f'{w}: {e} {r[e]} is not a day on which the ministry changed')
     out.setdefault(r['unit'], []).append([r['start'], r['end'] or 0, r['name'], ps, r['note'], [s.strip() for s in r['src'].split(';')]])
@@ -34,7 +35,7 @@ if len(sys.argv) > 1:
                 full, ab = P[p]['name'], P[p]['abbr']
                 if not (re.search(re.escape(full), t, re.I) or re.search(r'(?<![A-Za-z])' + re.escape(ab) + r'(?![A-Za-z])', t)): warn.append(f'{u} {x[0]}: {full} is not named in {x[5]}')
 json.dump(out, open(D + 'coalitions.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
-print(len(R), 'rows in', len(out), 'states and territories')
+print(len(R), 'rows for the Union and', len(out) - 1, 'states and territories')
 for w in warn: print('CHECK', w)
 for b in bad: print('BAD', b)
 sys.exit(1 if bad else 0)

@@ -20,6 +20,12 @@ const PAGES: [string, string, string, string, string][] = [
   ['constitution/amendments', '/constitution/amendments/', 'Constitutional amendments', 'Register', 'Every amendment to the Constitution since 1951, what it changed and why.'],
   ['constitution/election-commission', '/constitution/election-commission/', 'Election Commission of India', 'Constitution', 'The body that runs national and state elections, and everyone who has headed it.'],
   ['parliament/officers', '/parliament/officers/', 'Speakers, ministers and leaders of the opposition', 'Register', 'Who held the main offices of Parliament and government, and when.'],
+  ['data', '/data/', 'National dashboard', 'Data', 'Charts of elections, governments, votes, seats, states and constitutional change since 1947.'],
+  ['data/compare', '/data/compare/', 'Compare', 'Data', 'Two elections, states, parties, leaders, governments, policies or periods, side by side.'],
+  ['data/governments', '/data/governments/', 'Union governments compared', 'Data', 'Eighteen Union governments since 1947: priorities, laws, economy, society and how each one ended.'],
+  ['data/parties', '/data/parties/', 'Party performance', 'Data', 'Seats and votes of any party in national and state elections since 1951.'],
+  ['data/tenures', '/data/tenures/', 'Who governed when', 'Data', 'Every Prime Minister and Chief Minister on one time chart, with central rule marked.'],
+  ['elections/compare', '/elections/compare/', 'Compare two general elections', 'Elections', 'Any two Lok Sabha elections side by side: seats, votes, turnout and maps.'],
 ];
 let cache: Promise<Map<string, Link>> | undefined;
 

@@ -143,8 +143,13 @@ def main():
     # ---------------------------------------------------------------- general elections
     # polls deferred to 1985 (Assam, Punjab) and 1992 (Punjab) belong to the 1984 and 1991 general elections
     CYC = {'1985': '1984', '1992': '1991'}
+    # Surat was filled without a poll in 2024 and the source gives its number, 24, to the next seat as well
+    RENUM = {('2024', 'Gujarat', 'Navsari'): '25', ('2024', 'Gujarat', 'Valsad'): '26'}
     def cyc(it):
-        for r in it: r['year'] = CYC.get(r['year'], r['year']); yield r
+        for r in it:
+            r['year'] = CYC.get(r['year'], r['year'])
+            r['pc_no'] = RENUM.get((r['year'], r['state'], r['pc_name'].title()), r['pc_no'])
+            yield r
     C, E = load(cyc(csv.DictReader(open(SRC + '/candidates.csv', encoding='utf8'))), cyc(csv.DictReader(open(SRC + '/constituencies.csv', encoding='utf8'))), 'pc_no')
     # seats that the dataset lacks, entered by hand with their own sources
     fix = json.load(open(os.path.join(ROOT, 'data/curated/patch-constituencies.json')))

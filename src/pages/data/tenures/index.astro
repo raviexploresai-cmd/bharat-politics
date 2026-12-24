@@ -1,0 +1,32 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Tenures from '@/islands/Tenures';
+import { current, former, terms, VERIFIED, TODAY } from '@/lib/data';
+import { fmtDate } from '@/lib/format';
+const has = (id: string) => terms('chief-minister', id).length > 0;
+const regions = [...new Set(current.map((u) => u.region))];
+const rows = [
+  ...regions.flatMap((r) => current.filter((u) => u.region === r && has(u.id)).sort((a, b) => a.name.localeCompare(b.name)).map((u) => ({ id: u.id, group: String(r) }))),
+  ...former.filter((u) => has(u.id)).sort((a, b) => a.name.localeCompare(b.name)).map((u) => ({ id: u.id, group: 'States that no longer exist' })),
+];
+---
+<Base title="Who governed when" description="Choose any day since 15 August 1947 and see who was Prime Minister, President and Chief Minister of every state, with ruling parties, coalitions, a map and the events of the year." kind="Data" aliases={['government tenures', 'who was chief minister', 'tenure explorer', 'who governed']}>
+  <PageHead title="Who governed when" lead="Each row is a state and each bar a Chief Minister, in the colour of the party. Choose a day to see every government in office on it." crumbs={[{ title: 'Data', href: '/data/' }, { title: 'Government tenures' }]} />
+  <div class="wrap t">
+    <Tenures client:load rows={rows} />
+    <noscript><p>This explorer needs JavaScript. The <a href="/chief-ministers/">Chief Ministers</a>, <a href="/prime-ministers/">Prime Ministers</a> and <a href="/presidents/">Presidents</a> pages have the same facts as tables.</p></noscript>
+    <section class="prose">
+      <h2>How to read it</h2>
+      <p>The colour is the party of the Chief Minister, or of the Premier before 1950. A coalition is shown in the colour of the party that led it, and its partners are named in the table. If a Chief Minister changed party in office, the bar changes colour on that date.</p>
+      <p>Hatched bars are spells of President’s Rule, or Governor’s Rule in Jammu and Kashmir, when no elected ministry was in office. An empty stretch means that the unit did not exist, had no elected government, or has no ministry on record.</p>
+      <p>Names and boundaries are those of the day, so Madras State appears before 1969 and Uttaranchal before 2007. “Union government” names the parties in the Council of Ministers. Parties that only voted for a government from outside are mentioned in the note.</p>
+      <p>The tables run to {fmtDate(TODAY)}. <a href="/data/atlas.json">Download the data</a> (JSON).</p>
+    </section>
+  </div>
+  <div class="wrap"><Sources cites={['w:Chief minister (India)', "w:President's rule", 'w:Prime Minister of India', 'w:National Democratic Alliance', 'w:United Progressive Alliance', 'w:United Front (India, 1996)']} verified={VERIFIED} /></div>
+</Base>
+<style>
+  .t { padding-top: 2rem; } .prose { margin-top: var(--sec); }
+</style>
