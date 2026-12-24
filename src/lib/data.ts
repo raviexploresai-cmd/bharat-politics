@@ -72,12 +72,12 @@ export const OFFICE: Record<string, string> = {
 };
 
 /** The name a unit carried on a date (Orissa, Madras State, Mysore, Pondicherry, Kerala ...). */
-export function nameOn(id: string, date: string): string {
-  const R: Record<string, [string, string][]> = {
+export const OLD_NAMES: Record<string, [until: string, name: string][]> = {
     odisha: [['2011-11-04', 'Orissa']], 'tamil-nadu': [['1969-01-14', 'Madras State']], karnataka: [['1973-11-01', 'Mysore State']], uttarakhand: [['2007-01-01', 'Uttaranchal']], puducherry: [['2006-10-01', 'Pondicherry']],
-    kerala: [['2026-08-25', 'Kerala']], lakshadweep: [['1973-11-01', 'Laccadive, Minicoy and Amindivi Islands']], punjab: [['1950-01-26', 'East Punjab']], 'uttar-pradesh': [['1950-01-24', 'United Provinces']], 'madhya-pradesh': [['1950-01-26', 'Central Provinces and Berar']], 'bombay-state': [['1950-01-26', 'Bombay Province']],
-  };
-  for (const [until, nm] of R[id] ?? []) if (date < until) return nm;
+    'arunachal-pradesh': [['1954-01-26', 'North-East Frontier Tracts'], ['1972-01-20', 'North-East Frontier Agency']], kerala: [['2026-08-25', 'Kerala']], lakshadweep: [['1973-11-01', 'Laccadive, Minicoy and Amindivi Islands']], punjab: [['1950-01-26', 'East Punjab']], 'uttar-pradesh': [['1950-01-24', 'United Provinces']], 'madhya-pradesh': [['1950-01-26', 'Central Provinces and Berar']], 'bombay-state': [['1950-01-26', 'Bombay Province']], 'madras-state': [['1950-01-26', 'Madras Province']], ajmer: [['1950-01-26', 'Ajmer-Merwara']],
+};
+export function nameOn(id: string, date: string): string {
+  for (const [until, nm] of OLD_NAMES[id] ?? []) if (date < until) return nm;
   return unit(id).name;
 }
 

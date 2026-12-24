@@ -1,0 +1,39 @@
+---
+import Base from '@/layouts/Base.astro';
+import Crumbs from '@/components/ui/Crumbs.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Atlas from '@/islands/Atlas';
+import { outlines, administered, eras } from '@/lib/geo';
+import { holder, party, unit, TODAY, VERIFIED } from '@/lib/data';
+import { fmtDate } from '@/lib/format';
+import { partyOf } from '@/lib/people';
+const now = [...outlines(TODAY)];
+const col = (u: string) => { const h = holder('chief-minister', u); const p = h && partyOf(h); return p ? party(p).color : '#e6dcc7'; };
+const cites = ['w:States and union territories of India', 'w:States Reorganisation Act, 1956', 'w:Political integration of India', 'w:Princely state', 'w:Punjab Reorganisation Act, 1966', 'w:North-Eastern Areas (Reorganisation) Act, 1971', 'w:Andhra Pradesh Reorganisation Act, 2014', 'w:Jammu and Kashmir Reorganisation Act, 2019'];
+---
+<Base title="Political atlas of India" description="The political map of India on any date since 15 August 1947: state boundaries, ruling parties, President’s Rule, Lok Sabha and assembly results, capitals and the events of the year." kind="Atlas" aliases={['map', 'political map', 'maps', 'state boundaries', 'states reorganisation map']} weight={5}>
+  <header class="h">
+    <div class="wrap"><Crumbs items={[{ title: 'Atlas' }]} /><div class="t"><h1 data-pagefind-meta="title">Political atlas of India</h1><p>Choose any date from 15 August 1947. The map shows the states that existed that day, who governed them and how they had voted.</p></div></div>
+  </header>
+  <Atlas client:load />
+  <noscript>
+    <div class="wrap ns"><p>The atlas needs JavaScript. This is the map on {fmtDate(TODAY)}, coloured by the party of each Chief Minister. The same facts are listed on the <a href="/chief-ministers/">Chief Ministers</a> page.</p>
+      <svg viewBox={`0 0 ${eras.width} ${eras.height}`} role="img" aria-label="Map of India coloured by the party of each Chief Minister">{now.map(([id, s]) => <path d={s.d} fill={col(id)} stroke="#fffdf7" stroke-width="1.2"><title>{unit(id).name}</title></path>)}{administered.map((a: { d: string }) => <path d={a.d} fill="#fffdf7" opacity=".45" />)}</svg></div>
+  </noscript>
+  <div class="wrap prose m">
+    <h2>How to read the map</h2>
+    <p><b>Who governed</b> colours each state by the party of its Chief Minister on the date. That is not the same as one party holding power alone. A diamond marks a coalition, or a government kept in office by parties outside it, and the panel names the partners. President’s Rule is hatched, because no elected ministry was in office. Where a Chief Minister changed party during a term, the colour changes on that day.</p>
+    <p><b>Boundaries and status</b> shows what kind of unit each area was: province, princely state, Part A, B, C or D state, state, or Union Territory. An orange outline marks land that changed hands at the last redrawing of the map.</p>
+    <p><b>Results</b> come from the last election before the date. For the Lok Sabha they can be shown seat by seat from 1977. Assembly constituencies can be shown for the state you choose.</p>
+    <h2>How the map was made</h2>
+    <p>Past boundaries are put together from the 640 districts of the 2011 census. Each district was assigned to the state it belonged to at each date. Small transfers of villages and tehsils are not shown, so old outlines are close but not exact. The princely states of 1947 are drawn in groups because most were smaller than a district.</p>
+    <p>The outer boundary follows the official maps of India. Pale stripes mark the areas of Jammu and Kashmir and Ladakh that India claims and that Pakistan or China administers. Constituency maps are simplified and approximate. No boundary was drawn by guesswork: where no open file exists, results are shown by state.</p>
+    <p>The map is drawn in the browser from files on this site. It uses no outside map service, so it works without one. District shapes are from DataMeet under CC BY 2.5 India, and constituency shapes are from india-constituency-maps under the MIT licence. See <a href="/about/licences/">licences</a>.</p>
+    <p>Dates of ministries come from the same tables as the state pages. <a href="/data/atlas.json">Download the data behind the map</a> (JSON).</p>
+  </div>
+  <div class="wrap"><Sources cites={cites} verified={VERIFIED} /></div>
+</Base>
+<style>
+  .h { background: var(--midnight); color: var(--on-dark); padding-block: 1.1rem 1rem; } .h .t { display: flex; flex-wrap: wrap; align-items: end; gap: .4rem 2.6rem; margin-top: .8rem; } .h h1 { font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.7rem); } .h p { color: var(--on-dark-2); font-size: 1.05rem; line-height: 1.45; max-width: 38rem; margin: 0; flex: 1 1 24rem; }
+  .m { padding-top: var(--sec); } .ns svg { max-width: 44rem; }
+</style>

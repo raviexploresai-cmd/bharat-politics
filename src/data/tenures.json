@@ -4318,6 +4318,7 @@
 "start": "1968-05-29",
 "end": "1971-03-18",
 "party": [
+"inc",
 "nco"
 ],
 "asm": [
@@ -4326,7 +4327,13 @@
 "con": [
 "Chincholi"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"shift": [
+[
+"1969-11",
+"nco"
+]
+]
 },
 {
 "office": "chief-minister",
