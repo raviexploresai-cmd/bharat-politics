@@ -20884,5 +20884,38 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+"pawan-kalyan": {
+"id": "pawan-kalyan",
+"name": "Pawan Kalyan",
+"known": "Film actor, founder of the Jana Sena Party and Deputy Chief Minister of Andhra Pradesh",
+"article": "Pawan Kalyan",
+"url": "https://en.wikipedia.org/wiki/Pawan_Kalyan",
+"rev": 1353692871,
+"qid": "Q6067643",
+"asof": "2026-05-11",
+"desc": "11th Deputy Chief Minister of Andhra Pradesh since 2024",
+"image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Shri_Konidela_Pawan_Kalyan.jpg",
+"born": "1971-09-02",
+"birthPlace": "Bapatla, Andhra Pradesh, India",
+"partyText": [
+"Janasena Party (since 2014)",
+"Praja Rajyam Party (2008–2011)"
+]
+},
+"binayak-sen": {
+"id": "binayak-sen",
+"name": "Binayak Sen",
+"known": "Doctor and civil liberties campaigner in Chhattisgarh",
+"article": "Binayak Sen",
+"url": "https://en.wikipedia.org/wiki/Binayak_Sen",
+"rev": 1352613709,
+"qid": "Q863536",
+"asof": "2026-05-05",
+"desc": "Indian pediatrician and public health specialist",
+"image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Binayak_Sen.jpg",
+"born": "1950-01-04",
+"edu": "MBBS and MD (Paediatrics)",
+"awards": "Jonathan Mann Award for Global Health and Human Rights (2008)"
 }
 }

@@ -28,6 +28,7 @@ export async function getStaticPaths() {
 }
 const { u, entry } = Astro.props;
 const R = entry ? await render(entry) : null;
+const heads = (R?.headings ?? []).filter((h) => h.depth === 2);
 const line = lineage(u.id);
 const succ = successors(u.id);
 const cms = terms('chief-minister', u.id);
@@ -105,7 +106,7 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
       <p class="formed"><b>{past ? 'What it was' : 'How it was formed'}.</b> {u.formedNote}{line.length > 0 && <Fragment>{' '}Earlier units: {line.map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/states/${x.id}/`}>{x.name}</a></Fragment>)}.</Fragment>}{succ.length > 0 && <Fragment>{past ? ' Its territory passed to ' : ' Also gave rise to '}{succ.map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/states/${x.id}/`}>{x.name}</a></Fragment>)}.</Fragment>}</p>
       {R && <div class="prose" id="story"><R.Content /></div>}
     </div>
-    <aside><dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>{!past && <p class="label">Seat numbers are those in force on {fmtDate(TODAY)}.</p>}</aside>
+    <aside><dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>{!past && <p class="label">Seat numbers are those in force on {fmtDate(TODAY)}.</p>}{heads.length > 3 && <nav class="toc" aria-label="Sections of the story"><p class="label">In this story</p><ol>{heads.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}</aside>
   </div>
 
   {cms.length > 0 && (
@@ -225,6 +226,7 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
   .formed { font-size: 1.125rem; max-width: 42rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--rule); }
   .facts { margin: 0 0 1rem; border-top: 3px double var(--gold); font-size: 1rem; line-height: 1.4; }
   .facts div { padding: .6rem 0; border-bottom: 1px solid var(--rule); }
+  .toc { position: sticky; top: 4.6rem; margin-top: 2.2rem; } .toc p { margin: 0; } .toc ol { list-style: none; padding: 0; margin: .4rem 0 0; border-left: 1.5px solid var(--rule); } .toc li { margin: 0; } .toc a { display: block; padding: .32rem 0 .32rem 1rem; text-decoration: none; color: var(--ink-2); line-height: 1.3; } .toc a:hover { color: var(--terracotta); }
   dt { font-family: var(--cond); font-weight: 600; font-size: .9rem; color: var(--ink-3); }
   dd { margin: .05rem 0 0; }
   .sec { padding-top: var(--sec); scroll-margin-top: -1rem; }
@@ -256,6 +258,6 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
   .faces { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.1rem 2rem; } .faces li { margin: 0; } .faces a { display: grid; grid-template-columns: 4.4rem 1fr; gap: 1rem; align-items: center; text-decoration: none; color: var(--ink); line-height: 1.25; } .faces b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; display: block; } .faces .label { display: block; margin-top: .15rem; } .faces a:hover b { text-decoration: underline; text-decoration-thickness: 1px; }
   .off ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0 2rem; } .off li { margin: 0; border-top: 1px solid var(--rule); padding: .7rem 0 .6rem; } .off li a { font-weight: 600; } .off li span { display: block; color: var(--ink-2); font-size: 1rem; }
   summary { cursor: pointer; font-family: var(--cond); font-weight: 600; font-size: 1.1rem; padding: .8rem 0; color: var(--indigo); }
-  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } .now { max-width: 26rem; } aside { order: -1; } .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0 1.5rem; } }
+  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } .now { max-width: 26rem; } aside { order: -1; } .toc { display: none; } .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0 1.5rem; } }
   @media (max-width: 46rem) { .aes li { grid-template-columns: 4.2rem minmax(0, 1fr); } .aes .c { grid-column: 2; } .yr { font-size: 1.6rem; } .ls .yr { font-size: 1.25rem; } .cms li { grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; } }
 </style>

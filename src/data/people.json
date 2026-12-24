@@ -2539,6 +2539,18 @@
 ]
 },
 {
+"id": "binayak-sen",
+"name": "Binayak Sen",
+"born": "1950-01-04",
+"edu": "MBBS and MD (Paediatrics)",
+"awards": "Jonathan Mann Award for Global Health and Human Rights (2008)",
+"desc": "Indian pediatrician and public health specialist",
+"article": "Binayak Sen",
+"rev": 1352613709,
+"asof": "2026-05-05",
+"known": "Doctor and civil liberties campaigner in Chhattisgarh"
+},
+{
 "id": "bindeshwari-dubey",
 "name": "Bindeshwari Dubey",
 "born": "1921-01-14",
@@ -12150,6 +12162,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/paty-ripple-kyndiah.webp"
+},
+{
+"id": "pawan-kalyan",
+"name": "Pawan Kalyan",
+"born": "1971-09-02",
+"birthPlace": "Bapatla, Andhra Pradesh, India",
+"desc": "11th Deputy Chief Minister of Andhra Pradesh since 2024",
+"article": "Pawan Kalyan",
+"rev": 1353692871,
+"asof": "2026-05-11",
+"partyText": [
+"Janasena Party (since 2014)",
+"Praja Rajyam Party (2008–2011)"
+],
+"known": "Film actor, founder of the Jana Sena Party and Deputy Chief Minister of Andhra Pradesh"
 },
 {
 "id": "pawan-kumar-bansal",
