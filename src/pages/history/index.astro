@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import { terms, person, TODAY } from '@/lib/data';
+import { yearOf } from '@/lib/format';
+const all = (await getCollection('history')).sort((a, b) => a.data.start.localeCompare(b.data.start));
+const eras = all.filter((e) => e.data.kind === 'era');
+const pms = (a: string, b?: string) => [...new Set(terms('prime-minister').filter((t) => t.start < (b ?? TODAY) && (t.end ?? TODAY) > a && !t.acting).map((t) => person(t.person).name))];
+---
+<Base title="Political history of India since 1947" description="National political history in nine chapters, from Partition and the Constitution to the coalition elected in 2024, with a detailed page for each major event." kind="History" aliases={['Indian political history', 'history of independent India']} weight={5}>
+  <PageHead title="Political history since 1947" lead="Nine chapters, each with its governments, decisions, disputes and dates. Events that need more room have a page of their own." crumbs={[{ title: 'History' }]} />
+  <div class="wrap">
+    <ol>{eras.map((e) => { const kids = all.filter((x) => x.data.kind === 'event' && x.data.era === e.id); return (
+      <li><p class="year y">{yearOf(e.data.start)}<span>{e.data.end ? `–${yearOf(e.data.end)}` : ' onwards'}</span></p>
+        <div><h2><a href={`/history/${e.id}/`}>{e.data.title}</a></h2><p class="sum">{e.data.summary}</p><p class="label">Prime {pms(e.data.start, e.data.end).length > 1 ? 'Ministers' : 'Minister'}: {pms(e.data.start, e.data.end).join(', ')}</p></div>
+        <ul>{kids.map((k) => <li><a href={`/history/${k.id}/`}>{k.data.title}</a> <span class="label">{yearOf(k.data.start)}</span></li>)}</ul></li>); })}</ol>
+    <p class="fin"><a class="btn" href="/timeline/">Open the timeline of every event</a></p>
+  </div>
+</Base>
+<style>
+  ol { list-style: none; padding: 0; margin: 2.4rem 0 0; } ol > li { display: grid; grid-template-columns: 11rem minmax(0, 1.5fr) minmax(0, 1fr); gap: 1rem 3rem; padding: 2.4rem 0; border-top: 1.5px solid var(--rule-strong); }
+  ol > li:first-child { border-top: 3px double var(--gold); } .y { font-size: 3.6rem; line-height: .9; margin: 0; color: var(--maroon); } .y span { display: block; font-size: 1.5rem; margin-top: .4rem; color: var(--gold-text); }
+  h2 a { color: var(--ink); text-decoration: none; } h2 a:hover { color: var(--terracotta); text-decoration: underline; } .sum { margin: .7rem 0; font-size: 1.12rem; }
+  ul { list-style: none; padding: 0; margin: .3rem 0 0; } ul li { padding: .35rem 0; border-bottom: 1px solid var(--rule); line-height: 1.35; } .fin { margin: 2rem 0 0; }
+  @media (max-width: 62rem) { ol > li { grid-template-columns: 1fr; } .y span { display: inline; } }
+</style>

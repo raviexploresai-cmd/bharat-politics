@@ -64,3 +64,6 @@ print(len(people), 'people;', sum(1 for p in people if p.get('img')), 'with a li
 import csv
 hs = [{k: v for k, v in r.items() if v and v.strip()} for r in csv.DictReader(open(C + 'head-of-state-elections.tsv', encoding='utf-8'), delimiter='\t')]
 json.dump(hs, open(D + 'head-of-state-elections.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+am = [{k: (int(v) if k in ('no', 'year') else v) for k, v in r.items() if v and v.strip()} for r in csv.DictReader(open(C + 'amendments.tsv', encoding='utf-8'), delimiter='\t')]
+assert [a['no'] for a in am] == list(range(1, len(am) + 1)), 'amendments must run 1, 2, 3 ...'
+json.dump(am, open(D + 'amendments.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

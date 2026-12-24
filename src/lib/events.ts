@@ -3,12 +3,11 @@ import json from '@/data/events.json';
 import { terms, rulesIn, electionsIn, party, person, unit, units, general, officeName, ruleName } from './data';
 import { aeHref, leader, majority } from './ae';
 import { geLabel } from './format';
+import { TYPES } from './timeline-text';
 
 export type EventType = 'government' | 'election' | 'law' | 'constitution' | 'reorganisation' | 'movement' | 'conflict' | 'economy' | 'foreign' | 'court' | 'crisis' | 'party' | 'society';
 export interface Ev { id: string; date: string; title: string; type: EventType; text?: string; units?: string[]; link?: string; href?: string; cites?: string[]; local?: 1; auto?: boolean }
-export const TYPE_LABEL: Record<EventType, string> = {
-  government: 'Government', election: 'Election', law: 'Law', constitution: 'Constitution', reorganisation: 'States and borders', movement: 'Movement', conflict: 'Conflict', economy: 'Economy', foreign: 'Foreign relations', court: 'Court', crisis: 'Crisis', party: 'Party', society: 'Society',
-};
+export const TYPE_LABEL = TYPES as Record<EventType, string>;
 export const events = json as Ev[];
 export const national = events.filter((e) => !e.local);
 

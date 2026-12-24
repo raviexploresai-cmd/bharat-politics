@@ -1,0 +1,9 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+export async function getStaticPaths() { return (await getCollection('constitution', (e) => e.id !== 'election-commission-of-india')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const facts: [string, string][] = [['Section', e.data.group], ...(e.data.articles.length ? [['Articles', e.data.articles.join(', ')] as [string, string]] : [])];
+---
+<Article data={e.data} kind="Constitution" headings={headings} cites={fm.cites ?? []} facts={facts} crumbs={[{ title: 'Constitution', href: '/constitution/' }, { title: e.data.title }]}><Content /></Article>

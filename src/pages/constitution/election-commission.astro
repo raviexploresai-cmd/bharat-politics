@@ -1,0 +1,18 @@
+---
+import { getEntry, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import { terms, person } from '@/lib/data';
+import { span } from '@/lib/people';
+import { fmtDate } from '@/lib/format';
+const e = (await getEntry('constitution', 'election-commission-of-india'))!;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const cec = terms('cec');
+---
+<Article data={e.data} kind="Constitution" headings={headings} cites={[...(fm.cites ?? []), 'w:Chief Election Commissioner of India'].filter((x, i, a) => a.indexOf(x) === i)} facts={[['Articles', e.data.articles.join(', ')], ['Head', `<a href="/people/${cec[cec.length - 1].person}/">${person(cec[cec.length - 1].person).name}</a>, since ${fmtDate(cec[cec.length - 1].start)}`]]} crumbs={[{ title: 'Constitution', href: '/constitution/' }, { title: e.data.title }]}>
+  <Content />
+  <section slot="after" id="commissioners"><h2>Chief Election Commissioners</h2><ol>{cec.map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</span><span class="label">{span(t)}</span></span></a></li>)}</ol></section>
+</Article>
+<style>
+  section { margin-top: 3rem; } ol { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16.5rem), 1fr)); gap: 1.2rem 2rem; } a { display: grid; grid-template-columns: 3.9rem 1fr; gap: .8rem; text-decoration: none; color: var(--ink); line-height: 1.3; } b { font-family: var(--serif); font-weight: 500; font-size: 1.12rem; display: block; } .label { display: block; } a:hover b { color: var(--terracotta); }
+</style>

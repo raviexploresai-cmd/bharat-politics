@@ -32,11 +32,11 @@ export const collections = {
     }),
   }),
   people: defineCollection({ loader: md('people'), schema: z.object({ ...base, roles: z.string().optional(), known: ids }) }),
-  constitution: defineCollection({ loader: md('constitution'), schema: z.object({ ...base, articles: ids, group: z.string() }) }),
+  constitution: defineCollection({ loader: md('constitution'), schema: z.object({ ...base, articles: z.array(z.coerce.string()).default([]), group: z.string() }) }),
   parliament: defineCollection({ loader: md('parliament'), schema: z.object({ ...base, group: z.string().default('Parliament') }) }),
   cases: defineCollection({
     loader: md('cases'),
-    schema: z.object({ ...base, decided: day, citation: z.string(), court: z.string().default('Supreme Court of India'), bench: z.string(), split: z.string().optional(), articles: ids, topic: z.string(), judgment: z.string().url().optional(), standing: z.string() }),
+    schema: z.object({ ...base, decided: day, citation: z.string(), court: z.string().default('Supreme Court of India'), bench: z.string(), split: z.string().optional(), articles: z.array(z.coerce.string()).default([]), topic: z.string(), judgment: z.string().url().optional(), standing: z.string() }),
   }),
   policies: defineCollection({
     loader: md('policies'),
@@ -44,7 +44,7 @@ export const collections = {
   }),
   movements: defineCollection({ loader: md('movements'), schema: z.object({ ...base, type: z.string(), start: day, end: day.optional(), region: z.string() }) }),
   ideologies: defineCollection({ loader: md('ideologies'), schema: z.object({ ...base }) }),
-  'centre-state': defineCollection({ loader: md('centre-state'), schema: z.object({ ...base, articles: ids }) }),
+  'centre-state': defineCollection({ loader: md('centre-state'), schema: z.object({ ...base, articles: z.array(z.coerce.string()).default([]) }) }),
   contemporary: defineCollection({ loader: md('contemporary'), schema: z.object({ ...base, eventDate: day, published: day, topic: z.string(), status: z.string() }) }),
   elections: defineCollection({ loader: md('elections'), schema: z.object({ ...base, year: z.number(), polled: z.string(), counted: z.string().optional() }) }),
   documents: defineCollection({ loader: md('documents'), schema: z.object({ ...base, date: day, type: z.string(), holder: z.string(), url: z.string().url() }) }),

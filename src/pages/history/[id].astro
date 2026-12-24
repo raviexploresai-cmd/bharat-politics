@@ -1,0 +1,46 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import EventList from '@/components/ui/EventList.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import { national } from '@/lib/events';
+import { terms, person, general, TODAY } from '@/lib/data';
+import { partyColor } from '@/lib/people';
+import { fmtDate, geLabel, yearOf } from '@/lib/format';
+export async function getStaticPaths() {
+  const all = (await getCollection('history')).sort((a, b) => a.data.start.localeCompare(b.data.start));
+  return all.map((e) => ({ params: { id: e.id }, props: { e, all } }));
+}
+const { e, all } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const d = e.data, era = d.kind === 'era';
+const eras = all.filter((x) => x.data.kind === 'era');
+const home = eras.find((x) => x.id === d.era);
+const line = era ? eras : all.filter((x) => x.data.kind === 'event');
+const i = line.findIndex((x) => x.id === e.id);
+const span = d.end ? (yearOf(d.start) === yearOf(d.end) ? String(yearOf(d.start)) : `${yearOf(d.start)}–${era ? yearOf(d.end) : String(yearOf(d.end)).slice(yearOf(d.start) >= 2000 === yearOf(d.end) >= 2000 ? 2 : 0)}`) : era ? `Since ${yearOf(d.start)}` : String(yearOf(d.start));
+const inside = era ? national.filter((x) => x.date >= d.start.slice(0, x.date.length) && (!d.end || x.date < d.end.slice(0, x.date.length) || x.date === d.end)) : [];
+const pages = era ? all.filter((x) => x.data.kind === 'event' && x.data.era === e.id) : [];
+const pm = era ? terms('prime-minister').filter((t) => t.start < (d.end ?? TODAY) && (t.end ?? TODAY) > d.start) : [];
+const facts: [string, string][] = era ? [
+  ['Prime Ministers', [...new Set(pm.map((t) => t.person))].map((p) => `<a href="/people/${p}/">${person(p).name}</a>`).join('<br>')],
+  ['General elections', general.filter((g) => g.year >= yearOf(d.start) && (!d.end || g.year < yearOf(d.end))).map((g) => `<a href="/elections/general/${g.year}/">${geLabel(g.year)}</a>`).join(', ')],
+].filter((x) => x[1]) as [string, string][] : [[d.end ? 'From' : 'Date', fmtDate(d.start)], ...(d.end ? [['To', fmtDate(d.end)] as [string, string]] : []), ...(home ? [['Part of', `<a href="/history/${home.id}/">${home.data.title}</a>`] as [string, string]] : [])];
+---
+<Article data={d} kind={era ? 'Era' : 'History'} mark={span} headings={headings} cites={fm.cites ?? []} facts={facts} tone={era ? 'dark' : undefined}
+  crumbs={[{ title: 'History', href: '/history/' }, ...(home && !era ? [{ title: home.data.title, href: `/history/${home.id}/` }] : []), { title: d.title }]}
+  jsonld={era ? undefined : { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, dateModified: d.verified, inLanguage: 'en-IN', temporalCoverage: `${d.start}${d.end ? `/${d.end}` : ''}`, publisher: { '@type': 'Organization', name: 'Bharat Politics' } }}>
+  {era && pm.length > 1 && <div slot="before" class="rb"><Ribbon from={yearOf(d.start)} to={yearOf(d.end ?? TODAY) + 1} every={yearOf(d.end ?? TODAY) - yearOf(d.start) > 8 ? 2 : 1} height="2.4rem" min={7} rows={[{ bars: pm.map((t) => ({ start: t.start, end: t.end, color: partyColor(t), title: person(t.person).name, text: person(t.person).name.split(' ').slice(-1)[0], href: `/people/${t.person}/` })) }]} /></div>}
+  <Content />
+  <Fragment slot="after">
+    {pages.length > 0 && <section class="pg"><h2>Events of these years in detail</h2><ul>{pages.map((p) => <li><span class="year">{yearOf(p.data.start)}</span><div><a href={`/history/${p.id}/`}>{p.data.title}</a><p>{p.data.summary}</p></div></li>)}</ul></section>}
+    {inside.length > 0 && <section class="ev"><h2>Dates</h2><EventList events={inside} toggle={false} /></section>}
+    <nav class="pn" aria-label={era ? 'Other eras' : 'Other events'}>{line[i - 1] ? <a href={`/history/${line[i - 1].id}/`}><small>Before</small>{line[i - 1].data.title}</a> : <span></span>}{line[i + 1] && <a class="nx" href={`/history/${line[i + 1].id}/`}><small>After</small>{line[i + 1].data.title}</a>}</nav>
+  </Fragment>
+</Article>
+<style>
+  .rb { margin-bottom: 1rem; } section { margin-top: 3.2rem; max-width: 54rem; } h2 { font-size: var(--step-3); }
+  .pg ul { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 3px double var(--gold); } .pg li { display: grid; grid-template-columns: 5rem 1fr; gap: 1.2rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); } .pg .year { font-size: 1.7rem; line-height: 1.05; color: var(--maroon); } .pg a { font-family: var(--serif); font-size: 1.25rem; } .pg p { margin: .2rem 0 0; color: var(--ink-2); font-size: 1rem; line-height: 1.5; }
+  .ev h2 { margin-bottom: 1rem; }
+  .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; padding-top: 1.2rem; border-top: 1.5px solid var(--rule-strong); max-width: 54rem; } .pn a { font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; } .pn small { display: block; font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); } .nx { text-align: right; }
+</style>

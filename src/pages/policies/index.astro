@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import { yearOf } from '@/lib/format';
+const all = await getCollection('policies');
+const year = (e: (typeof all)[number]) => e.data.announced ?? e.data.enacted ?? e.data.inForce ?? '9999';
+const ORDER = ['Planning and economy', 'Agriculture and land', 'Food security', 'Industry and public sector', 'Banking and finance', 'Taxation', 'Employment', 'Education', 'Health', 'Social justice', 'Women and children', 'Law and rights', 'Governance and transparency', 'Digital governance', 'Housing and basic services', 'Infrastructure', 'Energy', 'Environment and forests', 'Science and space', 'Defence and security', 'Foreign policy', 'Labour', 'Citizenship', 'Telecom'];
+const cats = [...new Set(all.map((e) => e.data.category))].sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<Base title="Government policies" description={`${all.length} national policies and laws since 1950: what was announced, what was enacted, what was carried out, and what the evidence says about results.`} kind="Policies" aliases={['schemes', 'laws', 'reforms', 'yojana']} weight={4}>
+  <PageHead title="Government policies" lead="An announcement is not a law, a law is not a programme, and a programme is not a result. Each page keeps the four apart, and gives the arguments for and against." crumbs={[{ title: 'Policy and movements' }, { title: 'Government policies' }]} />
+  <div class="wrap">
+    <ListFilter target="#pol" label="Find a policy" placeholder="GST, forest, ration …" groups={cats.map((c) => [slug(c), c])} groupLabel="Subject" noun={['policy', 'policies']} />
+    <div id="pol">{cats.map((c) => <section id={slug(c)} data-block><h2>{c}</h2><ul>{all.filter((e) => e.data.category === c).sort((a, b) => year(a).localeCompare(year(b))).map((e) => <li data-f={`${e.data.title} ${e.data.aliases.join(' ')} ${e.data.summary} ${e.data.government}`} data-g={slug(c)}><span class="year">{yearOf(year(e))}</span><div><a href={`/policies/${e.id}/`}>{e.data.title}</a><p>{e.data.summary}</p><p class="label">{e.data.status}</p></div></li>)}</ul></section>)}</div>
+  </div>
+</Base>
+<style>
+  section { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem 3rem; padding: 1.8rem 0 .8rem; border-top: 1.5px solid var(--rule-strong); scroll-margin-top: 1rem; } section[hidden], li[hidden] { display: none; } h2 { font-size: 1.5rem; }
+  ul { list-style: none; margin: 0; padding: 0; } li { display: grid; grid-template-columns: 4.6rem 1fr; gap: 1.2rem; padding: 0 0 1.4rem; } .year { font-size: 1.7rem; line-height: 1.05; color: var(--maroon); } a { font-family: var(--serif); font-size: 1.3rem; line-height: 1.25; } p { margin: .25rem 0 0; line-height: 1.5; }
+  @media (max-width: 56rem) { section { grid-template-columns: 1fr; } }
+</style>

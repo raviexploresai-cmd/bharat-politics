@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { terms, person, holder, VERIFIED, current } from '@/lib/data';
+import { span } from '@/lib/people';
+import { fmtDate, yearOf } from '@/lib/format';
+const cases = (await getCollection('cases')).sort((a, b) => a.data.decided.localeCompare(b.data.decided));
+const pages = (await getCollection('constitution')).filter((e) => e.data.group === 'Judiciary').sort((a, b) => a.data.order - b.data.order);
+const topics = [...new Set(cases.map((c) => c.data.topic))].sort();
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
+const cji = terms('chief-justice'), now = holder('chief-justice')!, ag = terms('attorney-general');
+const courts = [...new Set(current.map((u) => u.highCourt).filter(Boolean))].sort() as string[];
+---
+<Base title="Judiciary and landmark judgments" description={`${cases.length} landmark judgments that shaped Indian politics, with bench, outcome, reasoning and dissent, and every Chief Justice since 1950.`} kind="Judiciary" aliases={['Supreme Court', 'courts', 'judgments', 'Chief Justice of India']} weight={4}>
+  <PageHead title="The judiciary" lead="The Supreme Court interprets the Constitution and can strike down laws, and even amendments, that break its basic structure. These pages record the judgments that changed how India is governed." crumbs={[{ title: 'Institutions' }, { title: 'Judiciary' }]} />
+  <div class="wrap">
+    <section class="st"><h2>How the courts are arranged</h2>
+      <ol class="lv"><li><b>Supreme Court of India</b><p>Set up on 28 January 1950 in Delhi. The Chief Justice of India is {person(now.person).name}, in office since {fmtDate(now.start)}. It hears appeals, disputes between governments, and petitions under Article 32 to enforce fundamental rights.</p></li><li><b>High Courts</b><p>{courts.length} High Courts. Some serve more than one state or territory. They hear appeals, supervise lower courts, and can issue writs under Article 226.</p></li><li><b>District and subordinate courts</b><p>Civil and criminal courts in every district, under the control of the High Court of the state.</p></li></ol>
+      {pages.length > 0 && <ul class="pg">{pages.map((p) => <li><a href={`/constitution/${p.id}/`}>{p.data.title}</a><p>{p.data.summary}</p></li>)}</ul>}</section>
+    <section class="sec" id="judgments"><h2>Landmark judgments</h2><ListFilter target="#cs" label="Find a judgment" placeholder="Case, subject or article" groups={topics.map((t) => [slug(t), t])} groupLabel="Subject" noun={['judgment', 'judgments']} />
+      <ol id="cs">{cases.map((c) => <li data-g={slug(c.data.topic)} data-f={`${c.data.title} ${c.data.summary} ${c.data.topic} ${c.data.articles.join(' ')} ${c.data.aliases.join(' ')} ${yearOf(c.data.decided)}`}><span class="year">{yearOf(c.data.decided)}</span><div><h3><a href={`/judiciary/cases/${c.id}/`}>{c.data.title}</a></h3><p>{c.data.summary}</p><p class="label">{c.data.topic}{c.data.split && `. ${c.data.split}`}</p></div></li>)}</ol></section>
+    <section class="sec two" id="chief-justices"><div><h2>Chief Justices of India</h2><p class="intro">By convention the senior-most judge becomes Chief Justice. It was not followed in 1973 and 1977.</p><div class="tbl-scroll"><table class="data"><caption class="sr">Chief Justices of India</caption><thead><tr><th scope="col" class="r">No.</th><th scope="col">Name</th><th scope="col">Term</th><th scope="col">Length</th></tr></thead><tbody>{cji.map((t, i) => <tr><td class="r">{i + 1}</td><th scope="row"><a href={`/people/${t.person}/`}>{person(t.person).name}</a></th><td>{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</td><td>{span(t)}</td></tr>)}</tbody></table></div></div>
+      <div><h2>Attorneys General</h2><p class="intro">The government’s chief legal adviser, under Article 76.</p><ol class="ag">{ag.map((t) => <li><a href={`/people/${t.person}/`}>{person(t.person).name}</a><span class="label">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</span></li>)}</ol></div></section>
+    <Sources cites={['w:List of chief justices of India', 'w:Attorney General of India', 'w:Supreme Court of India', 'w:High courts of India']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .st { padding-top: 2.4rem; } .lv { counter-reset: l; list-style: none; padding: 0; margin: 1.3rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; } .lv li { border-top: 5px solid var(--indigo); padding-top: .9rem; } .lv li:nth-child(2) { border-top-width: 3px; } .lv li:nth-child(3) { border-top-width: 1.5px; } .lv b { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; } .lv p { margin: .4rem 0 0; }
+  .pg { list-style: none; padding: 0; margin: 2.4rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 2.5rem; } .pg li { border-top: 1px solid var(--rule-strong); padding: .9rem 0 1.1rem; } .pg a { font-family: var(--serif); font-size: 1.25rem; } .pg p { margin: .25rem 0 0; font-size: 1rem; line-height: 1.5; }
+  .sec { padding-top: var(--sec); } #cs { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 3px double var(--gold); } #cs li { display: grid; grid-template-columns: 6rem minmax(0, 50rem); gap: 1.5rem; padding: 1.2rem 0; border-bottom: 1px solid var(--rule); } #cs li[hidden] { display: none; } #cs .year { font-size: 2.1rem; line-height: 1; color: var(--maroon); } h3 { font-size: 1.4rem; } #cs p { margin: .3rem 0 0; }
+  .two { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 3rem 4.5rem; } .two h2 { font-size: 2rem; } .intro { margin: .6rem 0 1.1rem; } .ag { list-style: none; padding: 0; margin: 0; border-top: 1.5px solid var(--rule-strong); } .ag li { padding: .5rem 0; border-bottom: 1px solid var(--rule); } .ag .label { display: block; }
+  @media (max-width: 62rem) { .lv, .two { grid-template-columns: minmax(0, 1fr); } } @media (max-width: 40rem) { #cs li { grid-template-columns: 1fr; gap: .3rem; } }
+</style>

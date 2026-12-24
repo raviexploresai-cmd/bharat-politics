@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import { yearOf } from '@/lib/format';
+const all = (await getCollection('movements')).sort((a, b) => a.data.start.localeCompare(b.data.start));
+const types = [...new Set(all.map((e) => e.data.type))].sort();
+const HUE = ['#6d1d2f', '#262c68', '#2c5a40', '#ab4a28', '#7d5c17', '#4a6b8a', '#7a4a7d', '#8a5a2b'];
+const color = (t: string) => HUE[types.indexOf(t) % HUE.length];
+---
+<Base title="Political movements" description={`${all.length} movements that changed Indian politics from outside the legislatures: over language, land, caste, labour, women's rights, regional autonomy, religion and corruption.`} kind="Movements" aliases={['protests', 'agitations', 'andolan']} weight={4}>
+  <PageHead title="Political movements" lead="Much of India’s politics happened outside legislatures. These pages give what each movement asked for, what the state did, what changed, and how accounts of it differ." crumbs={[{ title: 'Policy and movements' }, { title: 'Movements' }]} />
+  <div class="wrap">
+    <section class="rib"><Ribbon labels="15rem" height="1.35rem" rows={all.map((e) => ({ label: e.data.title, href: `/movements/${e.id}/`, bars: [{ start: e.data.start < '1947' ? '1947' : e.data.start, end: e.data.end, color: '#6d1d2f', title: e.data.title, href: `/movements/${e.id}/` }] }))} /><p class="label">Bars show the main period of activity. Some movements began before 1947, and several continue in other forms.</p></section>
+    <div class="ty">{types.map((t) => <section><h2 style={`--c:${color(t)}`}>{t}</h2><ul>{all.filter((e) => e.data.type === t).map((e) => <li><a href={`/movements/${e.id}/`}>{e.data.title}</a><span class="label"> {yearOf(e.data.start)}{e.data.end ? `–${yearOf(e.data.end)}` : ' onwards'}, {e.data.region}</span><p>{e.data.summary}</p></li>)}</ul></section>)}</div>
+  </div>
+</Base>
+<style>
+  .rib { padding-top: 2.6rem; } .ty { padding-top: 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.6rem 3.5rem; } h2 { font-size: 1.5rem; border-bottom: 3px solid var(--c); padding-bottom: .5rem; }
+  ul { list-style: none; padding: 0; margin: 0; } li { padding: .9rem 0; border-bottom: 1px solid var(--rule); } li a { font-family: var(--serif); font-size: 1.25rem; line-height: 1.25; } li p { margin: .25rem 0 0; font-size: 1rem; line-height: 1.5; }
+</style>

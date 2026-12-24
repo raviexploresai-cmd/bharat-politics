@@ -1,0 +1,81 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import EventList from '@/components/ui/EventList.astro';
+import { national, TYPE_LABEL } from '@/lib/events';
+import { states, uts, former, terms, person, TODAY, VERIFIED } from '@/lib/data';
+import { partyColor } from '@/lib/people';
+import { decYear, yearOf, fmtDate } from '@/lib/format';
+const y0 = 1947, y1 = yearOf(TODAY);
+const years = Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i);
+const n = new Map(years.map((y) => [y, national.filter((e) => yearOf(e.date) === y).length]));
+const max = Math.max(...n.values());
+const pm = terms('prime-minister');
+const X = (d: string) => (100 * (decYear(d) - y0)) / (y1 + 1 - y0);
+const types = Object.entries(TYPE_LABEL).filter(([t]) => national.some((e) => e.type === t));
+---
+<Base title="India's political timeline, 1947 to the present" description={`${national.length} national events since 1947, each with a source, and the history of any state: Chief Ministers, elections and central rule by date.`} kind="Timeline" aliases={['chronology', 'timeline', 'dates']} weight={5}>
+  <PageHead title="India’s political timeline" lead="Governments, elections, laws, conflicts and movements in order of date. Choose a state to see its own history in place of the national one." crumbs={[{ title: 'History', href: '/history/' }, { title: 'Timeline' }]} />
+  <div class="wrap" id="tl">
+    <section class="st" aria-label="Events per year"><div class="sc" tabindex="0"><div class="in">
+      <div class="pm">{pm.map((t) => <i style={`left:${X(t.start)}%;width:${Math.max(.2, X(t.end ?? TODAY) - X(t.start))}%;background:${partyColor(t)}`} title={`${person(t.person).name}, ${fmtDate(t.start)} to ${t.end ? fmtDate(t.end) : 'present'}`}></i>)}</div>
+      <div class="bars">{years.map((y) => <a href={`#y${y}`} data-y={y} title={`${y}: ${n.get(y)} ${n.get(y) === 1 ? 'event' : 'events'}`} aria-label={`Go to ${y}`}><i style={`height:${(100 * n.get(y)!) / max}%`}></i>{y % 10 === 0 && <span>{y}</span>}</a>)}</div>
+    </div></div><p class="label">Taller bars mean more events listed for that year. The strip above shows the party of the Prime Minister.</p></section>
+    <form class="ctl" onsubmit="return false">
+      <label><span>Place</span><select id="tl-u"><option value="">India as a whole</option><optgroup label="States">{states.map((u) => <option value={u.id}>{u.name}</option>)}</optgroup><optgroup label="Union Territories">{uts.map((u) => <option value={u.id}>{u.name}</option>)}</optgroup><optgroup label="Former units">{former.map((u) => <option value={u.id}>{u.name}</option>)}</optgroup></select></label>
+      <label><span>Kind of event</span><select id="tl-t"><option value="">All</option>{types.map(([t, l]) => <option value={t}>{l}</option>)}</select></label>
+      <label class="q"><span>Word</span><input id="tl-q" type="search" placeholder="Emergency, Punjab, bank …" autocomplete="off" /></label>
+      <p class="label" role="status" id="tl-s">{national.length} events</p>
+    </form>
+    <div id="tl-list"><EventList events={national} toggle={false} /></div>
+    <p class="label fin">Each national event cites a source. Entries for states made from the data tables link to the page that holds the full record. Last verified {fmtDate(VERIFIED)}.</p>
+  </div>
+</Base>
+<script>
+  import { TYPES, MONTHS } from '@/lib/timeline-text';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector(s) as T;
+  const list = $('#tl-list'), U = $<HTMLSelectElement>('#tl-u'), T = $<HTMLSelectElement>('#tl-t'), Q = $<HTMLInputElement>('#tl-q'), S = $('#tl-s');
+  const home = list.innerHTML;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const day = (d: string) => { const [, m, dd] = d.split('-').map(Number); return m ? `${dd ? dd + ' ' : ''}${MONTHS[m - 1]}` : ''; };
+  type Row = [string, string, string, string, string, number];
+  const cls = (sel: string) => list.querySelector(sel)?.getAttributeNames().find((a) => a.startsWith('data-astro-cid')) ?? '';
+  const cid = cls('.evl');
+  function draw(rows: Row[]) {
+    const ys = [...new Set(rows.map((r) => r[0].slice(0, 4)))];
+    const c = cid ? ` ${cid}` : '';
+    list.innerHTML = `<div class="evl"${c}><ol class="years"${c}>${ys.map((y) => `<li class="yr"${c}><p class="year y"${c}>${y}</p><ul${c}>${rows.filter((r) => r[0].startsWith(y)).map((r) => `<li class="${r[5] ? 'auto' : ''}" data-t="${r[2]}"${c}><p class="d label"${c}>${day(r[0])}</p><div${c}><p class="t"${c}>${r[4] ? `<a href="${esc(r[4])}"${c}>${esc(r[1])}</a>` : esc(r[1])}</p>${r[3] ? `<p class="x"${c}>${esc(r[3])}</p>` : ''}</div><span class="ty label"${c}>${TYPES[r[2]] ?? ''}</span></li>`).join('')}</ul></li>`).join('')}</ol></div>`;
+  }
+  function filter() {
+    const q = Q.value.trim().toLowerCase(), t = TYPES[T.value];
+    let n = 0;
+    list.querySelectorAll<HTMLElement>('.yr').forEach((y) => {
+      let any = false; const yr = y.querySelector('.y')!.textContent!;
+      y.id = 'y' + yr;
+      y.querySelectorAll<HTMLElement>('ul > li').forEach((li) => { const ok = (!t || li.querySelector('.ty')!.textContent === t) && (!q || (yr + ' ' + li.textContent!).toLowerCase().includes(q)); li.hidden = !ok; if (ok) { any = true; n++; } });
+      y.hidden = !any;
+    });
+    S.textContent = `${n} ${n === 1 ? 'event' : 'events'}${U.value ? ' in ' + U.selectedOptions[0].textContent : ''}`;
+  }
+  async function place(push = true) {
+    const u = U.value;
+    if (!u) list.innerHTML = home;
+    else { S.textContent = 'Loading …'; try { draw(await (await fetch(`/data/events/${u}.json`)).json()); } catch { list.innerHTML = home; U.value = ''; S.textContent = 'Could not load that state. Showing national events.'; return; } }
+    if (push) history.replaceState(null, '', u ? `?state=${u}` : location.pathname);
+    filter();
+  }
+  U.addEventListener('change', () => place()); T.addEventListener('change', filter); Q.addEventListener('input', filter);
+  document.querySelectorAll<HTMLAnchorElement>('.bars a').forEach((a) => a.addEventListener('click', (ev) => {
+    const want = +a.dataset.y!; const ys = [...list.querySelectorAll<HTMLElement>('.yr:not([hidden])')]; const hit = ys.find((y) => +y.id.slice(1) >= want) ?? ys[ys.length - 1];
+    if (hit) { ev.preventDefault(); hit.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); history.replaceState(null, '', location.search + '#' + hit.id); }
+  }));
+  const s = new URLSearchParams(location.search).get('state');
+  if (s && [...U.options].some((o) => o.value === s)) { U.value = s; place(false); } else filter();
+</script>
+<style>
+  .st { padding-top: 2rem; } .sc { overflow-x: auto; } .in { min-width: 44rem; } .pm { position: relative; height: .7rem; margin-bottom: 3px; } .pm i { position: absolute; top: 0; bottom: 0; border-right: 1.5px solid var(--ivory); } .bars { display: flex; height: 5.2rem; margin-bottom: 1.6rem; } .bars a { flex: 1; position: relative; display: flex; align-items: flex-end; padding: 0 1px; } .bars i { width: 100%; background: color-mix(in srgb, var(--maroon) 75%, var(--ivory)); min-height: 2px; } .bars a:hover i { background: var(--terracotta); } .bars span { position: absolute; bottom: -1.45rem; left: 50%; transform: translateX(-50%); font: 600 .92rem var(--cond); color: var(--ink-3); }
+  .st .label { margin: 0; }
+  .ctl { position: sticky; top: 0; z-index: 5; background: var(--ivory); display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: end; padding: .9rem 0; margin: 1.2rem 0 .8rem; border-bottom: 3px double var(--gold); } .ctl label { display: grid; gap: .2rem; flex: 0 1 14rem; } .ctl .q { flex: 1 1 14rem; max-width: 22rem; } .ctl span { font: 600 .98rem var(--cond); color: var(--ink-2); } select, input { font: inherit; min-height: 2.75rem; padding: .45rem .7rem; border: 1px solid var(--rule-strong); border-radius: 3px; background: #fffdf7; color: var(--ink); width: 100%; } .ctl p { margin: 0 0 .6rem; }
+  #tl-list :global([hidden]) { display: none !important; } #tl-list :global(.yr) { scroll-margin-top: 7rem; } .fin { margin-top: 2rem; }
+  @media (max-width: 48rem) { .ctl { position: static; } #tl-list :global(.yr) { scroll-margin-top: 1rem; } }
+</style>

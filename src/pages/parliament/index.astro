@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import SeatStrip from '@/components/charts/SeatStrip.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { general, terms, person, party, current, VERIFIED } from '@/lib/data';
+import { fmtDate, geLabel, pct, ordinal } from '@/lib/format';
+const pages = (await getCollection('parliament')).sort((a, b) => a.data.order - b.data.order);
+const sp = terms('speaker');
+const HOUSE: [number, string, string][] = [[1951, '1952-05-13', '1957-04-04'], [1957, '1957-05-10', '1962-03-31'], [1962, '1962-04-16', '1967-03-03'], [1967, '1967-03-16', '1970-12-27'], [1971, '1971-03-19', '1977-01-18'], [1977, '1977-03-25', '1979-08-22'], [1980, '1980-01-21', '1984-12-31'], [1984, '1985-01-15', '1989-11-27'], [1989, '1989-12-18', '1991-03-13'], [1991, '1991-07-09', '1996-05-10'], [1996, '1996-05-22', '1997-12-04'], [1998, '1998-03-23', '1999-04-26'], [1999, '1999-10-20', '2004-02-06'], [2004, '2004-06-02', '2009-05-18'], [2009, '2009-06-01', '2014-05-18'], [2014, '2014-06-04', '2019-05-24'], [2019, '2019-06-17', '2024-06-05'], [2024, '2024-06-24', '']];
+const top = (y: number) => general.find((g) => g.year === y)!.parties.filter((p) => p[2] > 0).sort((a, b) => b[2] - a[2]);
+const rs = current.filter((u) => u.rs).sort((a, b) => b.rs! - a.rs!);
+const maxRs = rs[0].rs!;
+---
+<Base title="Parliament of India" description="The two houses of Parliament: every Lok Sabha since 1952, how laws are made, motions of confidence, committees, the Speaker and the Rajya Sabha." kind="Parliament" aliases={['Lok Sabha', 'Rajya Sabha', 'Sansad']} weight={4}>
+  <PageHead title="Parliament" lead="Parliament consists of the President, the Lok Sabha (House of the People) and the Rajya Sabha (Council of States). The government must keep the confidence of the Lok Sabha to stay in office." crumbs={[{ title: 'Institutions' }, { title: 'Parliament' }]} />
+  <div class="wrap">
+    <section class="first"><ul class="pg">{pages.map((p) => <li><h2><a href={`/parliament/${p.id}/`}>{p.data.title}</a></h2><p>{p.data.summary}</p></li>)}<li><h2><a href="/parliament/officers/">Speakers, ministers and leaders of the opposition</a></h2><p>Tables of everyone who has held the main offices of Parliament and government since 1947.</p></li></ul></section>
+    <section class="sec" id="lok-sabhas"><h2>Every Lok Sabha</h2><p class="intro">Party strength on the day of the election result. The house first sat, and was dissolved, on the dates given.</p>
+      <ol class="ls">{HOUSE.map(([y, a, b], i) => { const t = top(y); const total = general.find((g) => g.year === y)!.seats; return <li><b class="year">{ordinal(i + 1)}</b><div><p class="d">{fmtDate(a)} – {b ? fmtDate(b) : 'present'}. <a href={`/elections/general/${y}/`}>Election of {geLabel(y)}</a></p><SeatStrip total={total} groups={t.map((p) => ({ abbr: party(p[0]).abbr || party(p[0]).name, name: party(p[0]).name, color: party(p[0]).color, seats: p[2] }))} /></div><p class="lg"><PartyTag id={t[0][0]} link={false} /> <b class="num">{t[0][2]}</b> of {total}<span class="label">{pct((100 * t[0][2]) / total, 0)} of seats</span></p></li>; })}</ol></section>
+    <section class="sec two"><div><h2>Rajya Sabha seats by state</h2><p class="intro">{rs.reduce((a, u) => a + u.rs!, 0)} members are elected by state assemblies, and the President nominates 12. A third retire every second year.</p>
+      <table class="data"><caption class="sr">Rajya Sabha seats</caption><tbody>{rs.map((u) => <tr><th scope="row"><a href={`/states/${u.id}/`}>{u.name}</a></th><td class="b"><i style={`width:${(100 * u.rs!) / maxRs}%`}></i></td><td class="r">{u.rs}</td></tr>)}</tbody></table></div>
+      <div><h2>Speakers of the Lok Sabha</h2><p class="intro">The Speaker presides over the house and decides cases of defection. <a href="/parliament/speaker/">About the office</a></p><ol class="sp">{sp.map((t) => <li><a href={`/people/${t.person}/`}>{person(t.person).name}</a><span class="label">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</span></li>)}</ol></div></section>
+    <Sources cites={['w:Lok Sabha', 'w:Rajya Sabha', 'w:Speaker of the Lok Sabha', 'india-election-data']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .first { padding-top: 2rem; } .pg { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 3rem; } .pg li { border-top: 1.5px solid var(--rule-strong); padding: 1.1rem 0 1.4rem; } .pg h2 { font-size: 1.45rem; } .pg h2 a { color: var(--ink); text-decoration: none; } .pg h2 a:hover { color: var(--terracotta); text-decoration: underline; } .pg p { margin: .35rem 0 0; line-height: 1.5; }
+  .sec { padding-top: var(--sec); } .intro { max-width: 46rem; margin: .7rem 0 1.2rem; } .ls { list-style: none; padding: 0; margin: 0; border-top: 3px double var(--gold); } .ls li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) 11.5rem; gap: 1.5rem; padding: .95rem 0; border-bottom: 1px solid var(--rule); align-items: end; } .ls li > b { font-size: 2.1rem; line-height: 1; color: var(--maroon); align-self: center; } .d { margin: 0 0 .4rem; } .lg { margin: 0; line-height: 1.3; } .lg .label { display: block; }
+  .two { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 3rem 4.5rem; } .two h2 { font-size: 2rem; } .b { width: 55%; } .b i { display: block; height: .72rem; background: var(--indigo); border-radius: 0 3px 3px 0; margin-top: .3rem; } .sp { list-style: none; padding: 0; margin: 0; border-top: 1.5px solid var(--rule-strong); } .sp li { padding: .5rem 0; border-bottom: 1px solid var(--rule); } .sp .label { display: block; }
+  @media (max-width: 62rem) { .two { grid-template-columns: minmax(0, 1fr); } .ls li { grid-template-columns: 4rem minmax(0, 1fr); gap: .3rem 1rem; } .ls li > b { align-self: start; font-size: 1.7rem; } .lg { grid-column: 2; } .lg .label { display: inline; margin-left: .5rem; } }
+</style>

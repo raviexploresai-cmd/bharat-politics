@@ -1,0 +1,28 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { terms, person, party, OFFICE, VERIFIED } from '@/lib/data';
+import { span, partyColor } from '@/lib/people';
+import { fmtDate } from '@/lib/format';
+const GROUPS: [string, string[]][] = [['Government', ['prime-minister', 'deputy-prime-minister', 'home', 'finance', 'defence', 'external-affairs']], ['Parliament', ['speaker', 'deputy-speaker', 'vice-president', 'deputy-chairman-rajya-sabha', 'lop-lok-sabha', 'lop-rajya-sabha']]];
+const PLURAL: Record<string, string> = { 'prime-minister': 'Prime Ministers', 'deputy-prime-minister': 'Deputy Prime Ministers', home: 'Home Ministers', finance: 'Finance Ministers', defence: 'Defence Ministers', 'external-affairs': 'External Affairs Ministers', speaker: 'Speakers of the Lok Sabha', 'deputy-speaker': 'Deputy Speakers of the Lok Sabha', 'vice-president': 'Vice-Presidents and Chairmen of the Rajya Sabha', 'deputy-chairman-rajya-sabha': 'Deputy Chairmen of the Rajya Sabha', 'lop-lok-sabha': 'Leaders of the Opposition, Lok Sabha', 'lop-rajya-sabha': 'Leaders of the Opposition, Rajya Sabha' };
+const NOTE: Record<string, string> = { 'deputy-prime-minister': 'The Constitution does not mention this post. It has been filled only at times.', 'external-affairs': 'Until 1964 the Prime Minister, Jawaharlal Nehru, held this portfolio himself.', 'lop-lok-sabha': 'Recognition needs a party with at least a tenth of the seats. The post was vacant for most of the time before 1977, and from 1980 to 1989 and 2014 to 2024.', 'deputy-speaker': 'The post has been empty since June 2019.' };
+const last = (id: string) => person(id).name.split(' ').slice(-1)[0];
+const cites: Record<string, string> = { home: 'w:Minister of Home Affairs (India)', finance: 'w:Minister of Finance (India)', defence: 'w:Minister of Defence (India)', 'external-affairs': 'w:Minister of External Affairs (India)' };
+---
+<Base title="Speakers, ministers and leaders of the opposition" description="Everyone who has held the main offices of the Union government and Parliament since 1947, with dates and parties." kind="Parliament" aliases={['Home Minister', 'Finance Minister', 'Defence Minister', 'Foreign Minister', 'Leader of the Opposition', 'Deputy Prime Minister']} weight={3}>
+  <PageHead title="Speakers, ministers and leaders of the opposition" lead="Who held the main offices of the Union government and of Parliament, and for how long." crumbs={[{ title: 'Parliament', href: '/parliament/' }, { title: 'Office-holders' }]} />
+  <div class="wrap">
+    <section class="first"><Ribbon labels="14rem" height="1.7rem" min={5.5} rows={GROUPS.flatMap(([, o]) => o).map((o) => ({ label: PLURAL[o].replace(' of the Lok Sabha', '').replace(' and Chairmen of the Rajya Sabha', '').replace('Leaders of the Opposition', 'Opposition leaders').replace('Deputy Chairmen of the Rajya Sabha', 'RS Deputy Chairmen'), href: `#${o}`, bars: terms(o).map((t) => ({ start: t.start, end: t.end, color: partyColor(t), title: `${person(t.person).name}${t.party?.length ? `, ${party(t.party[0]).abbr}` : ''}`, text: last(t.person), href: `/people/${t.person}/` })) }))} /></section>
+    <nav class="jump" aria-label="Offices">{GROUPS.flatMap(([, o]) => o).map((o) => <a href={`#${o}`}>{PLURAL[o]}</a>)}</nav>
+    {GROUPS.map(([g, os]) => <Fragment>{os.map((o) => <section class="of" id={o}><h2>{PLURAL[o]}</h2><div>{NOTE[o] && <p class="nt">{NOTE[o]}</p>}<div class="tbl-scroll"><table class="data"><caption class="sr">{PLURAL[o]}</caption><thead><tr><th scope="col">Name</th><th scope="col">Party</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Length</th></tr></thead><tbody>{terms(o).map((t) => <tr><th scope="row"><a href={`/people/${t.person}/`}>{person(t.person).name}</a>{t.acting && ' (acting)'}</th><td>{t.party?.map((p) => <PartyTag id={p} />)}</td><td class="nw">{fmtDate(t.start)}</td><td class="nw">{t.end ? fmtDate(t.end) : 'in office'}</td><td class="nw">{span(t)}</td></tr>)}</tbody></table></div></div></section>)}</Fragment>)}
+    <Sources cites={[...Object.values(cites), 'w:Deputy Prime Minister of India', 'w:Speaker of the Lok Sabha', 'w:Deputy Speaker of the Lok Sabha', 'w:Leader of the Opposition in Lok Sabha', 'w:Leader of the Opposition in Rajya Sabha', 'w:Deputy Chairman of the Rajya Sabha']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .first { padding-top: 2.4rem; } .jump { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin: 2rem 0 0; padding: 1rem 0; border-block: 3px double var(--gold); } .of { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem 3rem; padding: 2.2rem 0 1rem; border-bottom: 1.5px solid var(--rule-strong); scroll-margin-top: 1rem; } h2 { font-size: 1.6rem; } .nt { margin: 0 0 1rem; max-width: 44rem; } .nw { white-space: nowrap; }
+  @media (max-width: 62rem) { .of { grid-template-columns: minmax(0, 1fr); } }
+</style>

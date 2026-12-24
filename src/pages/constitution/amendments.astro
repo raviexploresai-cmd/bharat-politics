@@ -1,0 +1,38 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import list from '@/data/amendments.json';
+import { VERIFIED } from '@/lib/data';
+import { resolve } from '@/lib/links';
+import { fmtDate, decYear, ordinal, yearOf } from '@/lib/format';
+interface A { no: number; year: number; date: string; theme: string; pm: string; changed: string; what: string; note?: string }
+const am = list as A[];
+const themes = [...new Set(am.map((a) => a.theme))].map((t) => ({ t, l: am.filter((a) => a.theme === t) })).sort((a, b) => b.l.length - a.l.length);
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
+const X = (d: string) => (100 * (decYear(d) - 1950)) / 78;
+const pms = [...new Set(am.map((a) => a.pm))];
+const rel = await resolve(['constitution/making', 'constitution/amending-power', 'cases/kesavananda-bharati', 'constitution/emergency-provisions', 'constitution/womens-reservation', 'constitution/basic-structure']);
+const BIG = new Set([1, 7, 24, 42, 44, 52, 61, 73, 86, 101, 103, 106, 107]);
+---
+<Base title={`All ${am.length} constitutional amendments`} description={`Every amendment to the Constitution of India from 1951 to ${yearOf(am[am.length - 1].date)}: what it changed, when it took effect, under which government, and what the courts did.`} kind="Constitution" aliases={['amendment list', 'constitutional amendment acts', '42nd amendment', '44th amendment', '107th amendment']} weight={5}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'Dataset', name: 'Amendments to the Constitution of India', description: 'Number, date, subject and effect of each amendment', temporalCoverage: '1951/2026', license: 'https://creativecommons.org/licenses/by-sa/4.0/' }}>
+  <PageHead title="Constitutional amendments" mark={String(am.length)} lead="The Constitution has been amended 107 times since 1950. This register gives each change in plain words, with the date it took effect and what came of it." crumbs={[{ title: 'Constitution', href: '/constitution/' }, { title: 'Amendments' }]} />
+  <div class="wrap">
+    <section class="first g"><div class="prose"><h2>How an amendment is made</h2><p>Article 368 requires a Bill to pass in each house by a majority of all its members and by two thirds of those present and voting. Changes to the federal structure also need approval by at least half of the state legislatures. These include the election of the President, the powers of the Union and the states, the courts, and the seats of states in Parliament. The President must then give assent.</p><p>Since Kesavananda Bharati v. State of Kerala (1973), Parliament may not alter the basic structure of the Constitution. The Supreme Court has struck down all or part of several amendments on that ground.</p><p>Dates below are those on which the main part of an amendment took effect, read from the official text of the Constitution. They can differ by years from the date of assent.</p></div>
+      <ol class="big">{am.filter((a) => BIG.has(a.no)).map((a) => <li><a href={`#a${a.no}`}><b class="year">{a.no}</b><span>{a.year}</span></a></li>)}<li class="cap label">Amendments most often discussed</li></ol></section>
+    <section class="sec"><h2>By subject and date</h2><p class="intro">Each mark is one amendment, placed at the date it took effect. Select a mark to read the entry.</p>
+      <div class="sc" tabindex="0" role="group" aria-label="Chart of amendments by subject and date, scrolls sideways on small screens"><div class="dots"><div class="ax" aria-hidden="true">{[1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((y) => <span style={`left:${X(String(y) + '-01-01')}%`}>{y}</span>)}</div>{themes.map(({ t, l }) => <div class="rw"><span class="lb">{t} <i>{l.length}</i></span><div class="tr">{l.map((a) => <a href={`#a${a.no}`} style={`left:${X(a.date).toFixed(2)}%`} title={`${ordinal(a.no)} Amendment, ${fmtDate(a.date)}. ${a.what}`} aria-label={`${ordinal(a.no)} Amendment`}></a>)}</div></div>)}</div></div></section>
+    <section class="sec" id="all"><h2>The register</h2><ListFilter target="#am" label="Find a number, article or word" placeholder="42, Article 356, property …" groups={themes.map(({ t }) => [slug(t), t])} groupLabel="Subject" noun={['amendment', 'amendments']} />
+      <ol id="am">{am.map((a) => <li id={`a${a.no}`} data-g={slug(a.theme)} data-f={`${a.no} ${ordinal(a.no)} ${a.year} ${fmtDate(a.date)} ${a.theme} ${a.pm} ${a.changed} ${a.what} ${a.note ?? ''}`}><b class="year">{a.no}</b><div><p class="wh">{a.what}</p>{a.note && <p class="nt">{a.note}</p>}<p class="label">{a.changed}</p></div><p class="mt label"><span>{fmtDate(a.date)}</span><span>{a.pm}</span><span>{a.theme}</span></p></li>)}</ol></section>
+    <Sources cites={['constitution-text', 'w:List of amendments of the Constitution of India', 'act-107-2026', 'wiki-107', 'livelaw-106']} verified={VERIFIED} /><Related links={rel} />
+  </div>
+</Base>
+<style>
+  .first { padding-top: .5rem; } .g { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem 4.5rem; align-items: end; } .big { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(5.4rem, 1fr)); gap: .2rem 1rem; border-top: 3px double var(--gold); } .big a { display: block; padding: .5rem 0; text-decoration: none; color: var(--ink); } .big b { font-size: 2.3rem; line-height: 1; display: block; color: var(--maroon); } .big span { font-family: var(--cond); font-weight: 600; color: var(--ink-3); } .big a:hover b { color: var(--terracotta); } .big .cap { grid-column: 1 / -1; padding: .5rem 0; border-top: 1px solid var(--rule); }
+  .sec { padding-top: var(--sec); } .intro { margin: .7rem 0 1.3rem; } .sc { overflow-x: auto; } .dots { min-width: 46rem; padding: 0 .6rem 0 0; } .ax, .tr { margin-left: 14rem; position: relative; } .ax { height: 1.5rem; } .ax span { position: absolute; transform: translateX(-50%); font: 600 .95rem var(--cond); color: var(--ink-3); } .rw { position: relative; border-top: 1px solid var(--rule); min-height: 2.05rem; } .lb { position: absolute; left: 0; top: .28rem; font-size: 1rem; line-height: 1.4; } .lb i { font-style: normal; color: var(--ink-3); } .tr { height: 2.05rem; } .tr a { position: absolute; top: .42rem; width: .68rem; height: 1.2rem; margin-left: -.34rem; background: var(--indigo); border: 1.5px solid var(--ivory); border-radius: 2px; } .tr a:hover, .tr a:focus-visible { background: var(--terracotta); z-index: 2; }
+  #am { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 3px double var(--gold); } #am li { display: grid; grid-template-columns: 5rem minmax(0, 1fr) 13rem; gap: 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; } #am li[hidden] { display: none; } #am li:target { background: var(--parchment); box-shadow: 0 0 0 .8rem var(--parchment); } #am b { font-size: 2.3rem; line-height: 1; color: var(--maroon); } #am p { margin: 0; } .wh { max-width: 46rem; line-height: 1.5; } #am .nt { color: var(--ink-2); margin-top: .3rem; max-width: 46rem; line-height: 1.5; } #am .label { margin-top: .35rem; } #am .mt { margin: 0; display: grid; align-content: start; gap: .1rem; } .mt span:first-child { color: var(--ink); font-size: 1.05rem; }
+  @media (max-width: 62rem) { .g { grid-template-columns: minmax(0, 1fr); } #am li { grid-template-columns: 3.6rem minmax(0, 1fr); gap: .4rem 1rem; } #am .mt { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0 1rem; } #am b { font-size: 1.8rem; } }
+</style>

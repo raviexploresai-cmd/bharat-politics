@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import EventList from '@/components/ui/EventList.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import { national } from '@/lib/events';
+import { holder, person, TODAY } from '@/lib/data';
+import { fmtDate } from '@/lib/format';
+const all = (await getCollection('contemporary')).sort((a, b) => b.data.eventDate.localeCompare(a.data.eventDate));
+const recent = national.filter((e) => e.date >= '2024-06').reverse();
+const OFF: [string, string][] = [['president', 'President'], ['vice-president', 'Vice-President'], ['prime-minister', 'Prime Minister'], ['home', 'Home Minister'], ['finance', 'Finance Minister'], ['defence', 'Defence Minister'], ['external-affairs', 'External Affairs Minister'], ['speaker', 'Speaker, Lok Sabha'], ['lop-lok-sabha', 'Leader of the Opposition, Lok Sabha'], ['lop-rajya-sabha', 'Leader of the Opposition, Rajya Sabha'], ['chief-justice', 'Chief Justice of India'], ['cec', 'Chief Election Commissioner']];
+---
+<Base title="Contemporary developments" description="Indian politics since the general election of 2024, with event dates, sources and the date each page was last checked." kind="Contemporary" aliases={['current affairs', 'latest', '2024', '2025', '2026']} weight={4}>
+  <PageHead title="Contemporary developments" lead={`Politics since the general election of 2024. Recent events are kept apart from history because accounts of them are still changing. Checked up to ${fmtDate(TODAY)}.`} crumbs={[{ title: 'History', href: '/history/' }, { title: 'Contemporary developments' }]} />
+  <div class="wrap">
+    <section class="now"><h2>Who holds which office</h2><ul>{OFF.map(([o, n]) => { const t = holder(o); return t && <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><small>{n}</small><b>{person(t.person).name}</b><span class="label">since {fmtDate(t.start)}</span></span></a></li>; })}</ul></section>
+    <section class="sec"><h2>Subjects</h2><ol class="ls">{all.map((e) => <li><p class="label">{fmtDate(e.data.eventDate)}</p><div><h3><a href={`/contemporary/${e.id}/`}>{e.data.title}</a></h3><p>{e.data.summary}</p><p class="label">{e.data.topic}. Last verified {fmtDate(e.data.verified)}. {e.data.status}</p></div></li>)}</ol></section>
+    <section class="sec"><h2>Dates since June 2024, latest first</h2><EventList events={recent} toggle={false} /></section>
+  </div>
+</Base>
+<style>
+  .now { padding-top: 2.4rem; } .now ul { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.4rem 2rem; } .now a { display: grid; grid-template-columns: 4.4rem 1fr; gap: .9rem; text-decoration: none; color: var(--ink); line-height: 1.25; } small { font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-2); display: block; } b { font-family: var(--serif); font-weight: 500; font-size: 1.18rem; display: block; } .now a:hover b { color: var(--terracotta); }
+  .sec { padding-top: var(--sec); } .ls { list-style: none; padding: 0; margin: 1.2rem 0 0; border-top: 3px double var(--gold); } .ls li { display: grid; grid-template-columns: 9.5rem minmax(0, 46rem); gap: 1.5rem; padding: 1.3rem 0; border-bottom: 1px solid var(--rule); } .ls p { margin: .3rem 0 0; } h3 { font-size: 1.45rem; } .sec > h2 { margin-bottom: 1rem; }
+  @media (max-width: 48rem) { .ls li { grid-template-columns: 1fr; gap: .2rem; } }
+</style>

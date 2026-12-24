@@ -1,0 +1,11 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import { fmtDate, yearOf } from '@/lib/format';
+export async function getStaticPaths() { return (await getCollection('cases')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const d = e.data;
+const facts = ([['Decided', fmtDate(d.decided)], ['Citation', d.citation], ['Court', d.court], ['Bench', d.bench], ['Division', d.split], ['Articles of the Constitution', d.articles.join(', ')], ['Subject', d.topic], ['Standing today', d.standing], ['Text of the judgment', d.judgment && `<a href="${d.judgment}" rel="noopener">Official copy</a>`]] as [string, string | undefined][]).filter((x) => x[1]) as [string, string][];
+---
+<Article data={d} kind="Judgment" mark={String(yearOf(d.decided))} headings={headings} cites={fm.cites ?? []} facts={facts} crumbs={[{ title: 'Judiciary', href: '/judiciary/' }, { title: 'Judgments', href: '/judiciary/#judgments' }, { title: d.title }]}><Content /></Article>

@@ -1,0 +1,16 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import { fmtDate } from '@/lib/format';
+export async function getStaticPaths() { return (await getCollection('contemporary')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const d = e.data;
+const facts: [string, string][] = [['Subject', d.topic], ['Main event', fmtDate(d.eventDate)], ['Page first written', fmtDate(d.published)], ['Last verified', fmtDate(d.verified)], ['Status', d.status]];
+---
+<Article data={d} kind="Contemporary" headings={headings} cites={fm.cites ?? []} facts={facts} crumbs={[{ title: 'Contemporary developments', href: '/contemporary/' }, { title: d.title }]}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary, datePublished: d.published, dateModified: d.verified, inLanguage: 'en-IN', publisher: { '@type': 'Organization', name: 'Bharat Politics' } }}>
+  <p slot="before" class="nb">This page describes recent events, and later facts may change it. It was last checked on <b>{fmtDate(d.verified)}</b>. Labels show what is an established fact, an official claim, an allegation, a court finding or analysis.</p>
+  <Content />
+</Article>
+<style>.nb { max-width: 46rem; margin: 0 0 1.4rem; padding: .9rem 0; border-block: 1px solid var(--rule-strong); color: var(--ink-2); line-height: 1.5; }</style>

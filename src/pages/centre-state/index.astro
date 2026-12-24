@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { rules, current, holder, person, TODAY, VERIFIED } from '@/lib/data';
+import { fmtDate, yearOf } from '@/lib/format';
+const all = (await getCollection('centre-state')).sort((a, b) => a.data.order - b.data.order);
+const yrs = Array.from({ length: yearOf(TODAY) - 1950 }, (_, i) => 1951 + i);
+/** How many states and territories were under central rule on 1 July of each year. */
+const on = yrs.map((y) => ({ y, n: rules.filter((r) => r.start <= `${y}-07-01` && r.end > `${y}-07-01`).length }));
+const max = Math.max(...on.map((o) => o.n));
+const govs = current.map((u) => ({ u, t: holder('governor', u.id) })).filter((x) => x.t);
+---
+<Base title="Centre–state relations" description="How power, money and offices are shared between the Union and the states: Governors, President's Rule, finance, language, water and the commissions that studied them." kind="Centre and states" aliases={['federalism', 'centre state relations', 'cooperative federalism']} weight={4}>
+  <PageHead title="Centre–state relations" lead="India’s Constitution divides power between the Union and the states and gives the Union the stronger hand. How strong has been argued over since 1950." crumbs={[{ title: 'States', href: '/states/' }, { title: 'Centre–state relations' }]} />
+  <div class="wrap">
+    <section class="g"><ul class="tp">{all.map((e) => <li><h2><a href={`/centre-state/${e.id}/`}>{e.data.title}</a></h2><p>{e.data.summary}</p></li>)}</ul>
+      <aside><h2>Central rule, year by year</h2><p class="label">States and territories under central rule on 1 July</p>
+        <div class="bars" role="img" aria-label={`Bar chart. The highest number was ${max}. The register lists every spell.`}>{on.map((o) => <i style={`height:${(100 * o.n) / max}%`} title={`${o.y}: ${o.n}`}></i>)}</div><p class="ax label"><span>1951</span><span>1980</span><span>{yearOf(TODAY)}</span></p>
+        <p><a class="btn" href="/centre-state/presidents-rule/">Open the register of {rules.length} spells</a></p></aside></section>
+    <section class="sec"><h2>Governors, Lieutenant Governors and Administrators</h2><p class="intro">In office on {fmtDate(TODAY)}. The list of earlier holders is on the page of each state.</p>
+      <ul class="gv">{govs.map(({ u, t }) => <li><a href={`/states/${u.id}/#governors`}>{u.name}</a><b>{person(t!.person).name}</b><span class="label">{t!.title ?? 'Governor'}, since {fmtDate(t!.start)}{t!.acting ? ', additional charge' : ''}</span></li>)}</ul></section>
+    <Sources cites={["w:President's rule", 'w:Lists of Indian governors', 'w:Federalism in India']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .g { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 2rem 4.5rem; padding-top: 2.4rem; } .tp { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2.5rem; } .tp li { border-top: 1.5px solid var(--rule-strong); padding: 1.1rem 0 1.4rem; } .tp h2 { font-size: 1.45rem; } .tp h2 a { color: var(--ink); text-decoration: none; } .tp h2 a:hover { color: var(--terracotta); text-decoration: underline; } .tp p { margin: .35rem 0 0; line-height: 1.5; }
+  aside { background: var(--parchment); padding: 1.6rem 1.6rem 1.4rem; align-self: start; border-block: 3px double var(--gold); } aside h2 { font-size: 1.5rem; } .bars { display: flex; align-items: flex-end; gap: 1px; height: 9.5rem; border-bottom: 1.5px solid var(--ink-3); margin-top: .8rem; } .bars i { flex: 1; background: var(--maroon); min-height: 1px; } .ax { display: flex; justify-content: space-between; margin: .2rem 0 1.2rem; }
+  .sec { padding-top: var(--sec); } .intro { margin: .7rem 0 1.3rem; } .gv { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 0 2.4rem; border-top: 3px double var(--gold); } .gv li { padding: .65rem 0; border-bottom: 1px solid var(--rule); line-height: 1.35; } .gv a { font-size: .98rem; } .gv b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.15rem; }
+  @media (max-width: 62rem) { .g { grid-template-columns: minmax(0, 1fr); } }
+</style>

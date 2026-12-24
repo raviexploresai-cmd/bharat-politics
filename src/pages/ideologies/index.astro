@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import { hasParty } from '@/lib/data';
+const all = (await getCollection('ideologies')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+---
+<Base title="Political ideologies in India" description={`${all.length} currents of political thought in India, each described in the words of its followers and of its critics.`} kind="Ideologies" aliases={['political thought', 'socialism', 'secularism', 'nationalism']} weight={3}>
+  <PageHead title="Political ideologies" lead="Ideas that parties and movements have drawn on. Each page sets out what followers say, what critics say, and where scholars differ. The parties named are those usually linked with an idea, and few parties hold only one." crumbs={[{ title: 'Policy and movements' }, { title: 'Ideologies' }]} />
+  <div class="wrap"><ul>{all.map((e) => <li><h2><a href={`/ideologies/${e.id}/`}>{e.data.title}</a></h2><p>{e.data.summary}</p>{e.data.parties.length > 0 && <p class="label pp">{e.data.parties.filter(hasParty).slice(0, 5).map((p) => <PartyTag id={p} />)}</p>}</li>)}</ul></div>
+</Base>
+<style>
+  ul { list-style: none; padding: 0; margin: 2.4rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0 3rem; } li { border-top: 1.5px solid var(--rule-strong); padding: 1.3rem 0 1.6rem; } h2 { font-size: 1.6rem; } h2 a { color: var(--ink); text-decoration: none; } h2 a:hover { color: var(--terracotta); text-decoration: underline; } p { margin: .45rem 0 0; } .pp { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+</style>

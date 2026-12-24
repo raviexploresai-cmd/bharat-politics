@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import am from '@/data/amendments.json';
+import { VERIFIED } from '@/lib/data';
+const all = (await getCollection('constitution')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+const ORDER = ['Making and character', 'Rights and duties', 'The executive', 'Legislatures', 'Judiciary', 'Union and states', 'Elections and representation', 'Emergency and change', 'Independent bodies'];
+const groups = [...new Set(all.map((e) => e.data.group))].sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
+const PARTS: [string, string, string][] = [['I', '1–4', 'The Union and its territory'], ['II', '5–11', 'Citizenship'], ['III', '12–35', 'Fundamental rights'], ['IV', '36–51', 'Directive principles of state policy'], ['IVA', '51A', 'Fundamental duties'], ['V', '52–151', 'The Union: President, ministers, Parliament, Supreme Court'], ['VI', '152–237', 'The states: Governors, ministers, legislatures, High Courts'], ['VIII', '239–242', 'Union Territories'], ['IX', '243–243O', 'Panchayats'], ['IXA', '243P–243ZG', 'Municipalities'], ['IXB', '243ZH–243ZT', 'Co-operative societies'], ['X', '244–244A', 'Scheduled and tribal areas'], ['XI', '245–263', 'Relations between the Union and the states'], ['XII', '264–300A', 'Finance, property and contracts'], ['XIII', '301–307', 'Trade within India'], ['XIV', '308–323', 'Public services'], ['XIVA', '323A–323B', 'Tribunals'], ['XV', '324–329A', 'Elections'], ['XVI', '330–342A', 'Special provisions for certain classes'], ['XVII', '343–351', 'Official language'], ['XVIII', '352–360', 'Emergency'], ['XIX', '361–367', 'Miscellaneous'], ['XX', '368', 'Amendment'], ['XXI', '369–392', 'Temporary, transitional and special provisions'], ['XXII', '393–395', 'Short title, commencement and repeals']];
+const SCH: [string, string][] = [['First', 'States and Union Territories'], ['Second', 'Salaries of high offices'], ['Third', 'Oaths'], ['Fourth', 'Seats in the Rajya Sabha'], ['Fifth', 'Scheduled areas'], ['Sixth', 'Tribal areas in the north-east'], ['Seventh', 'Union, State and Concurrent Lists'], ['Eighth', 'Languages'], ['Ninth', 'Laws shielded from challenge'], ['Tenth', 'Anti-defection'], ['Eleventh', 'Subjects for panchayats'], ['Twelfth', 'Subjects for municipalities']];
+---
+<Base title="The Constitution of India" description="How India's Constitution was made, what it says part by part, how it has been amended and how it works in practice." kind="Constitution" aliases={['Constitution', 'Indian Constitution', 'Samvidhan']} weight={5}>
+  <PageHead title="The Constitution of India" lead="Adopted on 26 November 1949 and in force since 26 January 1950. It sets out the rights of citizens, the powers of governments and the limits on both." crumbs={[{ title: 'Institutions' }, { title: 'Constitution' }]} />
+  <div class="wrap">
+    <section class="amd"><p><b class="year">{am.length}</b> amendments since 1950. The latest took effect on 12 December 2026.</p><a class="btn" href="/constitution/amendments/">Open the register of amendments</a></section>
+    {groups.map((g) => <section class="gr"><h2>{g}</h2><ul>{all.filter((e) => e.data.group === g).map((e) => <li><a href={`/constitution/${e.id}/`}>{e.data.title}</a><p>{e.data.summary}</p></li>)}{g === 'Independent bodies' && <li><a href="/constitution/election-commission/">Election Commission of India</a><p>The body that runs national and state elections, and everyone who has headed it.</p></li>}</ul></section>)}
+    <section class="sec two"><div><h2>Part by part</h2><p class="intro">Parts of the Constitution now in force, with the articles each contains. Part VII was repealed in 1956.</p><table class="data"><caption class="sr">Parts of the Constitution</caption><thead><tr><th scope="col">Part</th><th scope="col">Articles</th><th scope="col">Subject</th></tr></thead><tbody>{PARTS.map(([p, a, s]) => <tr><th scope="row">{p}</th><td class="nw">{a}</td><td>{s}</td></tr>)}</tbody></table></div>
+      <div><h2>Schedules</h2><p class="intro">Lists attached to the main text.</p><table class="data"><caption class="sr">Schedules</caption><tbody>{SCH.map(([n, s]) => <tr><th scope="row">{n}</th><td>{s}</td></tr>)}</tbody></table></div></section>
+    <Sources cites={['constitution-text', 'w:Constitution of India', 'w:List of amendments of the Constitution of India']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .amd { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; align-items: center; justify-content: space-between; border-bottom: 3px double var(--gold); padding: 1.8rem 0 1.4rem; } .amd p { margin: 0; font-size: 1.2rem; } .amd b { font-size: 2.6rem; line-height: 1; color: var(--maroon); margin-right: .3rem; vertical-align: -.1em; }
+  .gr { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1rem 3rem; padding: 2rem 0 1.2rem; border-bottom: 1.5px solid var(--rule-strong); } .gr h2 { font-size: 1.6rem; } ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1.4rem 2.6rem; } li a { font-family: var(--serif); font-size: 1.3rem; line-height: 1.25; } li p { margin: .25rem 0 0; line-height: 1.5; font-size: 1rem; }
+  .sec { padding-top: var(--sec); } .two { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3rem 4.5rem; } .two h2 { font-size: 2rem; } .intro { margin: .6rem 0 1.1rem; } .nw { white-space: nowrap; }
+  @media (max-width: 62rem) { .gr, .two { grid-template-columns: minmax(0, 1fr); } }
+</style>

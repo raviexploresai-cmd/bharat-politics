@@ -1,0 +1,9 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+export async function getStaticPaths() { return (await getCollection('centre-state')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const facts: [string, string][] = e.data.articles.length ? [['Articles of the Constitution', e.data.articles.join(', ')]] : [];
+---
+<Article data={e.data} kind="Centre and states" headings={headings} cites={fm.cites ?? []} facts={facts} crumbs={[{ title: 'Centre and states', href: '/centre-state/' }, { title: e.data.title }]}><Content /></Article>

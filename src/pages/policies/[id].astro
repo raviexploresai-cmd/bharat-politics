@@ -1,0 +1,18 @@
+---
+import { getCollection, render } from 'astro:content';
+import Article from '@/layouts/Article.astro';
+import { fmtDate } from '@/lib/format';
+export async function getStaticPaths() { return (await getCollection('policies')).map((e) => ({ params: { id: e.id }, props: { e } })); }
+const { e } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter: fm } = await render(e);
+const d = e.data;
+const facts = ([['Category', `<a href="/policies/#${d.category.toLowerCase().replace(/[^a-z]+/g, '-')}">${d.category}</a>`], ['Government', d.government], ['Ministry', d.ministry], ['Law', d.law], ['Status', d.status]] as [string, string | undefined][]).filter((x) => x[1]) as [string, string][];
+const steps = ([['Announced', d.announced], ['Law passed', d.enacted], ['In force', d.inForce], ['Ended', d.ended]] as [string, string | undefined][]).filter((x) => x[1]);
+---
+<Article data={d} kind="Policy" headings={headings} cites={fm.cites ?? []} facts={facts} crumbs={[{ title: 'Policies', href: '/policies/' }, { title: d.title }]}>
+  {steps.length > 0 && <ol slot="head-extra" class="st">{steps.map(([k, v]) => <li><span class="label">{k}</span><b class="year">{fmtDate(v)}</b></li>)}</ol>}
+  <Content />
+</Article>
+<style>
+  .st { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; } .st li { padding: .2rem 1.6rem .2rem 0; margin-right: 1.6rem; border-right: 1px solid var(--rule-strong); } .st li:last-child { border: 0; } .st .label { display: block; } .st b { font-size: 1.35rem; line-height: 1.2; }
+</style>

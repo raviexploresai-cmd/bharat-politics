@@ -35,7 +35,8 @@ def cited():
                 for x in re.findall(r'"([^"]+)"', m[1]): ids.setdefault(x, os.path.relpath(f, ROOT))
         if f.endswith('.astro'):
             for m in re.finditer(r"cites=\{\[(.*?)\]\}|const cites[^=]*=(.*)|'(w:[^']+)'", t):
-                for x in ([m[3]] if m[3] else [a or b for a, b in re.findall(r"'([\w:][^'$]*)'|\"([\w:][^\"$]*)\"", m[1] or m[2])]): ids.setdefault(x, os.path.relpath(f, ROOT))
+                for x in ([m[3]] if m[3] else [a or b for a, b in re.findall(r"'([\w:][^'$]*)'|\"([\w:][^\"$]*)\"", m[1] or m[2])]):
+                    if x.startswith('w:') or '-' in x and x[-1].isdigit(): ids.setdefault(x, os.path.relpath(f, ROOT))
     return ids
 
 def main():
