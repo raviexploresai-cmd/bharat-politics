@@ -1,0 +1,52 @@
+---
+/** Income per person against the national average, at about ten-year intervals since 1960. */
+import { scaleLinear } from 'd3-scale';
+import { line } from 'd3-shape';
+import economy from '@/data/state-economy.json';
+interface Props { id: string; name: string }
+const { id, name } = Astro.props;
+const e = (economy.units as Record<string, { income: number[][]; share: number[][]; undividedTo: number | null }>)[id];
+const W = 560, H = 230, L = 40, R = 96, T = 16, B = 30;
+const inc = e?.income ?? [], share = e?.share ?? [];
+const fy = (y: number) => `${y}–${String((y + 1) % 100).padStart(2, '0')}`;
+const x = scaleLinear([1960, 2023], [L, W - R]);
+const hi = Math.max(120, ...inc.map((d) => d[1])), lo = Math.min(80, ...inc.map((d) => d[1]));
+const y = scaleLinear([Math.floor(lo / 20) * 20, Math.ceil(hi / 20) * 20], [H - B, T]);
+const ticks = y.ticks(4).filter((t) => t !== 100);
+const path = line<number[]>((d) => x(d[0]), (d) => y(d[1]))(inc) ?? '';
+const first = inc[0], last = inc[inc.length - 1];
+const s0 = share[0], s1 = share[share.length - 1];
+const ends = last ? { v: y(last[1]), n: y(100) } : { v: 0, n: 0 };
+if (Math.abs(ends.v - ends.n) < 16) { const up = ends.v <= ends.n; const m = (ends.v + ends.n) / 2; ends.v = m + (up ? -8 : 8); ends.n = m + (up ? 8 : -8); }
+const share1 = (v: number) => (v < 0.1 ? v.toFixed(2) : v.toFixed(1));
+---
+{inc.length > 1 && <figure>
+  <p class="lead">In {fy(last[0])} income per person in {name} was <strong>{Math.round(last[1])} per cent</strong> of the national average. In {fy(first[0])} it was {Math.round(first[1])} per cent.{s0 && s1 && s0 !== s1 && <Fragment> The state produced {share1(s1[1])} per cent of India’s output in {fy(s1[0])}, against {share1(s0[1])} per cent in {fy(s0[0])}.</Fragment>}</p>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Income per person in ${name} as a percentage of the national average, ${fy(first[0])} to ${fy(last[0])}. The table below has the numbers.`}>
+    {ticks.map((t) => <g><line x1={L} x2={W - R} y1={y(t)} y2={y(t)} class="g" /><text x={L - 8} y={y(t) + 4} text-anchor="end">{t}</text></g>)}
+    <line x1={L} x2={W - R} y1={y(100)} y2={y(100)} class="n" /><text x={L - 8} y={y(100) + 4} text-anchor="end">100</text>
+    {[1960, 1980, 2000, 2023].map((v) => <text x={x(v)} y={H - 8} text-anchor="middle">{v}</text>)}
+    <path d={path} class="l" />
+    {inc.map((d) => <g class="pt"><circle cx={x(d[0])} cy={y(d[1])} r="4.2" /><rect x={x(d[0]) - 22} y={T} width="44" height={H - T - B} fill="transparent"><title>{`${fy(d[0])}: ${d[1]} per cent of the national average`}</title></rect></g>)}
+    <text x={W - R + 10} y={ends.v + 4} class="e">{name.length > 12 ? 'This state' : name} {Math.round(last[1])}</text>
+    <text x={W - R + 10} y={ends.n + 4} class="i">All India 100</text>
+  </svg>
+  <details><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Year</th><th scope="col" class="r">Income per person (all India = 100)</th><th scope="col" class="r">Share of India’s output</th></tr></thead><tbody>{inc.map((d) => { const s = share.find((q) => q[0] === d[0]); return <tr><th scope="row">{fy(d[0])}</th><td class="r">{d[1].toFixed(1)}</td><td class="r">{s ? `${share1(s[1])}%` : '–'}</td></tr>; })}</tbody></table></div></details>
+  <p class="label">These are figures from a working paper by two economists at the Prime Minister’s Economic Advisory Council, at current prices. They are not official estimates, and they leave out money sent home by migrants.{e.undividedTo && <Fragment> Income figures up to {fy(e.undividedTo)} cover the undivided state.</Fragment>} Income depends on geography, history, national policy and world markets as well as on state governments.</p>
+</figure>}
+<style>
+  figure { margin: .8rem 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-rows: auto auto 1fr; column-gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .lead { font-size: 1.12rem; max-width: 46ch; margin: 0 0 1rem; grid-column: 1; }
+  svg { width: 100%; height: auto; overflow: visible; grid-column: 2; grid-row: 1 / span 3; }
+  details { grid-column: 2; grid-row: 4; }
+  @media (max-width: 52rem) { figure { grid-template-columns: minmax(0, 1fr); } .lead, svg, details, .label { grid-column: 1; grid-row: auto; } }
+  .g { stroke: var(--rule); stroke-width: 1; }
+  .n { stroke: var(--ink-3); stroke-width: 1.4; stroke-dasharray: 5 4; }
+  .l { stroke: var(--terracotta); stroke-width: 2.6; fill: none; stroke-linejoin: round; }
+  circle { fill: var(--terracotta); stroke: var(--ivory); stroke-width: 1.6; }
+  text { font-family: var(--cond); font-size: 13px; font-weight: 500; fill: var(--ink-3); font-variant-numeric: lining-nums tabular-nums; }
+  .e { font-weight: 650; fill: var(--ink); } .i { font-weight: 550; fill: var(--ink-2); }
+  .pt:hover circle { r: 6; }
+  .label { margin: .6rem 0 0; max-width: 60ch; grid-column: 1; }
+  summary { cursor: pointer; font-family: var(--cond); font-weight: 600; color: var(--indigo); font-size: 1rem; padding: .25rem 0; }
+</style>

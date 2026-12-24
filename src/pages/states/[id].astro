@@ -8,6 +8,8 @@ import PartyLegend from '@/components/ui/PartyLegend.astro';
 import Ribbon from '@/components/charts/Ribbon.astro';
 import SeatStrip from '@/components/charts/SeatStrip.astro';
 import StateMap from '@/components/charts/StateMap.astro';
+import Income from '@/components/charts/Income.astro';
+import economy from '@/data/state-economy.json';
 import EventList from '@/components/ui/EventList.astro';
 import Sources from '@/components/ui/Sources.astro';
 import Related from '@/components/ui/Related.astro';
@@ -29,6 +31,7 @@ export async function getStaticPaths() {
 const { u, entry } = Astro.props;
 const R = entry ? await render(entry) : null;
 const heads = (R?.headings ?? []).filter((h) => h.depth === 2);
+const hasIncome = ((economy.units as Record<string, { income: number[][] }>)[u.id]?.income.length ?? 0) > 1;
 const line = lineage(u.id);
 const succ = successors(u.id);
 const cms = terms('chief-minister', u.id);
@@ -54,6 +57,7 @@ const bars = (id: string) =>
 const used = [...new Set(ribbonUnits.flatMap((x) => terms('chief-minister', x.id).flatMap((t) => t.shift ? t.party! : (t.party ?? []).slice(0, 1))))];
 const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? [])];
 for (const c of u.cites) if (!cites.includes(c)) cites.push(c);
+if (hasIncome && !cites.includes('eacpm-2024')) cites.push('eacpm-2024');
 const seen = await mentions('units', u.id);
 const rel = [...(entry ? await resolve(entry.data.related) : []), ...seen].filter((l, i, a) => a.findIndex((x) => x.id === l.id) === i).slice(0, 12);
 const lines = partiesIn(u.id);
@@ -61,7 +65,7 @@ const faces = (entry?.data.people ?? []) as string[];
 const site = (sites as Record<string, string>)[u.id];
 const cmTitle = u.id === 'jammu-and-kashmir' ? 'Prime Ministers and Chief Ministers' : 'Chief Ministers';
 const govTitle = u.kind === 'ut' ? 'Lieutenant Governors and administrators' : 'Governors';
-const nav = ([['story', 'Story', !!R], ['rule', 'Who governed', cms.length > 0], ['cms', cmTitle, cms.length > 0], ['elections', 'Elections', aes.length > 0 || ls.length > 0], ['parties', 'Parties', lines.length > 0], ['people', 'People', faces.length > 0], ['timeline', 'Timeline', events.length > 0], ['map', 'Map', !past], ['governors', govTitle, govs.length > 0]] as [string, string, boolean][]).filter((x) => x[2]);
+const nav = ([['story', 'Story', !!R], ['rule', 'Who governed', cms.length > 0], ['cms', cmTitle, cms.length > 0], ['elections', 'Elections', aes.length > 0 || ls.length > 0], ['parties', 'Parties', lines.length > 0], ['people', 'People', faces.length > 0], ['income', 'Income', hasIncome], ['timeline', 'Timeline', events.length > 0], ['map', 'Map', !past], ['governors', govTitle, govs.length > 0]] as [string, string, boolean][]).filter((x) => x[2]);
 const facts = ([
   ['Capital', u.capital],
   [past ? 'Existed' : 'Formed', past ? status : fmtDate(u.formed)],
@@ -183,6 +187,8 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
       <ul class="faces">{faces.map((id) => <li><a href={`/people/${id}/`}><Portrait id={id} size="s" /><span><b>{person(id).name}</b><span class="label">{headline(id)}</span></span></a></li>)}</ul>
     </section>
   )}
+
+  {hasIncome && <section class="wrap sec" id="income"><h2>Income</h2><Income id={u.id} name={u.name} /></section>}
 
   {events.length > 0 && (
     <section class="wrap sec" id="timeline">

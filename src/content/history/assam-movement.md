@@ -20,7 +20,7 @@ People had moved into the Brahmaputra valley from eastern Bengal since colonial 
 
 Strikes stopped the flow of oil and closed offices for long periods. In the national election of 1980 most constituencies in Assam could not vote [@w:Assam Movement; @w:1980 Indian general election].
 
-The Union called a state election in February 1983, though the rolls had not been revised and the movement asked for a boycott. On 18 February 1983 Muslim villagers of Bengali origin were killed at Nellie. Estimates of the dead run from 1,600 to 3,000, and local people say that there were more. The report of the official inquiry has never been published [@w:Nellie massacre; @w:1983 Assam Legislative Assembly election].
+The Union called a state election in February 1983, though the rolls had not been revised and the movement asked for a boycott. On 18 February 1983 Muslim villagers of Bengali origin were killed at Nellie. Estimates of the dead run from 1,600 to 3,000, and local people say that there were more. The report of the official inquiry was finished in May 1984 but was made public only in November 2025 [@w:Nellie massacre; @w:1983 Assam Legislative Assembly election; @dh-nellie-2025].
 
 ## Outcome
 
