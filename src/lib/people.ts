@@ -71,5 +71,17 @@ export function neighbours(t: Term) {
   return { prev: line[i - 1], next: line[i + 1] };
 }
 
-export const partyColor = (t: Term) => (t.party?.length ? party(t.party[0]).color : '#7b7a86');
+/** The party to show for a term: the present one while it lasts, otherwise the one it began under. */
+export const partyOf = (t: Term) => (t.party?.length ? t.party[t.end ? 0 : t.party.length - 1] : undefined);
+export const partyColor = (t: Term) => (partyOf(t) ? party(partyOf(t)!).color : '#7b7a86');
+export interface Segment { start: string; end?: string; party?: string }
+/** A term cut where the holder changed party, so that a bar never shows one party for a time spent in another. */
+export function segments(t: Term): Segment[] {
+  const s = t.start < '1947-08-15' ? '1947-08-15' : t.start;
+  if (!t.shift?.length) return [{ start: s, end: t.end, party: t.party?.[0] }];
+  const out: Segment[] = [{ start: s, end: t.shift[0][0], party: t.party![0] }];
+  t.shift.forEach(([d, p], i) => out.push({ start: d, end: t.shift![i + 1]?.[0] ?? t.end, party: p }));
+  return out;
+}
+export const segColor = (s: Segment) => (s.party ? party(s.party).color : '#7b7a86');
 export const allUnits = [...current, ...former];

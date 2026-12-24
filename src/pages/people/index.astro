@@ -1,0 +1,35 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import { getCollection } from 'astro:content';
+import { people, person, termsOf, unit, party, OFFICE, tenures } from '@/lib/data';
+import { headline } from '@/lib/people';
+import { yearOf } from '@/lib/format';
+const docs = await getCollection('people');
+const has = new Set(docs.map((d) => d.id));
+const office = [...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string]);
+const list = [...people].filter((p) => has.has(p.id) || termsOf(p.id).length).sort((a, b) => a.name.localeCompare(b.name));
+const letters = [...new Set(list.map((p) => p.name[0].toUpperCase()))].sort();
+const life = (p: (typeof people)[number]) => (p.born || p.died ? `${p.born ? yearOf(p.born) : ''}–${p.died ? yearOf(p.died) : ''}` : '');
+const feature = docs.filter((d) => person(d.id).img).sort((a, b) => a.data.order - b.data.order || a.id.localeCompare(b.id)).slice(0, 12);
+---
+<Base title="Political personalities" description={`${list.length} people who have held high office in India since 1947, from Prime Ministers and Governors to judges and Election Commissioners.`} kind="People" aliases={['leaders', 'politicians', 'biographies']} weight={3}>
+  <PageHead title="Political personalities" lead={`${list.length} people who held high office or shaped public life after 1947. ${docs.length} have a written biography; the others have a page made from the record of the offices they held.`} crumbs={[{ title: 'People and parties' }, { title: 'Personalities' }]} />
+  <div class="wrap">
+    <nav class="jump" aria-label="Lists by office"><a href="/prime-ministers/">Prime Ministers</a><a href="/presidents/">Presidents and Vice-Presidents</a><a href="/chief-ministers/">Chief Ministers</a><a href="/parliament/officers/">Speakers, ministers and leaders of the opposition</a><a href="/judiciary/">Chief Justices</a><a href="/constitution/election-commission/">Election Commissioners</a></nav>
+    <ul class="feat">{feature.map((d) => <li><a href={`/people/${d.id}/`}><Portrait id={d.id} size="s" /><b>{person(d.id).name}</b></a></li>)}</ul>
+    <ListFilter target="#ppl" label="Find a person" placeholder="Name, party or state" groups={office} groupLabel="Office" noun={['person', 'people']} />
+    <nav class="az" aria-label="By letter">{letters.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
+    <div id="ppl">{letters.map((l) => <section data-block id={`l-${l}`}><h2>{l}</h2><ul>{list.filter((p) => p.name[0].toUpperCase() === l).map((p) => { const ts = termsOf(p.id); return <li data-f={`${p.name} ${[...new Set(ts.flatMap((t) => [t.unit ? unit(t.unit).name : '', ...(t.party ?? []).flatMap((x) => [party(x).abbr, party(x).name])]))].join(' ')}`} data-g={[...new Set(ts.map((t) => t.office))].join(' ')}><a href={`/people/${p.id}/`} class:list={{ w: has.has(p.id) }}>{p.name}</a> <span class="label">{life(p)}</span><p>{headline(p.id, 2) || p.desc}</p></li>; })}</ul></section>)}</div>
+  </div>
+</Base>
+<style>
+  .jump { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; padding: 1.8rem 0 0; }
+  .feat { list-style: none; padding: 0; margin: 2rem 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: 1.4rem 1.2rem; } .feat a { text-decoration: none; color: var(--ink); line-height: 1.2; } .feat b { display: block; font-family: var(--serif); font-weight: 500; margin-top: .5rem; } .feat a:hover b { color: var(--terracotta); }
+  .az { display: flex; flex-wrap: wrap; gap: .1rem .2rem; border-block: 3px double var(--gold); padding: .35rem 0; } .az a { font-family: var(--cond); font-weight: 700; font-size: 1.15rem; min-width: 2rem; padding: .25rem .4rem; text-align: center; text-decoration: none; }
+  section { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; padding: 1.4rem 0; border-bottom: 1.5px solid var(--rule-strong); scroll-margin-top: 1rem; } section[hidden] { display: none; } h2 { font-size: 2.6rem; line-height: 1; color: var(--maroon); }
+  section ul { list-style: none; padding: 0; margin: 0; columns: 21rem 3; column-gap: 2.8rem; } section li { break-inside: avoid; padding: .35rem 0; line-height: 1.35; } section li p { margin: 0; font-size: .93rem; color: var(--ink-2); } .w { font-weight: 700; }
+  @media (max-width: 48rem) { section { grid-template-columns: minmax(0, 1fr); gap: .4rem; } }
+</style>

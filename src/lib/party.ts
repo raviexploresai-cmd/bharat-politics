@@ -1,6 +1,7 @@
 import lineageJson from '@/data/party-lineage.json';
 import { assembly, general, party, tenures, units, unit, type AE, type Term, type PartyRow } from './data';
 import { aeKey } from './ae';
+import { segments } from './people';
 
 export interface LinEvent { year: number; type: 'split' | 'merger' | 'rename' | 'succession' | 'founded'; from: string[]; to: string[]; text: string }
 export interface LinParty { id: string; name: string; abbr: string; family: string; start: number; end: number | null; page: boolean; color: string; how: string; note: string; spans?: [number, number | null][] }
@@ -28,7 +29,8 @@ export function stateRecord(id: string): StateRow[] {
   }
   return out.sort((a, b) => b.best.p[2] / b.best.a.seats - a.best.p[2] / a.best.a.seats);
 }
-export const chiefs = (id: string): Term[] => tenures.filter((t) => t.office === 'chief-minister' && t.party?.[0] === id);
+/** Spells of Chief Ministers in this party. A term during which the holder changed party counts only for the time spent in it. */
+export const chiefs = (id: string): Term[] => tenures.filter((t) => t.office === 'chief-minister').flatMap((t) => segments(t).filter((s) => s.party === id).map((s) => ({ ...t, start: s.start, end: s.end })));
 export const pms = (id: string): Term[] => tenures.filter((t) => t.office === 'prime-minister' && t.party?.[0] === id);
 /** States where the party's Chief Ministers have served, longest first. */
 export function chiefStates(id: string) {

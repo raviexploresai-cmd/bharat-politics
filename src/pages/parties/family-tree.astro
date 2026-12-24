@@ -1,0 +1,50 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { hasParty, VERIFIED } from '@/lib/data';
+import { lineage, FAMILY, type LinParty } from '@/lib/party';
+
+const X0 = 1918, X1 = 2028, PX = 12.6, RH = 25, LEFT = 8;
+const x = (y: number) => LEFT + (Math.max(X0, y) - X0) * PX;
+const by = new Map(lineage.parties.map((p) => [p.id, p]));
+/** Children follow their parent, so a line from a split is short. */
+const kids = new Map<string, string[]>();
+const seenKid = new Set<string>();
+for (const e of lineage.events) if (e.type !== 'merger' && e.from.length) for (const t of e.to) if (!seenKid.has(t) && !e.from.includes(t)) { seenKid.add(t); kids.set(e.from[0], [...(kids.get(e.from[0]) ?? []), t]); }
+const order: string[] = []; const done = new Set<string>();
+const walk = (id: string) => { if (done.has(id)) return; done.add(id); order.push(id); for (const k of kids.get(id) ?? []) walk(k); };
+const FAMS = ['congress', 'sangh', 'janata', 'left', 'dravidian', 'regional', 'muslim', 'ambedkarite', 'liberal', 'other'];
+for (const p of [...lineage.parties].sort((a, b) => FAMS.indexOf(a.family) - FAMS.indexOf(b.family) || a.start - b.start)) if (!seenKid.has(p.id)) walk(p.id);
+for (const p of lineage.parties) walk(p.id);
+const row = new Map(order.map((id, i) => [id, i]));
+const y = (id: string) => 34 + row.get(id)! * RH;
+const W = x(X1) + 210, H = 34 + order.length * RH + 14;
+const spans = (p: LinParty): [number, number | null][] => p.spans ?? [[p.start, p.end]];
+const links = lineage.events.flatMap((e) => { const out: { x: number; a: string; b: string; type: string; text: string }[] = []; for (const f of e.from) for (const t of e.to) if (f !== t && by.has(f) && by.has(t)) out.push({ x: x(e.year), a: f, b: t, type: e.type, text: `${e.year}: ${e.text}` }); return out; });
+const TYPE: Record<string, string> = { split: 'Split', merger: 'Merger', rename: 'New name', succession: 'Succession', founded: 'Founded' };
+const cls: Record<string, string> = { split: 's', merger: 'm', rename: 's', succession: 's' };
+---
+<Base title="Family tree of Indian political parties" description="How India's parties split, merged and changed their names, from the Congress of 1885 to the divisions of the Shiv Sena and the NCP." kind="Parties" aliases={['party splits', 'party mergers', 'Janata Dal splits', 'Congress splits']} weight={3}>
+  <PageHead title="Family tree of parties" lead="A split is where one party becomes two, and a merger is where one ends inside another. Few parties in India have avoided both." crumbs={[{ title: 'Parties', href: '/parties/' }, { title: 'Family tree' }]} />
+  <div class="wrap">
+    <p class="intro">Each bar runs from the year a party was founded to the year it ended. A solid line down or up from a bar is a split. A dashed line with a dot is a merger. Select a name to open the party’s page.</p>
+    <div class="sc" tabindex="0" role="group" aria-label="Family tree, scrolls sideways">
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Chart of party splits and mergers. The same events are listed below.">
+        {[1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((d) => <g><line x1={x(d)} x2={x(d)} y1="20" y2={H} class="gr" /><text x={x(d)} y="13" class="ax">{d}</text></g>)}
+        {links.map((l) => <g class={cls[l.type]}><title>{l.text}</title><line x1={l.x} x2={l.x} y1={y(l.a)} y2={y(l.b)} />{l.type === 'merger' && <circle cx={l.x} cy={y(l.b)} r="3.6" />}</g>)}
+        {order.map((id) => { const p = by.get(id)!; const S = spans(p); return <g>{S.map(([a, b]) => <rect x={x(a)} width={Math.max(5, x(b ?? 2026.9) - x(a))} y={y(id) - 6} height="12" fill={p.color} rx="1.5"><title>{`${p.name}, ${a}${b ? ` to ${b}` : ' to the present'}`}</title></rect>)}{(() => { const [a, b] = S[S.length - 1]; const wide = x(b ?? 2027) - x(a); const lx = b ? x(b) + 6 : x(2027) + 6; return p.page ? <a href={`/parties/${id}/`}><text x={lx} y={y(id) + 4.6} class="nm">{p.abbr || p.name}<title>{p.name}</title></text></a> : <text x={lx} y={y(id) + 4.6} class="nm off">{p.name.replace(/ \(.*/, '')}</text>; })()}</g>; })}
+      </svg>
+    </div>
+    <section class="sec"><h2>The same events as a list</h2><ol>{lineage.events.map((e) => <li><span class="year">{e.year}</span><div><b>{TYPE[e.type]}.</b> {e.text}<p class="label">{[...new Set([...e.from, ...e.to])].filter((i) => hasParty(i)).map((i) => <PartyTag id={i} />)}</p></div></li>)}</ol></section>
+    <Sources cites={['india-election-data', 'w:List of political parties in India', 'w:List of Indian National Congress breakaway parties']} verified={VERIFIED} extra="The register of splits and mergers gives years only, and covers the larger parties. The pages of individual parties give fuller accounts with their own sources." />
+  </div>
+</Base>
+<style>
+  .intro { max-width: 46rem; margin: 2.2rem 0 1.4rem; } .sc { overflow: auto; border-block: 3px double var(--gold); background: #fffdf7; padding: .8rem .4rem; }
+  svg { display: block; } .gr { stroke: var(--rule); stroke-width: 1; } .ax { font: 600 14px var(--cond); fill: var(--ink-3); text-anchor: middle; }
+  .s line { stroke: #5b5a68; stroke-width: 1.4; } .m line { stroke: var(--terracotta); stroke-width: 1.4; stroke-dasharray: 3 3; } .m circle { fill: var(--terracotta); }
+  .nm { font: 600 14.5px var(--cond); fill: var(--ink); paint-order: stroke; stroke: #fffdf7; stroke-width: 4px; } a:hover .nm { fill: var(--terracotta); text-decoration: underline; } .off { fill: var(--ink-3); }
+  .sec { padding-top: var(--sec); } ol { list-style: none; padding: 0; margin: 1.2rem 0 0; border-top: 1.5px solid var(--rule-strong); columns: 30rem 2; column-gap: 4rem; } li { break-inside: avoid; display: grid; grid-template-columns: 4.2rem 1fr; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--rule); line-height: 1.45; } li .year { font-size: 1.4rem; line-height: 1.2; color: var(--maroon); } li p { margin: 0; display: flex; flex-wrap: wrap; gap: 0 .9rem; }
+</style>

@@ -5,14 +5,15 @@ import PartyLegend from '@/components/ui/PartyLegend.astro';
 import Sources from '@/components/ui/Sources.astro';
 import { current, former, holder, person, party, VERIFIED, TODAY, unit } from '@/lib/data';
 import { outlines, eras, capitalsOf } from '@/lib/geo';
-import { partyColor } from '@/lib/people';
+import { partyColor, partyOf } from '@/lib/people';
 import { fmtDate, yearOf } from '@/lib/format';
 const O = outlines();
 const cm = (id: string) => holder('chief-minister', id);
+const party1 = (id: string) => (cm(id) ? partyOf(cm(id)!) : undefined);
 const regions = [...new Set(current.map((u) => u.region))];
 const color = (id: string) => { const c = cm(id); return c ? partyColor(c) : '#cbbd9d'; };
-const used = [...new Set(current.map((u) => cm(u.id)?.party?.[0]).filter(Boolean))] as string[];
-const count = new Map<string, number>(); for (const u of current) { const p = cm(u.id)?.party?.[0]; if (p) count.set(p, (count.get(p) ?? 0) + 1); }
+const used = [...new Set(current.map((u) => party1(u.id)).filter(Boolean))] as string[];
+const count = new Map<string, number>(); for (const u of current) { const p = party1(u.id); if (p) count.set(p, (count.get(p) ?? 0) + 1); }
 used.sort((a, b) => count.get(b)! - count.get(a)!);
 ---
 <Base title="States and Union Territories" description="Political history of India's 28 states and 8 Union Territories, and of the states that existed before them: governments, Chief Ministers, elections, parties and maps." kind="States" weight={5}>
@@ -20,7 +21,7 @@ used.sort((a, b) => count.get(b)! - count.get(a)!);
   <div class="wrap g">
     <figure>
       <svg viewBox={`-6 -6 ${eras.width + 12} ${eras.height + 12}`} role="group" aria-label="Map of India. Each state or territory is a link.">
-        {current.map((u) => { const s = O.get(u.id)!; return <a href={`/states/${u.id}/`} aria-label={u.name}><path d={s.d} fill={color(u.id)} /><title>{`${u.name}${cm(u.id) ? `: ${person(cm(u.id)!.person).name}, ${cm(u.id)!.party?.map((p) => party(p).abbr).join(', ')}` : ', administered by the Union'}`}</title></a>; })}
+        {current.map((u) => { const s = O.get(u.id)!; return <a href={`/states/${u.id}/`} aria-label={u.name}><path d={s.d} fill={color(u.id)} /><title>{`${u.name}${cm(u.id) ? `: ${person(cm(u.id)!.person).name}, ${party(party1(u.id)!).abbr}` : ', administered by the Union'}`}</title></a>; })}
         {['chandigarh', 'delhi', 'puducherry', 'lakshadweep', 'dadra-and-nagar-haveli-and-daman-and-diu', 'andaman-and-nicobar-islands'].map((id) => { const c = capitalsOf(id)[0]; return <a href={`/states/${id}/`} aria-hidden="true" tabindex="-1"><circle cx={c.x} cy={c.y} r="7" fill={color(id)} stroke="var(--ivory)" stroke-width="2" /><title>{unit(id).name}</title></a>; })}
       </svg>
       <figcaption><p class="label">Party of the Chief Minister on {fmtDate(TODAY)}. Many governments are coalitions. Pale areas have no elected government of their own.</p><PartyLegend ids={used} /></figcaption>
@@ -29,7 +30,7 @@ used.sort((a, b) => count.get(b)! - count.get(a)!);
       {regions.map((r) => (
         <section><h2>{r}</h2><ul>
           {current.filter((u) => u.region === r).map((u) => { const c = cm(u.id); return (
-            <li><a href={`/states/${u.id}/`}><b>{u.name}</b>{u.native && u.lang !== 'en' && <span class="nat" lang={u.lang}>{u.native}</span>}</a><p class="label">{c ? <><i class="swatch" style={`--c:${partyColor(c)}`}></i>{person(c.person).name}, {c.party?.map((p) => party(p).abbr).join(', ')}</> : 'Administered by the Union'}</p></li>); })}
+            <li><a href={`/states/${u.id}/`}><b>{u.name}</b>{u.native && u.lang !== 'en' && <span class="nat" lang={u.lang}>{u.native}</span>}</a><p class="label">{c ? <><i class="swatch" style={`--c:${partyColor(c)}`}></i>{person(c.person).name}, {party(partyOf(c)!).abbr}</> : 'Administered by the Union'}</p></li>); })}
         </ul></section>
       ))}
     </div>

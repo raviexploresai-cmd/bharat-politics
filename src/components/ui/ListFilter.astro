@@ -1,0 +1,34 @@
+---
+/** Filters the items of a list or table on the page as the reader types. Items carry their search text in data-f and an optional group in data-g. */
+interface Props { target: string; label: string; placeholder?: string; groups?: [string, string][]; groupLabel?: string; noun?: [string, string] }
+const { target, label, placeholder = '', groups, groupLabel = 'Show', noun = ['entry', 'entries'] } = Astro.props;
+---
+<form class="lf" data-target={target} data-one={noun[0]} data-many={noun[1]} role="search" onsubmit="return false">
+  <label><span>{label}</span><input type="search" placeholder={placeholder} autocomplete="off" /></label>
+  {groups && <label><span>{groupLabel}</span><select><option value="">All</option>{groups.map(([v, t]) => <option value={v}>{t}</option>)}</select></label>}
+  <p class="label" role="status"></p>
+</form>
+<script>
+  const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[.\-’']/g, ' ').replace(/\s+/g, ' ');
+  document.querySelectorAll<HTMLFormElement>('form.lf').forEach((f) => {
+    const items = [...document.querySelectorAll<HTMLElement>(`${f.dataset.target} [data-f]`)];
+    const text = items.map((i) => fold(i.dataset.f!));
+    const input = f.querySelector('input')!, sel = f.querySelector('select'), out = f.querySelector('p')!;
+    const run = () => {
+      const q = fold(input.value).trim().split(' ').filter(Boolean), g = sel?.value ?? '';
+      let n = 0;
+      items.forEach((el, i) => { const ok = q.every((w) => text[i].includes(w)) && (!g || (' ' + el.dataset.g + ' ').includes(` ${g} `)); el.hidden = !ok; if (ok) n++; });
+      document.querySelectorAll<HTMLElement>(`${f.dataset.target} [data-block]`).forEach((b) => { b.hidden = !b.querySelector('[data-f]:not([hidden])'); });
+      out.textContent = q.length || g ? `${n} ${n === 1 ? f.dataset.one : f.dataset.many}` : '';
+    };
+    input.addEventListener('input', run); sel?.addEventListener('change', run);
+    const p = new URLSearchParams(location.search).get('find'); if (p) { input.value = p; run(); }
+  });
+</script>
+<style>
+  .lf { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: end; margin: 1.4rem 0; }
+  label { display: grid; gap: .25rem; flex: 0 1 22rem; } label:nth-of-type(2) { flex: 0 1 16rem; }
+  span { font-family: var(--cond); font-weight: 600; font-size: .98rem; color: var(--ink-2); }
+  input, select { font: inherit; padding: .55rem .8rem; border: 1px solid var(--rule-strong); border-radius: 3px; background: #fffdf7; color: var(--ink); width: 100%; min-height: 2.75rem; }
+  p { margin: 0 0 .6rem; }
+</style>

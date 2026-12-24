@@ -1,0 +1,41 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import SeatStrip from '@/components/charts/SeatStrip.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { getCollection } from 'astro:content';
+import { parties, party, general, unit, assembly, VERIFIED, TODAY } from '@/lib/data';
+import { FAMILY, chiefs, lsRecord } from '@/lib/party';
+import { fmtDate, geLabel, yearOf, pct } from '@/lib/format';
+const docs = new Map((await getCollection('parties')).map((e) => [e.id, e.data]));
+const list = parties.filter((p) => !p.auto && !['ind', 'oth'].includes(p.id));
+const now = (id: string) => chiefs(id).filter((t) => !t.end);
+const g24 = general.find((g) => g.year === 2024)!;
+const national = ['bjp', 'inc', 'bsp', 'cpim', 'aap', 'npp'];
+const seats = (id: string, y: number) => general.find((g) => g.year === y)!.parties.find((p) => p[0] === id);
+const rec = list.map((p) => { const ls = lsRecord(p.id); const best = ls.length ? ls.reduce((m, x) => (x.won > m.won ? x : m)) : null; return { p, best, cm: chiefs(p.id).length, now: now(p.id).length, us: [...new Set(assembly.filter((a) => a.parties.some((x) => x[0] === p.id && x[2] > 0)).map((a) => a.u))] }; });
+const fams = Object.keys(FAMILY).filter((f) => f !== 'ind' && rec.some((r) => (r.p.family ?? 'other') === f));
+const score = (r: (typeof rec)[number]) => (r.best?.won ?? 0) * 3 + r.cm * 4 + r.us.length;
+const top = g24.parties.filter((p) => p[2] > 0).sort((a, b) => b[2] - a[2]);
+---
+<Base title="Political parties of India" description={`Profiles of ${list.length} parties, from the Congress and the Communist parties of 1952 to those formed this decade: origins, splits, ideology, elections and governments.`} kind="Parties" aliases={['party list', 'national parties', 'regional parties']} weight={4}>
+  <PageHead title="Political parties" lead={`${list.length} parties that won seats or governed after 1947. Each page gives the party’s origin, its splits and mergers, how it describes itself, how scholars describe it, and its record at the polls.`} crumbs={[{ title: 'People and parties' }, { title: 'Political parties' }]} />
+  <div class="wrap">
+    <section class="first"><h2>National parties</h2><p class="intro">The Election Commission recognises a national party by its votes and seats across several states. Recognition can be lost and regained. Six parties held it after the general election of 2024.</p>
+      <ul class="nat">{national.map((id) => { const p = party(id), s = seats(id, 2024); return <li style={`--c:${p.color}`}><a href={`/parties/${id}/`}><span class="ab year">{p.abbr}</span><b>{p.name}</b><span class="label">{s ? `${s[2]} Lok Sabha seats and ${pct(s[4])} of votes in 2024` : 'No Lok Sabha seat in 2024'}{now(id).length ? `. ${now(id).length} Chief ${now(id).length === 1 ? 'Minister' : 'Ministers'}` : ''}</span></a></li>; })}</ul></section>
+    <section class="sec"><h2>The Lok Sabha elected in 2024</h2><p class="intro">Every party that won a seat, by size. <a href="/elections/general/2024/">Read about the election</a>.</p><SeatStrip total={543} groups={top.map((p) => ({ abbr: party(p[0]).abbr || party(p[0]).name, name: party(p[0]).name, color: party(p[0]).color, seats: p[2] }))} /></section>
+    <section class="sec tree"><div><h2>One family tree</h2><p>Most parties in India come from a split or a merger. The tree traces 91 of them from 1885, with each break and reunion.</p><p><a class="btn" href="/parties/family-tree/">Open the family tree</a></p></div></section>
+    <section class="sec" id="all"><h2>All parties</h2>
+      <ListFilter target="#pl" label="Find a party" placeholder="Name, short name or state" noun={['party', 'parties']} />
+      <div id="pl">{fams.map((f) => <section data-block id={f}><h3>{FAMILY[f]}</h3><ul>{rec.filter((r) => (r.p.family ?? 'other') === f).sort((a, b) => score(b) - score(a)).map((r) => <li data-f={`${r.p.name} ${r.p.abbr} ${(docs.get(r.p.id)?.aliases ?? []).join(' ')} ${r.us.map((u) => unit(u).name).join(' ')}`}><i class="swatch" style={`--c:${r.p.color}`}></i><div><a href={`/parties/${r.p.id}/`}>{r.p.name}</a>{r.p.abbr && r.p.abbr !== r.p.name && <span class="label"> {r.p.abbr}</span>}<p>{[r.p.founded && `${yearOf(String(r.p.founded))}–${r.p.ended ? yearOf(String(r.p.ended)) : ''}`, r.best?.won ? `best ${r.best.won} in ${geLabel(r.best.year)}` : r.us.length ? `${r.us.slice(0, 2).map((u) => unit(u).name).join(', ')}` : '', r.now ? `${r.now} CM${r.now > 1 ? 's' : ''} now` : ''].filter(Boolean).join(' · ')}</p></div></li>)}</ul></section>)}</div></section>
+    <Sources cites={['w:List of political parties in India', 'india-election-data']} verified={VERIFIED} extra={`Counts of Chief Ministers are as of ${fmtDate(TODAY)}.`} />
+  </div>
+</Base>
+<style>
+  .first { padding-top: 2.4rem; } .sec { padding-top: var(--sec); } .intro { max-width: 46rem; margin: .7rem 0 1.4rem; }
+  .nat { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.8rem 2rem; } .nat a { display: grid; gap: .15rem; border-top: .55rem solid var(--c); padding-top: .8rem; text-decoration: none; color: var(--ink); line-height: 1.35; } .ab { font-size: 2.7rem; line-height: 1; } .nat b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; } .nat a:hover b { color: var(--terracotta); }
+  .tree > div { background: var(--parchment); border-block: 3px double var(--gold); padding: 2rem clamp(1.2rem, 4vw, 3rem); } .tree p { max-width: 40rem; }
+  #pl section { padding: 1.7rem 0 .4rem; scroll-margin-top: 1rem; } h3 { font-size: 1.5rem; border-bottom: 1.5px solid var(--rule-strong); padding-bottom: .5rem; }
+  #pl ul { list-style: none; padding: 0; margin: 0; columns: 21rem 3; column-gap: 2.8rem; } #pl li { break-inside: avoid; display: grid; grid-template-columns: .9rem 1fr; gap: .7rem; padding: .55rem 0; border-bottom: 1px solid var(--rule); line-height: 1.35; } #pl li[hidden] { display: none; } #pl li .swatch { margin-top: .35rem; } #pl p { margin: 0; font-size: .93rem; color: var(--ink-2); }
+</style>

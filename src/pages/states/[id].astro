@@ -14,7 +14,7 @@ import Related from '@/components/ui/Related.astro';
 import { units, terms, holder, person, party, rulesIn, electionsIn, VERIFIED, TODAY, officeName, ruleName, electionFor } from '@/lib/data';
 import { lineage, successors, rowsOf, lokSabhaIn, strip, chiefAfter } from '@/lib/states';
 import { aeHref, leader, majority } from '@/lib/ae';
-import { partyColor, span } from '@/lib/people';
+import { partyOf, segments, segColor, span } from '@/lib/people';
 import { fmtDate, yearOf, num, pct, geLabel } from '@/lib/format';
 import { eventsFor } from '@/lib/events';
 import { mentions } from '@/lib/mentions';
@@ -44,11 +44,11 @@ const summary = entry?.data.summary ?? `${u.name}. ${u.formedNote}`;
 const ribbonUnits = [...line, u].filter((x) => terms('chief-minister', x.id).length);
 const y0 = Math.min(1947, ...ribbonUnits.flatMap((x) => terms('chief-minister', x.id).map((t) => yearOf(t.start))));
 const bars = (id: string) =>
-  rowsOf(id).map((r) =>
+  rowsOf(id).flatMap((r) =>
     r.kind === 'term'
-      ? { start: r.t.start < '1947-08-15' ? '1947-08-15' : r.t.start, end: r.t.end, color: partyColor(r.t), title: `${person(r.t.person).name} (${(r.t.party ?? []).map((p) => party(p).abbr).join(', ') || 'no party'})`, text: person(r.t.person).name.split(' ').slice(-1)[0], href: `/people/${r.t.person}/` }
-      : { start: r.r.start, end: r.r.end, hatch: true, title: ruleName(r.r) });
-const used = [...new Set(ribbonUnits.flatMap((x) => terms('chief-minister', x.id).flatMap((t) => (t.party ?? []).slice(0, 1))))];
+      ? segments(r.t).map((s) => ({ start: s.start, end: s.end, color: segColor(s), title: `${person(r.t.person).name} (${s.party ? party(s.party).abbr : 'no party'})`, text: person(r.t.person).name.split(' ').slice(-1)[0], href: `/people/${r.t.person}/` }))
+      : [{ start: r.r.start, end: r.r.end, hatch: true, title: ruleName(r.r) }]);
+const used = [...new Set(ribbonUnits.flatMap((x) => terms('chief-minister', x.id).flatMap((t) => t.shift ? t.party! : (t.party ?? []).slice(0, 1))))];
 const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? [])];
 for (const c of u.cites) if (!cites.includes(c)) cites.push(c);
 const seen = await mentions('units', u.id);
@@ -86,7 +86,7 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
         {!past && (cm || gov) && (
           <div class="now">
             <p class="label">In office on {fmtDate(TODAY)}</p>
-            {cm && <a href={`/people/${cm.person}/`}><Portrait id={cm.person} size="s" eager /><span><b>{person(cm.person).name}</b><span class="label">Chief Minister, {cm.party?.map((p) => party(p).abbr).join(', ')}<br />since {fmtDate(cm.start)}</span></span></a>}
+            {cm && <a href={`/people/${cm.person}/`}><Portrait id={cm.person} size="s" eager /><span><b>{person(cm.person).name}</b><span class="label">Chief Minister, {partyOf(cm) && party(partyOf(cm)!).abbr}<br />since {fmtDate(cm.start)}</span></span></a>}
             {gov && <a href={`/people/${gov.person}/`}><Portrait id={gov.person} size="s" eager /><span><b>{person(gov.person).name}</b><span class="label">{officeName(gov)}<br />since {fmtDate(gov.start)}</span></span></a>}
           </div>
         )}
@@ -125,7 +125,7 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
             <div>
               <p class="when year">{fmtDate(r.t.start)} – {r.t.end ? fmtDate(r.t.end) : 'present'}</p>
               <h3><a href={`/people/${r.t.person}/`}>{person(r.t.person).name}</a></h3>
-              <p class="m">{r.t.party?.map((p) => <PartyTag id={p} />)}<span>{span(r.t)}</span>{(r.t.asm?.length ?? 0) > 0 && <span>elected {r.t.asm!.map((y, i) => { const a = electionFor(u.id, y); return <Fragment>{i > 0 && ', '}{a ? <a href={aeHref(a)}>{y}</a> : y}</Fragment>; })}</span>}{r.t.acting && <span>caretaker or acting</span>}{officeName(r.t) !== 'Chief Minister' && <span>as {officeName(r.t)}</span>}</p>
+              <p class="m">{r.t.party?.map((p, i) => <><PartyTag id={p} />{i > 0 && r.t.shift && <span class="sh">from {fmtDate(r.t.shift[i - 1][0])}</span>}</>)}<span>{span(r.t)}</span>{(r.t.asm?.length ?? 0) > 0 && <span>elected {r.t.asm!.map((y, i) => { const a = electionFor(u.id, y); return <Fragment>{i > 0 && ', '}{a ? <a href={aeHref(a)}>{y}</a> : y}</Fragment>; })}</span>}{r.t.acting && <span>caretaker or acting</span>}{officeName(r.t) !== 'Chief Minister' && <span>as {officeName(r.t)}</span>}</p>
               {r.t.note && <p class="n">{r.t.note}</p>}
               {r.t.exit && <p class="n x">{r.t.exit}</p>}
             </div>

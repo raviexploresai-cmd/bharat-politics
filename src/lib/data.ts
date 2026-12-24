@@ -20,6 +20,7 @@ export interface Party { id: string; abbr: string; name: string; color: string; 
 export interface Person { id: string; name: string; born?: string; birthPlace?: string; died?: string; deathPlace?: string; edu?: string; awards?: string; desc?: string; article?: string; rev?: number; asof?: string; partyText?: string[]; img?: string; note?: string }
 export interface Term {
   office: string; unit?: string; person: string; title?: string; start: string; end?: string; party?: string[]; asm?: number[]; con?: string[]; home?: string; by?: string; acting?: boolean; exit?: string; note?: string;
+  /** Changes of party during the term: [date, party]. */ shift?: [string, string][];
 }
 export interface Rule { id: string; unit: string; start: string; end: string; days: number; kind: string; reason: string }
 export type PartyRow = [id: string, contested: number, won: number, votes: number, share: number];

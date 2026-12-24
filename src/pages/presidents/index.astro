@@ -1,0 +1,67 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import PartyLegend from '@/components/ui/PartyLegend.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { getCollection } from 'astro:content';
+import hs from '@/data/head-of-state-elections.json';
+import { terms, person, hasPerson, VERIFIED } from '@/lib/data';
+import { partyColor, lifespan, headline, span } from '@/lib/people';
+import { fmtDate, num, yearOf } from '@/lib/format';
+
+const bios = new Map((await getCollection('people')).map((e) => [e.id, e.data]));
+const el = hs as any[];
+const ACTING = new Set(['1969-05-03', '1969-07-20', '1977-02-11']);
+const isActing = (t: any) => t.office === 'president' && ACTING.has(t.start);
+const P = terms('president'), V = terms('vice-president');
+const last = (id: string) => person(id).name.split(' ').slice(-1)[0];
+const bars = (ts: typeof P) => ts.map((t) => ({ start: t.start, end: t.end, color: partyColor(t), hatch: isActing(t), title: `${person(t.person).name}${isActing(t) ? ' (acting)' : ''}`, text: last(t.person), href: `#${t.office === 'president' ? '' : 'vp-'}${t.person}` }));
+const electionsOf = (t: any) => el.filter((e) => e.office === t.office && e.winner === t.person && Math.abs(yearOf(e.date) - yearOf(t.start)) <= (t.person === 'rajendra-prasad' || t.person === 'mohammad-hamid-ansari' || (t.office === 'vice-president' && t.person === 'sarvepalli-radhakrishnan') ? 8 : 1) && e.date <= t.end + '~');
+const parties = [...new Set([...P, ...V].flatMap((t) => t.party ?? []))];
+const link = (e: any) => (e.other && hasPerson(e.other) ? `/people/${e.other}/` : undefined);
+const actText: Record<string, string> = { '1969-05-03': 'Vice-President acting as President after the death of Zakir Husain. Resigned to stand for the office.', '1969-07-20': 'Chief Justice of India, acting because both higher offices were vacant.', '1977-02-11': 'Vice-President acting as President after the death of Fakhruddin Ali Ahmed.' };
+---
+<Base title="Presidents and Vice-Presidents of India" description="Every President and Vice-President since 1950, including the three who acted as President, with the result of each election." kind="People" aliases={['President of India', 'Vice-President of India', 'Rashtrapati', 'list of presidents']} weight={4}
+  jsonld={{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Presidents of India', itemListElement: P.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: person(t.person).name })) }}>
+  <PageHead title="Presidents and Vice-Presidents" lead="The President is the head of state and acts on the advice of the Council of Ministers. Members of Parliament and of the state assemblies choose the President; members of both houses of Parliament choose the Vice-President, who chairs the Rajya Sabha." crumbs={[{ title: 'People and parties' }, { title: 'Presidents' }]} />
+  <div class="wrap">
+    <section class="rib"><Ribbon labels="9rem" rows={[{ label: 'President', bars: bars(P) }, { label: 'Vice-President', bars: bars(V) }]} height="2.6rem" min={4.6} /><PartyLegend ids={parties} /><p class="label">Hatching marks people who acted as President. Colours show the party a person belonged to before taking office; once elected, a President stands apart from party.</p></section>
+    <ol class="ps">
+      {P.map((t) => (
+        <li id={t.person === 'v-v-giri' && isActing(t) ? 'v-v-giri-acting' : t.person} class:list={{ act: isActing(t) }}>
+          <a class="ph" href={`/people/${t.person}/`} tabindex="-1" aria-hidden="true"><Portrait id={t.person} /></a>
+          <div>
+            <h2><a href={`/people/${t.person}/`}>{person(t.person).name}</a>{isActing(t) && <span class="ac">acting</span>}</h2>
+            <p class="year dt">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'} <span class="label">({span(t)})</span></p>
+            {isActing(t) ? <p>{actText[t.start]}</p> : <p>{bios.get(t.person)?.summary ?? `${lifespan(t.person)[0].toUpperCase()}${lifespan(t.person).slice(1)}. ${headline(t.person, 4)}.`}</p>}
+            {!isActing(t) && electionsOf(t).map((e) => (e.wvotes ? <p class="el">Elected {fmtDate(e.date)} with {num(+e.wvotes)} votes ({e.wshare}%), against {link(e) ? <a href={link(e)}>{e.oname}</a> : e.oname} with {num(+e.ovotes)} ({e.oshare}%).</p> : <p class="el">{fmtDate(e.date)}: {e.note}</p>))}
+          </div>
+        </li>))}
+    </ol>
+    <section class="sec" id="vice-presidents"><h2>Vice-Presidents</h2><p class="intro">The Vice-President is also Chairman of the Rajya Sabha and takes over if the President dies, resigns or is removed, until a new President is elected.</p>
+      <ul class="vp">{V.map((t) => <li id={`vp-${t.person}`}><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{fmtDate(t.start)} – {t.end ? fmtDate(t.end) : 'present'}</span><PartyTag id={t.party?.[0] ?? 'ind'} link={false} /></span></a></li>)}</ul></section>
+    {(['president', 'vice-president'] as const).map((o) => (
+      <section class="sec" id={`${o}-elections`}><h2>{o === 'president' ? 'Presidential elections' : 'Vice-presidential elections'}</h2>
+        <p class="intro">{o === 'president' ? 'Votes have different values: each legislator’s vote is weighted by the population the member represents, using the census of 1971 since the Forty-second Amendment. The figures are vote values, not numbers of voters.' : 'Every member of either house has one vote.'}</p>
+        <div class="tbl-scroll"><table class="data"><caption class="sr">Results of {o === 'president' ? 'presidential' : 'vice-presidential'} elections</caption><thead><tr><th scope="col">Date</th><th scope="col">Elected</th><th scope="col" class="r">Votes</th><th scope="col" class="r">Share</th><th scope="col">Runner-up</th><th scope="col" class="r">Votes</th><th scope="col" class="r">Share</th><th scope="col">Notes</th></tr></thead>
+          <tbody>{el.filter((e) => e.office === o).map((e) => <tr><th scope="row" class="nw">{fmtDate(e.date)}</th><td><a href={`/people/${e.winner}/`}>{person(e.winner).name}</a></td><td class="r">{e.wvotes ? num(+e.wvotes) : ''}</td><td class="r">{e.wshare ? `${e.wshare}%` : ''}</td><td>{link(e) ? <a href={link(e)}>{e.oname}</a> : e.oname ?? 'None'}</td><td class="r">{e.ovotes ? num(+e.ovotes) : ''}</td><td class="r">{e.oshare ? `${e.oshare}%` : ''}</td><td class="nt">{e.note}</td></tr>)}</tbody></table></div></section>))}
+    <Sources cites={['w:List of presidents of India', 'w:List of vice presidents of India', 'w:List of Indian presidential elections', 'w:List of Indian vice presidential elections', 'w:1974 Indian presidential election', 'w:1969 Indian presidential election', 'w:President of India']} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .rib { padding-top: 2.6rem; } .rib .label { margin: .8rem 0 0; max-width: 48rem; }
+  .ps { list-style: none; padding: 0; margin: 3.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 29rem), 1fr)); gap: 0 3.5rem; border-top: 3px double var(--gold); }
+  .ps > li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.5rem; padding: 1.7rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; align-content: start; }
+  .ps .act { background: none; } .act .ph { width: 5.2rem; }
+  h2 { font-size: 1.75rem; line-height: 1.15; } .ps h2 a { color: var(--ink); text-decoration: none; } .ps h2 a:hover { color: var(--terracotta); text-decoration: underline; }
+  .ac { font-family: var(--cond); font-size: 1rem; font-weight: 600; color: var(--terracotta); margin-left: .6rem; }
+  .dt { color: var(--indigo); font-size: 1.1rem; margin: .35rem 0 .6rem; } .ps p { margin: 0 0 .5rem; line-height: 1.5; } .el { color: var(--ink-2); font-size: 1rem; }
+  .sec { padding-top: var(--sec); } .sec h2 { font-size: 2.2rem; } .intro { max-width: 46rem; margin: .7rem 0 1.3rem; }
+  .vp { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem 2rem; }
+  .vp a { display: grid; grid-template-columns: 4.4rem 1fr; gap: .9rem; text-decoration: none; color: var(--ink); line-height: 1.3; } .vp b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; display: block; } .vp a:hover b { color: var(--terracotta); } .vp .label { display: block; }
+  .nw { white-space: nowrap; } .nt { min-width: 18rem; font-size: .95rem; line-height: 1.4; }
+  @media (max-width: 48rem) { .ps > li { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.1rem; } }
+</style>

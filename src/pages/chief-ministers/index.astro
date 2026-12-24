@@ -1,0 +1,63 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Portrait from '@/components/ui/Portrait.astro';
+import PartyLegend from '@/components/ui/PartyLegend.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { current, former, holder, person, party, rulesIn, ruleName, terms, unit, VERIFIED, TODAY, nameOn } from '@/lib/data';
+import { partyColor, partyOf, segments, segColor, officeOf, range } from '@/lib/people';
+import { fmtDate, days, yearOf } from '@/lib/format';
+
+const all = terms('chief-minister');
+const now = current.filter((u) => holder('chief-minister', u.id));
+const last = (id: string) => person(id).name.split(' ').slice(-1)[0];
+const row = (u: (typeof current)[number]) => ({ label: u.name, href: `/states/${u.id}/#chief-ministers`, bars: [
+  ...terms('chief-minister', u.id).flatMap((t) => segments(t).map((s) => ({ start: s.start, end: s.end, color: segColor(s), title: `${person(t.person).name}${s.party ? `, ${party(s.party).abbr}` : ''}`, text: last(t.person), href: `/people/${t.person}/` }))),
+  ...rulesIn(u.id).map((r) => ({ start: r.start, end: r.end, hatch: true, title: ruleName(r), href: `/centre-state/presidents-rule/#${r.id}` }))].sort((a, b) => a.start.localeCompare(b.start)) });
+const partyCount = new Map<string, number>(); for (const t of all) { const p = t.party?.[0]; if (p) partyCount.set(p, (partyCount.get(p) ?? 0) + 1); }
+const legend = [...partyCount].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x[0]);
+/** Total days as Chief Minister. Overlapping entries do not occur; premierships before 15 August 1947 are not counted. */
+const tot = new Map<string, { d: number; units: Set<string>; n: number; last: string }>();
+for (const t of all) { const s = t.start < '1947-08-15' ? '1947-08-15' : t.start; const e = t.end ?? TODAY; if (e <= s) continue; const o = tot.get(t.person) ?? { d: 0, units: new Set(), n: 0, last: '' }; o.d += days(s.padEnd(10, '-01').slice(0, 10), e.padEnd(10, '-01').slice(0, 10)); o.units.add(t.unit!); o.n++; if (!t.end) o.last = 'now'; tot.set(t.person, o); }
+const long = [...tot].sort((a, b) => b[1].d - a[1].d).slice(0, 20);
+const max = long[0][1].d;
+const yd = (n: number) => { const y = Math.floor(n / 365.25); return `${y} years, ${Math.round(n - y * 365.25)} days`; };
+const WOMEN = ['sucheta-kripalani', 'nandini-satpathy', 'shashikala-kakodkar', 'anwara-taimur', 'v-n-janaki', 'j-jayalalithaa', 'mayawati', 'rajinder-kaur-bhattal', 'rabri-devi', 'sushma-swaraj', 'sheila-dikshit', 'uma-bharti', 'vasundhara-raje', 'mamata-banerjee', 'anandiben-patel', 'mehbooba-mufti', 'atishi-marlena', 'rekha-gupta'];
+const women = WOMEN.filter((w) => tot.has(w));
+const by = new Map<string, typeof all>(); for (const t of all) by.set(t.person, [...(by.get(t.person) ?? []), t]);
+const list = [...by].sort((a, b) => person(a[0]).name.localeCompare(person(b[0]).name));
+const color = (id: string) => partyColor(holder('chief-minister', id)!);
+---
+<Base title="Chief Ministers of India" description={`Every head of a state government since 1947: ${by.size} people in ${all.length} terms, with parties, dates and spells of President's Rule.`} kind="People" aliases={['CM', 'list of chief ministers', 'Mukhyamantri']} weight={4}>
+  <PageHead title="Chief Ministers" lead={`${by.size} people have led state governments since 1947. This page shows who is in office now, who held each state and when, and who served longest.`} crumbs={[{ title: 'States', href: '/states/' }, { title: 'Chief Ministers' }]} />
+  <div class="wrap">
+    <section class="first"><h2>In office on {fmtDate(TODAY)}</h2>
+      <ul class="now">{now.map((u) => { const t = holder('chief-minister', u.id)!; return <li style={`--c:${color(u.id)}`}><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><small>{u.name}</small><b>{person(t.person).name}</b><span class="label">{partyOf(t) ? party(partyOf(t)!).abbr : ''}, since {fmtDate(terms('chief-minister', u.id).filter((x) => x.person === t.person).reduce((m, x) => (x.end && days(x.end, m) > 1 ? m : x.start), t.start))}</span></span></a></li>; })}</ul>
+      <p class="label">Lakshadweep, Chandigarh, Ladakh, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli and Daman and Diu have no assembly and no Chief Minister.</p></section>
+    <section class="sec" id="ribbons"><h2>Every state since 1947</h2><p class="intro">Each bar is one term, in the colour of the Chief Minister’s party. Hatching marks President’s Rule and other central rule. Select a bar to open a biography.</p>
+      <PartyLegend ids={legend} rule />
+      {[...new Set(current.map((u) => u.region))].map((g) => <Fragment><h3>{g}</h3><Ribbon rows={current.filter((u) => u.region === g && terms('chief-minister', u.id).length).map(row)} height="1.85rem" labels="10.5rem" min={5.4} /></Fragment>)}
+      <h3>States that no longer exist</h3><Ribbon rows={former.filter((u) => terms('chief-minister', u.id).length).map(row)} from={1947} to={1990} every={5} height="1.7rem" labels="12rem" min={7} /></section>
+    <section class="sec two"><div><h2>Longest in office</h2><p class="intro">All terms added together, in one or more states, counted from 15 August 1947 to {fmtDate(TODAY)}.</p>
+      <table class="data"><caption class="sr">Longest-serving Chief Ministers</caption><thead><tr><th scope="col">Chief Minister</th><th scope="col"><span class="sr">Bar</span></th><th scope="col" class="r">Total</th></tr></thead><tbody>{long.map(([id, o]) => <tr><th scope="row"><a href={`/people/${id}/`}>{person(id).name}</a><span class="label">{[...o.units].map((u) => unit(u).name).join(', ')}{o.last && ', in office'}</span></th><td class="b"><i style={`width:${(100 * o.d) / max}%;background:${partyColor(by.get(id)!.slice(-1)[0])}`}></i></td><td class="r nw">{yd(o.d)}</td></tr>)}</tbody></table></div>
+      <div><h2>Women who have been Chief Minister</h2><p class="intro">{women.length} women have headed a state government, the first in Uttar Pradesh in 1963.</p>
+      <ol class="wm">{women.map((w) => ({ w, t: by.get(w)![0] })).sort((a, b) => a.t.start.localeCompare(b.t.start)).map(({ w }) => <li><a href={`/people/${w}/`}>{person(w).name}</a><span class="label">{[...new Set(by.get(w)!.map((t) => unit(t.unit!).name))].join(', ')}, from {yearOf(by.get(w)![0].start)}</span></li>)}</ol></div></section>
+    <section class="sec" id="all"><h2>All Chief Ministers</h2>
+      <ListFilter target="#cms" label="Find a name, state or party" placeholder="Bidhan Chandra Roy, Bihar, JD(U) …" groups={[...current, ...former].filter((u) => terms('chief-minister', u.id).length).map((u) => [u.id, u.name] as [string, string])} groupLabel="State" noun={['Chief Minister', 'Chief Ministers']} />
+      <ul id="cms">{list.map(([id, ts]) => <li data-f={`${person(id).name} ${ts.map((t) => `${unit(t.unit!).name} ${nameOn(t.unit!, t.start)} ${(t.party ?? []).map((p) => `${party(p).abbr} ${party(p).name}`).join(' ')}`).join(' ')}`} data-g={[...new Set(ts.map((t) => t.unit))].join(' ')}><a href={`/people/${id}/`}>{person(id).name}</a><ul>{ts.map((t) => <li><i class="swatch" style={`--c:${partyColor(t)}`}></i>{officeOf(t).replace('Chief Minister of ', '')}, {range(t)}</li>)}</ul></li>)}</ul></section>
+    <Sources cites={['w:List of longest-serving Indian chief ministers', 'w:List of female chief ministers in India', 'w:Chief minister (India)']} verified={VERIFIED} extra="The list for each state cites its own article on the page of that state." />
+  </div>
+</Base>
+<style>
+  .first { padding-top: 2.4rem; } .sec { padding-top: var(--sec); } h3 { margin: 2rem 0 .7rem; font-size: 1.35rem; } .intro { max-width: 46rem; margin: .7rem 0 1.2rem; }
+  .now { list-style: none; padding: 0; margin: 1.3rem 0 1.1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: 1.5rem 2rem; }
+  .now a { display: grid; grid-template-columns: 5rem 1fr; gap: .9rem; text-decoration: none; color: var(--ink); line-height: 1.25; align-items: start; border-top: 5px solid var(--c); padding-top: .65rem; }
+  .now small { font-family: var(--cond); font-weight: 600; font-size: 1rem; color: var(--ink-2); display: block; } .now b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; display: block; margin: .1rem 0 .15rem; } .now a:hover b { color: var(--terracotta); }
+  .two { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem 4.5rem; } .two h2 { font-size: 2rem; }
+  .b { width: 34%; } .b i { display: block; height: .7rem; border-radius: 0 3px 3px 0; margin-top: .3rem; } th .label { display: block; font-weight: 400; } .nw { white-space: nowrap; }
+  .wm { padding: 0; margin: 0; list-style: none; border-top: 1.5px solid var(--rule-strong); } .wm > li { padding: .5rem 0; border-bottom: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 0 .9rem; align-items: baseline; }
+  #cms { list-style: none; padding: 0; margin: 1rem 0 0; columns: 22rem 3; column-gap: 3rem; } #cms > li { break-inside: avoid; padding: .6rem 0; border-bottom: 1px solid var(--rule); line-height: 1.4; } #cms > li > a { font-weight: 600; } #cms ul { list-style: none; padding: 0; margin: .1rem 0 0; font-size: .95rem; color: var(--ink-2); }
+  @media (max-width: 62rem) { .two { grid-template-columns: minmax(0, 1fr); } }
+</style>

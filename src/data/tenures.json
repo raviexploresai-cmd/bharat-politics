@@ -1098,7 +1098,13 @@
 "con": [
 "Tuting–Yingkiong"
 ],
-"unit": "arunachal-pradesh"
+"unit": "arunachal-pradesh",
+"shift": [
+[
+"1996-09",
+"arunachal-congress"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -1133,7 +1139,17 @@
 "con": [
 "Tuting–Yingkiong"
 ],
-"unit": "arunachal-pradesh"
+"unit": "arunachal-pradesh",
+"shift": [
+[
+"2003-08-30",
+"bjp"
+],
+[
+"2004-08",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -1227,7 +1243,17 @@
 "con": [
 "Mukto"
 ],
-"unit": "arunachal-pradesh"
+"unit": "arunachal-pradesh",
+"shift": [
+[
+"2016-09-16",
+"ppa"
+],
+[
+"2016-12-31",
+"bjp"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -1957,7 +1983,13 @@
 "Raghopur"
 ],
 "unit": "bihar",
-"by": "A. R. Kidwai"
+"by": "A. R. Kidwai",
+"shift": [
+[
+"1997-07-05",
+"rjd"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -2776,7 +2808,13 @@
 "con": [
 "Sattari"
 ],
-"unit": "goa-daman-and-diu"
+"unit": "goa-daman-and-diu",
+"shift": [
+[
+"1980",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -2827,7 +2865,13 @@
 "con": [
 "Olpad"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"shift": [
+[
+"1969-11",
+"nco"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -2973,7 +3017,13 @@
 "con": [
 "Sankheda"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"shift": [
+[
+"1992",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -3238,7 +3288,13 @@
 "con": [
 "Adampur"
 ],
-"unit": "haryana"
+"unit": "haryana",
+"shift": [
+[
+"1980-01",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -5608,7 +5664,13 @@
 "MLC",
 "Sangli"
 ],
-"unit": "maharashtra"
+"unit": "maharashtra",
+"shift": [
+[
+"1978-01",
+"inc-u"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -6198,7 +6260,6 @@
 "start": "1997-12-16",
 "end": "2001-02-14",
 "party": [
-"inc",
 "mscp"
 ],
 "asm": [
@@ -6291,7 +6352,13 @@
 "con": [
 "Baghmara"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"shift": [
+[
+"1976-11",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -7111,7 +7178,13 @@
 "con": [
 "Northern Angami II"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"shift": [
+[
+"2025-10-19",
+"npf"
+]
+]
 },
 {
 "office": "chief-minister",
@@ -8629,7 +8702,13 @@
 "con": [
 "Tashiding"
 ],
-"unit": "sikkim"
+"unit": "sikkim",
+"shift": [
+[
+"1976",
+"inc"
+]
+]
 },
 {
 "office": "chief-minister",

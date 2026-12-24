@@ -37,13 +37,23 @@ for f in sorted(glob.glob(C + 'term-notes/*.tsv')):
         if line.strip() and not line.startswith(('#', 'unit-or-office')):
             u, per, st, ex, tx = (line.rstrip('\n').split('\t') + [''] * 5)[:5]
             notes[f'{u}|{per}|{st}'] = dict(exit=ex, note=tx)
+shifts = {}
+for line in open(C + 'party-shifts.tsv', encoding='utf-8'):
+    if line.strip() and not line.startswith(('#', 'unit\t')):
+        u, per, st, first, sh = (line.rstrip('\n').split('\t') + [''])[:5]
+        shifts[(u, per, st)] = (first, [x.strip().split(' ') for x in sh.split(';') if x.strip()])
 out, used = [], set()
 for t in T:
     t = {k: v for k, v in t.items() if v not in (None, [], '')}
     key = f"{t.get('unit') or t['office']}|{t['person']}|{t['start']}"
     if key in notes and t['office'] in ('chief-minister', 'prime-minister', 'president'):
         t.update({k: v for k, v in notes[key].items() if v}); used.add(key)
+    sh = shifts.pop((t.get('unit'), t['person'], t['start']), None) if t['office'] == 'chief-minister' else None
+    if sh:
+        t['party'] = [sh[0]] + [x[1] for x in sh[1]]
+        if sh[1]: t['shift'] = sh[1]
     out.append(t)
+for k in shifts: print('!! party change without a term:', k)
 for k in notes:
     if k not in used: print('!! note without a term:', k)
 json.dump(out, open(D + 'tenures.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
@@ -51,3 +61,6 @@ P = load(D + 'parties.json')
 json.dump({k: [v.get('abbr') or v['name'], v['name'], v['color']] + ([] if v.get('auto') else [1]) for k, v in P.items()}, open(ROOT + '/public/data/parties.json', 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
 json.dump(list(images.values()), open(D + 'images.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(len(people), 'people;', sum(1 for p in people if p.get('img')), 'with a licensed portrait;', len(out), 'terms;', len(used), 'with notes;', len(images), 'image records')
+import csv
+hs = [{k: v for k, v in r.items() if v and v.strip()} for r in csv.DictReader(open(C + 'head-of-state-elections.tsv', encoding='utf-8'), delimiter='\t')]
+json.dump(hs, open(D + 'head-of-state-elections.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

@@ -1,0 +1,58 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import Related from '@/components/ui/Related.astro';
+import { rules, ruleName, RULE_KIND, current, former, unit, terms, person, VERIFIED, TODAY, nameOn } from '@/lib/data';
+import { resolve } from '@/lib/links';
+import { fmtDate, days, yearOf } from '@/lib/format';
+
+const line = [...rules].sort((a, b) => a.start.localeCompare(b.start));
+const N = (id: string) => rules.filter((r) => r.unit === id);
+const len = (r: (typeof rules)[number]) => days(r.start, r.end ?? TODAY);
+const total = (id: string) => N(id).reduce((a, r) => a + len(r), 0);
+const rowsFor = [...current, ...former].filter((u) => N(u.id).length).sort((a, b) => total(b.id) - total(a.id));
+/** New spells begun under each Prime Minister (Governor's Rule in Jammu and Kashmir included). */
+const pms = terms('prime-minister');
+const govs = pms.reduce((a, t) => { const l = a[a.length - 1]; if (l && l.person === t.person && l.end === t.start) l.end = t.end; else a.push({ person: t.person, start: t.start, end: t.end }); return a; }, [] as { person: string; start: string; end?: string }[]);
+const under = govs.map((g) => ({ ...g, n: line.filter((r) => r.start >= g.start && (!g.end || r.start < g.end)).length })).filter((g) => g.n);
+const maxN = Math.max(...under.map((g) => g.n));
+const dec = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((d) => ({ d, n: line.filter((r) => yearOf(r.start) >= d && yearOf(r.start) < d + 10).length }));
+const maxD = Math.max(...dec.map((d) => d.n));
+const ex = (r: (typeof rules)[number]) => { const n = days(r.start, r.end ?? TODAY); return n > 730 ? `${(n / 365.25).toFixed(1)} years` : `${n} days`; };
+const rel = await resolve(['centre-state/governors', 'centre-state/sarkaria-commission', 'cases/s-r-bommai', 'constitution/emergency-provisions', 'constitution/federalism']);
+---
+<Base title="President’s Rule, 1951 to the present" description={`All ${rules.length} spells of President's Rule, Governor's Rule and central rule since 1951: dates, length, state and the stated reason for each.`} kind="Centre and states" aliases={['Article 356', 'Governor’s Rule', 'state emergency', 'central rule']} weight={4}>
+  <PageHead title="President’s Rule" lead={`Under Article 356 the Union can take over a state whose government cannot be carried on according to the Constitution. This register lists ${rules.length} spells of central rule since 1951, with the reason recorded for each.`} crumbs={[{ title: 'Centre and states', href: '/centre-state/' }, { title: 'President’s Rule' }]} />
+  <div class="wrap">
+    <section class="first g">
+      <div class="prose"><h2>How to read this page</h2>
+        <p>Three things are listed together. In the states, the President takes over under Article 356 after a report from the Governor or on other information. In Jammu and Kashmir, until 2019, the state’s own constitution provided for Governor’s Rule, usually for six months, and President’s Rule could follow it. In Union Territories with an assembly, central rule comes from the Act that governs the territory, or from Article 239AB in Delhi.</p>
+        <p>The Constitution allows two months unless both houses of Parliament approve, then six months at a time, up to three years. After the Forty-fourth Amendment of 1978, going beyond one year needs a national emergency and a certificate from the Election Commission that elections cannot be held. In 1994, in S. R. Bommai v. Union of India, the Supreme Court held that the grounds can be reviewed by the courts and that a majority must be tested on the floor of the house.</p>
+        <p>The reasons below are short descriptions of the events. In many cases the opposition of the day disputed the need for central rule, and several uses have since been criticised by commissions and courts.</p></div>
+      <div>
+        <h2 class="h">New spells by decade</h2>
+        <table class="data bars"><caption class="sr">Spells of central rule begun in each decade</caption><tbody>{dec.map((d) => <tr><th scope="row">{d.d}s</th><td><i style={`width:${(100 * d.n) / maxD}%`}></i></td><td class="r">{d.n}</td></tr>)}</tbody></table>
+        <p class="label">Counted by the date each spell began.</p>
+      </div>
+    </section>
+    <section class="sec"><h2>Where and when</h2><p class="intro">States in order of total time under central rule. Select a bar to go to its entry.</p>
+      <Ribbon from={1950} labels="13rem" height="1.35rem" rows={rowsFor.map((u) => ({ label: u.name, href: `/states/${u.id}/`, bars: N(u.id).map((r) => ({ start: r.start, end: r.end, hatch: true, title: `${ruleName(r)}, ${u.name}`, href: `#${r.id}` })) }))} /></section>
+    <section class="sec"><h2>Under each Prime Minister</h2><p class="intro">The number of new spells, not a judgement on them. Governments that lasted longer, or that faced more unstable assemblies, naturally have more. The totals for 1977 and 1980 include nine state governments dismissed at one time after each change of government at the Centre.</p>
+      <table class="data bars wide"><caption class="sr">New spells of central rule under each Prime Minister</caption><thead><tr><th scope="col">Prime Minister</th><th scope="col">Period</th><th scope="col"><span class="sr">Bar</span></th><th scope="col" class="r">New spells</th></tr></thead><tbody>{under.map((g) => <tr><th scope="row"><a href={`/people/${g.person}/`}>{person(g.person).name}</a></th><td class="nw">{yearOf(g.start)}–{g.end ? yearOf(g.end) : ''}</td><td><i style={`width:${(100 * g.n) / maxN}%`}></i></td><td class="r">{g.n}</td></tr>)}</tbody></table></section>
+    <section class="sec" id="all"><h2>All spells, in order of date</h2>
+      <ListFilter target="#pr" label="Find a state, year or word" placeholder="Punjab, 1977, defections …" groups={Object.entries(RULE_KIND)} groupLabel="Reason" noun={['spell', 'spells']} />
+      <div class="tbl-scroll"><table class="data" id="pr"><caption class="sr">All spells of central rule</caption><thead><tr><th scope="col">State</th><th scope="col">Began</th><th scope="col">Ended</th><th scope="col" class="r">Length</th><th scope="col">Reason</th></tr></thead>
+        <tbody>{line.map((r) => <tr id={r.id} data-g={r.kind} data-f={`${unit(r.unit).name} ${nameOn(r.unit, r.start)} ${r.start} ${fmtDate(r.start)} ${ruleName(r)} ${RULE_KIND[r.kind]} ${r.reason}`}><th scope="row"><a href={`/states/${r.unit}/`}>{unit(r.unit).name}</a><span class="label">{ruleName(r)}</span></th><td class="nw">{fmtDate(r.start)}</td><td class="nw">{r.end ? fmtDate(r.end) : 'in force'}</td><td class="r nw">{ex(r)}</td><td class="why"><b>{RULE_KIND[r.kind]}.</b> {r.reason}</td></tr>)}</tbody></table></div></section>
+    <Sources cites={["w:President's rule", 'w:S. R. Bommai v. Union of India', 'w:Forty-fourth Amendment of the Constitution of India']} verified={VERIFIED} /><Related links={rel} />
+  </div>
+</Base>
+<style>
+  .first { padding-top: 1rem; } .g { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem 4.5rem; } .g .h { margin-top: 3rem; font-size: 1.6rem; }
+  .sec { padding-top: var(--sec); } .intro { max-width: 46rem; margin: .7rem 0 1.3rem; }
+  .bars i { display: block; height: .72rem; margin-top: .3rem; border-radius: 0 3px 3px 0; background: var(--maroon); min-width: 2px; } .bars td:nth-last-child(2) { width: 62%; } .wide { max-width: 56rem; } .wide td:nth-last-child(2) { width: 46%; }
+  .nw { white-space: nowrap; } th .label { display: block; font-weight: 400; } .why { min-width: 20rem; font-size: .98rem; line-height: 1.45; } tr { scroll-margin-top: 4rem; } tr:target th, tr:target td { background: var(--parchment); }
+  @media (max-width: 62rem) { .g { grid-template-columns: minmax(0, 1fr); } }
+</style>

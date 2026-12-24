@@ -1,0 +1,15 @@
+# A Chief Minister who changed party during a term. Dates may be a year or a month when that is all the source gives.
+unit	person	start	first	shifts
+arunachal-pradesh	gegong-apang	1980-01-18	inc	1996-09 arunachal-congress
+arunachal-pradesh	gegong-apang	2003-08-03	udf-arunachal	2003-08-30 bjp; 2004-08 inc
+arunachal-pradesh	pema-khandu	2016-07-17	inc	2016-09-16 ppa; 2016-12-31 bjp
+bihar	lalu-prasad-yadav	1995-04-04	janata-dal	1997-07-05 rjd
+goa-daman-and-diu	pratapsingh-rane	1980-01-16	inc-u	1980 inc
+gujarat	hitendra-kanaiyalal-desai	1965-09-19	inc	1969-11 nco
+gujarat	chimanbhai-patel	1990-03-04	janata-dal	1992 inc
+haryana	bhajan-lal	1979-06-28	janata	1980-01 inc
+maharashtra	vasantdada-patil	1977-05-17	inc	1978-01 inc-u
+manipur	wahengbam-nipamacha-singh	1997-12-16	mscp	
+meghalaya	williamson-a-sangma	1970-04-02	aphlc	1976-11 inc
+nagaland	neiphiu-rio	2018-03-08	ndpp	2025-10-19 npf
+sikkim	kazi-lhendup-dorjee	1975-05-16	snc	1976 inc
