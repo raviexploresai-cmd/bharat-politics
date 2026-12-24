@@ -23,4 +23,4 @@ The judges held that sexual orientation is a natural part of identity. Constitut
 
 ## Politics
 
-The government left the question "to the wisdom of the Court". Most large parties welcomed the judgment or said little [@w:Navtej Singh Johar v. Union of India]. In 2023 the Court declined to recognise [same-sex marriage](/cases/supriyo/).
+The government left the question "to the wisdom of the Court". Most large parties welcomed the judgment or said little [@w:Navtej Singh Johar v. Union of India]. In 2023 the Court declined to recognise [same-sex marriage](/judiciary/cases/supriyo/).

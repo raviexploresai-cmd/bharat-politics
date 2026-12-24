@@ -23,4 +23,4 @@ verified: "2026-12-24"
 
 ## Significance
 
-[[position]] Supporters say that the system protects judges from governments that would reward or punish them. [[position]] Critics say that judges now choose judges in private, with little explanation, and that the text says nothing of a collegium. Governments have sometimes held back names for long periods. An attempt to replace the system failed in [2015](/cases/njac/) [@w:Collegium system].
+[[position]] Supporters say that the system protects judges from governments that would reward or punish them. [[position]] Critics say that judges now choose judges in private, with little explanation, and that the text says nothing of a collegium. Governments have sometimes held back names for long periods. An attempt to replace the system failed in [2015](/judiciary/cases/njac/) [@w:Collegium system].

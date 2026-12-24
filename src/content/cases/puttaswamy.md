@@ -20,7 +20,7 @@ K. S. Puttaswamy, a retired High Court judge, challenged the Aadhaar identity sc
 
 ## Decision and reasons
 
-The Court held that privacy is part of life, liberty and dignity. The state may limit it only by a law, for a legitimate aim, and by means in proportion to that aim. The judges overruled two older cases and the majority in [ADM Jabalpur](/cases/adm-jabalpur/) [@w:Puttaswamy v. Union of India; @ik-puttaswamy-2017].
+The Court held that privacy is part of life, liberty and dignity. The state may limit it only by a law, for a legitimate aim, and by means in proportion to that aim. The judges overruled two older cases and the majority in [ADM Jabalpur](/judiciary/cases/adm-jabalpur/) [@w:Puttaswamy v. Union of India; @ik-puttaswamy-2017].
 
 ## Aadhaar
 

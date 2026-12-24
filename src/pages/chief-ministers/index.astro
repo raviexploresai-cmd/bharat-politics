@@ -13,7 +13,7 @@ import { fmtDate, days, yearOf } from '@/lib/format';
 const all = terms('chief-minister');
 const now = current.filter((u) => holder('chief-minister', u.id));
 const last = (id: string) => person(id).name.split(' ').slice(-1)[0];
-const row = (u: (typeof current)[number]) => ({ label: u.name, href: `/states/${u.id}/#chief-ministers`, bars: [
+const row = (u: (typeof current)[number]) => ({ label: u.name, href: `/states/${u.id}/#cms`, bars: [
   ...terms('chief-minister', u.id).flatMap((t) => segments(t).map((s) => ({ start: s.start, end: s.end, color: segColor(s), title: `${person(t.person).name}${s.party ? `, ${party(s.party).abbr}` : ''}`, text: last(t.person), href: `/people/${t.person}/` }))),
   ...rulesIn(u.id).map((r) => ({ start: r.start, end: r.end, hatch: true, title: ruleName(r), href: `/centre-state/presidents-rule/#${r.id}` }))].sort((a, b) => a.start.localeCompare(b.start)) });
 const partyCount = new Map<string, number>(); for (const t of all) { const p = t.party?.[0]; if (p) partyCount.set(p, (partyCount.get(p) ?? 0) + 1); }

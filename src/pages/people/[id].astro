@@ -7,7 +7,7 @@ import PartyTag from '@/components/ui/PartyTag.astro';
 import Ribbon from '@/components/charts/Ribbon.astro';
 import Sources from '@/components/ui/Sources.astro';
 import Related from '@/components/ui/Related.astro';
-import { people, person, party, hasImage, image, general, unit, VERIFIED, ge } from '@/lib/data';
+import { people, person, party, hasImage, image, general, unit, VERIFIED } from '@/lib/data';
 import { career, officeOf, officeUrl, headline, lifespan, record, span, neighbours, segments, segColor, rank } from '@/lib/people';
 import { fmtDate, yearOf, geLabel } from '@/lib/format';
 import { registry, resolve, type Link } from '@/lib/links';
@@ -67,7 +67,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, 
                 <p class="when year">{fmtDate(t.start, true)} – {t.end ? fmtDate(t.end, true) : 'present'}</p>
                 <div>
                   <h3>{u ? <a href={u}>{officeOf(t)}</a> : officeOf(t)}{t.acting && ' (acting)'}</h3>
-                  <p class="m">{t.party?.map((x, i) => <><PartyTag id={x} />{i > 0 && t.shift && <span>from {fmtDate(t.shift[i - 1][0])}</span>}</>)}<span>{span(t)}</span>{t.asm?.length && !t.unit && <span>Elected with the Lok Sabha of {t.asm.map((y, i) => <>{i > 0 && ', '}<a href={`/elections/general/${y}/`}>{geLabel(y)}</a></>)}</span>}</p>
+                  <p class="m">{t.party?.map((x, i) => <><PartyTag id={x} />{i > 0 && t.shift && <span>from {fmtDate(t.shift[i - 1][0])}</span>}</>)}<span>{span(t)}</span>{t.asm?.length && !t.unit && (['president', 'vice-president', 'deputy-chairman-rajya-sabha'].includes(t.office) ? <span>Elected in {t.asm.join(', ').replace(/, (\d+)$/, ' and $1')}</span> : <span>Elected with the Lok Sabha of {t.asm.map((y, i) => <>{i > 0 && ', '}<a href={`/elections/general/${y}/`}>{geLabel(y)}</a></>)}</span>)}</p>
                   {t.note && <p class="n">{t.note}</p>}
                   {t.exit && <p class="n"><b>End of term:</b> {t.exit}</p>}
                   <p class="nb label">{n.prev && <>After <a href={`/people/${n.prev.person}/`}>{person(n.prev.person).name}</a></>}{n.prev && n.next && ' · '}{n.next && <>Followed by <a href={`/people/${n.next.person}/`}>{person(n.next.person).name}</a></>}</p>

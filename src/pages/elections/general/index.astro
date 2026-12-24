@@ -36,7 +36,7 @@ const max = Math.max(...electors.map((e) => e.v));
             <dl>
               <div><dt>Voted</dt><dd>{m.polls}</dd></div>
               <div><dt>Electors</dt><dd>{crore(g.electors)}</dd></div>
-              <div><dt>Turnout</dt><dd>{g.turnout == null ? <a href={`/elections/general/${g.year}/#how-to-read-the-figures`}>about 45%</a> : pct(g.turnout)}</dd></div>
+              <div><dt>Turnout</dt><dd>{g.turnout == null ? <a href={`/elections/general/${g.year}/${g.year === 1951 ? '#how-to-read-the-figures' : ''}`}>about 45%</a> : pct(g.turnout)}</dd></div>
               <div class="w"><dt>Prime Minister</dt><dd>{pms.map((p, i) => <>{i > 0 && ', '}<a href={`/people/${p.person}/`}>{p.name}</a>{p.acting && ' (acting)'}</>)}</dd></div>
             </dl>
           </li>

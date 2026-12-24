@@ -16,7 +16,7 @@ const day = (d: string) => (d.length > 4 ? fmtDate(d).replace(/ \d{4}$/, '') : '
   {toggle && <label class="tg"><input type="checkbox" class="only" /> Hide elections and changes of government</label>}
   <ol class="years">
     {years.map(({ y, list }) => (
-      <li class:list={['yr', { quiet: list.every((e) => e.auto) }]}>
+      <li id={`y${y}`} class:list={['yr', { quiet: list.every((e) => e.auto) }]}>
         <p class="year y">{y}</p>
         <ul>
           {list.map((e) => { const h = href(e); return (
