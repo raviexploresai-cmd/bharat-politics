@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import { person, terms, TODAY } from '@/lib/data';
+import { yearOf } from '@/lib/format';
+import Portrait from '@/components/ui/Portrait.astro';
+const eras = (await getCollection('history')).filter((e) => e.data.kind === 'era').sort((a, b) => a.data.order! - b.data.order!);
+const pms = (a: string, b?: string) => [...new Set(terms('prime-minister').filter((t) => t.start < (b ?? TODAY) && (t.end ?? '9999') > a).map((t) => t.person))].slice(0, 5);
+const yy = (a: string, b?: string) => `${yearOf(a)}${b ? `–${String(yearOf(b)).slice(yearOf(a) < 2000 && yearOf(b) >= 2000 ? 0 : 2)}` : '–'}`;
+---
+<section class="wrap j">
+  <div class="top"><h2>The journey since 1947</h2><p>Nine chapters tell the national story in order. Each one opens into pages on its events, elections and laws.</p></div>
+  <ol>
+    {eras.map((e) => (
+      <li><a href={`/history/${e.id}/`}>
+        <span class="year">{yy(e.data.start!, e.data.end)}</span>
+        <span class="t"><b>{e.data.title}</b><span>{e.data.summary}</span></span>
+        <span class="pm" aria-hidden="true">{pms(e.data.start!, e.data.end).map((p) => <span title={person(p).name}><Portrait id={p} size="s" /></span>)}</span>
+      </a></li>
+    ))}
+  </ol>
+</section>
+<style>
+  .j { padding-top: var(--sec); }
+  .top { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .8rem 3rem; align-items: end; margin-bottom: 1.8rem; } .top p { margin: 0; font-size: 1.15rem; color: var(--ink-2); max-width: 34rem; }
+  ol { list-style: none; margin: 0; padding: 0; border-top: 3px double var(--gold); } li { border-bottom: 1px solid var(--rule); }
+  a { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr) auto; gap: .3rem 2rem; align-items: center; padding: 1.05rem 0; color: var(--ink); text-decoration: none; }
+  .year { font-size: 3.1rem; line-height: .9; color: var(--maroon); white-space: nowrap; }
+  .t b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.65rem; line-height: 1.2; } .t span { display: block; max-width: 44rem; color: var(--ink-2); line-height: 1.5; margin-top: .15rem; }
+  .pm { display: flex; gap: .3rem; } .pm > span { width: 3.1rem; }
+  a:hover b { color: var(--terracotta); text-decoration: underline; text-decoration-thickness: 1px; }
+  @media (max-width: 56rem) { a { grid-template-columns: 8.5rem minmax(0, 1fr); } .year { font-size: 2rem; } .pm { display: none; } .t b { font-size: 1.4rem; } }
+  @media (max-width: 40rem) { a { grid-template-columns: minmax(0, 1fr); } }
+</style>

@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import { VERIFIED } from '@/lib/data';
+import { fmtDate } from '@/lib/format';
+const list = (await getCollection('contemporary')).filter((e) => e.data.eventDate).sort((a, b) => b.data.eventDate!.localeCompare(a.data.eventDate!));
+const [a, b, ...rest] = list;
+---
+<section class="wrap up">
+  <div class="top"><h2>Recent developments</h2><p>Current affairs are kept apart from history, because facts are still settling. All pages were last checked on {fmtDate(VERIFIED)}.</p></div>
+  <div class="g">
+    {[a, b].map((e) => <article><p class="label">{fmtDate(e.data.eventDate!)}</p><h3><a href={`/contemporary/${e.id}/`}>{e.data.title}</a></h3><p>{e.data.summary}</p></article>)}
+    <ul>{rest.slice(0, 9).map((e) => <li><span class="label">{fmtDate(e.data.eventDate!, true)}</span><a href={`/contemporary/${e.id}/`}>{e.data.title}</a></li>)}<li><a href="/contemporary/"><b>All recent developments</b></a></li></ul>
+  </div>
+</section>
+<style>
+  .up { padding-top: var(--sec); } .top { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .8rem 3rem; align-items: end; } .top p { margin: 0; color: var(--ink-2); }
+  .g { display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 2rem 0; margin-top: 1.8rem; border-top: 3px double var(--gold); padding-top: 1.4rem; } article, ul { padding-inline: 1.8rem; } article:first-child { padding-left: 0; } article + article, ul { border-left: 1px solid var(--rule); } ul { list-style: none; margin: 0; padding-right: 0; }
+  h3 { font-size: 1.75rem; margin: .3rem 0 .6rem; } h3 a { color: var(--ink); text-decoration: none; } h3 a:hover, li a:hover { color: var(--terracotta); text-decoration: underline; text-decoration-thickness: 1px; } article p:last-child { margin: 0; color: var(--ink-2); } .label { margin: 0; }
+  li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--rule); align-items: baseline; } li:first-child { padding-top: 0; } li a { color: var(--ink); text-decoration: none; line-height: 1.35; } li:last-child { display: block; border: 0; }
+  @media (max-width: 64rem) { .g { grid-template-columns: 1fr 1fr; } ul { grid-column: 1 / -1; border-left: 0; padding-left: 0; } } @media (max-width: 40rem) { .g { grid-template-columns: minmax(0, 1fr); } article, article + article { padding: 0; border: 0; } }
+</style>

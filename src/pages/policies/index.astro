@@ -6,7 +6,7 @@ import ListFilter from '@/components/ui/ListFilter.astro';
 import { yearOf } from '@/lib/format';
 const all = await getCollection('policies');
 const year = (e: (typeof all)[number]) => e.data.announced ?? e.data.enacted ?? e.data.inForce ?? '9999';
-const ORDER = ['Planning and economy', 'Agriculture and land', 'Food security', 'Industry and public sector', 'Banking and finance', 'Taxation', 'Employment', 'Education', 'Health', 'Social justice', 'Women and children', 'Law and rights', 'Governance and transparency', 'Digital governance', 'Housing and basic services', 'Infrastructure', 'Energy', 'Environment and forests', 'Science and space', 'Defence and security', 'Foreign policy', 'Labour', 'Citizenship', 'Telecom'];
+const ORDER = ['Planning and economy', 'Agriculture and land', 'Rural development', 'Food security', 'Industry and public sector', 'Banking and finance', 'Foreign trade', 'Taxation', 'Employment', 'Education', 'Health', 'Social justice', 'Women and children', 'Law and rights', 'Governance and transparency', 'Digital governance', 'Housing and basic services', 'Infrastructure', 'Energy', 'Environment and forests', 'Science and space', 'Defence and security', 'Foreign policy', 'Labour', 'Citizenship', 'Telecom'];
 const cats = [...new Set(all.map((e) => e.data.category))].sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
 ---

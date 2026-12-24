@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+const all = await getCollection('policies');
+const G: [string, string[]][] = [
+  ['Economy', ['Planning and economy', 'Industry and public sector', 'Banking and finance', 'Foreign trade', 'Taxation', 'Labour', 'Employment']],
+  ['Land and food', ['Agriculture and land', 'Rural development', 'Food security']],
+  ['Welfare', ['Education', 'Health', 'Women and children', 'Social justice', 'Housing and basic services']],
+  ['Rights and government', ['Law and rights', 'Citizenship', 'Governance and transparency', 'Digital governance']],
+  ['Works and energy', ['Infrastructure', 'Energy', 'Telecom', 'Environment and forests', 'Science and space']],
+  ['Security and the world', ['Defence and security', 'Foreign policy']],
+];
+const left = all.filter((e) => !G.some(([, c]) => c.includes(e.data.category)));
+if (left.length) throw new Error(`Front page: policy categories without a group: ${[...new Set(left.map((e) => e.data.category))].join(', ')}`);
+---
+<section class="wrap po">
+  <h2>What governments did</h2>
+  <p class="intro">{all.length} pages explain a policy each: why it was made, what it did, what critics said and what the evidence shows.</p>
+  <dl>{G.map(([t, c]) => <div><dt>{t}</dt><dd>{all.filter((e) => c.includes(e.data.category)).sort((a, b) => c.indexOf(a.data.category) - c.indexOf(b.data.category) || a.data.title.localeCompare(b.data.title)).map((e, i) => <Fragment>{i > 0 && <span aria-hidden="true"> · </span>}<a href={`/policies/${e.id}/`}>{e.data.title}</a></Fragment>)}</dd></div>)}</dl>
+</section>
+<style>
+  .po { padding-top: var(--sec); } .intro { font-size: 1.15rem; color: var(--ink-2); margin: .8rem 0 1.6rem; max-width: 44rem; } dl { margin: 0; border-top: 3px double var(--gold); } dl > div { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: .2rem 2rem; padding: 1rem 0 .9rem; border-bottom: 1px solid var(--rule); }
+  dt { font-family: var(--serif); font-size: 1.4rem; line-height: 1.3; } dd { margin: 0; line-height: 1.85; font-size: 1.08rem; } dd a { text-decoration: none; } dd a:hover { text-decoration: underline; } dd span { color: var(--gold); } @media (max-width: 48rem) { dl > div { grid-template-columns: minmax(0, 1fr); } }
+</style>

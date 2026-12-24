@@ -1,0 +1,21 @@
+---
+import { sources, KIND } from '@/lib/sources';
+import { num } from '@/lib/format';
+import { people, assembly, general, tenures } from '@/lib/data';
+const L = [['fact', 'Verified fact', 'Stated by a primary record or by independent sources that agree.'], ['official', 'Official claim', 'Said by a government or public body about its own work.'], ['allegation', 'Opposition allegation', 'A charge made by rivals or critics and not proved.'], ['court', 'Court finding', 'Decided by a court, with the case named.'], ['scholarly', 'Scholarly interpretation', 'A reading offered by historians or political scientists.'], ['analysis', 'Editorial analysis', 'Our own reading of the figures or dates.'], ['disputed', 'Unresolved controversy', 'Accounts differ and the question is open.']];
+const N: [string, number][] = [['sources in the register', sources.length], ['people', people.length], ['terms in office', tenures.length], ['state elections', assembly.length], ['general elections', general.length]];
+---
+<section class="me">
+  <div class="wrap g">
+    <div><h2>Where the facts come from</h2>
+      <p>Every article lists its sources and the date it was last checked. When sources disagree, the page says so. Figures come from published election results, not from memory, and gaps are named instead of filled.</p>
+      <p class="n">{N.map(([t, n], i) => <Fragment>{i > 0 && ', '}<b>{num(n)}</b> {t}</Fragment>)}.</p>
+      <p class="cta"><a class="btn" href="/about/">How this site is made</a> <a class="btn ghost" href="/about/sources/">Source register</a> <a class="btn ghost" href="/about/coverage/">What is covered</a></p></div>
+    <div><h3>Seven labels keep facts and claims apart</h3><dl>{L.map(([k, t, d]) => <div><dt><span class={`ev ev-${k}`}>{t}</span></dt><dd>{d}</dd></div>)}</dl></div>
+  </div>
+</section>
+<style>
+  .me { margin-block: var(--sec) calc(-1 * var(--sec)); padding-block: var(--sec); border-top: 3px double var(--gold); background: var(--card); } .g { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: 2.5rem 5rem; } p { font-size: 1.1rem; margin: 1rem 0 0; color: var(--ink-2); } .n b { font-family: var(--cond); font-weight: 650; color: var(--ink); } .cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+  h3 { font-size: 1.4rem; margin-bottom: .8rem; } dl { margin: 0; border-top: 1px solid var(--rule); } dl > div { display: grid; grid-template-columns: 12.5rem 1fr; gap: .2rem 1.2rem; padding: .55rem 0; border-bottom: 1px solid var(--rule); align-items: baseline; } dd { margin: 0; line-height: 1.45; } dt .ev { font-size: .95rem; margin: 0; }
+  @media (max-width: 60rem) { .g { grid-template-columns: minmax(0, 1fr); } } @media (max-width: 40rem) { dl > div { grid-template-columns: minmax(0, 1fr); } }
+</style>

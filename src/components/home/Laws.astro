@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import { LAWS } from '@/lib/home';
+import { yearOf } from '@/lib/format';
+const all = new Map((await getCollection('policies')).map((e) => [`policies/${e.id}`, e]));
+const rows = LAWS.map((id) => { const e = all.get(id); if (!e) throw new Error(`Front page: no page ${id}`); return { id, d: e.data, y: yearOf((e.data.enacted ?? e.data.announced ?? e.data.inForce)!) }; }).sort((a, b) => a.y - b.y);
+---
+<section class="wrap lw">
+  <h2>Laws that changed daily life</h2>
+  <table><thead><tr><th scope="col">Year</th><th scope="col">Subject</th><th scope="col">What it does</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><td class="year">{r.y}</td><th scope="row"><a href={`/${r.id}/`}>{r.d.title}</a></th><td>{r.d.summary}</td></tr>)}</tbody></table>
+  <p class="more"><a href="/policies/">All laws and policies</a> <a href="/constitution/amendments/">All constitutional amendments</a></p>
+</section>
+<style>
+  .lw { padding-top: var(--sec); } table { width: 100%; border-collapse: collapse; margin-top: 1.6rem; } thead th { text-align: left; font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); padding: 0 1.5rem .5rem 0; border-bottom: 3px double var(--gold); }
+  td, tbody th { text-align: left; vertical-align: baseline; padding: .8rem 1.5rem .7rem 0; border-bottom: 1px solid var(--rule); font-weight: 400; } .year { font-size: 1.75rem; line-height: 1; color: var(--maroon); width: 6rem; } tbody th { width: 20rem; } tbody th a { font-family: var(--serif); font-size: 1.3rem; line-height: 1.2; color: var(--ink); text-decoration-color: var(--rule-strong); } tbody th a:hover { color: var(--terracotta); } td:last-child { color: var(--ink-2); padding-right: 0; line-height: 1.5; max-width: 44rem; }
+  .more { margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem 2rem; font-weight: 600; } @media (max-width: 48rem) { thead { display: none; } tr { display: block; padding: .9rem 0; border-bottom: 1px solid var(--rule); } td, tbody th { display: block; width: auto; border: 0; padding: 0; } tbody th { margin: .2rem 0; } }
+</style>

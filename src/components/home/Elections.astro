@@ -1,0 +1,27 @@
+---
+import ChamberScrubber from '@/islands/ChamberScrubber';
+import { general } from '@/lib/data';
+import { chamber } from '@/lib/ge';
+import { PAIRS } from '@/lib/home';
+import { geLabel } from '@/lib/format';
+---
+<section class="dark el">
+  <div class="wrap g">
+    <div>
+      <h2>Eighteen general elections, seat by seat</h2>
+      <p class="big">Each dot is one seat in the Lok Sabha. Move through the years to see parties rise, split and fall.</p>
+      <p>Every election has its own page with votes, seats, turnout, a constituency map from 1977 and a searchable table of results.</p>
+      <h3>Set two elections side by side</h3>
+      <ul>{PAIRS.map(([a, b, t]) => <li><a href={`/elections/compare/?a=${a}&b=${b}`}><b class="year">{geLabel(a)} / {geLabel(b)}</b><span>{t}</span></a></li>)}</ul>
+      <p class="cta"><a class="btn" href="/elections/general/">All general elections</a> <a class="btn ghost" href="/elections/states/">State elections</a></p>
+    </div>
+    <ChamberScrubber client:visible data={general.map((g) => chamber(g))} start={1984} />
+  </div>
+</section>
+<style>
+  .el { padding-block: var(--sec); } .g { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem 4.5rem; align-items: center; }
+  p { color: var(--on-dark-2); max-width: 32rem; } .big { font-size: 1.22rem; color: var(--on-dark); margin-top: 1rem; } h3 { font-size: 1.3rem; margin-top: 1.8rem; }
+  ul { list-style: none; margin: .7rem 0 1.8rem; padding: 0; border-top: 1px solid var(--midnight-3); } li a { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; align-items: baseline; padding: .6rem 0 .5rem; border-bottom: 1px solid var(--midnight-3); text-decoration: none; }
+  li b { font-size: 1.5rem; line-height: 1; } li span { color: var(--on-dark); } li a:hover span { text-decoration: underline; } .cta { display: flex; flex-wrap: wrap; gap: .8rem; }
+  @media (max-width: 60rem) { .g { grid-template-columns: minmax(0, 1fr); } }
+</style>

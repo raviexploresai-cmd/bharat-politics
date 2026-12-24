@@ -1,0 +1,24 @@
+---
+import { photos, creditLine } from '@/lib/archive';
+import { terms, person } from '@/lib/data';
+import { yearOf } from '@/lib/format';
+const full = terms('president').filter((t) => t.asm?.length);
+const ph = photos.find((p) => p.id === 'rashtrapati-bhavan')!;
+---
+<section class="pr">
+  <a class="im" href={`/archive/${ph.id}/`}><img src={ph.src} width={ph.w} height={ph.h} alt={ph.alt} loading="lazy" /></a>
+  <div class="tx">
+    <h2>The Presidents of the Republic</h2>
+    <p>The President is the head of state, chosen by elected members of Parliament and the state assemblies. Most act on the advice of the Council of Ministers. A few used the powers of the office in ways that are still debated.</p>
+    <ol>{full.map((t) => <li><a href={`/people/${t.person}/`}>{person(t.person).name}</a><span class="year">{yearOf(t.start)}{t.end ? `–${String(yearOf(t.end)).slice(yearOf(t.start) < 2000 && yearOf(t.end) >= 2000 ? 0 : 2)}` : '–'}</span></li>)}</ol>
+    <p class="label">Rashtrapati Bhavan, New Delhi. {creditLine(ph)}. <a href="/presidents/">Presidents, elections and acting Presidents</a></p>
+  </div>
+</section>
+<style>
+  .pr { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--parchment); margin-top: var(--sec); }
+  .im img { width: 100%; height: 100%; object-fit: cover; min-height: 24rem; } .tx { padding: clamp(2.5rem, 5vw, 4.5rem) max(var(--gut), calc((100vw - 78rem) / 2)) clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 4vw, 4rem); }
+  .tx > p:first-of-type { margin: 1rem 0 1.4rem; font-size: 1.1rem; color: var(--ink-2); max-width: 40rem; }
+  ol { list-style: none; margin: 0 0 1.4rem; padding: 0; columns: 2; column-gap: 2.5rem; border-top: 1.5px solid var(--ink); } li { break-inside: avoid; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .5rem 0 .4rem; border-bottom: 1px solid var(--rule-strong); }
+  li a { font-family: var(--serif); font-size: 1.2rem; line-height: 1.2; color: var(--ink); text-decoration: none; } li a:hover { text-decoration: underline; color: var(--terracotta); } .year { font-size: 1.1rem; color: var(--maroon); white-space: nowrap; }
+  @media (max-width: 60rem) { .pr { grid-template-columns: minmax(0, 1fr); } .im img { max-height: 22rem; min-height: 0; } .tx { padding-inline: var(--gut); } } @media (max-width: 40rem) { ol { columns: 1; } }
+</style>

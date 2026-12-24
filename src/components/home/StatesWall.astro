@@ -1,0 +1,23 @@
+---
+/** The 36 states and Union Territories, each written the way its own people write it. */
+import { current, holder, person } from '@/lib/data';
+import { partyColor } from '@/lib/people';
+const list = [...current].sort((a, b) => a.name.localeCompare(b.name));
+---
+<section class="wrap st">
+  <h2>Twenty-eight states, eight Union Territories</h2>
+  <p class="intro">Every one has its own politics. Choose a name for its Chief Ministers, elections, spells of central rule, map and history.</p>
+  <ul>
+    {list.map((u) => { const c = holder('chief-minister', u.id); const own = u.native && u.lang !== 'en'; return (
+      <li><a href={`/states/${u.id}/`} title={c ? `Chief Minister: ${person(c.person).name}` : 'No Chief Minister'}><b lang={own ? u.lang : undefined} class:list={{ nat: own }}>{own ? u.native : u.name}</b><span><i style={`background:${c ? partyColor(c) : 'transparent'};${c ? '' : 'box-shadow:inset 0 0 0 1px var(--rule-strong)'}`}></i>{u.name}</span></a></li>); })}
+  </ul>
+  <p class="label">A dot shows the party of the Chief Minister today. An empty dot marks a territory without a government of its own.</p>
+</section>
+<style>
+  .st { padding-top: var(--sec); text-align: center; } .intro { font-size: 1.18rem; color: var(--ink-2); max-width: 40rem; margin: .9rem auto 0; }
+  ul { list-style: none; margin: 2rem 0 1.4rem; padding: 1.6rem 0 1.2rem; border-block: 3px double var(--gold); display: flex; flex-wrap: wrap; justify-content: center; gap: 1.15rem 2.3rem; }
+  a { display: block; text-decoration: none; color: var(--ink); } b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.95rem; line-height: 1.35; } .nat { font-family: 'Noto Sans', 'Noto Sans Devanagari', system-ui, sans-serif; font-size: 1.85rem; }
+  span { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--cond); font-size: 1rem; color: var(--ink-2); } i { width: .6rem; height: .6rem; border-radius: 50%; }
+  a:hover b { color: var(--maroon); } a:hover span { text-decoration: underline; }
+  @media (max-width: 40rem) { ul { gap: .8rem 1.4rem; } b { font-size: 1.4rem; } .nat { font-size: 1.35rem; } }
+</style>

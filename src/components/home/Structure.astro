@@ -1,0 +1,36 @@
+---
+/** Who holds the main offices of the Union and what the houses look like today. */
+import { holder, person, party, ge, TODAY, units } from '@/lib/data';
+import { groups } from '@/lib/ge';
+import { partyOf } from '@/lib/people';
+import { fmtDate } from '@/lib/format';
+import { tally } from '@/lib/control';
+import Portrait from '@/components/ui/Portrait.astro';
+import Hemicycle from '@/components/ui/Hemicycle.astro';
+const H = (o: string) => { const t = holder(o)!; return { id: t.person, name: person(t.person).name, since: fmtDate(t.start), party: partyOf(t) }; };
+const g = ge(2024);
+const cms = tally().reduce((a, x) => a + x.n, 0);
+const cols = [
+  { t: 'Executive', href: '/constitution/parliamentary-democracy/', o: [['president', 'President'], ['prime-minister', 'Prime Minister'], ['vice-president', 'Vice-President']] },
+  { t: 'Parliament', href: '/parliament/', o: [['speaker', 'Speaker, Lok Sabha'], ['lop-lok-sabha', 'Leader of the Opposition, Lok Sabha'], ['lop-rajya-sabha', 'Leader of the Opposition, Rajya Sabha']] },
+  { t: 'Courts and elections', href: '/judiciary/', o: [['chief-justice', 'Chief Justice of India'], ['attorney-general', 'Attorney General'], ['cec', 'Chief Election Commissioner']] },
+] as const;
+---
+<section class="str">
+  <div class="wrap">
+    <div class="top"><h2>How India is governed today</h2><p>Office-holders on {fmtDate(TODAY)}.</p></div>
+    <div class="g">
+      <div class="ho"><Hemicycle groups={groups(g).map((x) => ({ label: x.name, color: x.color, seats: x.seats }))} title="Lok Sabha elected in 2024, one dot for each seat" centre="543" sub="seats, 2024" />
+        <p>The Lok Sabha is elected directly. The BJP won {g.parties.find((p) => p[0] === 'bjp')![2]} seats in 2024 and governs with allies in the National Democratic Alliance. The Rajya Sabha has 245 seats, of which 233 are filled by state and territory assemblies.</p>
+        <p>There are {units.filter((u) => u.kind === 'state').length} states and {units.filter((u) => u.kind === 'ut').length} Union Territories. {cms} of them have an assembly and a Chief Minister. Below them are elected panchayats and municipalities.</p></div>
+      <div class="cols">{cols.map((c) => <div><h3><a href={c.href}>{c.t}</a></h3><ul>{c.o.map(([o, l]) => { const h = H(o); return <li><a href={`/people/${h.id}/`}><Portrait id={h.id} size="s" /><span><small>{l}</small><b>{h.name}</b><small>{h.party && !['president', 'speaker'].includes(o) ? `${party(h.party).abbr}, ` : ''}since {h.since}</small></span></a></li>; })}</ul></div>)}</div>
+    </div>
+  </div>
+</section>
+<style>
+  .str { background: var(--parchment); margin-top: var(--sec); padding-block: var(--sec); } .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .4rem 2rem; } .top p { margin: 0; color: var(--ink-2); }
+  .g { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 2.5rem 4rem; margin-top: 2rem; } .ho p { margin: 1rem 0 0; color: var(--ink-2); line-height: 1.55; } .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; align-content: start; }
+  h3 { font-size: 1.35rem; padding-bottom: .5rem; border-bottom: 1.5px solid var(--ink); } h3 a { color: var(--ink); text-decoration: none; } h3 a:hover { text-decoration: underline; } ul { list-style: none; margin: 0; padding: 0; } li { border-bottom: 1px solid var(--rule-strong); } li a { display: grid; grid-template-columns: 3.4rem 1fr; gap: .9rem; align-items: center; padding: .8rem 0; color: var(--ink); text-decoration: none; }
+  li small { display: block; font-family: var(--cond); font-size: .92rem; line-height: 1.25; color: var(--ink-2); } li b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.15rem; line-height: 1.2; margin: .1rem 0; } li a:hover b { color: var(--terracotta); text-decoration: underline; }
+  @media (max-width: 64rem) { .g { grid-template-columns: minmax(0, 1fr); } .ho { max-width: 34rem; } } @media (max-width: 48rem) { .cols { grid-template-columns: minmax(0, 1fr); } }
+</style>

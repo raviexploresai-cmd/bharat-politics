@@ -1,0 +1,65 @@
+---
+/** Photographs hang from a ribbon of governments, each tied to its own date, so that no two seem to belong to one moment. */
+import { photos } from '@/lib/archive';
+import { HERO } from '@/lib/home';
+import { terms, person, TODAY } from '@/lib/data';
+import { segments, segColor } from '@/lib/people';
+import { decYear, fmtDate, yearOf } from '@/lib/format';
+const shots = HERO.map((id) => photos.find((p) => p.id === id)!);
+const A = 1947, B = 2027;
+const x = (d: string) => (100 * (Math.min(B, Math.max(A, decYear(d))) - A)) / (B - A);
+const aspect = (p: (typeof shots)[number]) => Math.min(1.62, Math.max(1.2, p.w / p.h));
+const sum = shots.reduce((a, p) => a + aspect(p), 0);
+let run = 0;
+const placed = shots.map((p) => { const c = (100 * (run + aspect(p) / 2)) / sum; run += aspect(p); return { p, c, at: x(p.date.length === 4 ? `${p.date}-07-01` : p.date) }; });
+const SHORT: Record<string, string> = { 'jawaharlal-nehru': 'Nehru', 'indira-gandhi': 'Indira Gandhi', 'rajiv-gandhi': 'Rajiv', 'p-v-narasimha-rao': 'Rao', 'atal-bihari-vajpayee': 'Vajpayee', 'manmohan-singh': 'Manmohan Singh', 'narendra-modi': 'Modi' };
+const bars = terms('prime-minister').flatMap((t) => segments(t).map((s) => ({ l: x(s.start), w: x(s.end ?? TODAY) - x(s.start), c: segColor(s), t: person(t.person).name, s: SHORT[t.person] })));
+const CAP: Record<string, string> = {
+  'mountbatten-swears-nehru': 'Jawaharlal Nehru takes the oath as Prime Minister', 'nehru-signs-constitution': 'Nehru signs the Constitution', 'surrender-1971': 'Pakistan’s forces in the east surrender at Dacca',
+  'old-parliament': 'The Parliament House of 1927', 'farmers-2020': 'Farmers march against three new laws', 'new-parliament': 'The new Parliament building',
+};
+---
+<section class="hero dark">
+  <div class="wrap">
+    <p class="name"><b>Bharat Politics</b> <span>The Complete Political History of India</span></p>
+    <h1 data-pagefind-meta="title"><span>Seven decades of democracy.</span> <span>One continuous political story.</span></h1>
+    <div class="go">
+      <p>Explore India’s political journey through governments, elections, states, institutions, parties and the people who shaped the Republic.</p>
+      <p class="cta"><a class="btn" href="/timeline/">Explore India’s political history</a><a class="btn ghost" href="/atlas/">Open the political atlas</a></p>
+    </div>
+    <div class="strip" tabindex="0" role="group" aria-label="Photographs from 1947 to 2023, in order of date">
+      <div class="in">
+        <ul style={`grid-template-columns:${shots.map((p) => `${aspect(p).toFixed(3)}fr`).join(' ')}`}>
+          {shots.map((p, i) => (
+            <li><a href={`/archive/${p.id}/`}><img src={p.src} srcset={`${p.small} 640w, ${p.src} ${p.w}w`} sizes="(min-width: 60rem) 16rem, 60vw" width={p.w} height={p.h} alt={p.alt} loading="eager" fetchpriority={i < 2 ? 'high' : undefined} /><span><b class="year">{yearOf(p.date)}</b>{CAP[p.id]}</span></a></li>
+          ))}
+        </ul>
+        <svg class="lead" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">{placed.map(({ c, at }) => <path d={`M${c.toFixed(2)} 0V2.4L${at.toFixed(2)} 7.6V10`} />)}</svg>
+        <div class="axis" aria-hidden="true">
+          <div class="pm">{bars.map((b) => <i style={`left:${b.l.toFixed(3)}%;width:${b.w.toFixed(3)}%;background:${b.c}`} title={b.t}>{b.s && b.w > 5.5 && (b.w < 7 ? b.s.split(' ')[0] : b.s)}</i>)}</div>
+          {[1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((y) => <span style={`left:${(100 * (y - A)) / (B - A)}%`}>{y}</span>)}
+        </div>
+      </div>
+    </div>
+    <p class="note">Each photograph is tied to its date. The band shows Prime Ministers in the colour of their party, from 15 August 1947 to {fmtDate(TODAY)}.</p>
+  </div>
+</section>
+<style>
+  .hero { padding-block: clamp(1.4rem, 2.4vw, 2.1rem) 1.5rem; overflow: hidden; }
+  .name { margin: 0 0 .9rem; font-family: var(--cond); font-size: 1.1rem; color: var(--on-dark-2); } .name b { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; color: var(--gold-light); margin-right: .7rem; }
+  h1 { font-family: var(--cond); font-stretch: 78%; font-weight: 700; text-transform: uppercase; font-size: clamp(2.5rem, 7.85vw, 7.05rem); line-height: .9; letter-spacing: -.012em; text-wrap: initial; } h1 span { display: block; }
+  .go { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.2rem 3rem; margin: 1.3rem 0 1.8rem; } .go p { margin: 0; } .go > p:first-child { max-width: 37rem; font-size: 1.22rem; line-height: 1.5; color: var(--on-dark); }
+  .cta { display: flex; flex-wrap: wrap; gap: .8rem; } .cta .btn { text-transform: uppercase; letter-spacing: .01em; }
+  .in { position: relative; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+  li a { display: block; color: var(--on-dark); text-decoration: none; } li img { width: 100%; height: clamp(8.5rem, 12.4vw, 11.4rem); object-fit: cover; background: var(--midnight-3); }
+  li span { display: block; padding-top: .55rem; font-size: 1rem; line-height: 1.28; color: var(--on-dark-2); min-height: 4.7rem; } li b { display: block; font-size: 1.55rem; line-height: 1; color: var(--gold-light); margin-bottom: .15rem; }
+  li a:hover span { color: #fff; text-decoration: underline; text-underline-offset: .2em; } li a:hover b { text-decoration: none; }
+  .lead { display: block; width: 100%; height: 3.4rem; } .lead path { fill: none; stroke: var(--gold); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .axis { position: relative; height: 3.1rem; } .pm { position: relative; height: 1.45rem; }
+  .pm i { position: absolute; top: 0; bottom: 0; border-right: 1.5px solid var(--midnight); font: normal 600 .84rem/1.55rem var(--cond); color: #fff; text-align: center; overflow: hidden; white-space: nowrap; }
+  .axis span { position: absolute; top: 1.75rem; transform: translateX(-50%); font-family: var(--cond); font-size: .92rem; font-weight: 600; color: var(--on-dark-2); }
+  .note { margin: .5rem 0 0; font-family: var(--cond); font-size: .9rem; color: var(--on-dark-3); }
+  @media (max-width: 60rem) { .strip { overflow-x: auto; margin-inline: calc(-1 * var(--gut)); padding-inline: var(--gut); } .in { width: 62rem; } .go { margin-bottom: 1.6rem; } }
+  @media (max-width: 40rem) { h1 { font-size: 11.6vw; } .name span { display: block; } .go > p:first-child { font-size: 1.12rem; } .cta .btn { width: 100%; justify-content: center; } }
+</style>

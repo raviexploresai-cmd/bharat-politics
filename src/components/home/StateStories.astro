@@ -1,0 +1,23 @@
+---
+/** Outlines of a few states with the opening line of their own article. */
+import { getCollection } from 'astro:content';
+import { outlines } from '@/lib/geo';
+import { unit } from '@/lib/data';
+import { STATES } from '@/lib/home';
+const O = outlines();
+const arts = new Map((await getCollection('states')).map((e) => [e.id, e]));
+const rows = STATES.filter((id) => arts.has(id)).map((id) => ({ id, u: unit(id), s: O.get(id)!, t: arts.get(id)!.data.summary }));
+---
+{rows.length > 0 && (
+  <section class="wrap ss">
+    <div class="top"><h2>Stories the states tell</h2><p>State politics is not a smaller copy of national politics. Each history below explains how one place came to vote and govern in its own way.</p></div>
+    <ul>{rows.map(({ id, u, s, t }) => <li><a href={`/states/${id}/`}><svg viewBox={`${s.box[0] - 4} ${s.box[1] - 4} ${s.box[2] + 8} ${s.box[3] + 8}`} aria-hidden="true"><path d={s.d} vector-effect="non-scaling-stroke" /></svg><span><b>{u.name}</b><span>{t}</span></span></a></li>)}</ul>
+    <p class="more"><a href="/states/">All states and Union Territories</a></p>
+  </section>
+)}
+<style>
+  .ss { padding-top: var(--sec); } .top { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .8rem 3rem; align-items: end; } .top p { margin: 0; color: var(--ink-2); font-size: 1.1rem; }
+  ul { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; border-top: 3px double var(--gold); } li { border-bottom: 1px solid var(--rule); } a { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.6rem; align-items: center; padding: 1.2rem 0; color: var(--ink); text-decoration: none; }
+  svg { width: 100%; height: 7.5rem; } path { fill: var(--parchment); stroke: var(--maroon); stroke-width: 1.4; } b { font-family: var(--serif); font-weight: 500; font-size: 1.55rem; line-height: 1.15; } a span span { display: block; color: var(--ink-2); line-height: 1.5; margin-top: .25rem; } a:hover b { text-decoration: underline; text-decoration-thickness: 1px; color: var(--terracotta); } a:hover path { fill: var(--parchment-deep); }
+  .more { margin: 1.3rem 0 0; font-weight: 600; } @media (max-width: 56rem) { ul { grid-template-columns: minmax(0, 1fr); } } @media (max-width: 40rem) { a { grid-template-columns: 5rem 1fr; gap: 1rem; } svg { height: 5rem; } }
+</style>

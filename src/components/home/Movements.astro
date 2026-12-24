@@ -1,0 +1,21 @@
+---
+import { resolve } from '@/lib/links';
+import { MOVEMENTS } from '@/lib/home';
+import { photos, creditLine, firstLine } from '@/lib/archive';
+import { yearOf } from '@/lib/format';
+const links = await resolve(MOVEMENTS.map((m) => m.page));
+const items = MOVEMENTS.map((m, i) => ({ l: links[i], p: photos.find((x) => x.id === m.photo)! }));
+---
+<section class="mv">
+  <div class="wrap">
+    <div class="top"><h2>Movements from outside the assemblies</h2><p>Land, language, caste, forests, corruption and farm prices. Much of India’s politics began on the street and reached Parliament later.</p></div>
+    <ul>{items.map(({ l, p }) => <li><a href={l.href}><img src={p.src} width={p.w} height={p.h} alt={p.alt} loading="lazy" /><b>{l.title}</b></a><p>{l.summary}</p><p class="label">{firstLine(p.caption)} {creditLine(p)}.</p></li>)}</ul>
+    <p class="more"><a class="btn ghost" href="/movements/">All 25 movements</a> <a class="btn ghost" href="/ideologies/">Political ideas and ideologies</a></p>
+  </div>
+</section>
+<style>
+  .mv { background: var(--parchment); margin-top: var(--sec); padding-block: var(--sec); } .top { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .8rem 3rem; align-items: end; } .top p { margin: 0; color: var(--ink-2); font-size: 1.1rem; max-width: 36rem; }
+  ul { list-style: none; margin: 2.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2.4rem 1.8rem; } li:nth-child(1), li:nth-child(6) { grid-column: span 5; } li:nth-child(2), li:nth-child(5) { grid-column: span 3; } li:nth-child(3), li:nth-child(4) { grid-column: span 4; }
+  img { width: 100%; height: 17rem; object-fit: cover; object-position: 50% 22%; } a { color: var(--ink); text-decoration: none; } b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.45rem; line-height: 1.15; margin-top: .8rem; } a:hover b { text-decoration: underline; text-decoration-thickness: 1px; color: var(--terracotta); } li p { margin: .3rem 0 0; color: var(--ink-2); line-height: 1.45; } li .label { margin-top: .5rem; }
+  .more { margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: .8rem; } @media (max-width: 60rem) { ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } ul li:nth-child(n) { grid-column: auto; } } @media (max-width: 40rem) { ul { grid-template-columns: minmax(0, 1fr); } img { height: 13rem; } }
+</style>

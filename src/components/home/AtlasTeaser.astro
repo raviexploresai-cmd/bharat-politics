@@ -1,0 +1,22 @@
+---
+import { MAP_DATES } from '@/lib/home';
+import { yearOf, fmtDate } from '@/lib/format';
+import { tally } from '@/lib/control';
+import { party } from '@/lib/data';
+const lead = (d: string) => tally(d).slice(0, 3).map((x) => `${party(x.party).abbr} ${x.n}`).join(', ');
+---
+<section class="dark at">
+  <div class="wrap">
+    <div class="top"><h2>One map, eighty years</h2><p>Who governed each state on four dates, by the party of the Chief Minister. The atlas draws the same map for any day since 15 August 1947, with elections, President’s Rule, coalitions and capitals.</p></div>
+    <ol>{MAP_DATES.map((m) => <li><a href={`/atlas/?date=${m.date}`}><img src={`/img/map/${m.date}.svg`} width="500" height="570" loading="lazy" alt={`Map of India on ${fmtDate(m.date)}, coloured by the party of each Chief Minister`} /><b class="year">{yearOf(m.date)}</b><span>{m.text} <small>Governments led: {lead(m.date)}</small></span></a></li>)}</ol>
+    <p class="cta"><a class="btn" href="/atlas/">Open the political atlas</a></p>
+  </div>
+</section>
+<style>
+  .at { padding-block: var(--sec); margin-top: var(--sec); }
+  .top { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .8rem 3rem; align-items: end; } .top p { margin: 0; color: var(--on-dark-2); font-size: 1.1rem; }
+  ol { list-style: none; margin: 2.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem 2rem; }
+  li a { display: block; color: var(--on-dark); text-decoration: none; } img { width: 100%; } b { display: block; font-size: 3.4rem; line-height: .9; margin-top: -2.6rem; color: var(--gold-light); } li span { display: block; margin-top: .5rem; line-height: 1.45; max-width: 17rem; color: var(--on-dark-2); }
+  small { display: block; font-family: var(--cond); font-size: .95rem; font-weight: 600; color: var(--on-dark); margin-top: .3rem; } li a:hover span { color: #fff; text-decoration: underline; } .cta { margin: 2rem 0 0; }
+  @media (max-width: 56rem) { ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } } @media (max-width: 40rem) { b { font-size: 2.5rem; margin-top: -1.6rem; } li span { font-size: 1rem; } ol { gap: 1.6rem 1rem; } }
+</style>

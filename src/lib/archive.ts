@@ -8,6 +8,9 @@ export interface Photo {
 }
 export const photos = (images.filter((i) => i.kind === 'archive') as Photo[]).sort((a, b) => a.date.localeCompare(b.date));
 
+/** First sentence of a caption. A full stop after an initial does not end a sentence. */
+export const firstLine = (s: string) => `${s.split(/(?<=[\p{Ll}\d)’”])\. /u)[0].replace(/\.$/, '')}.`;
+
 export const creditLine = (p: Photo) => `${maker(p.artist) || 'Photographer not recorded'}, ${/^public domain$/i.test(p.licence) ? 'public domain' : p.licence}, via Wikimedia Commons`;
 
 let byPage: Promise<Map<string, Photo[]>> | undefined;

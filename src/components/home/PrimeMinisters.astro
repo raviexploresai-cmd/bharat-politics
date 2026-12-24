@@ -1,0 +1,33 @@
+---
+/** Portraits whose area is in proportion to total days in office. Every figure is also written out. */
+import { terms, person, party, TODAY } from '@/lib/data';
+import { partyColor, partyOf } from '@/lib/people';
+import { days, yearOf } from '@/lib/format';
+import Portrait from '@/components/ui/Portrait.astro';
+const all = [...terms('prime-minister')].sort((a, b) => a.start.localeCompare(b.start));
+const ids = [...new Set(all.map((t) => t.person))];
+const rows = ids.map((id) => {
+  const ts = all.filter((t) => t.person === id);
+  const d = ts.reduce((a, t) => a + days(t.start, t.end ?? TODAY), 0);
+  const runs = ts.reduce<[number, number | null][]>((a, t) => { const l = a.at(-1); const s = yearOf(t.start), e = t.end ? yearOf(t.end) : null; if (l && l[1] === s) l[1] = e; else a.push([s, e]); return a; }, []);
+  return { id, d, t: ts.at(-1)!, when: runs.map(([s, e]) => (e === null ? `${s}–` : s === e ? `${s}` : `${s}–${String(e).slice(s < 2000 && e >= 2000 ? 0 : 2)}`)).join(', '), first: ts[0].start };
+});
+const max = Math.max(...rows.map((r) => r.d));
+const len = (d: number) => { const y = Math.floor(d / 365.25), r = Math.round(d - y * 365.25); return y ? `${y} year${y > 1 ? 's' : ''}` + (r > 30 && y < 7 ? `, ${Math.round(r / 30.44)} months` : '') : r > 60 ? `${Math.round(r / 30.44)} months` : `${r} days`; };
+const lines = [rows.filter((r) => r.first < '1989-06'), rows.filter((r) => r.first >= '1989-06')];
+---
+<section class="wrap pm">
+  <div class="top"><h2>Fifteen Prime Ministers, drawn to the length of their time in office</h2><p>A bigger portrait means more days as Prime Minister. Jawaharlal Nehru and Indira Gandhi together held the office for nearly 33 of the first 37 years.</p></div>
+  {lines.map((l) => <ol>{l.map((r) => (
+    <li><a href={`/people/${r.id}/`}><span class="p" style={`--k:${Math.sqrt(r.d / max).toFixed(3)}`}><Portrait id={r.id} size="s" /></span><b>{person(r.id).name}</b><span class="m"><i style={`background:${partyColor(r.t)}`}></i>{party(partyOf(r.t)!).abbr} {r.when}</span><span class="m">{len(r.d)}</span></a></li>
+  ))}</ol>)}
+  <p class="more"><a class="btn ghost" href="/prime-ministers/">Prime Ministers of India</a></p>
+</section>
+<style>
+  .pm { padding-top: var(--sec); --max: 14.5rem; } .top { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: .8rem 3rem; align-items: end; } .top p { margin: 0; color: var(--ink-2); font-size: 1.1rem; }
+  ol { list-style: none; margin: 2.2rem 0 0; padding: 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 1.2rem 1.4rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.4rem; }
+  ol a { display: block; color: var(--ink); text-decoration: none; min-width: 6.2rem; } .p { display: block; width: calc(var(--max) * var(--k)); margin-bottom: .6rem; }
+  b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.1rem; line-height: 1.15; min-height: 2.35em; max-width: 9rem; } .m { display: block; font-family: var(--cond); font-size: .95rem; color: var(--ink-2); line-height: 1.35; } .m i { display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; margin-right: .35rem; }
+  ol a:hover b { color: var(--terracotta); text-decoration: underline; text-decoration-thickness: 1px; } .more { margin: 1.6rem 0 0; }
+  @media (max-width: 64rem) { .pm { --max: 10rem; } .top { grid-template-columns: minmax(0, 1fr); } ol { flex-wrap: wrap; justify-content: flex-start; } }
+</style>
