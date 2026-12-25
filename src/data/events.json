@@ -1,5 +1,20 @@
 [
 {
+"id": "1946-07-04-peasant-revolt-begins-in-telangana",
+"date": "1946-07-04",
+"title": "Peasant revolt begins in Telangana",
+"type": "movement",
+"text": "Communists led villagers against landlords and the Nizam’s rule. The party called on them to lay down their arms in October 1951.",
+"units": [
+"telangana"
+],
+"local": 1,
+"link": "movements/land-and-tenancy",
+"cites": [
+"w:Telangana Rebellion"
+]
+},
+{
 "id": "1947-06-03-plan-to-divide-india-announced",
 "date": "1947-06-03",
 "title": "Plan to divide India announced",
@@ -8,6 +23,22 @@
 "link": "history/partition-and-integration",
 "cites": [
 "w:Partition of India"
+]
+},
+{
+"id": "1947-06-26-nine-point-agreement-with-the-naga-national-council",
+"date": "1947-06-26",
+"title": "Nine-point agreement with the Naga National Council",
+"type": "reorganisation",
+"text": "The Governor of Assam, Akbar Hydari, and Naga leaders drew it up. They read the clause about the end of its ten years differently, and the Constituent Assembly did not ratify it.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:History of the Nagas",
+"w:Naga National Council"
 ]
 },
 {
@@ -102,6 +133,51 @@
 ]
 },
 {
+"id": "1948-02-15-united-state-of-kathiawar-inaugurated",
+"date": "1948-02-15",
+"title": "United State of Kathiawar inaugurated",
+"type": "reorganisation",
+"text": "More than 200 princely states of the peninsula joined to form the state, later called Saurashtra.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Saurashtra (state)"
+]
+},
+{
+"id": "1948-04-04-vindhya-pradesh-formed-from-the-states-of-bundelkhand-and-ba",
+"date": "1948-04-04",
+"title": "Vindhya Pradesh formed from the states of Bundelkhand and Baghelkhand",
+"type": "reorganisation",
+"text": "Thirty-six princely states joined it. It became part of Madhya Pradesh in 1956, together with Madhya Bharat and Bhopal.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Vindhya Pradesh"
+]
+},
+{
+"id": "1948-04-15-himachal-pradesh-formed-from-the-hill-states",
+"date": "1948-04-15",
+"title": "Himachal Pradesh formed from the hill states",
+"type": "reorganisation",
+"text": "About thirty princely states joined to form a province under a Chief Commissioner.",
+"units": [
+"himachal-pradesh"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Himachal Pradesh"
+]
+},
+{
 "id": "1948-06-21-c-rajagopalachari-becomes-governor-general",
 "date": "1948-06-21",
 "title": "C. Rajagopalachari becomes Governor-General",
@@ -110,6 +186,21 @@
 "link": "history/partition-and-integration",
 "cites": [
 "w:C. Rajagopalachari"
+]
+},
+{
+"id": "1948-07-15-patiala-and-east-punjab-states-union-inaugurated",
+"date": "1948-07-15",
+"title": "Patiala and East Punjab States Union inaugurated",
+"type": "reorganisation",
+"text": "Eight princely states joined it. It became part of Punjab in 1956.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Patiala and East Punjab States Union"
 ]
 },
 {
@@ -143,6 +234,96 @@
 ]
 },
 {
+"id": "1949-01-01-mayurbhanj-joins-orissa",
+"date": "1949-01-01",
+"title": "Mayurbhanj joins Orissa",
+"type": "reorganisation",
+"text": "It was the last of the princely states of the hills to do so.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Mayurbhanj State"
+]
+},
+{
+"id": "1949-03-30-greater-rajasthan-inaugurated",
+"date": "1949-03-30",
+"title": "Greater Rajasthan inaugurated",
+"type": "reorganisation",
+"text": "Jaipur, Jodhpur, Bikaner and Jaisalmer joined the union of the smaller states.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Rajasthan"
+]
+},
+{
+"id": "1949-07-01-travancore-and-cochin-join-to-form-one-state",
+"date": "1949-07-01",
+"title": "Travancore and Cochin join to form one state",
+"type": "reorganisation",
+"text": "The Maharaja of Travancore became Rajpramukh. Malabar was added in 1956 to make Kerala.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Travancore–Cochin"
+]
+},
+{
+"id": "1949-09-17-dravida-munnetra-kazhagam-founded",
+"date": "1949-09-17",
+"title": "Dravida Munnetra Kazhagam founded",
+"type": "party",
+"text": "C. N. Annadurai and his followers left Periyar’s Dravidar Kazhagam.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "parties/dmk",
+"cites": [
+"w:Dravida Munnetra Kazhagam"
+]
+},
+{
+"id": "1949-09-21-maharaja-signs-the-merger-agreement",
+"date": "1949-09-21",
+"title": "Maharaja signs the merger agreement",
+"type": "reorganisation",
+"text": "Bodhchandra Singh signed it, and Manipur joined India on 15 October. Some groups say that he was forced.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Manipur (princely state)"
+]
+},
+{
+"id": "1949-10-15-tripura-joins-india",
+"date": "1949-10-15",
+"title": "Tripura joins India",
+"type": "reorganisation",
+"text": "The Maharani Regent had signed the merger agreement on 9 September.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "history/partition-and-integration",
+"cites": [
+"w:Tripura"
+]
+},
+{
 "id": "1949-11-26-constitution-adopted",
 "date": "1949-11-26",
 "title": "Constitution adopted",
@@ -151,6 +332,20 @@
 "link": "constitution/making",
 "cites": [
 "w:Constitution of India"
+]
+},
+{
+"id": "1950-01-24-united-provinces-renamed-uttar-pradesh",
+"date": "1950-01-24",
+"title": "United Provinces renamed Uttar Pradesh",
+"type": "reorganisation",
+"text": "The new name, “northern province”, kept the old initials.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Uttar Pradesh"
 ]
 },
 {
@@ -217,6 +412,21 @@
 ]
 },
 {
+"id": "1950-08-15-great-earthquake",
+"date": "1950-08-15",
+"title": "Great earthquake",
+"type": "crisis",
+"text": "One of the strongest earthquakes ever measured killed thousands in Assam and Tibet and changed the course of rivers.",
+"units": [
+"assam",
+"arunachal-pradesh"
+],
+"local": 1,
+"cites": [
+"w:1950 Assam–Tibet earthquake"
+]
+},
+{
 "id": "1950-12-15-vallabhbhai-patel-dies",
 "date": "1950-12-15",
 "title": "Vallabhbhai Patel dies",
@@ -228,6 +438,69 @@
 "link": "people/vallabhbhai-patel",
 "cites": [
 "w:Vallabhbhai Patel"
+]
+},
+{
+"id": "1950-12-treaty-makes-sikkim-a-protectorate-of-india",
+"date": "1950-12",
+"title": "Treaty makes Sikkim a protectorate of India",
+"type": "foreign",
+"text": "India took charge of defence, foreign affairs and communications.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"cites": [
+"w:History of Sikkim",
+"w:Kingdom of Sikkim"
+]
+},
+{
+"id": "1950-jaipal-singh-s-jharkhand-party-takes-up-the-demand-for-a-sta",
+"date": "1950",
+"title": "Jaipal Singh’s Jharkhand Party takes up the demand for a state",
+"type": "party",
+"text": "The party grew out of the Adivasi Mahasabha. It became the main opposition in Bihar at the first general election.",
+"units": [
+"jharkhand",
+"bihar"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Jharkhand Party",
+"w:Jaipal Singh Munda"
+]
+},
+{
+"id": "1951-02-india-takes-over-the-administration-of-tawang",
+"date": "1951-02",
+"title": "India takes over the administration of Tawang",
+"type": "government",
+"text": "Ralengnao Khathing led soldiers of the Assam Rifles to the monastery town, and Tibetan officials were removed.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "policies/neighbourhood-policy",
+"cites": [
+"w:Tawang",
+"w:Ralengnao Khathing"
+]
+},
+{
+"id": "1951-05-16-naga-national-council-holds-a-plebiscite",
+"date": "1951-05-16",
+"title": "Naga National Council holds a plebiscite",
+"type": "movement",
+"text": "It claimed that 99.9 per cent had chosen independence. India did not accept the vote.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Naga National Council"
 ]
 },
 {
@@ -295,6 +568,21 @@
 ]
 },
 {
+"id": "1952-09-mulki-agitation-for-jobs-for-local-people",
+"date": "1952-09",
+"title": "Mulki agitation for jobs for local people",
+"type": "movement",
+"text": "Students in Hyderabad objected to the posting of officials from other regions.",
+"units": [
+"telangana"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:1952 Mulkhi Agitation (Telangana)"
+]
+},
+{
 "id": "1952-12-15-potti-sriramulu-dies-on-fast-for-an-andhra-state",
 "date": "1952-12-15",
 "title": "Potti Sriramulu dies on fast for an Andhra state",
@@ -307,6 +595,38 @@
 "link": "history/states-reorganisation",
 "cites": [
 "w:Andhra State"
+]
+},
+{
+"id": "1952-law-to-end-jagirs",
+"date": "1952",
+"title": "Law to end jagirs",
+"type": "law",
+"text": "The state could now take over the estates of the nobles.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "policies/land-reform",
+"cites": [
+"w:Jagir",
+"w:Mohan Lal Sukhadia"
+]
+},
+{
+"id": "1952-zamindari-abolition-comes-into-effect",
+"date": "1952",
+"title": "Zamindari abolition comes into effect",
+"type": "law",
+"text": "The law took the land from the zamindars and gave rights to the tillers. Charan Singh was among its authors.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "policies/land-reform",
+"cites": [
+"w:Charan Singh",
+"w:Zamindar"
 ]
 },
 {
@@ -375,6 +695,53 @@
 ]
 },
 {
+"id": "1954-07-01-bilaspur-joined-to-himachal-pradesh",
+"date": "1954-07-01",
+"title": "Bilaspur joined to Himachal Pradesh",
+"type": "reorganisation",
+"text": "The small state had been run separately because of the Bhakra dam.",
+"units": [
+"himachal-pradesh"
+],
+"local": 1,
+"link": "centre-state/creating-states",
+"cites": [
+"w:Bilaspur State (1950–1954)",
+"w:Himachal Pradesh"
+]
+},
+{
+"id": "1954-08-volunteers-drive-the-portuguese-out-of-dadra-and-nagar-havel",
+"date": "1954-08",
+"title": "Volunteers drive the Portuguese out of Dadra and Nagar Haveli",
+"type": "movement",
+"text": "Goan groups, communists and members of the RSS took part. Local people then governed the enclaves for seven years.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"link": "states/goa",
+"cites": [
+"w:Indian annexation of Dadra and Nagar Haveli"
+]
+},
+{
+"id": "1954-10-18-french-settlements-vote-to-join-india",
+"date": "1954-10-18",
+"title": "French settlements vote to join India",
+"type": "reorganisation",
+"text": "Elected members of the municipalities and the assembly took part in the vote. India took over the administration on 1 November.",
+"units": [
+"puducherry"
+],
+"local": 1,
+"link": "states/puducherry",
+"cites": [
+"w:Municipal administration in French India",
+"w:French India"
+]
+},
+{
 "id": "1954-11-01-french-settlements-handed-over-to-india",
 "date": "1954-11-01",
 "title": "French settlements handed over to India",
@@ -411,6 +778,82 @@
 ]
 },
 {
+"id": "1955-07-04-police-enter-the-golden-temple-during-the-punjabi-suba-campa",
+"date": "1955-07-04",
+"title": "Police enter the Golden Temple during the Punjabi Suba campaign",
+"type": "movement",
+"text": "The Akali Dal had defied a ban on slogans for a Punjabi-speaking state.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Punjabi Suba movement"
+]
+},
+{
+"id": "1955-08-15-portuguese-police-fire-on-satyagrahis",
+"date": "1955-08-15",
+"title": "Portuguese police fire on satyagrahis",
+"type": "movement",
+"text": "Between 3,000 and 5,000 unarmed Indians tried to enter Goa at six places. Between 21 and 30 were killed.",
+"units": [
+"goa"
+],
+"local": 1,
+"link": "history/nehru-era",
+"cites": [
+"w:Indian annexation of Goa"
+]
+},
+{
+"id": "1956-02-06-samyukta-maharashtra-samiti-founded",
+"date": "1956-02-06",
+"title": "Samyukta Maharashtra Samiti founded",
+"type": "movement",
+"text": "Parties of the left and others joined to demand a Marathi-speaking state with Bombay as its capital.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Samyukta Maharashtra Samiti"
+]
+},
+{
+"id": "1956-02-20-andhra-and-telangana-leaders-reach-the-gentlemen-s-agreement",
+"date": "1956-02-20",
+"title": "Andhra and Telangana leaders reach the Gentlemen’s Agreement",
+"type": "reorganisation",
+"text": "The merger of 1 November 1956 was agreed with promises to protect the interests of Telangana. Disputes over how far they were kept led to the agitation of 1969.",
+"units": [
+"andhra-pradesh",
+"telangana"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:History of the Telangana movement"
+]
+},
+{
+"id": "1956-08-08-police-firing-sets-off-the-mahagujarat-movement",
+"date": "1956-08-08",
+"title": "Police firing sets off the Mahagujarat movement",
+"type": "movement",
+"text": "Students asking for a separate Gujarat were shot in Ahmedabad. Indulal Yagnik led the campaign that followed.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Mahagujarat movement"
+]
+},
+{
 "id": "1956-10-14-b-r-ambedkar-converts-to-buddhism",
 "date": "1956-10-14",
 "title": "B. R. Ambedkar converts to Buddhism",
@@ -422,6 +865,82 @@
 "link": "movements/dalit-movement",
 "cites": [
 "w:B. R. Ambedkar"
+]
+},
+{
+"id": "1956-11-01-andaman-and-nicobar-islands-become-a-union-territory",
+"date": "1956-11-01",
+"title": "Andaman and Nicobar Islands become a union territory",
+"type": "reorganisation",
+"text": "The Union governs through an administrator. There is no legislature.",
+"units": [
+"andaman-and-nicobar-islands"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"w:Andaman and Nicobar Islands"
+]
+},
+{
+"id": "1956-11-01-delhi-s-first-assembly-abolished",
+"date": "1956-11-01",
+"title": "Delhi’s first assembly abolished",
+"type": "reorganisation",
+"text": "The city became a union territory run by an administrator.",
+"units": [
+"delhi"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"w:Delhi Legislative Assembly"
+]
+},
+{
+"id": "1956-11-01-himachal-pradesh-becomes-a-union-territory",
+"date": "1956-11-01",
+"title": "Himachal Pradesh becomes a union territory",
+"type": "reorganisation",
+"text": "The States Reorganisation Commission had advised a merger with Punjab.",
+"units": [
+"himachal-pradesh"
+],
+"local": 1,
+"link": "history/states-reorganisation",
+"cites": [
+"w:Himachal Pradesh"
+]
+},
+{
+"id": "1956-11-01-islands-become-a-union-territory",
+"date": "1956-11-01",
+"title": "Islands become a union territory",
+"type": "reorganisation",
+"text": "They had been divided between two districts of Madras.",
+"units": [
+"lakshadweep"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"w:Lakshadweep"
+]
+},
+{
+"id": "1956-11-01-purulia-transferred-from-bihar",
+"date": "1956-11-01",
+"title": "Purulia transferred from Bihar",
+"type": "reorganisation",
+"text": "Bengali-speaking parts of the Manbhum district had long asked to join the state.",
+"units": [
+"west-bengal",
+"bihar"
+],
+"local": 1,
+"link": "history/states-reorganisation",
+"cites": [
+"w:Purulia district"
 ]
 },
 {
@@ -447,6 +966,36 @@
 ]
 },
 {
+"id": "1957-01-13-hirakud-dam-inaugurated",
+"date": "1957-01-13",
+"title": "Hirakud dam inaugurated",
+"type": "economy",
+"text": "It was one of the first large projects of independent India. It displaced about 22,000 families.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "policies/five-year-plans",
+"cites": [
+"w:Hirakud Dam"
+]
+},
+{
+"id": "1957-01-26-state-s-own-constitution-comes-into-force",
+"date": "1957-01-26",
+"title": "State’s own constitution comes into force",
+"type": "constitution",
+"text": "Jammu and Kashmir was the only state with a constitution of its own.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "history/article-370",
+"cites": [
+"w:Constitution of Jammu and Kashmir"
+]
+},
+{
 "id": "1957-04-05-communists-take-office-in-kerala",
 "date": "1957-04-05",
 "title": "Communists take office in Kerala",
@@ -469,6 +1018,22 @@
 "link": "history/nehru-era",
 "cites": [
 "w:T. T. Krishnamachari"
+]
+},
+{
+"id": "1959-03-31-dalai-lama-enters-india",
+"date": "1959-03-31",
+"title": "Dalai Lama enters India",
+"type": "foreign",
+"text": "After the uprising in Lhasa he crossed into what is now Tawang district, rested at the monastery and went on to Tezpur. India gave him asylum.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "policies/neighbourhood-policy",
+"cites": [
+"w:Tawang Monastery",
+"w:14th Dalai Lama"
 ]
 },
 {
@@ -528,6 +1093,67 @@
 ]
 },
 {
+"id": "1959-bamboo-flowers-and-famine-follows",
+"date": "1959",
+"title": "Bamboo flowers and famine follows",
+"type": "crisis",
+"text": "Rats multiplied and ate the crops. Anger at Assam’s slow relief gave rise to the Mizo National Front.",
+"units": [
+"mizoram"
+],
+"local": 1,
+"link": "parties/mnf",
+"cites": [
+"w:Mautam"
+]
+},
+{
+"id": "1959-food-movement",
+"date": "1959",
+"title": "Food movement",
+"type": "movement",
+"text": "The left led marches in Calcutta against scarce and dear grain.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "parties/cpi",
+"cites": [
+"w:Jyoti Basu"
+]
+},
+{
+"id": "1959-liberation-struggle-against-the-communist-government-begins",
+"date": "1959",
+"title": "“Liberation struggle” against the Communist government begins",
+"type": "movement",
+"text": "The Syro-Malabar Church, the Nair Service Society, the Muslim League, the Praja Socialists and Congress led it. The Union dismissed the government in July.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "centre-state/presidents-rule",
+"cites": [
+"w:Liberation Struggle (Kerala)",
+"w:1957 Kerala Legislative Assembly election",
+"w:First Namboodiripad ministry"
+]
+},
+{
+"id": "1960-04-12-international-court-of-justice-rules-on-portugal-s-right-of",
+"date": "1960-04-12",
+"title": "International Court of Justice rules on Portugal’s right of passage",
+"type": "foreign",
+"text": "Portugal had a right for civilians and goods but not for armed forces. India had not broken the law by stopping them.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"cites": [
+"w:Right of Passage over Indian Territory (Portugal v. India)"
+]
+},
+{
 "id": "1960-05-01-bombay-state-divided-into-maharashtra-and-gujarat",
 "date": "1960-05-01",
 "title": "Bombay State divided into Maharashtra and Gujarat",
@@ -554,6 +1180,69 @@
 ]
 },
 {
+"id": "1960-all-party-hill-leaders-conference-formed",
+"date": "1960",
+"title": "All Party Hill Leaders Conference formed",
+"type": "party",
+"text": "Leaders of the hill districts of Assam came together when the state was about to make Assamese its official language.",
+"units": [
+"meghalaya",
+"assam"
+],
+"local": 1,
+"link": "parties/aphlc",
+"cites": [
+"w:All Party Hill Leaders Conference",
+"w:Williamson A. Sangma",
+"w:Meghalaya"
+]
+},
+{
+"id": "1961-02-riots-in-jabalpur",
+"date": "1961-02",
+"title": "Riots in Jabalpur",
+"type": "conflict",
+"text": "They were the first large riots between Hindus and Muslims after Partition. The official count of the dead was 55.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"link": "history/nehru-era",
+"cites": [
+"w:1961 Jabalpur riots"
+]
+},
+{
+"id": "1961-05-19-police-firing-at-silchar-kills-11-people",
+"date": "1961-05-19",
+"title": "Police firing at Silchar kills 11 people",
+"type": "movement",
+"text": "They were protesting against a law that made Assamese the only official language of the state. Bengali was then given official status in the Barak Valley.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "constitution/official-languages",
+"cites": [
+"w:Bengali Language Movement (Barak Valley)"
+]
+},
+{
+"id": "1961-08-11-dadra-and-nagar-haveli-becomes-part-of-india",
+"date": "1961-08-11",
+"title": "Dadra and Nagar Haveli becomes part of India",
+"type": "constitution",
+"text": "The Tenth Amendment made it a union territory.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"link": "constitution/amendments",
+"cites": [
+"w:Tenth Amendment of the Constitution of India"
+]
+},
+{
 "id": "1961-10-national-integration-council-grows-out-of-a-conference-calle",
 "date": "1961-10",
 "title": "National Integration Council grows out of a conference called by Nehru",
@@ -562,6 +1251,21 @@
 "link": "history/nehru-era",
 "cites": [
 "w:National Integration Council"
+]
+},
+{
+"id": "1961-12-19-portuguese-rule-in-daman-and-diu-ends",
+"date": "1961-12-19",
+"title": "Portuguese rule in Daman and Diu ends",
+"type": "conflict",
+"text": "The two were governed with Goa until 1987.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"link": "states/goa",
+"cites": [
+"w:Daman and Diu"
 ]
 },
 {
@@ -576,6 +1280,20 @@
 "link": "states/goa",
 "cites": [
 "w:Indian annexation of Goa"
+]
+},
+{
+"id": "1962-08-16-treaty-of-cession-takes-effect",
+"date": "1962-08-16",
+"title": "Treaty of cession takes effect",
+"type": "foreign",
+"text": "France had signed it in 1956. The papers of ratification were exchanged on this day.",
+"units": [
+"puducherry"
+],
+"local": 1,
+"cites": [
+"w:Treaty establishing De Jure Cession of French Establishments in India"
 ]
 },
 {
@@ -634,6 +1352,20 @@
 ]
 },
 {
+"id": "1963-12-27-relic-stolen-from-the-hazratbal-shrine",
+"date": "1963-12-27",
+"title": "Relic stolen from the Hazratbal shrine",
+"type": "society",
+"text": "Protests shook the state until the hair, believed to be the Prophet’s, was found on 4 January.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"cites": [
+"w:1963 Hazratbal Shrine theft"
+]
+},
+{
 "id": "1964-04-11-communist-party-of-india-splits",
 "date": "1964-04-11",
 "title": "Communist Party of India splits",
@@ -673,6 +1405,51 @@
 ]
 },
 {
+"id": "1964-09-06-ceasefire-begins",
+"date": "1964-09-06",
+"title": "Ceasefire begins",
+"type": "conflict",
+"text": "A Peace Mission of Jayaprakash Narayan, Bimala Prasad Chaliha and Michael Scott had arranged it.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Naga Army",
+"w:History of the Nagas"
+]
+},
+{
+"id": "1964-11-24-united-national-liberation-front-founded",
+"date": "1964-11-24",
+"title": "United National Liberation Front founded",
+"type": "conflict",
+"text": "It is the oldest of the armed groups of the valley that ask for independence.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:United National Liberation Front"
+]
+},
+{
+"id": "1964-administration-moves-from-kozhikode-to-kavaratti",
+"date": "1964",
+"title": "Administration moves from Kozhikode to Kavaratti",
+"type": "government",
+"text": "Until then the islands had been run from the mainland.",
+"units": [
+"lakshadweep"
+],
+"local": 1,
+"cites": [
+"w:Lakshadweep"
+]
+},
+{
 "id": "1965-01-26-hindi-becomes-the-official-language-of-the-union",
 "date": "1965-01-26",
 "title": "Hindi becomes the official language of the Union",
@@ -701,6 +1478,21 @@
 "link": "history/war-of-1965",
 "cites": [
 "w:India–Pakistan war of 1965"
+]
+},
+{
+"id": "1965-09-19-chief-minister-balwantrai-mehta-killed-in-the-war",
+"date": "1965-09-19",
+"title": "Chief Minister Balwantrai Mehta killed in the war",
+"type": "conflict",
+"text": "His aircraft was shot down near the border in Kutch. His wife and all others on board died with him.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "history/war-of-1965",
+"cites": [
+"w:Balwantrai Mehta"
 ]
 },
 {
@@ -754,6 +1546,37 @@
 ]
 },
 {
+"id": "1966-03-05-indian-air-force-attacks-aizawl",
+"date": "1966-03-05",
+"title": "Indian Air Force attacks Aizawl",
+"type": "conflict",
+"text": "Aircraft fired on the town to break the revolt of the Mizo National Front.",
+"units": [
+"mizoram"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Mizo National Front uprising"
+]
+},
+{
+"id": "1966-03-25-police-kill-pravir-chandra-bhanj-deo-of-bastar",
+"date": "1966-03-25",
+"title": "Police kill Pravir Chandra Bhanj Deo of Bastar",
+"type": "conflict",
+"text": "The former ruler, whom many Adivasis revered, died with others when police fired at his palace in Jagdalpur.",
+"units": [
+"chhattisgarh",
+"madhya-pradesh"
+],
+"local": 1,
+"link": "movements/tribal-movements",
+"cites": [
+"w:Pravir Chandra Bhanj Deo"
+]
+},
+{
 "id": "1966-06-06-rupee-devalued",
 "date": "1966-06-06",
 "title": "Rupee devalued",
@@ -762,6 +1585,21 @@
 "link": "history/economy-1966",
 "cites": [
 "w:Indian rupee"
+]
+},
+{
+"id": "1966-06-19-shiv-sena-founded",
+"date": "1966-06-19",
+"title": "Shiv Sena founded",
+"type": "party",
+"text": "Bal Thackeray, a cartoonist, asked for jobs for Marathi speakers in Bombay.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "parties/shs",
+"cites": [
+"w:Shiv Sena"
 ]
 },
 {
@@ -779,6 +1617,21 @@
 "link": "history/states-reorganisation",
 "cites": [
 "w:Punjab Reorganisation Act, 1966"
+]
+},
+{
+"id": "1967-01-16-goa-votes-against-joining-maharashtra",
+"date": "1967-01-16",
+"title": "Goa votes against joining Maharashtra",
+"type": "reorganisation",
+"text": "In the Opinion Poll 54 per cent chose to stay a union territory.",
+"units": [
+"goa"
+],
+"local": 1,
+"link": "states/goa",
+"cites": [
+"w:Goa Opinion Poll Day"
 ]
 },
 {
@@ -818,6 +1671,21 @@
 "link": "movements/naxalism",
 "cites": [
 "w:Naxalbari uprising"
+]
+},
+{
+"id": "1967-09-11-indian-and-chinese-soldiers-fight-at-nathu-la",
+"date": "1967-09-11",
+"title": "Indian and Chinese soldiers fight at Nathu La",
+"type": "conflict",
+"text": "Another fight followed at Cho La on 1 October.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"link": "contemporary/india-china-border",
+"cites": [
+"w:Nathu La and Cho La clashes"
 ]
 },
 {
@@ -871,6 +1739,35 @@
 ]
 },
 {
+"id": "1969-01-14-madras-state-renamed-tamil-nadu",
+"date": "1969-01-14",
+"title": "Madras State renamed Tamil Nadu",
+"type": "reorganisation",
+"text": "The new name means “Tamil country”.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"cites": [
+"w:Tamil Nadu"
+]
+},
+{
+"id": "1969-01-agitation-for-a-separate-telangana",
+"date": "1969-01",
+"title": "Agitation for a separate Telangana",
+"type": "movement",
+"text": "Students began it over broken promises. The Telangana Praja Samithi won ten of the region’s 14 Lok Sabha seats in 1971.",
+"units": [
+"telangana"
+],
+"local": 1,
+"link": "history/telangana",
+"cites": [
+"w:1969 Telangana Agitation"
+]
+},
+{
 "id": "1969-07-19-fourteen-banks-nationalised",
 "date": "1969-07-19",
 "title": "Fourteen banks nationalised",
@@ -890,6 +1787,20 @@
 "link": "history/congress-split",
 "cites": [
 "w:1969 Indian presidential election"
+]
+},
+{
+"id": "1969-09-18-riots-in-ahmedabad",
+"date": "1969-09-18",
+"title": "Riots in Ahmedabad",
+"type": "conflict",
+"text": "Violence between Hindus and Muslims spread to other towns. The official count of the dead was 660.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"cites": [
+"w:1969 Gujarat riots"
 ]
 },
 {
@@ -919,6 +1830,21 @@
 ]
 },
 {
+"id": "1970-06-05-communist-legislator-krishna-desai-murdered",
+"date": "1970-06-05",
+"title": "Communist legislator Krishna Desai murdered",
+"type": "society",
+"text": "Members of the Shiv Sena were convicted. The party’s candidate won the by-election that followed.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "parties/shs",
+"cites": [
+"w:Krishna Desai"
+]
+},
+{
 "id": "1970-09-06-president-withdraws-recognition-of-the-princes",
 "date": "1970-09-06",
 "title": "President withdraws recognition of the princes",
@@ -927,6 +1853,24 @@
 "link": "history/privy-purses",
 "cites": [
 "w:Nalagarh State"
+]
+},
+{
+"id": "1970-indira-gandhi-assigns-chandigarh-to-punjab",
+"date": "1970",
+"title": "Indira Gandhi assigns Chandigarh to Punjab",
+"type": "government",
+"text": "Haryana was to get the Fazilka area and money for a new capital. The transfer never took place.",
+"units": [
+"chandigarh",
+"punjab",
+"haryana"
+],
+"local": 1,
+"link": "centre-state/border-disputes",
+"cites": [
+"w:Rajiv–Longowal Accord",
+"w:Chandigarh"
 ]
 },
 {
@@ -1036,6 +1980,36 @@
 ]
 },
 {
+"id": "1972-10-17-m-g-ramachandran-founds-the-admk",
+"date": "1972-10-17",
+"title": "M. G. Ramachandran founds the ADMK",
+"type": "party",
+"text": "The DMK had expelled him after he asked for its accounts.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "parties/aiadmk",
+"cites": [
+"w:All India Anna Dravida Munnetra Kazhagam"
+]
+},
+{
+"id": "1972-dacoits-of-the-chambal-give-up-their-arms",
+"date": "1972",
+"title": "Dacoits of the Chambal give up their arms",
+"type": "society",
+"text": "Mohar Singh and more than 150 of his gang were among those who surrendered to Jayaprakash Narayan.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"link": "people/jayaprakash-narayan",
+"cites": [
+"w:Mohar Singh (dacoit)"
+]
+},
+{
 "id": "1972-dalit-panthers-founded-in-bombay",
 "date": "1972",
 "title": "Dalit Panthers founded in Bombay",
@@ -1047,6 +2021,22 @@
 "link": "movements/dalit-movement",
 "cites": [
 "w:Dalit Panthers"
+]
+},
+{
+"id": "1972-jharkhand-mukti-morcha-founded",
+"date": "1972",
+"title": "Jharkhand Mukti Morcha founded",
+"type": "party",
+"text": "Shibu Soren, Binod Bihari Mahato and the trade union leader A. K. Roy brought Adivasis, Kurmis and workers together.",
+"units": [
+"jharkhand",
+"bihar"
+],
+"local": 1,
+"link": "parties/jmm",
+"cites": [
+"w:Jharkhand Mukti Morcha"
 ]
 },
 {
@@ -1090,6 +2080,112 @@
 ]
 },
 {
+"id": "1973-05-08-agreement-between-india-the-chogyal-and-the-parties",
+"date": "1973-05-08",
+"title": "Agreement between India, the Chogyal and the parties",
+"type": "government",
+"text": "After weeks of protest it provided for an elected assembly, a chief minister and a chief executive.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"cites": [
+"w:1974 Sikkimese general election",
+"w:1975 Sikkimese monarchy referendum"
+]
+},
+{
+"id": "1973-05-armed-police-mutiny-for-better-pay",
+"date": "1973-05",
+"title": "Armed police mutiny for better pay",
+"type": "conflict",
+"text": "Battalions of the Provincial Armed Constabulary revolted at Bareilly, Meerut and Agra. The army put the revolt down and Kamalapati Tripathi’s government resigned.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:1973 Uttar Pradesh Provincial Armed Constabulary revolt"
+]
+},
+{
+"id": "1973-09-21-six-point-formula-ends-the-jai-andhra-agitation",
+"date": "1973-09-21",
+"title": "Six-point formula ends the Jai Andhra agitation",
+"type": "reorganisation",
+"text": "After a movement in the coastal districts to divide the state, the Union government worked out a compromise on government posts and education. The 32nd Amendment gave it legal force.",
+"units": [
+"andhra-pradesh",
+"telangana"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Six-Point Formula of 1973 (Telangana)",
+"w:Jai Andhra movement",
+"w:Pre-2004 Telangana protests"
+]
+},
+{
+"id": "1973-10-16-akali-dal-adopts-the-anandpur-sahib-resolution",
+"date": "1973-10-16",
+"title": "Akali Dal adopts the Anandpur Sahib Resolution",
+"type": "movement",
+"text": "It asked for wide powers for the states and for the recognition of Sikhs as a separate people.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "documents/anandpur-sahib-resolution",
+"cites": [
+"w:Anandpur Sahib Resolution"
+]
+},
+{
+"id": "1973-11-01-laccadive-minicoy-and-amindivi-islands-renamed-lakshadweep",
+"date": "1973-11-01",
+"title": "Laccadive, Minicoy and Amindivi Islands renamed Lakshadweep",
+"type": "society",
+"text": "The name means “one hundred thousand islands”.",
+"units": [
+"lakshadweep"
+],
+"local": 1,
+"cites": [
+"w:Lakshadweep"
+]
+},
+{
+"id": "1973-11-01-mysore-state-renamed-karnataka",
+"date": "1973-11-01",
+"title": "Mysore State renamed Karnataka",
+"type": "reorganisation",
+"text": "The new name covered the regions joined to old Mysore in 1956.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "history/states-reorganisation",
+"cites": [
+"w:Karnataka"
+]
+},
+{
+"id": "1973-12-20-students-protest-starts-the-navnirman-movement",
+"date": "1973-12-20",
+"title": "Students’ protest starts the Navnirman movement",
+"type": "movement",
+"text": "It began over canteen charges at an engineering college. The Chief Minister, Chimanbhai Patel, resigned in February 1974 and the assembly was dissolved.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "movements/jp-movement",
+"cites": [
+"w:Navnirman Andolan"
+]
+},
+{
 "id": "1974-05-08-national-railway-strike-begins",
 "date": "1974-05-08",
 "title": "National railway strike begins",
@@ -1126,6 +2222,35 @@
 "link": "movements/jp-movement",
 "cites": [
 "w:Bihar Movement"
+]
+},
+{
+"id": "1975-02-24-accord-between-indira-gandhi-and-sheikh-abdullah",
+"date": "1975-02-24",
+"title": "Accord between Indira Gandhi and Sheikh Abdullah",
+"type": "constitution",
+"text": "Abdullah gave up the demand for self-determination and became Chief Minister again. Article 370 stayed.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "history/article-370",
+"cites": [
+"w:Indira–Sheikh Accord"
+]
+},
+{
+"id": "1975-04-14-referendum-on-joining-india",
+"date": "1975-04-14",
+"title": "Referendum on joining India",
+"type": "reorganisation",
+"text": "The official result was 97.55 per cent for ending the monarchy and joining India. Supporters of the Chogyal said that most of the voters were outsiders.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"cites": [
+"w:1975 Sikkimese monarchy referendum"
 ]
 },
 {
@@ -1168,6 +2293,21 @@
 ]
 },
 {
+"id": "1975-11-11-shillong-accord",
+"date": "1975-11-11",
+"title": "Shillong Accord",
+"type": "conflict",
+"text": "Some underground leaders accepted the Constitution and agreed to give up arms.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Shillong Accord of 1975"
+]
+},
+{
 "id": "1976-01-31-dmk-government-of-tamil-nadu-dismissed",
 "date": "1976-01-31",
 "title": "DMK government of Tamil Nadu dismissed",
@@ -1179,6 +2319,22 @@
 "link": "history/emergency",
 "cites": [
 "w:M. Karunanidhi"
+]
+},
+{
+"id": "1976-03-engineering-student-p-rajan-dies-in-police-custody",
+"date": "1976-03",
+"title": "Engineering student P. Rajan dies in police custody",
+"type": "court",
+"text": "He was a student at Calicut. The case that his father brought after the Emergency cost K. Karunakaran, who had been Home Minister, the office of Chief Minister in 1977.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "history/emergency",
+"cites": [
+"w:Rajan case",
+"w:K. Karunakaran"
 ]
 },
 {
@@ -1240,6 +2396,35 @@
 ]
 },
 {
+"id": "1977-11-19-cyclone-and-tidal-wave-strike-diviseema",
+"date": "1977-11-19",
+"title": "Cyclone and tidal wave strike Diviseema",
+"type": "crisis",
+"text": "The sea came in over the Krishna delta. About 10,000 people died by one estimate.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Diviseema"
+]
+},
+{
+"id": "1978-04-13-sikhs-and-sant-nirankaris-clash-at-amritsar",
+"date": "1978-04-13",
+"title": "Sikhs and Sant Nirankaris clash at Amritsar",
+"type": "conflict",
+"text": "Sixteen people died. The acquittal of the accused in January 1980 fed the militancy that followed.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "history/punjab-crisis",
+"cites": [
+"w:1978 Sikh–Nirankari clash"
+]
+},
+{
 "id": "1978-12-07-parliament-completes-the-forty-fourth-amendment",
 "date": "1978-12-07",
 "title": "Parliament completes the Forty-fourth Amendment",
@@ -1251,6 +2436,21 @@
 ]
 },
 {
+"id": "1978-karpoori-thakur-s-government-reserves-jobs-for-backward-clas",
+"date": "1978",
+"title": "Karpoori Thakur’s government reserves jobs for backward classes",
+"type": "law",
+"text": "The scheme had separate shares for the most backward classes, women and the poor among the upper castes.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "movements/backward-class-movements",
+"cites": [
+"w:Karpoori Thakur"
+]
+},
+{
 "id": "1978-maneka-gandhi-judgment",
 "date": "1978",
 "title": "Maneka Gandhi judgment",
@@ -1259,6 +2459,50 @@
 "link": "cases/maneka-gandhi",
 "cites": [
 "w:Maneka Gandhi v. Union of India"
+]
+},
+{
+"id": "1978-operation-barga-begins",
+"date": "1978",
+"title": "Operation Barga begins",
+"type": "economy",
+"text": "The Left Front recorded the names of about 15 lakh sharecroppers, who could no longer be evicted at will.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "movements/land-and-tenancy",
+"cites": [
+"w:Operation Barga"
+]
+},
+{
+"id": "1979-01-24-police-close-in-on-refugees-at-marichjhapi",
+"date": "1979-01-24",
+"title": "Police close in on refugees at Marichjhapi",
+"type": "conflict",
+"text": "Refugees from East Bengal had settled on the forest island in the Sundarbans. They were driven out by May. The number who died is disputed.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"cites": [
+"w:Marichjhapi massacre"
+]
+},
+{
+"id": "1979-04-07-united-liberation-front-of-asom-founded",
+"date": "1979-04-07",
+"title": "United Liberation Front of Asom founded",
+"type": "conflict",
+"text": "The group, formed at Sibsagar, set out to win an independent Assam by armed struggle.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:United Liberation Front of Asom"
 ]
 },
 {
@@ -1276,6 +2520,21 @@
 ]
 },
 {
+"id": "1979-07-26-uttarakhand-kranti-dal-founded",
+"date": "1979-07-26",
+"title": "Uttarakhand Kranti Dal founded",
+"type": "party",
+"text": "The party asked for a separate state for the hill districts of Uttar Pradesh.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "parties/ukd",
+"cites": [
+"w:Uttarakhand Kranti Dal"
+]
+},
+{
 "id": "1979-07-28-charan-singh-becomes-prime-minister",
 "date": "1979-07-28",
 "title": "Charan Singh becomes Prime Minister",
@@ -1287,6 +2546,35 @@
 "link": "history/janata-government",
 "cites": [
 "w:Charan Singh"
+]
+},
+{
+"id": "1979-08-11-machchhu-dam-fails-above-morbi",
+"date": "1979-08-11",
+"title": "Machchhu dam fails above Morbi",
+"type": "crisis",
+"text": "Estimates of the dead run from 1,800 to 25,000.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"cites": [
+"w:1979 Machchhu dam failure"
+]
+},
+{
+"id": "1979-riots-against-outsiders-in-shillong",
+"date": "1979",
+"title": "Riots against outsiders in Shillong",
+"type": "conflict",
+"text": "Bengalis were the main targets. There was more violence in 1987 and 1992.",
+"units": [
+"meghalaya"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Hinduism in Meghalaya"
 ]
 },
 {
@@ -1315,6 +2603,21 @@
 ]
 },
 {
+"id": "1980-01-31-national-socialist-council-of-nagaland-founded",
+"date": "1980-01-31",
+"title": "National Socialist Council of Nagaland founded",
+"type": "conflict",
+"text": "Isak Chishi Swu, Thuingaleng Muivah and S. S. Khaplang had rejected the Shillong Accord. The council split in 1988.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:National Socialist Council of Nagaland"
+]
+},
+{
 "id": "1980-04-06-bharatiya-janata-party-founded",
 "date": "1980-04-06",
 "title": "Bharatiya Janata Party founded",
@@ -1329,6 +2632,21 @@
 ]
 },
 {
+"id": "1980-06-08-killings-at-mandai",
+"date": "1980-06-08",
+"title": "Killings at Mandai",
+"type": "conflict",
+"text": "At least 350 Bengali villagers were killed in one night. Many more people died in the riots that followed.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Mandai massacre"
+]
+},
+{
 "id": "1980-07-31-minerva-mills-judgment",
 "date": "1980-07-31",
 "title": "Minerva Mills judgment",
@@ -1340,6 +2658,52 @@
 ]
 },
 {
+"id": "1980-08-13-police-fire-at-an-eid-gathering-in-moradabad",
+"date": "1980-08-13",
+"title": "Police fire at an Eid gathering in Moradabad",
+"type": "conflict",
+"text": "A pig had strayed into the prayer ground. Violence went on until November. An inquiry counted 83 dead.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:1980 Moradabad riots"
+]
+},
+{
+"id": "1980-bhajan-lal-takes-his-government-into-the-congress",
+"date": "1980",
+"title": "Bhajan Lal takes his government into the Congress",
+"type": "government",
+"text": "After Indira Gandhi’s return to power he crossed over with about 40 Janata Party legislators and stayed Chief Minister.",
+"units": [
+"haryana"
+],
+"local": 1,
+"link": "history/anti-defection-law",
+"cites": [
+"w:Bhajan Lal"
+]
+},
+{
+"id": "1980-farmers-protests-shake-r-gundu-rao-s-government",
+"date": "1980",
+"title": "Farmers’ protests shake R. Gundu Rao’s government",
+"type": "movement",
+"text": "The movement centred on Nargund and Navalgund. The farmers’ union Karnataka Rajya Raitha Sangha was formed that year around M. D. Nanjundaswamy.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "movements/farmers-movements",
+"cites": [
+"w:Gadag district",
+"w:Karnataka Rajya Raitha Sangha",
+"w:M. D. Nanjundaswamy"
+]
+},
+{
 "id": "1980-six-more-banks-nationalised",
 "date": "1980",
 "title": "Six more banks nationalised",
@@ -1348,6 +2712,22 @@
 "link": "history/bank-nationalisation",
 "cites": [
 "w:Banking in India"
+]
+},
+{
+"id": "1981-02-14-phoolan-devi-s-gang-kills-twenty-men-at-behmai",
+"date": "1981-02-14",
+"title": "Phoolan Devi’s gang kills twenty men at Behmai",
+"type": "society",
+"text": "Twenty Thakur men died. The outrage troubled the government of V. P. Singh, who had promised to end banditry.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "people/v-p-singh",
+"cites": [
+"w:Phoolan Devi",
+"w:V. P. Singh"
 ]
 },
 {
@@ -1365,6 +2745,21 @@
 ]
 },
 {
+"id": "1981-09-09-newspaper-editor-lala-jagat-narain-shot-dead",
+"date": "1981-09-09",
+"title": "Newspaper editor Lala Jagat Narain shot dead",
+"type": "conflict",
+"text": "He was a critic of the Khalistan movement. Jarnail Singh Bhindranwale was implicated in the murder.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "history/punjab-crisis",
+"cites": [
+"w:Lala Jagat Narain"
+]
+},
+{
 "id": "1981-judges-transfer-case-decided",
 "date": "1981",
 "title": "Judges’ transfer case decided",
@@ -1373,6 +2768,37 @@
 "link": "cases/judges-cases",
 "cites": [
 "w:Collegium system"
+]
+},
+{
+"id": "1982-01-15-autonomous-council-for-the-tribal-areas",
+"date": "1982-01-15",
+"title": "Autonomous council for the tribal areas",
+"type": "reorganisation",
+"text": "The council covers 68 per cent of the state. The 49th Amendment later brought it under the Sixth Schedule.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "constitution/scheduled-areas",
+"cites": [
+"w:Tripura Tribal Areas Autonomous District Council"
+]
+},
+{
+"id": "1982-01-bombay-textile-strike",
+"date": "1982-01",
+"title": "Bombay textile strike",
+"type": "movement",
+"text": "Datta Samant led more than two lakh workers out. The strike was never formally settled, and most of the mills closed.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "movements/labour-movement",
+"cites": [
+"w:Dutta Samant",
+"w:Girangaon"
 ]
 },
 {
@@ -1387,6 +2813,37 @@
 "link": "parties/tdp",
 "cites": [
 "w:Telugu Desam Party"
+]
+},
+{
+"id": "1982-04-08-digging-of-the-sutlej-yamuna-canal-begins",
+"date": "1982-04-08",
+"title": "Digging of the Sutlej–Yamuna canal begins",
+"type": "government",
+"text": "Indira Gandhi started the work at Kapuri in Punjab. The canal has never been finished.",
+"units": [
+"haryana",
+"punjab"
+],
+"local": 1,
+"link": "centre-state/river-waters",
+"cites": [
+"w:Sutlej Yamuna link canal"
+]
+},
+{
+"id": "1982-07-01-nutritious-noon-meal-scheme-begins",
+"date": "1982-07-01",
+"title": "Nutritious noon meal scheme begins",
+"type": "economy",
+"text": "M. G. Ramachandran widened an older scheme because some 68 lakh children were undernourished.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "policies/midday-meals",
+"cites": [
+"w:Midday Meal Scheme"
 ]
 },
 {
@@ -1412,6 +2869,21 @@
 "link": "history/punjab-crisis",
 "cites": [
 "w:Dharam Yudh Morcha"
+]
+},
+{
+"id": "1982-gokak-agitation-for-kannada",
+"date": "1982",
+"title": "Gokak agitation for Kannada",
+"type": "movement",
+"text": "Writers and the actor Rajkumar led marches for Kannada to be the first language in schools.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "contemporary/language-policy",
+"cites": [
+"w:Gokak agitation"
 ]
 },
 {
@@ -1462,6 +2934,21 @@
 "link": "history/operation-blue-star",
 "cites": [
 "w:Operation Blue Star"
+]
+},
+{
+"id": "1984-08-16-governor-dismisses-n-t-rama-rao",
+"date": "1984-08-16",
+"title": "Governor dismisses N. T. Rama Rao",
+"type": "government",
+"text": "N. Bhaskara Rao was sworn in after a split in the Telugu Desam Party. Rama Rao showed that he still had a majority and was back in office a month later.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "centre-state/governors",
+"cites": [
+"w:N. T. Rama Rao"
 ]
 },
 {
@@ -1519,6 +3006,21 @@
 ]
 },
 {
+"id": "1985-02-agitation-against-reservations-turns-into-riots",
+"date": "1985-02",
+"title": "Agitation against reservations turns into riots",
+"type": "movement",
+"text": "Protests against a larger quota for backward classes became violence between Hindus and Muslims. Between 220 and 275 people were killed, and Chief Minister Madhavsinh Solanki resigned.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "movements/backward-class-movements",
+"cites": [
+"w:1985 Gujarat riots"
+]
+},
+{
 "id": "1985-04-23-shah-bano-judgment",
 "date": "1985-04-23",
 "title": "Shah Bano judgment",
@@ -1530,6 +3032,21 @@
 "link": "history/shah-bano",
 "cites": [
 "w:Mohd. Ahmed Khan v. Shah Bano Begum"
+]
+},
+{
+"id": "1985-07-17-dalits-killed-at-karamchedu",
+"date": "1985-07-17",
+"title": "Dalits killed at Karamchedu",
+"type": "society",
+"text": "Landowners of the Kamma caste killed six Dalits. The killings gave rise to the Dalit Mahasabha.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:Karamchedu massacre"
 ]
 },
 {
@@ -1561,6 +3078,38 @@
 ]
 },
 {
+"id": "1985-08-20-harchand-singh-longowal-assassinated",
+"date": "1985-08-20",
+"title": "Harchand Singh Longowal assassinated",
+"type": "conflict",
+"text": "He had signed the accord with Rajiv Gandhi less than a month before.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "history/punjab-accord",
+"cites": [
+"w:Harchand Singh Longowal"
+]
+},
+{
+"id": "1986-01-26-date-fixed-for-the-transfer-to-punjab-passes",
+"date": "1986-01-26",
+"title": "Date fixed for the transfer to Punjab passes",
+"type": "government",
+"text": "The accord of 1985 had left open what land Haryana would get in exchange.",
+"units": [
+"chandigarh",
+"punjab",
+"haryana"
+],
+"local": 1,
+"link": "history/punjab-accord",
+"cites": [
+"w:Rajiv–Longowal Accord"
+]
+},
+{
 "id": "1986-06-30-mizoram-peace-accord-signed",
 "date": "1986-06-30",
 "title": "Mizoram Peace Accord signed",
@@ -1586,6 +3135,36 @@
 "link": "history/ayodhya",
 "cites": [
 "w:Ayodhya dispute"
+]
+},
+{
+"id": "1986-standoff-with-china-begins-in-the-sumdorong-chu-valley",
+"date": "1986",
+"title": "Standoff with China begins in the Sumdorong Chu valley",
+"type": "conflict",
+"text": "An Indian team found that Chinese soldiers had built a post there. Both sides moved in large forces. The crisis eased after talks in Beijing in May 1987.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "policies/neighbourhood-policy",
+"cites": [
+"w:Sumdorong Chu standoff"
+]
+},
+{
+"id": "1987-02-04-konkani-becomes-the-official-language",
+"date": "1987-02-04",
+"title": "Konkani becomes the official language",
+"type": "law",
+"text": "The law followed a long agitation and a campaign of civil disobedience. It also provides for the use of Marathi.",
+"units": [
+"goa"
+],
+"local": 1,
+"link": "constitution/official-languages",
+"cites": [
+"w:Konkani language agitation"
 ]
 },
 {
@@ -1654,6 +3233,36 @@
 ]
 },
 {
+"id": "1987-09-04-roop-kanwar-dies-on-her-husband-s-pyre-at-deorala",
+"date": "1987-09-04",
+"title": "Roop Kanwar dies on her husband’s pyre at Deorala",
+"type": "society",
+"text": "The state and then Parliament passed laws that forbade sati and the glorifying of it.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "movements/womens-movement",
+"cites": [
+"w:Roop Kanwar"
+]
+},
+{
+"id": "1987-12-24-m-g-ramachandran-dies",
+"date": "1987-12-24",
+"title": "M. G. Ramachandran dies",
+"type": "government",
+"text": "His party split between his wife Janaki and J. Jayalalithaa.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "people/m-g-ramachandran",
+"cites": [
+"w:M. G. Ramachandran"
+]
+},
+{
 "id": "1988-05-09-operation-black-thunder-begins-at-the-golden-temple",
 "date": "1988-05-09",
 "title": "Operation Black Thunder begins at the Golden Temple",
@@ -1665,6 +3274,21 @@
 "link": "history/punjab-crisis",
 "cites": [
 "w:Operation Black Thunder"
+]
+},
+{
+"id": "1988-08-22-accord-creates-the-darjeeling-gorkha-hill-council",
+"date": "1988-08-22",
+"title": "Accord creates the Darjeeling Gorkha Hill Council",
+"type": "reorganisation",
+"text": "About 1,200 people had died in two years of agitation for a separate Gorkhaland.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "movements/regional-autonomy",
+"cites": [
+"w:Darjeeling Gorkha Hill Council"
 ]
 },
 {
@@ -1687,6 +3311,52 @@
 "link": "history/rajiv-gandhi-years",
 "cites": [
 "w:1988 Maldives coup attempt"
+]
+},
+{
+"id": "1988-farmers-besiege-the-commissioner-s-office-in-meerut",
+"date": "1988",
+"title": "Farmers besiege the commissioner’s office in Meerut",
+"type": "movement",
+"text": "Mahendra Singh Tikait’s Bharatiya Kisan Union kept hundreds of thousands there for 25 days. In October he led farmers to the lawns near Parliament.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "movements/farmers-movements",
+"cites": [
+"w:Bharatiya Kisan Union",
+"w:Mahendra Singh Tikait"
+]
+},
+{
+"id": "1988-tripura-national-volunteers-give-up-arms",
+"date": "1988",
+"title": "Tripura National Volunteers give up arms",
+"type": "conflict",
+"text": "Bijoy Hrangkhawl’s fighters became a political party. Others went on fighting under new names.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Tripura National Volunteers"
+]
+},
+{
+"id": "1989-03-25-uproar-in-the-assembly-on-the-day-of-the-budget",
+"date": "1989-03-25",
+"title": "Uproar in the assembly on the day of the budget",
+"type": "government",
+"text": "J. Jayalalithaa, then leader of the opposition, said that members of the ruling party had attacked her.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "people/j-jayalalithaa",
+"cites": [
+"w:J. Jayalalithaa"
 ]
 },
 {
@@ -1757,6 +3427,21 @@
 ]
 },
 {
+"id": "1989-agitation-for-a-union-territory",
+"date": "1989",
+"title": "Agitation for a union territory",
+"type": "movement",
+"text": "The Ladakh Buddhist Association led it and called a boycott of Muslims that lasted until 1992.",
+"units": [
+"ladakh"
+],
+"local": 1,
+"link": "states/ladakh",
+"cites": [
+"w:Ladakh Buddhist Association"
+]
+},
+{
 "id": "1990-01-19-exodus-of-kashmiri-hindus-from-the-valley",
 "date": "1990-01-19",
 "title": "Exodus of Kashmiri Hindus from the Valley",
@@ -1768,6 +3453,21 @@
 "link": "states/jammu-and-kashmir",
 "cites": [
 "w:Exodus of Kashmiri Hindus"
+]
+},
+{
+"id": "1990-01-21-protesters-shot-dead-at-gawkadal-in-srinagar",
+"date": "1990-01-21",
+"title": "Protesters shot dead at Gawkadal in Srinagar",
+"type": "conflict",
+"text": "At least 50 people died when the Central Reserve Police Force opened fire.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "movements/kashmir-insurgency",
+"cites": [
+"w:1990 Gawkadal massacre"
 ]
 },
 {
@@ -1810,6 +3510,21 @@
 ]
 },
 {
+"id": "1990-11-28-army-begins-operation-bajrang-against-ulfa",
+"date": "1990-11-28",
+"title": "Army begins Operation Bajrang against ULFA",
+"type": "conflict",
+"text": "The Union banned ULFA and brought the state under President’s Rule at the same time.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Operation Bajrang"
+]
+},
+{
 "id": "1991-05-21-rajiv-gandhi-assassinated",
 "date": "1991-05-21",
 "title": "Rajiv Gandhi assassinated",
@@ -1849,6 +3564,52 @@
 ]
 },
 {
+"id": "1991-08-06-dalits-killed-at-tsunduru",
+"date": "1991-08-06",
+"title": "Dalits killed at Tsunduru",
+"type": "society",
+"text": "Eight Dalit men were killed by men of the Reddy caste.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:Tsunduru massacre"
+]
+},
+{
+"id": "1991-09-28-trade-union-leader-shankar-guha-niyogi-shot-dead",
+"date": "1991-09-28",
+"title": "Trade union leader Shankar Guha Niyogi shot dead",
+"type": "movement",
+"text": "He had organised the miners of Dalli Rajhara in the Chhattisgarh Mukti Morcha and was leading a strike at Bhilai.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/labour-movement",
+"cites": [
+"w:Shankar Guha Niyogi"
+]
+},
+{
+"id": "1991-12-violence-against-tamils-after-the-interim-cauvery-order",
+"date": "1991-12",
+"title": "Violence against Tamils after the interim Cauvery order",
+"type": "conflict",
+"text": "A tribunal had ordered Karnataka to release water to Tamil Nadu.",
+"units": [
+"karnataka",
+"tamil-nadu"
+],
+"local": 1,
+"link": "centre-state/river-waters",
+"cites": [
+"w:1991 anti-Tamil violence in Karnataka"
+]
+},
+{
 "id": "1991-delhi-promised-a-legislative-assembly",
 "date": "1991",
 "title": "Delhi promised a legislative assembly",
@@ -1860,6 +3621,36 @@
 "link": "states/delhi",
 "cites": [
 "w:Delhi Legislative Assembly"
+]
+},
+{
+"id": "1992-06-20-raid-on-the-adivasi-village-of-vachathi",
+"date": "1992-06-20",
+"title": "Raid on the Adivasi village of Vachathi",
+"type": "court",
+"text": "Policemen and forest officials looking for smuggled sandalwood beat villagers and raped 18 women. In 2011 a court convicted all 269 of the accused.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "movements/tribal-movements",
+"cites": [
+"w:Vachathi case"
+]
+},
+{
+"id": "1992-09-22-bhanwari-devi-raped-after-she-tried-to-stop-a-child-marriage",
+"date": "1992-09-22",
+"title": "Bhanwari Devi raped after she tried to stop a child marriage",
+"type": "society",
+"text": "Her case led to the Supreme Court’s guidelines on sexual harassment at work.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "cases/vishaka",
+"cites": [
+"w:Bhanwari Devi"
 ]
 },
 {
@@ -1888,6 +3679,22 @@
 ]
 },
 {
+"id": "1993-01-second-wave-of-riots-in-bombay",
+"date": "1993-01",
+"title": "Second wave of riots in Bombay",
+"type": "conflict",
+"text": "Around 900 people died in the violence of December 1992 and January 1993.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "history/babri-demolition",
+"cites": [
+"w:Demolition of the Babri Masjid",
+"w:Srikrishna Commission"
+]
+},
+{
 "id": "1993-03-12-serial-bomb-blasts-in-bombay",
 "date": "1993-03-12",
 "title": "Serial bomb blasts in Bombay",
@@ -1910,6 +3717,50 @@
 "link": "constitution/local-government",
 "cites": [
 "w:Panchayati raj in India"
+]
+},
+{
+"id": "1993-07-21-police-kill-13-at-a-youth-congress-march-in-calcutta",
+"date": "1993-07-21",
+"title": "Police kill 13 at a Youth Congress march in Calcutta",
+"type": "movement",
+"text": "Mamata Banerjee led the march. Her party marks the day each year.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "people/mamata-banerjee",
+"cites": [
+"w:1993 Kolkata firing"
+]
+},
+{
+"id": "1993-09-13-more-than-100-kuki-villagers-killed",
+"date": "1993-09-13",
+"title": "More than 100 Kuki villagers killed",
+"type": "conflict",
+"text": "Naga militants were blamed for the worst day of the fighting between Nagas and Kukis in the 1990s.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:Kuki–Naga conflict in Manipur"
+]
+},
+{
+"id": "1993-09-30-earthquake-at-latur",
+"date": "1993-09-30",
+"title": "Earthquake at Latur",
+"type": "crisis",
+"text": "Nearly 10,000 people died.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"cites": [
+"w:1993 Latur earthquake"
 ]
 },
 {
@@ -1952,6 +3803,67 @@
 ]
 },
 {
+"id": "1994-09-02-police-fire-on-a-march-in-mussoorie",
+"date": "1994-09-02",
+"title": "Police fire on a march in Mussoorie",
+"type": "movement",
+"text": "The marchers were protesting against a firing at Khatima the day before.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Uttarakhand movement"
+]
+},
+{
+"id": "1994-10-02-police-fire-on-statehood-activists-at-rampur-tiraha",
+"date": "1994-10-02",
+"title": "Police fire on statehood activists at Rampur Tiraha",
+"type": "movement",
+"text": "Six activists on their way to Delhi died, and women were raped or molested.",
+"units": [
+"uttar-pradesh",
+"uttarakhand"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Rampur Tiraha firing case"
+]
+},
+{
+"id": "1994-12-27-soldiers-fire-on-mokokchung",
+"date": "1994-12-27",
+"title": "Soldiers fire on Mokokchung",
+"type": "conflict",
+"text": "Civilians died and much of the town centre was burnt after an attack on an army column.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "policies/special-powers-act",
+"cites": [
+"w:1994 Mokokchung Massacre"
+]
+},
+{
+"id": "1994-municipal-corporation-set-up",
+"date": "1994",
+"title": "Municipal corporation set up",
+"type": "government",
+"text": "The city has no assembly.",
+"units": [
+"chandigarh"
+],
+"local": 1,
+"link": "constitution/local-government",
+"cites": [
+"w:Chandigarh Municipal Corporation"
+]
+},
+{
 "id": "1995-01-01-india-joins-the-world-trade-organization",
 "date": "1995-01-01",
 "title": "India joins the World Trade Organization",
@@ -1991,6 +3903,36 @@
 ]
 },
 {
+"id": "1995-09-01-n-chandrababu-naidu-takes-over-from-n-t-rama-rao",
+"date": "1995-09-01",
+"title": "N. Chandrababu Naidu takes over from N. T. Rama Rao",
+"type": "government",
+"text": "Most legislators of the Telugu Desam Party sided with Naidu against Rama Rao, his father-in-law, who died four months later.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "parties/tdp",
+"cites": [
+"w:N. Chandrababu Naidu"
+]
+},
+{
+"id": "1995-09-human-rights-activist-jaswant-singh-khalra-abducted",
+"date": "1995-09",
+"title": "Human rights activist Jaswant Singh Khalra abducted",
+"type": "court",
+"text": "He had gathered evidence of illegal cremations in Amritsar district. Six police officers were convicted in 2005 over his abduction and murder.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "history/punjab-crisis",
+"cites": [
+"hrw-punjab-2007"
+]
+},
+{
 "id": "1995-anti-terrorism-law-of-1985-allowed-to-lapse",
 "date": "1995",
 "title": "Anti-terrorism law of 1985 allowed to lapse",
@@ -1999,6 +3941,53 @@
 "link": "policies/anti-terror-law",
 "cites": [
 "w:Terrorist and Disruptive Activities (Prevention) Act, 1987"
+]
+},
+{
+"id": "1995-jharkhand-area-autonomous-council-set-up",
+"date": "1995",
+"title": "Jharkhand Area Autonomous Council set up",
+"type": "reorganisation",
+"text": "Bihar gave the council limited powers over the southern districts. Supporters of a separate state saw it as half a step.",
+"units": [
+"jharkhand",
+"bihar"
+],
+"local": 1,
+"link": "movements/statehood-movements",
+"cites": [
+"w:Jharkhand movement",
+"w:History of Jharkhand"
+]
+},
+{
+"id": "1995-leh-gets-an-elected-hill-council",
+"date": "1995",
+"title": "Leh gets an elected hill council",
+"type": "government",
+"text": "Kargil got its own council in 2003.",
+"units": [
+"ladakh"
+],
+"local": 1,
+"link": "constitution/local-government",
+"cites": [
+"w:Ladakh Autonomous Hill Development Council, Leh"
+]
+},
+{
+"id": "1996-04-06-sit-in-at-beawar-for-the-right-to-see-public-accounts",
+"date": "1996-04-06",
+"title": "Sit-in at Beawar for the right to see public accounts",
+"type": "movement",
+"text": "The Mazdoor Kisan Shakti Sangathan kept it up for forty days.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "policies/right-to-information",
+"cites": [
+"w:Mazdoor Kisan Shakti Sangathan"
 ]
 },
 {
@@ -2030,6 +4019,51 @@
 ]
 },
 {
+"id": "1996-07-11-dalits-killed-at-bathani-tola",
+"date": "1996-07-11",
+"title": "Dalits killed at Bathani Tola",
+"type": "society",
+"text": "The Ranvir Sena, a private army of landowners, killed 21 people in Bhojpur district, women and children among them.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:1996 Bathani Tola massacre"
+]
+},
+{
+"id": "1996-people-s-plan-gives-money-and-powers-to-local-councils",
+"date": "1996",
+"title": "People’s Plan gives money and powers to local councils",
+"type": "government",
+"text": "The state passed 35 per cent of its development budget to them and asked villagers to draw up their own plans.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "constitution/local-government",
+"cites": [
+"w:People's Planning in Kerala"
+]
+},
+{
+"id": "1997-02-20-total-prohibition-of-alcohol-begins",
+"date": "1997-02-20",
+"title": "Total prohibition of alcohol begins",
+"type": "law",
+"text": "Churches had asked for it. The state replaced the ban with a permit system in 2014 and brought it back in 2019.",
+"units": [
+"mizoram"
+],
+"local": 1,
+"cites": [
+"w:Alcohol prohibition in India",
+"w:Mizoram"
+]
+},
+{
 "id": "1997-04-21-inder-kumar-gujral-becomes-prime-minister",
 "date": "1997-04-21",
 "title": "Inder Kumar Gujral becomes Prime Minister",
@@ -2041,6 +4075,21 @@
 "link": "history/united-front",
 "cites": [
 "w:Inder Kumar Gujral"
+]
+},
+{
+"id": "1997-07-11-police-kill-dalits-at-ramabai-nagar-in-mumbai",
+"date": "1997-07-11",
+"title": "Police kill Dalits at Ramabai Nagar in Mumbai",
+"type": "society",
+"text": "Ten people died when the reserve police fired on a crowd that was protesting against the desecration of a statue of B. R. Ambedkar.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:1997 Ramabai killings"
 ]
 },
 {
@@ -2058,6 +4107,38 @@
 ]
 },
 {
+"id": "1997-07-25-lalu-prasad-steps-down-and-rabri-devi-takes-office",
+"date": "1997-07-25",
+"title": "Lalu Prasad steps down and Rabri Devi takes office",
+"type": "government",
+"text": "He faced arrest in the fodder case. His wife had never held public office.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "people/lalu-prasad-yadav",
+"cites": [
+"w:Rabri Devi"
+]
+},
+{
+"id": "1997-08-01-ceasefire-with-the-isak-muivah-faction-takes-effect",
+"date": "1997-08-01",
+"title": "Ceasefire with the Isak–Muivah faction takes effect",
+"type": "conflict",
+"text": "It has held since then.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Naga Army",
+"w:History of the Nagas",
+"w:National Socialist Council of Nagaland"
+]
+},
+{
 "id": "1998-01-01-trinamool-congress-founded",
 "date": "1998-01-01",
 "title": "Trinamool Congress founded",
@@ -2069,6 +4150,36 @@
 "link": "parties/aitc",
 "cites": [
 "w:Trinamool Congress"
+]
+},
+{
+"id": "1998-01-12-police-fire-on-farmers-at-multai",
+"date": "1998-01-12",
+"title": "Police fire on farmers at Multai",
+"type": "movement",
+"text": "Twenty-four people were killed. Sunilam, a socialist, had led the farmers’ protest.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"link": "movements/farmers-movements",
+"cites": [
+"w:Sunilam"
+]
+},
+{
+"id": "1998-02-21-governor-replaces-kalyan-singh-with-jagdambika-pal",
+"date": "1998-02-21",
+"title": "Governor replaces Kalyan Singh with Jagdambika Pal",
+"type": "government",
+"text": "The High Court put Kalyan Singh back in office two days later.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "centre-state/governors",
+"cites": [
+"w:Jagdambika Pal"
 ]
 },
 {
@@ -2097,6 +4208,36 @@
 "link": "history/pokhran-1998",
 "cites": [
 "w:Pokhran-II"
+]
+},
+{
+"id": "1998-srikrishna-commission-reports-on-the-bombay-riots",
+"date": "1998",
+"title": "Srikrishna Commission reports on the Bombay riots",
+"type": "court",
+"text": "It blamed the Shiv Sena’s leadership and many policemen. The government of the day rejected its main findings.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "history/babri-demolition",
+"cites": [
+"w:B. N. Srikrishna",
+"w:Srikrishna Commission"
+]
+},
+{
+"id": "1999-01-23-missionary-graham-staines-and-his-two-sons-burnt-to-death",
+"date": "1999-01-23",
+"title": "Missionary Graham Staines and his two sons burnt to death",
+"type": "society",
+"text": "Dara Singh, who was linked to the Bajrang Dal, was given a life sentence.",
+"units": [
+"odisha"
+],
+"local": 1,
+"cites": [
+"w:Graham Staines"
 ]
 },
 {
@@ -2165,6 +4306,20 @@
 ]
 },
 {
+"id": "1999-10-29-super-cyclone",
+"date": "1999-10-29",
+"title": "Super cyclone",
+"type": "crisis",
+"text": "The official count of the dead was 9,887.",
+"units": [
+"odisha"
+],
+"local": 1,
+"cites": [
+"w:1999 Odisha cyclone"
+]
+},
+{
 "id": "1999-12-24-indian-airlines-flight-hijacked-to-kandahar",
 "date": "1999-12-24",
 "title": "Indian Airlines flight hijacked to Kandahar",
@@ -2173,6 +4328,35 @@
 "link": "history/vajpayee-era",
 "cites": [
 "w:Indian Airlines Flight 814"
+]
+},
+{
+"id": "2000-03-20-thirty-five-sikhs-killed-at-chittisinghpura",
+"date": "2000-03-20",
+"title": "Thirty-five Sikhs killed at Chittisinghpura",
+"type": "conflict",
+"text": "The attack came on the eve of a visit by the President of the United States.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "movements/kashmir-insurgency",
+"cites": [
+"w:Chittisinghpura massacre"
+]
+},
+{
+"id": "2000-07-27-eleven-farm-labourers-killed-at-nanoor",
+"date": "2000-07-27",
+"title": "Eleven farm labourers killed at Nanoor",
+"type": "conflict",
+"text": "The attackers were said to be from the CPI(M). The victims supported the Trinamool Congress.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"cites": [
+"w:Nanoor massacre"
 ]
 },
 {
@@ -2188,6 +4372,67 @@
 "link": "history/new-states-2000",
 "cites": [
 "w:Chhattisgarh"
+]
+},
+{
+"id": "2000-11-02-assam-rifles-kill-ten-people-at-malom",
+"date": "2000-11-02",
+"title": "Assam Rifles kill ten people at Malom",
+"type": "conflict",
+"text": "Irom Sharmila began a fast three days later against the Armed Forces (Special Powers) Act. She was fed through a tube for almost 16 years.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "policies/special-powers-act",
+"cites": [
+"w:Malom Massacre",
+"w:Irom Sharmila Chanu"
+]
+},
+{
+"id": "2000-11-09-uttaranchal-becomes-a-state",
+"date": "2000-11-09",
+"title": "Uttaranchal becomes a state",
+"type": "reorganisation",
+"text": "It was the 27th state. The name was changed to Uttarakhand on 1 January 2007.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "history/new-states-2000",
+"cites": [
+"w:Uttarakhand"
+]
+},
+{
+"id": "2000-11-15-jharkhand-becomes-a-state",
+"date": "2000-11-15",
+"title": "Jharkhand becomes a state",
+"type": "reorganisation",
+"text": "Eighteen districts of Bihar became the 28th state on the birth anniversary of Birsa Munda.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"link": "history/new-states-2000",
+"cites": [
+"w:Jharkhand"
+]
+},
+{
+"id": "2000-11-15-southern-districts-become-jharkhand",
+"date": "2000-11-15",
+"title": "Southern districts become Jharkhand",
+"type": "reorganisation",
+"text": "Bihar lost most of its mines and heavy industry.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "history/new-states-2000",
+"cites": [
+"w:Jharkhand"
 ]
 },
 {
@@ -2219,6 +4464,36 @@
 ]
 },
 {
+"id": "2001-04-27-telangana-rashtra-samithi-founded",
+"date": "2001-04-27",
+"title": "Telangana Rashtra Samithi founded",
+"type": "party",
+"text": "K. Chandrashekar Rao left the Telugu Desam Party to form it.",
+"units": [
+"telangana"
+],
+"local": 1,
+"link": "parties/brs",
+"cites": [
+"w:Bharat Rashtra Samithi"
+]
+},
+{
+"id": "2001-06-18-protesters-burn-the-assembly-building-in-imphal",
+"date": "2001-06-18",
+"title": "Protesters burn the assembly building in Imphal",
+"type": "movement",
+"text": "They feared that a ceasefire with the Naga rebels would break up the state. Police firing killed 18 people.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:2001 Manipur Uprising"
+]
+},
+{
 "id": "2001-07-14-agra-summit",
 "date": "2001-07-14",
 "title": "Agra summit",
@@ -2241,6 +4516,35 @@
 "link": "history/parliament-attack",
 "cites": [
 "w:2001 Indian Parliament attack"
+]
+},
+{
+"id": "2001-calcutta-renamed-kolkata",
+"date": "2001",
+"title": "Calcutta renamed Kolkata",
+"type": "society",
+"text": "The change matched the way the name is said in Bengali.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"cites": [
+"w:Kolkata"
+]
+},
+{
+"id": "2001-first-joint-command-of-the-armed-forces-set-up",
+"date": "2001",
+"title": "First joint command of the armed forces set up",
+"type": "government",
+"text": "Units of all the services work under one commander at Port Blair.",
+"units": [
+"andaman-and-nicobar-islands"
+],
+"local": 1,
+"link": "policies/military-reform",
+"cites": [
+"w:Andaman and Nicobar Command"
 ]
 },
 {
@@ -2269,6 +4573,65 @@
 "link": "people/a-p-j-abdul-kalam",
 "cites": [
 "w:A. P. J. Abdul Kalam"
+]
+},
+{
+"id": "2002-12-24-delhi-metro-opens",
+"date": "2002-12-24",
+"title": "Delhi Metro opens",
+"type": "economy",
+"text": "Prime Minister Atal Bihari Vajpayee inaugurated the first line, from Shahdara to Tis Hazari.",
+"units": [
+"delhi"
+],
+"local": 1,
+"link": "policies/urban-development",
+"cites": [
+"w:Delhi Metro"
+]
+},
+{
+"id": "2003-02-10-accord-creates-the-bodoland-territorial-council",
+"date": "2003-02-10",
+"title": "Accord creates the Bodoland Territorial Council",
+"type": "reorganisation",
+"text": "The Union, the state and the Bodo Liberation Tigers signed it. An elected council under the Sixth Schedule governs the area.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Bodoland Territorial Region"
+]
+},
+{
+"id": "2003-02-19-police-fire-on-landless-adivasis-at-muthanga",
+"date": "2003-02-19",
+"title": "Police fire on landless Adivasis at Muthanga",
+"type": "movement",
+"text": "They had occupied forest land in Wayanad under C. K. Janu and M. Geethanandan to claim plots promised in 2001. There were deaths on both sides.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "movements/tribal-movements",
+"cites": [
+"w:Muthanga incident"
+]
+},
+{
+"id": "2003-05-02-eight-hindus-killed-on-marad-beach",
+"date": "2003-05-02",
+"title": "Eight Hindus killed on Marad beach",
+"type": "conflict",
+"text": "The attack was seen as revenge for the violence of January 2002 in the same village, in which five people died.",
+"units": [
+"kerala"
+],
+"local": 1,
+"cites": [
+"w:Marad massacre"
 ]
 },
 {
@@ -2308,6 +4671,35 @@
 ]
 },
 {
+"id": "2004-07-11-thangjam-manorama-found-dead-after-her-arrest",
+"date": "2004-07-11",
+"title": "Thangjam Manorama found dead after her arrest",
+"type": "conflict",
+"text": "The Assam Rifles had taken her from her home. Women protested naked outside the force’s headquarters in Imphal some days later.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "policies/special-powers-act",
+"cites": [
+"w:Thangjam Manorama"
+]
+},
+{
+"id": "2004-10-02-bombs-at-dimapur-railway-station-and-market",
+"date": "2004-10-02",
+"title": "Bombs at Dimapur railway station and market",
+"type": "conflict",
+"text": "Thirty people were killed and more than 100 injured.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"cites": [
+"w:Dimapur"
+]
+},
+{
 "id": "2004-12-26-tsunami-strikes-the-southern-coast-and-the-andaman-and-nicob",
 "date": "2004-12-26",
 "title": "Tsunami strikes the southern coast and the Andaman and Nicobar Islands",
@@ -2323,6 +4715,37 @@
 "link": "states/andaman-and-nicobar-islands",
 "cites": [
 "w:2004 Indian Ocean earthquake and tsunami"
+]
+},
+{
+"id": "2004-punjab-cancels-its-agreements-on-sharing-river-water",
+"date": "2004",
+"title": "Punjab cancels its agreements on sharing river water",
+"type": "law",
+"text": "The Supreme Court struck the law down in 2016.",
+"units": [
+"punjab"
+],
+"local": 1,
+"link": "centre-state/river-waters",
+"cites": [
+"theprint-syl-2026"
+]
+},
+{
+"id": "2005-05-23-assembly-dissolved-before-it-had-met",
+"date": "2005-05-23",
+"title": "Assembly dissolved before it had met",
+"type": "constitution",
+"text": "The Governor reported attempts to win over legislators. The Supreme Court later held the dissolution unconstitutional.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "cases/rameshwar-prasad",
+"cites": [
+"ik-rameshwar-prasad",
+"w:Buta Singh"
 ]
 },
 {
@@ -2345,6 +4768,36 @@
 "link": "policies/mgnrega",
 "cites": [
 "w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+]
+},
+{
+"id": "2005-salwa-judum-begins-in-dantewada",
+"date": "2005",
+"title": "Salwa Judum begins in Dantewada",
+"type": "conflict",
+"text": "The state armed villagers against the Maoists. Many thousands of people were moved to camps.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:Salwa Judum"
+]
+},
+{
+"id": "2006-01-02-police-fire-on-adivasis-at-kalinganagar",
+"date": "2006-01-02",
+"title": "Police fire on Adivasis at Kalinganagar",
+"type": "movement",
+"text": "They were opposing the building of a steel plant on their land. Thirteen were killed.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "movements/land-acquisition",
+"cites": [
+"w:Kalinganagar"
 ]
 },
 {
@@ -2373,6 +4826,35 @@
 ]
 },
 {
+"id": "2006-09-29-dalit-family-murdered-at-khairlanji",
+"date": "2006-09-29",
+"title": "Dalit family murdered at Khairlanji",
+"type": "society",
+"text": "Four members of the Bhotmange family were killed. Protests spread through the state.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:Khairlanji massacre"
+]
+},
+{
+"id": "2006-10-01-pondicherry-renamed-puducherry",
+"date": "2006-10-01",
+"title": "Pondicherry renamed Puducherry",
+"type": "society",
+"text": "The name means “new settlement” in Tamil.",
+"units": [
+"puducherry"
+],
+"local": 1,
+"cites": [
+"w:Puducherry (union territory)"
+]
+},
+{
 "id": "2006-11-30-sachar-committee-report-on-muslims-laid-before-parliament",
 "date": "2006-11-30",
 "title": "Sachar Committee report on Muslims laid before Parliament",
@@ -2392,6 +4874,24 @@
 "link": "policies/forest-rights",
 "cites": [
 "w:Forest Rights Act (India)"
+]
+},
+{
+"id": "2007-02-05-final-award-of-the-cauvery-tribunal",
+"date": "2007-02-05",
+"title": "Final award of the Cauvery tribunal",
+"type": "court",
+"text": "The tribunal divided the water between Karnataka, Tamil Nadu, Kerala and Puducherry. The Supreme Court changed the shares slightly in 2018.",
+"units": [
+"karnataka",
+"tamil-nadu",
+"kerala",
+"puducherry"
+],
+"local": 1,
+"link": "centre-state/river-waters",
+"cites": [
+"w:Kaveri River water dispute"
 ]
 },
 {
@@ -2423,6 +4923,50 @@
 ]
 },
 {
+"id": "2008-05-13-bomb-blasts-in-jaipur",
+"date": "2008-05-13",
+"title": "Bomb blasts in Jaipur",
+"type": "conflict",
+"text": "Nine bombs in 15 minutes killed 63 people.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "policies/anti-terror-law",
+"cites": [
+"w:Jaipur bombings"
+]
+},
+{
+"id": "2008-05-23-police-fire-on-gujjars-who-ask-for-a-tribal-quota",
+"date": "2008-05-23",
+"title": "Police fire on Gujjars who ask for a tribal quota",
+"type": "movement",
+"text": "About 30 people were killed in two days. The protests had begun in 2007.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "movements/backward-class-movements",
+"cites": [
+"w:Gurjar agitation in Rajasthan"
+]
+},
+{
+"id": "2008-05-26-land-for-the-amarnath-shrine-sets-off-two-protests",
+"date": "2008-05-26",
+"title": "Land for the Amarnath shrine sets off two protests",
+"type": "movement",
+"text": "The Valley protested against the transfer of forest land and Jammu against its withdrawal. The government fell in July.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"cites": [
+"w:Amarnath land transfer controversy"
+]
+},
+{
 "id": "2008-07-22-government-survives-confidence-vote-on-the-nuclear-deal",
 "date": "2008-07-22",
 "title": "Government survives confidence vote on the nuclear deal",
@@ -2434,6 +4978,50 @@
 "link": "history/indo-us-nuclear-deal",
 "cites": [
 "w:2008 vote of confidence in the Manmohan Singh ministry"
+]
+},
+{
+"id": "2008-08-18-kosi-river-breaks-its-banks",
+"date": "2008-08-18",
+"title": "Kosi river breaks its banks",
+"type": "crisis",
+"text": "The river burst an embankment in Nepal and took a new course. More than 20 lakh people were affected.",
+"units": [
+"bihar"
+],
+"local": 1,
+"cites": [
+"w:2008 Bihar flood"
+]
+},
+{
+"id": "2008-08-23-murder-of-lakshmanananda-saraswati-sets-off-violence-in-kand",
+"date": "2008-08-23",
+"title": "Murder of Lakshmanananda Saraswati sets off violence in Kandhamal",
+"type": "conflict",
+"text": "The government counted 39 deaths among Christians. Church groups put the number higher.",
+"units": [
+"odisha"
+],
+"local": 1,
+"cites": [
+"w:2008 Kandhamal violence",
+"w:Murder of Lakshmanananda Saraswati"
+]
+},
+{
+"id": "2008-10-03-tata-motors-gives-up-its-car-plant-at-singur",
+"date": "2008-10-03",
+"title": "Tata Motors gives up its car plant at Singur",
+"type": "economy",
+"text": "Farmers who did not want to sell had been protesting for two years, with Mamata Banerjee’s support.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "movements/land-acquisition",
+"cites": [
+"w:Tata Nano Singur controversy"
 ]
 },
 {
@@ -2473,6 +5061,21 @@
 ]
 },
 {
+"id": "2009-06-security-forces-move-into-lalgarh",
+"date": "2009-06",
+"title": "Security forces move into Lalgarh",
+"type": "conflict",
+"text": "The operation was meant to push out Maoists who had taken over the area.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:Operation Lalgarh"
+]
+},
+{
 "id": "2009-07-02-delhi-high-court-rules-on-section-377",
 "date": "2009-07-02",
 "title": "Delhi High Court rules on Section 377",
@@ -2484,6 +5087,37 @@
 "link": "cases/navtej-johar",
 "cites": [
 "w:Naz Foundation v. Government of NCT of Delhi"
+]
+},
+{
+"id": "2009-09-02-y-s-rajasekhara-reddy-dies-in-a-helicopter-crash",
+"date": "2009-09-02",
+"title": "Y. S. Rajasekhara Reddy dies in a helicopter crash",
+"type": "crisis",
+"text": "Contact with the Chief Minister’s helicopter was lost over the Nallamala forest. The deaths of all on board were confirmed the next day.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "people/y-s-rajasekhara-reddy",
+"cites": [
+"w:Y. S. Rajasekhara Reddy"
+]
+},
+{
+"id": "2009-12-09-union-government-says-that-it-will-begin-the-process-of-form",
+"date": "2009-12-09",
+"title": "Union government says that it will begin the process of forming Telangana",
+"type": "reorganisation",
+"text": "K. Chandrashekar Rao had been on a fast for statehood. Resignations in the other regions then held up the decision.",
+"units": [
+"telangana",
+"andhra-pradesh"
+],
+"local": 1,
+"link": "history/telangana",
+"cites": [
+"w:Telangana movement"
 ]
 },
 {
@@ -2506,6 +5140,51 @@
 "link": "policies/right-to-education",
 "cites": [
 "w:Right of Children to Free and Compulsory Education Act, 2009"
+]
+},
+{
+"id": "2010-04-06-maoists-kill-76-policemen-in-dantewada",
+"date": "2010-04-06",
+"title": "Maoists kill 76 policemen in Dantewada",
+"type": "conflict",
+"text": "It was the heaviest loss of the security forces in the conflict.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:April 2010 Maoist attack in Dantewada"
+]
+},
+{
+"id": "2010-04-21-dalit-homes-burnt-at-mirchpur",
+"date": "2010-04-21",
+"title": "Dalit homes burnt at Mirchpur",
+"type": "society",
+"text": "A 70-year-old man and his disabled daughter, aged 18, were burnt to death.",
+"units": [
+"haryana"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:Mirchpur"
+]
+},
+{
+"id": "2010-06-summer-of-protest-after-a-staged-killing-at-machil",
+"date": "2010-06",
+"title": "Summer of protest after a staged killing at Machil",
+"type": "movement",
+"text": "Three villagers had been killed and passed off as infiltrators. About 110 people died in the months that followed.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "movements/kashmir-insurgency",
+"cites": [
+"w:2010 Kashmir unrest"
 ]
 },
 {
@@ -2534,6 +5213,20 @@
 ]
 },
 {
+"id": "2011-04-30-chief-minister-dorjee-khandu-dies-in-a-helicopter-crash",
+"date": "2011-04-30",
+"title": "Chief Minister Dorjee Khandu dies in a helicopter crash",
+"type": "crisis",
+"text": "The wreckage was found five days after the helicopter took off from Tawang.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Dorjee Khandu"
+]
+},
+{
 "id": "2011-05-20-mamata-banerjee-takes-office-in-west-bengal",
 "date": "2011-05-20",
 "title": "Mamata Banerjee takes office in West Bengal",
@@ -2545,6 +5238,96 @@
 "link": "states/west-bengal",
 "cites": [
 "w:Mamata Banerjee"
+]
+},
+{
+"id": "2011-07-05-supreme-court-orders-salwa-judum-to-be-disbanded",
+"date": "2011-07-05",
+"title": "Supreme Court orders Salwa Judum to be disbanded",
+"type": "court",
+"text": "The judges held that arming civilians in this way broke the Constitution.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:Salwa Judum"
+]
+},
+{
+"id": "2011-07-18-agreement-on-a-gorkhaland-territorial-administration",
+"date": "2011-07-18",
+"title": "Agreement on a Gorkhaland Territorial Administration",
+"type": "reorganisation",
+"text": "It replaced the older hill council in 2012.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "movements/regional-autonomy",
+"cites": [
+"w:Gorkhaland Territorial Administration"
+]
+},
+{
+"id": "2011-07-31-b-s-yediyurappa-resigns-over-the-mining-report",
+"date": "2011-07-31",
+"title": "B. S. Yediyurappa resigns over the mining report",
+"type": "government",
+"text": "The Lokayukta had named him in a report on illegal mining and land deals. The High Court quashed the mining case in 2012.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "policies/lokpal",
+"cites": [
+"w:B. S. Yediyurappa"
+]
+},
+{
+"id": "2011-orissa-becomes-odisha",
+"date": "2011",
+"title": "Orissa becomes Odisha",
+"type": "constitution",
+"text": "Parliament changed the name of the state and of its language, now Odia.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "constitution/amendments",
+"cites": [
+"w:Odisha"
+]
+},
+{
+"id": "2012-05-04-t-p-chandrasekharan-murdered",
+"date": "2012-05-04",
+"title": "T. P. Chandrasekharan murdered",
+"type": "society",
+"text": "He had left the CPI(M) in 2008 and formed the Revolutionary Marxist Party.",
+"units": [
+"kerala"
+],
+"local": 1,
+"link": "parties/cpim",
+"cites": [
+"w:T. P. Chandrasekharan"
+]
+},
+{
+"id": "2012-07-violence-between-bodos-and-bengali-speaking-muslims",
+"date": "2012-07",
+"title": "Violence between Bodos and Bengali-speaking Muslims",
+"type": "conflict",
+"text": "At least 108 people died and more than four lakh fled to relief camps in and around Kokrajhar.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:2012 Assam violence"
 ]
 },
 {
@@ -2576,6 +5359,65 @@
 ]
 },
 {
+"id": "2013-04-18-supreme-court-leaves-a-bauxite-mine-to-village-councils",
+"date": "2013-04-18",
+"title": "Supreme Court leaves a bauxite mine to village councils",
+"type": "court",
+"text": "The twelve councils of the Niyamgiri hills all voted against it.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "policies/forest-rights",
+"cites": [
+"w:Niyamgiri"
+]
+},
+{
+"id": "2013-04-saradha-group-collapses",
+"date": "2013-04",
+"title": "Saradha group collapses",
+"type": "crisis",
+"text": "More than 17 lakh people had put money in its schemes. Two members of Parliament of the Trinamool Congress were among those arrested.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "parties/aitc",
+"cites": [
+"w:Saradha Group financial scandal"
+]
+},
+{
+"id": "2013-05-25-maoists-attack-a-congress-convoy-in-the-darbha-valley",
+"date": "2013-05-25",
+"title": "Maoists attack a Congress convoy in the Darbha valley",
+"type": "conflict",
+"text": "Mahendra Karma, Nand Kumar Patel and V. C. Shukla were among those who died.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:2013 Naxal attack in Darbha valley"
+]
+},
+{
+"id": "2013-06-16-flash-floods-destroy-villages-around-kedarnath",
+"date": "2013-06-16",
+"title": "Flash floods destroy villages around Kedarnath",
+"type": "crisis",
+"text": "The state listed more than 5,700 people as presumed dead.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"cites": [
+"w:2013 North India floods"
+]
+},
+{
 "id": "2013-07-05-food-security-ordinance-issued",
 "date": "2013-07-05",
 "title": "Food security ordinance issued",
@@ -2584,6 +5426,48 @@
 "link": "policies/food-security",
 "cites": [
 "w:National Food Security Act, 2013"
+]
+},
+{
+"id": "2013-07-07-first-arrests-in-the-vyapam-scandal",
+"date": "2013-07-07",
+"title": "First arrests in the Vyapam scandal",
+"type": "court",
+"text": "The police caught people who had come to sit a medical entrance test in place of the real candidates. The Supreme Court gave the case to the Central Bureau of Investigation in 2015.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Vyapam scam"
+]
+},
+{
+"id": "2013-08-20-narendra-dabholkar-shot-dead-in-pune",
+"date": "2013-08-20",
+"title": "Narendra Dabholkar shot dead in Pune",
+"type": "society",
+"text": "He had campaigned against superstition. The state passed a law against black magic days later.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"cites": [
+"w:Narendra Dabholkar"
+]
+},
+{
+"id": "2013-08-27-riots-in-muzaffarnagar",
+"date": "2013-08-27",
+"title": "Riots in Muzaffarnagar",
+"type": "conflict",
+"text": "Fighting between Jats and Muslims killed 62 people and drove more than 50,000 from their homes.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:2013 Muzaffarnagar riots"
 ]
 },
 {
@@ -2613,6 +5497,22 @@
 "link": "history/telangana",
 "cites": [
 "w:Andhra Pradesh Reorganisation Act, 2014"
+]
+},
+{
+"id": "2014-04-17-tribunal-bans-rat-hole-coal-mining",
+"date": "2014-04-17",
+"title": "Tribunal bans rat-hole coal mining",
+"type": "court",
+"text": "The National Green Tribunal acted on a petition about polluted rivers and unsafe pits.",
+"units": [
+"meghalaya"
+],
+"local": 1,
+"link": "policies/environment-protection",
+"cites": [
+"w:2018 Meghalaya mining accident",
+"w:Rat-hole mining"
 ]
 },
 {
@@ -2656,6 +5556,21 @@
 ]
 },
 {
+"id": "2014-09-27-j-jayalalithaa-convicted-and-loses-office",
+"date": "2014-09-27",
+"title": "J. Jayalalithaa convicted and loses office",
+"type": "court",
+"text": "A court in Bengaluru found that she had wealth out of proportion to her income. The High Court acquitted her in May 2015. The Supreme Court restored the verdict after her death.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "people/j-jayalalithaa",
+"cites": [
+"w:Disproportionate assets case against J. Jayalalithaa"
+]
+},
+{
 "id": "2015-01-01-niti-aayog-replaces-the-planning-commission",
 "date": "2015-01-01",
 "title": "NITI Aayog replaces the Planning Commission",
@@ -2664,6 +5579,21 @@
 "link": "history/planning-commission",
 "cites": [
 "w:NITI Aayog"
+]
+},
+{
+"id": "2015-06-04-eighteen-soldiers-killed-in-chandel",
+"date": "2015-06-04",
+"title": "Eighteen soldiers killed in Chandel",
+"type": "conflict",
+"text": "The army answered with a strike on camps near the border with Myanmar.",
+"units": [
+"manipur"
+],
+"local": 1,
+"link": "movements/insurgency-and-peace",
+"cites": [
+"w:2015 Manipur ambush"
 ]
 },
 {
@@ -2684,6 +5614,64 @@
 ]
 },
 {
+"id": "2015-08-03-framework-agreement-signed",
+"date": "2015-08-03",
+"title": "Framework agreement signed",
+"type": "conflict",
+"text": "The government’s negotiator and Thuingaleng Muivah signed it in front of the Prime Minister.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:National Socialist Council of Nagaland"
+]
+},
+{
+"id": "2015-08-25-patidars-rally-for-reservation-in-ahmedabad",
+"date": "2015-08-25",
+"title": "Patidars rally for reservation in Ahmedabad",
+"type": "movement",
+"text": "Hardik Patel, then 22, led the rally. Violence followed that night and a curfew was imposed in several towns.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "movements/backward-class-movements",
+"cites": [
+"w:Patidar reservation agitation"
+]
+},
+{
+"id": "2015-09-28-mohammad-akhlaq-lynched-near-dadri",
+"date": "2015-09-28",
+"title": "Mohammad Akhlaq lynched near Dadri",
+"type": "society",
+"text": "A mob broke into his house after a rumour that the family had killed a calf.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:2015 Dadri lynching"
+]
+},
+{
+"id": "2015-10-14-police-fire-on-protesters-at-behbal-kalan",
+"date": "2015-10-14",
+"title": "Police fire on protesters at Behbal Kalan",
+"type": "conflict",
+"text": "They were angry at the desecration of the Sikh scripture. Two men died.",
+"units": [
+"punjab"
+],
+"local": 1,
+"cites": [
+"w:2015 Guru Granth Sahib desecration controversy"
+]
+},
+{
 "id": "2015-10-16-judicial-appointments-commission-struck-down",
 "date": "2015-10-16",
 "title": "Judicial appointments commission struck down",
@@ -2695,6 +5683,66 @@
 ]
 },
 {
+"id": "2015-10-22-foundation-stone-laid-for-a-new-capital-at-amaravati",
+"date": "2015-10-22",
+"title": "Foundation stone laid for a new capital at Amaravati",
+"type": "government",
+"text": "Prime Minister Narendra Modi laid the stone at Uddandarayunipalem on the Krishna.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"link": "states/andhra-pradesh",
+"cites": [
+"w:Amaravati"
+]
+},
+{
+"id": "2015-12-10-supreme-court-upholds-a-schooling-test-for-panchayat-candida",
+"date": "2015-12-10",
+"title": "Supreme Court upholds a schooling test for panchayat candidates",
+"type": "court",
+"text": "Haryana had made a minimum of schooling a condition for standing in village elections. The court held the rule valid.",
+"units": [
+"haryana"
+],
+"local": 1,
+"link": "constitution/local-government",
+"cites": [
+"w:Rajbala v. State of Haryana"
+]
+},
+{
+"id": "2015-armed-forces-special-powers-act-withdrawn",
+"date": "2015",
+"title": "Armed Forces (Special Powers) Act withdrawn",
+"type": "law",
+"text": "The state government said that violence had fallen far enough.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "policies/special-powers-act",
+"cites": [
+"w:Armed Forces (Special Powers) Act, 1958"
+]
+},
+{
+"id": "2016-02-jat-agitation-for-reservation",
+"date": "2016-02",
+"title": "Jat agitation for reservation",
+"type": "movement",
+"text": "The violence and road blocks paralysed the state for ten days, and people were killed. A law of May 2016 gave Jats a quota, but the High Court ruled against it.",
+"units": [
+"haryana"
+],
+"local": 1,
+"link": "movements/backward-class-movements",
+"cites": [
+"w:Jat reservation agitation"
+]
+},
+{
 "id": "2016-03-16-lok-sabha-passes-the-aadhaar-bill",
 "date": "2016-03-16",
 "title": "Lok Sabha passes the Aadhaar Bill",
@@ -2703,6 +5751,96 @@
 "link": "policies/aadhaar",
 "cites": [
 "w:Aadhaar"
+]
+},
+{
+"id": "2016-04-05-sale-and-drinking-of-alcohol-banned",
+"date": "2016-04-05",
+"title": "Sale and drinking of alcohol banned",
+"type": "law",
+"text": "Nitish Kumar had promised prohibition to women voters.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "people/nitish-kumar",
+"cites": [
+"w:Alcohol prohibition in India"
+]
+},
+{
+"id": "2016-05-10-harish-rawat-wins-a-vote-of-confidence-held-by-order-of-the",
+"date": "2016-05-10",
+"title": "Harish Rawat wins a vote of confidence held by order of the Supreme Court",
+"type": "government",
+"text": "The Union had dismissed his government in March, after nine Congress legislators withdrew their support.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "centre-state/presidents-rule",
+"cites": [
+"w:2016 Uttarakhand political crisis"
+]
+},
+{
+"id": "2016-07-08-militant-burhan-wani-killed",
+"date": "2016-07-08",
+"title": "Militant Burhan Wani killed",
+"type": "conflict",
+"text": "More than 96 people died in the protests that followed, and thousands were injured.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "movements/kashmir-insurgency",
+"cites": [
+"w:Burhan Wani"
+]
+},
+{
+"id": "2016-07-11-dalit-men-flogged-at-una",
+"date": "2016-07-11",
+"title": "Dalit men flogged at Una",
+"type": "society",
+"text": "They had been skinning a dead cow. Dalits across the state refused to remove carcasses in protest.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:2016 Una flogging incident"
+]
+},
+{
+"id": "2016-07-13-supreme-court-restores-the-dismissed-government",
+"date": "2016-07-13",
+"title": "Supreme Court restores the dismissed government",
+"type": "court",
+"text": "Five judges held that the Governor had acted wrongly in calling the assembly early and put back the position of December 2015.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "cases/nabam-rebia",
+"cites": [
+"w:2015–2016 Arunachal Pradesh political crisis"
+]
+},
+{
+"id": "2016-09-16-chief-minister-and-42-legislators-leave-congress-together",
+"date": "2016-09-16",
+"title": "Chief Minister and 42 legislators leave Congress together",
+"type": "party",
+"text": "Pema Khandu and all but one of the Congress members joined the People’s Party of Arunachal. Most of them moved to the BJP in December.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "parties/ppa",
+"cites": [
+"w:Pema Khandu"
 ]
 },
 {
@@ -2728,6 +5866,34 @@
 "link": "history/demonetisation",
 "cites": [
 "w:2016 Indian banknote demonetisation"
+]
+},
+{
+"id": "2016-sikkim-becomes-the-first-fully-organic-state",
+"date": "2016",
+"title": "Sikkim becomes the first fully organic state",
+"type": "economy",
+"text": "The state had decided in 2003 to give up chemical fertilisers and pesticides.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"cites": [
+"w:Sikkim"
+]
+},
+{
+"id": "2017-01-mass-protest-for-jallikattu",
+"date": "2017-01",
+"title": "Mass protest for jallikattu",
+"type": "movement",
+"text": "Students gathered on the Marina beach in Chennai against a ban on the bull-taming sport. The state changed the law on 23 January.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"cites": [
+"w:2017 pro-jallikattu protests"
 ]
 },
 {
@@ -2764,6 +5930,157 @@
 ]
 },
 {
+"id": "2017-08-25-violence-after-the-conviction-of-gurmeet-ram-rahim-singh",
+"date": "2017-08-25",
+"title": "Violence after the conviction of Gurmeet Ram Rahim Singh",
+"type": "conflict",
+"text": "More than 30 people died in Panchkula when the head of the Dera Sacha Sauda was found guilty of rape.",
+"units": [
+"haryana",
+"punjab",
+"chandigarh"
+],
+"local": 1,
+"cites": [
+"w:2017 Northern India riots"
+]
+},
+{
+"id": "2017-09-05-journalist-gauri-lankesh-shot-dead",
+"date": "2017-09-05",
+"title": "Journalist Gauri Lankesh shot dead",
+"type": "society",
+"text": "The editor and critic of Hindu nationalist politics was killed outside her home in Bengaluru.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"cites": [
+"w:Gauri Lankesh"
+]
+},
+{
+"id": "2017-09-17-sardar-sarovar-dam-inaugurated",
+"date": "2017-09-17",
+"title": "Sardar Sarovar dam inaugurated",
+"type": "economy",
+"text": "The foundation stone had been laid in 1961. Court cases and a long protest by displaced villagers held up the work.",
+"units": [
+"gujarat",
+"madhya-pradesh",
+"maharashtra"
+],
+"local": 1,
+"link": "movements/environmental-movements",
+"cites": [
+"w:Sardar Sarovar Dam"
+]
+},
+{
+"id": "2017-pathalgadi-movement-spreads-in-khunti",
+"date": "2017",
+"title": "Pathalgadi movement spreads in Khunti",
+"type": "movement",
+"text": "Villages put up stones that quoted the Constitution and claimed the authority of the gram sabha. Attempts to change the tenancy laws had set off the protest. Some people were charged with sedition.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"link": "movements/tribal-movements",
+"cites": [
+"w:Pathalgadi movement"
+]
+},
+{
+"id": "2018-01-01-violence-at-bhima-koregaon",
+"date": "2018-01-01",
+"title": "Violence at Bhima Koregaon",
+"type": "conflict",
+"text": "Dalits marking the 200th anniversary of a battle were attacked. The arrests of activists that followed are still before the courts.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "movements/dalit-movement",
+"cites": [
+"w:2018 Bhima Koregaon violence"
+]
+},
+{
+"id": "2018-03-05-statue-of-lenin-pulled-down-at-belonia",
+"date": "2018-03-05",
+"title": "Statue of Lenin pulled down at Belonia",
+"type": "society",
+"text": "A crowd used a bulldozer two days after the BJP had ended 25 years of Left Front rule.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "parties/cpim",
+"cites": [
+"w:2018 Tripura Legislative Assembly election"
+]
+},
+{
+"id": "2018-05-10-rythu-bandhu-pays-farmers-by-the-acre",
+"date": "2018-05-10",
+"title": "Rythu Bandhu pays farmers by the acre",
+"type": "economy",
+"text": "It was the first scheme in India to pay farmers directly towards the cost of each season.",
+"units": [
+"telangana"
+],
+"local": 1,
+"link": "policies/farm-support",
+"cites": [
+"w:Rythu Bandhu scheme"
+]
+},
+{
+"id": "2018-05-19-b-s-yediyurappa-resigns-before-a-vote-of-confidence",
+"date": "2018-05-19",
+"title": "B. S. Yediyurappa resigns before a vote of confidence",
+"type": "government",
+"text": "He had been Chief Minister for less than three days. Congress and the Janata Dal (Secular) then formed a government.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "parties/jds",
+"cites": [
+"w:2018 Karnataka Legislative Assembly election"
+]
+},
+{
+"id": "2018-05-22-police-fire-on-protesters-at-thoothukudi",
+"date": "2018-05-22",
+"title": "Police fire on protesters at Thoothukudi",
+"type": "movement",
+"text": "Thirteen people were shot dead. They were protesting against the expansion of a copper smelter. A commission later found that the police had used too much force.",
+"units": [
+"tamil-nadu"
+],
+"local": 1,
+"link": "movements/environmental-movements",
+"cites": [
+"w:Thoothukudi violence"
+]
+},
+{
+"id": "2018-08-16-worst-floods-in-almost-a-century",
+"date": "2018-08-16",
+"title": "Worst floods in almost a century",
+"type": "crisis",
+"text": "More than 480 people died and about a million were moved from their homes.",
+"units": [
+"kerala"
+],
+"local": 1,
+"cites": [
+"w:2018 Kerala floods"
+]
+},
+{
 "id": "2018-09-06-section-377-read-down",
 "date": "2018-09-06",
 "title": "Section 377 read down",
@@ -2783,6 +6100,51 @@
 "units": [
 "kerala"
 ],
+"link": "movements/womens-movement",
+"cites": [
+"w:Entry of women to Sabarimala"
+]
+},
+{
+"id": "2018-12-13-fifteen-miners-trapped-at-ksan",
+"date": "2018-12-13",
+"title": "Fifteen miners trapped at Ksan",
+"type": "crisis",
+"text": "Water had flooded an illegal coal mine in the Jaintia Hills.",
+"units": [
+"meghalaya"
+],
+"local": 1,
+"link": "policies/environment-protection",
+"cites": [
+"w:2018 Meghalaya mining accident"
+]
+},
+{
+"id": "2018-12-supreme-court-lets-the-union-nominate-three-legislators",
+"date": "2018-12",
+"title": "Supreme Court lets the Union nominate three legislators",
+"type": "court",
+"text": "They can vote on budgets and no-confidence motions.",
+"units": [
+"puducherry"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"scc-puducherry-2018"
+]
+},
+{
+"id": "2019-01-02-two-women-enter-the-sabarimala-temple",
+"date": "2019-01-02",
+"title": "Two women enter the Sabarimala temple",
+"type": "society",
+"text": "They went in under police guard, three months after the Supreme Court opened the temple to women of all ages. Protests and a strike followed.",
+"units": [
+"kerala"
+],
+"local": 1,
 "link": "movements/womens-movement",
 "cites": [
 "w:Entry of women to Sabarimala"
@@ -2814,6 +6176,21 @@
 ]
 },
 {
+"id": "2019-03-17-manohar-parrikar-dies-in-office",
+"date": "2019-03-17",
+"title": "Manohar Parrikar dies in office",
+"type": "government",
+"text": "The Chief Minister, a former Defence Minister, had been under treatment for pancreatic cancer for a year.",
+"units": [
+"goa"
+],
+"local": 1,
+"link": "people/manohar-parrikar",
+"cites": [
+"w:Manohar Parrikar"
+]
+},
+{
 "id": "2019-05-23-national-democratic-alliance-re-elected",
 "date": "2019-05-23",
 "title": "National Democratic Alliance re-elected",
@@ -2822,6 +6199,49 @@
 "link": "elections/2019",
 "cites": [
 "w:2019 Indian general election"
+]
+},
+{
+"id": "2019-06-17-tabrez-ansari-beaten-by-a-mob",
+"date": "2019-06-17",
+"title": "Tabrez Ansari beaten by a mob",
+"type": "society",
+"text": "He was accused of stealing a motorcycle, tied up, beaten and made to say Hindu slogans. He died four days later.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"cites": [
+"w:Lynching of Tabrez Ansari"
+]
+},
+{
+"id": "2019-06-21-kaleshwaram-lift-irrigation-project-inaugurated",
+"date": "2019-06-21",
+"title": "Kaleshwaram lift irrigation project inaugurated",
+"type": "economy",
+"text": "It cost more than ₹80,000 crore. The sinking of a barrage pier later led to an inquiry.",
+"units": [
+"telangana"
+],
+"local": 1,
+"cites": [
+"w:Kaleshwaram Lift Irrigation Project"
+]
+},
+{
+"id": "2019-07-23-coalition-falls-after-its-legislators-resign",
+"date": "2019-07-23",
+"title": "Coalition falls after its legislators resign",
+"type": "government",
+"text": "H. D. Kumaraswamy lost the vote of confidence, and the BJP returned to office.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "history/anti-defection-law",
+"cites": [
+"w:2019 Karnataka political crisis"
 ]
 },
 {
@@ -2837,6 +6257,36 @@
 "link": "history/article-370",
 "cites": [
 "w:Revocation of the special status of Jammu and Kashmir"
+]
+},
+{
+"id": "2019-08-31-final-national-register-of-citizens-leaves-out-19-lakh-peopl",
+"date": "2019-08-31",
+"title": "Final National Register of Citizens leaves out 19 lakh people",
+"type": "law",
+"text": "The register was revised under the watch of the Supreme Court. Those left out may appeal to tribunals.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "history/citizenship-amendment",
+"cites": [
+"w:National Register of Citizens for Assam"
+]
+},
+{
+"id": "2019-10-31-ladakh-becomes-a-union-territory-without-an-assembly",
+"date": "2019-10-31",
+"title": "Ladakh becomes a union territory without an assembly",
+"type": "reorganisation",
+"text": "Many in Leh had asked for it. Some in Kargil opposed it.",
+"units": [
+"ladakh"
+],
+"local": 1,
+"link": "history/article-370",
+"cites": [
+"w:Jammu and Kashmir Reorganisation Act, 2019"
 ]
 },
 {
@@ -2865,6 +6315,67 @@
 ]
 },
 {
+"id": "2019-12-deaths-in-protests-against-the-citizenship-law",
+"date": "2019-12",
+"title": "Deaths in protests against the citizenship law",
+"type": "movement",
+"text": "The state told the High Court that 22 people had been killed and 883 arrested.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "history/citizenship-amendment",
+"cites": [
+"w:Citizenship Amendment Act protests"
+]
+},
+{
+"id": "2020-01-16-agreement-lets-displaced-brus-settle-in-tripura",
+"date": "2020-01-16",
+"title": "Agreement lets displaced Brus settle in Tripura",
+"type": "society",
+"text": "More than 30,000 people had fled Mizoram in 1997.",
+"units": [
+"mizoram",
+"tripura"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Reang"
+]
+},
+{
+"id": "2020-01-26-two-union-territories-are-joined",
+"date": "2020-01-26",
+"title": "Two union territories are joined",
+"type": "reorganisation",
+"text": "The Union said that it would save money and staff.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"w:Dadra and Nagar Haveli and Daman and Diu"
+]
+},
+{
+"id": "2020-01-27-third-bodo-accord-signed",
+"date": "2020-01-27",
+"title": "Third Bodo accord signed",
+"type": "reorganisation",
+"text": "All factions of the National Democratic Front of Bodoland agreed to lay down arms. The demand for a separate state was dropped.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:Bodoland Territorial Region"
+]
+},
+{
 "id": "2020-02-23-riots-in-north-east-delhi",
 "date": "2020-02-23",
 "title": "Riots in North East Delhi",
@@ -2876,6 +6387,21 @@
 "link": "history/citizenship-amendment",
 "cites": [
 "w:2020 Delhi riots"
+]
+},
+{
+"id": "2020-03-20-kamal-nath-resigns-after-22-legislators-leave-congress",
+"date": "2020-03-20",
+"title": "Kamal Nath resigns after 22 legislators leave Congress",
+"type": "government",
+"text": "They had followed Jyotiraditya Scindia, who joined the BJP.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"link": "history/anti-defection-law",
+"cites": [
+"w:2020 Madhya Pradesh political crisis"
 ]
 },
 {
@@ -2904,6 +6430,50 @@
 ]
 },
 {
+"id": "2020-07-14-sachin-pilot-s-revolt-against-ashok-gehlot",
+"date": "2020-07-14",
+"title": "Sachin Pilot’s revolt against Ashok Gehlot",
+"type": "party",
+"text": "Pilot had gone to Delhi with 18 other legislators. He lost his posts as Deputy Chief Minister and state party president, and later returned to the fold.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"link": "people/sachin-pilot",
+"cites": [
+"w:2020 Rajasthan political crisis"
+]
+},
+{
+"id": "2020-07-31-law-passed-for-three-capitals",
+"date": "2020-07-31",
+"title": "Law passed for three capitals",
+"type": "law",
+"text": "The government of Y. S. Jagan Mohan Reddy planned to move the executive to Visakhapatnam and the High Court to Kurnool. It withdrew the law in November 2021.",
+"units": [
+"andhra-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Andhra Pradesh Decentralisation and Inclusive Development of All Regions Act, 2020"
+]
+},
+{
+"id": "2020-09-14-dalit-woman-attacked-at-hathras",
+"date": "2020-09-14",
+"title": "Dalit woman attacked at Hathras",
+"type": "society",
+"text": "She died two weeks later in Delhi. The police cremated her at night without her family.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "policies/women-safety",
+"cites": [
+"w:2020 Hathras gang rape and murder"
+]
+},
+{
 "id": "2020-09-27-farm-laws-receive-assent",
 "date": "2020-09-27",
 "title": "Farm laws receive assent",
@@ -2920,6 +6490,99 @@
 ]
 },
 {
+"id": "2020-11-26-farmers-of-punjab-set-out-for-delhi",
+"date": "2020-11-26",
+"title": "Farmers of Punjab set out for Delhi",
+"type": "movement",
+"text": "They camped at the borders of the capital for a year until the three farm laws were withdrawn.",
+"units": [
+"punjab",
+"haryana",
+"delhi"
+],
+"local": 1,
+"link": "history/farm-laws",
+"cites": [
+"w:2020–2021 Indian farmers' protest"
+]
+},
+{
+"id": "2020-11-28-first-elections-to-district-councils",
+"date": "2020-11-28",
+"title": "First elections to district councils",
+"type": "election",
+"text": "They were the first polls in the new union territory.",
+"units": [
+"jammu-and-kashmir"
+],
+"local": 1,
+"link": "contemporary/jammu-and-kashmir",
+"cites": [
+"w:District Development Council",
+"w:Elections in Jammu and Kashmir"
+]
+},
+{
+"id": "2020-assembly-asks-for-a-separate-census-code-for-sarna",
+"date": "2020",
+"title": "Assembly asks for a separate census code for Sarna",
+"type": "society",
+"text": "The unanimous resolution wanted the Adivasi faith to be counted as a religion of its own.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"link": "ideologies/tribal-political-thought",
+"cites": [
+"w:Sarnaism"
+]
+},
+{
+"id": "2021-02-07-flood-in-chamoli",
+"date": "2021-02-07",
+"title": "Flood in Chamoli",
+"type": "crisis",
+"text": "An avalanche of rock and ice set it off. About 300 people were killed or went missing.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "policies/climate-policy",
+"cites": [
+"w:2021 Uttarakhand flood"
+]
+},
+{
+"id": "2021-02-22-member-of-parliament-mohan-delkar-dies-in-mumbai",
+"date": "2021-02-22",
+"title": "Member of Parliament Mohan Delkar dies in Mumbai",
+"type": "society",
+"text": "He had won the seat seven times. His wife, Kalaben Delkar, won the by-election.",
+"units": [
+"dadra-and-nagar-haveli-and-daman-and-diu"
+],
+"local": 1,
+"cites": [
+"w:Mohanbhai Sanjibhai Delkar",
+"w:Kalaben Delkar"
+]
+},
+{
+"id": "2021-04-03-twenty-two-security-men-killed-near-the-sukma-bijapur-border",
+"date": "2021-04-03",
+"title": "Twenty-two security men killed near the Sukma–Bijapur border",
+"type": "conflict",
+"text": "They were caught in an ambush during a search for Maoist leaders.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:2021 Sukma–Bijapur attack"
+]
+},
+{
 "id": "2021-04-second-wave-of-covid-19-overwhelms-hospitals",
 "date": "2021-04",
 "title": "Second wave of COVID-19 overwhelms hospitals",
@@ -2928,6 +6591,22 @@
 "link": "history/covid-19",
 "cites": [
 "w:COVID-19 pandemic in India"
+]
+},
+{
+"id": "2021-04-tipra-motha-wins-the-tribal-council",
+"date": "2021-04",
+"title": "Tipra Motha wins the tribal council",
+"type": "party",
+"text": "The new party of Pradyot Deb Barma asks for a separate state of Greater Tipraland.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "parties/tmp",
+"cites": [
+"w:2021 Tripura Tribal Areas Autonomous District Council election",
+"w:Tipra Motha Party"
 ]
 },
 {
@@ -2942,6 +6621,21 @@
 "link": "states/west-bengal",
 "cites": [
 "w:2021 West Bengal Legislative Assembly election"
+]
+},
+{
+"id": "2021-10-03-farmers-run-over-at-lakhimpur-kheri",
+"date": "2021-10-03",
+"title": "Farmers run over at Lakhimpur Kheri",
+"type": "conflict",
+"text": "Vehicles linked to the son of a Union minister drove into protesters. Eight people died, some of them killed by the crowd afterwards.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"link": "history/farm-laws",
+"cites": [
+"w:2021 Lakhimpur Kheri violence"
 ]
 },
 {
@@ -2961,6 +6655,69 @@
 ]
 },
 {
+"id": "2021-12-04-soldiers-kill-civilians-at-oting",
+"date": "2021-12-04",
+"title": "Soldiers kill civilians at Oting",
+"type": "conflict",
+"text": "Six miners were shot on their way home. Eight more civilians and a soldier died afterwards.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "policies/special-powers-act",
+"cites": [
+"w:2021 Nagaland killings"
+]
+},
+{
+"id": "2021-protest-against-the-administrator-s-draft-laws",
+"date": "2021",
+"title": "Protest against the Administrator’s draft laws",
+"type": "movement",
+"text": "Praful Khoda Patel’s proposals gave the administration wider powers over land and restricted beef, among other changes.",
+"units": [
+"lakshadweep"
+],
+"local": 1,
+"link": "constitution/union-territories",
+"cites": [
+"w:Save Lakshadweep campaign",
+"w:Praful Khoda Patel"
+]
+},
+{
+"id": "2022-02-05-order-on-uniforms-bars-the-hijab-in-some-colleges",
+"date": "2022-02-05",
+"title": "Order on uniforms bars the hijab in some colleges",
+"type": "court",
+"text": "The High Court upheld it in March 2022. Two judges of the Supreme Court then disagreed with each other, and a larger bench has yet to decide.",
+"units": [
+"karnataka"
+],
+"local": 1,
+"link": "ideologies/secularism",
+"cites": [
+"w:2022 Karnataka hijab row"
+]
+},
+{
+"id": "2022-04-01-punjab-s-assembly-asks-for-the-city",
+"date": "2022-04-01",
+"title": "Punjab’s assembly asks for the city",
+"type": "government",
+"text": "Haryana’s assembly answered with a claim of its own four days later.",
+"units": [
+"chandigarh",
+"punjab",
+"haryana"
+],
+"local": 1,
+"link": "centre-state/border-disputes",
+"cites": [
+"outlook-chandigarh-2022"
+]
+},
+{
 "id": "2022-06-14-agnipath-scheme-of-short-service-in-the-forces-announced",
 "date": "2022-06-14",
 "title": "Agnipath scheme of short service in the forces announced",
@@ -2969,6 +6726,35 @@
 "link": "policies/military-reform",
 "cites": [
 "w:Agnipath Scheme"
+]
+},
+{
+"id": "2022-06-21-eknath-shinde-leads-a-revolt-in-the-shiv-sena",
+"date": "2022-06-21",
+"title": "Eknath Shinde leads a revolt in the Shiv Sena",
+"type": "party",
+"text": "Uddhav Thackeray resigned on 29 June, before a vote of confidence. Shinde became Chief Minister the next day.",
+"units": [
+"maharashtra"
+],
+"local": 1,
+"link": "cases/subhash-desai",
+"cites": [
+"w:2022 Maharashtra political crisis"
+]
+},
+{
+"id": "2022-06-28-tailor-kanhaiya-lal-murdered-in-udaipur",
+"date": "2022-06-28",
+"title": "Tailor Kanhaiya Lal murdered in Udaipur",
+"type": "society",
+"text": "Two men filmed the killing. The tailor was said to have shared a post in support of remarks about the Prophet by a BJP spokesperson.",
+"units": [
+"rajasthan"
+],
+"local": 1,
+"cites": [
+"w:Murder of Kanhaiya Lal"
 ]
 },
 {
@@ -3008,6 +6794,79 @@
 ]
 },
 {
+"id": "2022-10-30-footbridge-at-morbi-collapses",
+"date": "2022-10-30",
+"title": "Footbridge at Morbi collapses",
+"type": "crisis",
+"text": "The collapse killed 141 people. The bridge had reopened four days earlier after repairs.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"cites": [
+"w:2022 Morbi bridge collapse"
+]
+},
+{
+"id": "2022-11-tribal-council-of-great-nicobar-withdraws-its-consent",
+"date": "2022-11",
+"title": "Tribal council of Great Nicobar withdraws its consent",
+"type": "movement",
+"text": "A port, an airport, a township and a power plant are planned on the island.",
+"units": [
+"andaman-and-nicobar-islands"
+],
+"local": 1,
+"link": "policies/forest-rights",
+"cites": [
+"outlook-nicobar-2026"
+]
+},
+{
+"id": "2022-12-09-indian-and-chinese-soldiers-clash-at-yangtse",
+"date": "2022-12-09",
+"title": "Indian and Chinese soldiers clash at Yangtse",
+"type": "conflict",
+"text": "Soldiers of both sides were injured near the Line of Actual Control in the Tawang sector.",
+"units": [
+"arunachal-pradesh"
+],
+"local": 1,
+"link": "contemporary/india-china-border",
+"cites": [
+"w:2022 Yangtse clash"
+]
+},
+{
+"id": "2023-01-joshimath-begins-to-be-evacuated",
+"date": "2023-01",
+"title": "Joshimath begins to be evacuated",
+"type": "crisis",
+"text": "The town is sinking. More than 700 buildings had cracks.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "policies/environment-protection",
+"cites": [
+"w:Joshimath"
+]
+},
+{
+"id": "2023-03-18-police-search-for-the-preacher-amritpal-singh",
+"date": "2023-03-18",
+"title": "Police search for the preacher Amritpal Singh",
+"type": "conflict",
+"text": "He was caught in April. He won the Khadoor Sahib seat in 2024 while in jail.",
+"units": [
+"punjab"
+],
+"local": 1,
+"cites": [
+"w:Amritpal Singh"
+]
+},
+{
 "id": "2023-03-23-rahul-gandhi-disqualified-from-the-lok-sabha",
 "date": "2023-03-23",
 "title": "Rahul Gandhi disqualified from the Lok Sabha",
@@ -3016,6 +6875,21 @@
 "link": "parliament/anti-defection",
 "cites": [
 "w:Rahul Gandhi"
+]
+},
+{
+"id": "2023-03-29-lok-sabha-restores-mohammed-faizal-s-seat",
+"date": "2023-03-29",
+"title": "Lok Sabha restores Mohammed Faizal’s seat",
+"type": "court",
+"text": "He had lost it in January after a conviction that the High Court then suspended.",
+"units": [
+"lakshadweep"
+],
+"local": 1,
+"link": "cases/lily-thomas",
+"cites": [
+"w:Mohammed Faizal Padippura"
 ]
 },
 {
@@ -3047,6 +6921,21 @@
 ]
 },
 {
+"id": "2023-06-02-three-trains-collide-near-balasore",
+"date": "2023-06-02",
+"title": "Three trains collide near Balasore",
+"type": "crisis",
+"text": "Nearly 300 people died.",
+"units": [
+"odisha"
+],
+"local": 1,
+"link": "policies/railways",
+"cites": [
+"w:2023 Odisha train collision"
+]
+},
+{
 "id": "2023-07-18-twenty-eight-parties-take-the-name-india",
 "date": "2023-07-18",
 "title": "Twenty-eight parties take the name INDIA",
@@ -3055,6 +6944,49 @@
 "link": "history/since-2014",
 "cites": [
 "w:Indian National Developmental Inclusive Alliance"
+]
+},
+{
+"id": "2023-07-31-communal-violence-in-nuh",
+"date": "2023-07-31",
+"title": "Communal violence in Nuh",
+"type": "conflict",
+"text": "Clashes began when a procession of the Vishva Hindu Parishad was attacked and spread to Gurugram. Seven people died.",
+"units": [
+"haryana"
+],
+"local": 1,
+"cites": [
+"w:2023 Haryana riots"
+]
+},
+{
+"id": "2023-07-floods-and-landslides-after-heavy-rain",
+"date": "2023-07",
+"title": "Floods and landslides after heavy rain",
+"type": "crisis",
+"text": "Rain in July and again in August killed scores of people. The Chief Minister put the losses of the year at ₹10,000 crore.",
+"units": [
+"himachal-pradesh"
+],
+"local": 1,
+"cites": [
+"w:2023 North India floods"
+]
+},
+{
+"id": "2023-08-law-gives-the-union-the-last-word-on-civil-servants",
+"date": "2023-08",
+"title": "Law gives the Union the last word on civil servants",
+"type": "law",
+"text": "It undid a Supreme Court judgment of May in favour of the elected government.",
+"units": [
+"delhi"
+],
+"local": 1,
+"link": "cases/delhi-services",
+"cites": [
+"w:Government of National Capital Territory of Delhi (Amendment) Act, 2023"
 ]
 },
 {
@@ -3083,6 +7015,36 @@
 ]
 },
 {
+"id": "2023-10-02-results-of-the-state-s-caste-survey-published",
+"date": "2023-10-02",
+"title": "Results of the state’s caste survey published",
+"type": "society",
+"text": "Backward and extremely backward classes came to 63 per cent of the people.",
+"units": [
+"bihar"
+],
+"local": 1,
+"link": "contemporary/caste-census",
+"cites": [
+"w:2022 Bihar Caste-Based Survey"
+]
+},
+{
+"id": "2023-10-04-flood-from-a-glacial-lake-destroys-the-teesta-iii-dam",
+"date": "2023-10-04",
+"title": "Flood from a glacial lake destroys the Teesta III dam",
+"type": "crisis",
+"text": "The South Lhonak lake burst its banks after heavy rain. The dam was gone in minutes.",
+"units": [
+"sikkim"
+],
+"local": 1,
+"link": "policies/climate-policy",
+"cites": [
+"w:2023 Sikkim flash floods"
+]
+},
+{
 "id": "2023-12-11-supreme-court-upholds-the-end-of-article-370-s-special-statu",
 "date": "2023-12-11",
 "title": "Supreme Court upholds the end of Article 370’s special status",
@@ -3095,6 +7057,51 @@
 "link": "cases/article-370-verdict",
 "cites": [
 "w:Article 370 of the Constitution of India"
+]
+},
+{
+"id": "2023-12-29-ulfa-s-pro-talks-faction-signs-a-peace-agreement",
+"date": "2023-12-29",
+"title": "ULFA’s pro-talks faction signs a peace agreement",
+"type": "conflict",
+"text": "The faction agreed to disband. Paresh Baruah’s faction stayed out.",
+"units": [
+"assam"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"w:United Liberation Front of Asom"
+]
+},
+{
+"id": "2023-monthly-payments-to-women-begin-under-ladli-behna",
+"date": "2023",
+"title": "Monthly payments to women begin under Ladli Behna",
+"type": "economy",
+"text": "The scheme was widely credited with helping the BJP to win the election at the end of the year.",
+"units": [
+"madhya-pradesh"
+],
+"local": 1,
+"cites": [
+"w:Ladli Laxmi Yojana",
+"w:Shivraj Singh Chouhan"
+]
+},
+{
+"id": "2024-01-08-supreme-court-sends-the-convicts-in-the-bilkis-bano-case-bac",
+"date": "2024-01-08",
+"title": "Supreme Court sends the convicts in the Bilkis Bano case back to prison",
+"type": "court",
+"text": "It held that Gujarat had no power to release the eleven men in August 2022.",
+"units": [
+"gujarat"
+],
+"local": 1,
+"link": "history/gujarat-2002",
+"cites": [
+"w:Bilkis Bano case"
 ]
 },
 {
@@ -3112,6 +7119,36 @@
 ]
 },
 {
+"id": "2024-01-31-hemant-soren-resigns-and-is-arrested",
+"date": "2024-01-31",
+"title": "Hemant Soren resigns and is arrested",
+"type": "government",
+"text": "The Enforcement Directorate accused him in a land case, which he denied. Champai Soren took over. The High Court gave Hemant Soren bail in June and he returned as Chief Minister.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"link": "contemporary/arrested-ministers-bill",
+"cites": [
+"w:Hemant Soren"
+]
+},
+{
+"id": "2024-02-07-assembly-passes-a-uniform-civil-code",
+"date": "2024-02-07",
+"title": "Assembly passes a uniform civil code",
+"type": "law",
+"text": "It covers marriage, divorce, inheritance and live-in relationships, and leaves out the Scheduled Tribes.",
+"units": [
+"uttarakhand"
+],
+"local": 1,
+"link": "policies/uniform-civil-code",
+"cites": [
+"w:Uniform Civil Code of Uttarakhand Act, 2024"
+]
+},
+{
 "id": "2024-02-15-electoral-bonds-struck-down",
 "date": "2024-02-15",
 "title": "Electoral bonds struck down",
@@ -3123,6 +7160,36 @@
 ]
 },
 {
+"id": "2024-02-20-supreme-court-overturns-the-mayor-s-election",
+"date": "2024-02-20",
+"title": "Supreme Court overturns the mayor’s election",
+"type": "court",
+"text": "The officer in charge had spoiled eight ballots on purpose. The Aam Aadmi Party’s candidate was declared elected.",
+"units": [
+"chandigarh"
+],
+"local": 1,
+"link": "constitution/local-government",
+"cites": [
+"sco-chandigarh-2024"
+]
+},
+{
+"id": "2024-02-six-congress-legislators-vote-for-the-bjp-s-rajya-sabha-cand",
+"date": "2024-02",
+"title": "Six Congress legislators vote for the BJP’s Rajya Sabha candidate",
+"type": "party",
+"text": "They also stayed away from the vote on the budget. The Speaker disqualified the six, and the government survived.",
+"units": [
+"himachal-pradesh"
+],
+"local": 1,
+"link": "history/anti-defection-law",
+"cites": [
+"scc-hp-2024"
+]
+},
+{
 "id": "2024-03-11-rules-for-the-citizenship-law-notified",
 "date": "2024-03-11",
 "title": "Rules for the citizenship law notified",
@@ -3131,6 +7198,36 @@
 "link": "history/citizenship-amendment",
 "cites": [
 "w:Citizenship (Amendment) Act, 2019"
+]
+},
+{
+"id": "2024-03-21-chief-minister-arvind-kejriwal-arrested",
+"date": "2024-03-21",
+"title": "Chief Minister Arvind Kejriwal arrested",
+"type": "court",
+"text": "He was the first Chief Minister to be arrested in office. He denied taking bribes for the city’s liquor policy. A court discharged him in February 2026.",
+"units": [
+"delhi"
+],
+"local": 1,
+"link": "contemporary/arrested-ministers-bill",
+"cites": [
+"w:Arvind Kejriwal"
+]
+},
+{
+"id": "2024-03-tipra-motha-signs-an-agreement-and-joins-the-government",
+"date": "2024-03",
+"title": "Tipra Motha signs an agreement and joins the government",
+"type": "reorganisation",
+"text": "The Union, the state and the party agreed on talks about the land, language and rights of indigenous people.",
+"units": [
+"tripura"
+],
+"local": 1,
+"link": "parties/tmp",
+"cites": [
+"w:Tipra Motha Party"
 ]
 },
 {
@@ -3159,6 +7256,20 @@
 ]
 },
 {
+"id": "2024-07-30-landslides-in-wayanad",
+"date": "2024-07-30",
+"title": "Landslides in Wayanad",
+"type": "crisis",
+"text": "Whole villages were destroyed. It was the deadliest landslide in the history of the state.",
+"units": [
+"kerala"
+],
+"local": 1,
+"cites": [
+"w:2024 Wayanad landslides"
+]
+},
+{
 "id": "2024-08-01-states-allowed-to-sub-classify-scheduled-castes",
 "date": "2024-08-01",
 "title": "States allowed to sub-classify Scheduled Castes",
@@ -3173,6 +7284,49 @@
 ]
 },
 {
+"id": "2024-08-09-doctor-raped-and-murdered-at-r-g-kar-hospital",
+"date": "2024-08-09",
+"title": "Doctor raped and murdered at R. G. Kar hospital",
+"type": "society",
+"text": "Junior doctors went on strike for 42 days and protests spread across the country.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "policies/women-safety",
+"cites": [
+"w:2024 Kolkata rape and murder"
+]
+},
+{
+"id": "2024-09-13-port-blair-renamed-sri-vijaya-puram",
+"date": "2024-09-13",
+"title": "Port Blair renamed Sri Vijaya Puram",
+"type": "society",
+"text": "The old name came from Archibald Blair, a naval officer who set up a base there in 1789.",
+"units": [
+"andaman-and-nicobar-islands"
+],
+"local": 1,
+"cites": [
+"w:Port Blair"
+]
+},
+{
+"id": "2024-11-24-violence-during-a-court-s-survey-of-a-mosque-at-sambhal",
+"date": "2024-11-24",
+"title": "Violence during a court’s survey of a mosque at Sambhal",
+"type": "conflict",
+"text": "The survey followed a claim that the mosque stood on the site of a temple.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:2024 Sambhal violence"
+]
+},
+{
 "id": "2024-12-17-simultaneous-elections-bill-introduced",
 "date": "2024-12-17",
 "title": "Simultaneous elections bill introduced",
@@ -3181,6 +7335,20 @@
 "link": "contemporary/simultaneous-elections",
 "cites": [
 "w:One Nation, One Election"
+]
+},
+{
+"id": "2025-01-29-crowd-crush-at-the-kumbh-mela-in-prayagraj",
+"date": "2025-01-29",
+"title": "Crowd crush at the Kumbh Mela in Prayagraj",
+"type": "crisis",
+"text": "At least 30 people were killed by the official count.",
+"units": [
+"uttar-pradesh"
+],
+"local": 1,
+"cites": [
+"w:2025 Prayag Maha Kumbh Mela crowd crush"
 ]
 },
 {
@@ -3237,6 +7405,37 @@
 ]
 },
 {
+"id": "2025-04-supreme-court-cancels-about-25-700-school-appointments",
+"date": "2025-04",
+"title": "Supreme Court cancels about 25,700 school appointments",
+"type": "court",
+"text": "It found that fraud had corrupted the selection. A former education minister, Partha Chatterjee, had been arrested in the case in 2022.",
+"units": [
+"west-bengal"
+],
+"local": 1,
+"link": "parties/aitc",
+"cites": [
+"newsonair-wbssc-2025",
+"w:2022 West Bengal School Service Commission recruitment scam"
+]
+},
+{
+"id": "2025-05-21-head-of-the-maoist-party-killed-in-abujhmarh",
+"date": "2025-05-21",
+"title": "Head of the Maoist party killed in Abujhmarh",
+"type": "conflict",
+"text": "Nambala Keshava Rao, known as Basavaraju, had led the Communist Party of India (Maoist) since 2018.",
+"units": [
+"chhattisgarh"
+],
+"local": 1,
+"link": "movements/naxalism",
+"cites": [
+"w:Nambala Keshava Rao"
+]
+},
+{
 "id": "2025-07-21-vice-president-jagdeep-dhankhar-resigns",
 "date": "2025-07-21",
 "title": "Vice-President Jagdeep Dhankhar resigns",
@@ -3248,6 +7447,51 @@
 "link": "people/jagdeep-dhankhar",
 "cites": [
 "w:Jagdeep Dhankhar"
+]
+},
+{
+"id": "2025-08-04-shibu-soren-dies",
+"date": "2025-08-04",
+"title": "Shibu Soren dies",
+"type": "government",
+"text": "The founder of the Jharkhand Mukti Morcha had been Chief Minister three times.",
+"units": [
+"jharkhand"
+],
+"local": 1,
+"link": "people/shibu-soren",
+"cites": [
+"w:Shibu Soren"
+]
+},
+{
+"id": "2025-09-24-police-fire-on-protesters-in-leh",
+"date": "2025-09-24",
+"title": "Police fire on protesters in Leh",
+"type": "movement",
+"text": "Four people were killed. They wanted statehood and protection for land and jobs under the Sixth Schedule.",
+"units": [
+"ladakh"
+],
+"local": 1,
+"link": "contemporary/ladakh",
+"cites": [
+"bs-ladakh-2025"
+]
+},
+{
+"id": "2025-11-10-car-explodes-near-the-red-fort",
+"date": "2025-11-10",
+"title": "Car explodes near the Red Fort",
+"type": "conflict",
+"text": "At least 15 people were killed.",
+"units": [
+"delhi"
+],
+"local": 1,
+"link": "policies/anti-terror-law",
+"cites": [
+"w:2025 Delhi car explosion"
 ]
 },
 {
@@ -3304,6 +7548,21 @@
 "link": "history/manipur-violence",
 "cites": [
 "w:2026 in India"
+]
+},
+{
+"id": "2026-02-05-agreement-on-a-territorial-authority-for-the-eastern-distric",
+"date": "2026-02-05",
+"title": "Agreement on a territorial authority for the eastern districts",
+"type": "reorganisation",
+"text": "The Frontier Nagaland Territorial Authority will have powers over 46 subjects.",
+"units": [
+"nagaland"
+],
+"local": 1,
+"link": "movements/peace-accords",
+"cites": [
+"morung-fnta-2026"
 ]
 },
 {

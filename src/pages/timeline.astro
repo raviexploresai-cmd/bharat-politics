@@ -38,13 +38,13 @@ const types = Object.entries(TYPE_LABEL).filter(([t]) => national.some((e) => e.
   const home = list.innerHTML;
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const day = (d: string) => { const [, m, dd] = d.split('-').map(Number); return m ? `${dd ? dd + ' ' : ''}${MONTHS[m - 1]}` : ''; };
-  type Row = [string, string, string, string, string, number];
+  type Row = [string, string, string, string, string, number, [string, string][]?];
   const cls = (sel: string) => list.querySelector(sel)?.getAttributeNames().find((a) => a.startsWith('data-astro-cid')) ?? '';
   const cid = cls('.evl');
   function draw(rows: Row[]) {
     const ys = [...new Set(rows.map((r) => r[0].slice(0, 4)))];
     const c = cid ? ` ${cid}` : '';
-    list.innerHTML = `<div class="evl"${c}><ol class="years"${c}>${ys.map((y) => `<li class="yr" id="y${y}"${c}><p class="year y"${c}>${y}</p><ul${c}>${rows.filter((r) => r[0].startsWith(y)).map((r) => `<li class="${r[5] ? 'auto' : ''}" data-t="${r[2]}"${c}><p class="d label"${c}>${day(r[0])}</p><div${c}><p class="t"${c}>${r[4] ? `<a href="${esc(r[4])}"${c}>${esc(r[1])}</a>` : esc(r[1])}</p>${r[3] ? `<p class="x"${c}>${esc(r[3])}</p>` : ''}</div><span class="ty label"${c}>${TYPES[r[2]] ?? ''}</span></li>`).join('')}</ul></li>`).join('')}</ol></div>`;
+    list.innerHTML = `<div class="evl"${c}><ol class="years"${c}>${ys.map((y) => `<li class="yr" id="y${y}"${c}><p class="year y"${c}>${y}</p><ul${c}>${rows.filter((r) => r[0].startsWith(y)).map((r) => `<li class="${r[5] ? 'auto' : ''}" data-t="${r[2]}"${c}><p class="d label"${c}>${day(r[0])}</p><div${c}><p class="t"${c}>${r[4] ? `<a href="${esc(r[4])}"${c}>${esc(r[1])}</a>` : esc(r[1])}</p>${r[3] ? `<p class="x"${c}>${esc(r[3])}${(r[6] ?? []).map((x, i, a) => `<a class="s label" href="${esc(x[0])}" title="Source: ${esc(x[1])}"${c}>Source${a.length > 1 ? ` ${i + 1}` : ''}</a>`).join('')}</p>` : ''}</div><span class="ty label"${c}>${TYPES[r[2]] ?? ''}</span></li>`).join('')}</ul></li>`).join('')}</ol></div>`;
   }
   function filter() {
     const q = Q.value.trim().toLowerCase(), t = TYPES[T.value];

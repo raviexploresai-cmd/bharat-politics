@@ -35,7 +35,7 @@ for f in sorted(glob.glob(ROOT + '/data/curated/events/*.tsv')):
         if units: e['units'] = units
         if 'state' in os.path.basename(f): e['local'] = 1
         if r['link']: e['link'] = r['link']
-        e['cites'] = [r['src'] if r['src'] in KNOWN or re.match(r'(w|s|eci)[-:]', r['src']) else 'w:' + r['src']]
+        e['cites'] = [x if x in KNOWN or re.match(r'(w|s|eci)[-:]', x) else 'w:' + x for x in (y.strip() for y in r['src'].split(';')) if x]
         out.append(e)
 out.sort(key=lambda e: (e['date'].ljust(10, '~'), e['title']))
 json.dump(out, open(ROOT + '/src/data/events.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)

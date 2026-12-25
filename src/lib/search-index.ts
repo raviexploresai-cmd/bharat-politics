@@ -8,7 +8,7 @@ import { aeHref, aeLabel, leader } from './ae';
 import { chiefAfter } from './states';
 import { fmtDate, geLabel, ordinal, yearOf } from './format';
 import { headline } from './people';
-import { national, TYPE_LABEL } from './events';
+import { events, national, TYPE_LABEL } from './events';
 import { registry } from './links';
 import { photos } from './archive';
 import { primeMinisters } from './ge';
@@ -123,6 +123,10 @@ export async function searchRows(): Promise<Row[]> {
     add(`${ruleName(r)} in ${nameOn(r.unit, r.start)}, ${a === b ? a : `${a}–${String(b).slice(2)}`}`, `/centre-state/presidents-rule/#${r.id}`, bit('centre'), 'Article 356', cut(r.reason), 2, [`/states/${r.unit}/`, '/centre-state/centre-and-states-in-emergencies/']);
   }
   for (const e of national) add(e.title, `/timeline/#${e.id}`, bit('event'), '', `${fmtDate(e.date)}. ${TYPE_LABEL[e.type]}`, 3, e.link && reg.get(e.link) ? [reg.get(e.link)!.href] : []);
+  for (const e of events.filter((x) => x.local && x.units?.length)) {
+    const u = e.units![0];
+    add(e.title, `/states/${u}/#${e.id}`, bit('event'), '', `${nameOn(u, e.date.length === 10 ? e.date : `${e.date.slice(0, 4)}-12-31`)}, ${fmtDate(e.date)}. ${TYPE_LABEL[e.type]}`, 2.5, [`/states/${u}/`, ...(e.link && reg.get(e.link) ? [reg.get(e.link)!.href] : [])]);
+  }
   for (let y = 1947; y <= yearOf(TODAY); y++) {
     const n = national.filter((e) => e.date.startsWith(String(y))).length;
     const pms = [...new Set(terms('prime-minister').filter((t) => yearOf(t.start) <= y && yearOf(t.end ?? TODAY) >= y).map((t) => t.person))];

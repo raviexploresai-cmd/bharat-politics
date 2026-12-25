@@ -10,7 +10,7 @@ verified: "2026-12-24"
 
 ## How the territory took shape
 
-France kept five trading towns in India until the 1950s. Chandernagore in Bengal voted to join India in 1949 and became part of West Bengal. Pondicherry, Karaikal, Mahé and Yanam followed later: their elected representatives voted for a merger at Kizhur in October 1954, and India took over the administration on 1 November 1954 [@w:French India; @w:Puducherry; @w:Chandannagar]. The treaty of cession was ratified in 1962, and the settlements became a Union Territory from 1 July 1963 [@w:Treaty establishing De Jure Cession of French Establishments in India; @w:Puducherry (union territory)].
+France kept five trading towns in India until the 1950s. Chandernagore in Bengal voted to join India in 1949 and became part of West Bengal. Pondicherry, Karaikal, Mahé and Yanam followed later: their elected representatives voted for a merger on 18 October 1954, and India took over the administration on 1 November [@w:Municipal administration in French India; @w:French India; @w:Chandannagar]. The treaty of cession was ratified in 1962, and the settlements became a Union Territory from 1 July 1963 [@w:Treaty establishing De Jure Cession of French Establishments in India; @w:Puducherry (union territory)].
 
 The pieces are far apart. Puducherry and Karaikal lie inside Tamil Nadu, Mahé inside Keralam and Yanam inside Andhra Pradesh, which is why the territory has several official languages. The name changed from Pondicherry to Puducherry in 2006 [@w:Puducherry (union territory)].
 

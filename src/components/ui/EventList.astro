@@ -22,7 +22,7 @@ const day = (d: string) => (d.length > 4 ? fmtDate(d).replace(/ \d{4}$/, '') : '
           {list.map((e) => { const h = href(e); return (
             <li class:list={[{ auto: e.auto }]} id={e.auto ? undefined : e.id}>
               <p class="d label">{day(e.date)}</p>
-              <div><p class="t">{h ? <a href={h}>{e.title}</a> : e.title}</p>{e.text && <p class="x">{e.text}{e.cites?.map((c) => <a class="s label" href={source(c).url} title={`Source: ${source(c).title}, ${source(c).publisher ?? ''}`}>Source</a>)}</p>}</div>
+              <div><p class="t">{h ? <a href={h}>{e.title}</a> : e.title}</p>{e.text && <p class="x">{e.text}{e.cites?.map((c, i, all) => <a class="s label" href={source(c).url} title={`Source: ${source(c).title}, ${source(c).publisher ?? ''}`}>Source{all.length > 1 ? ` ${i + 1}` : ''}</a>)}</p>}</div>
               <span class="ty label">{TYPE_LABEL[e.type]}</span>
             </li>); })}
         </ul>
