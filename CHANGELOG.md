@@ -11,7 +11,7 @@ First public release.
 * 18 general elections and 426 State elections, with maps from 1977.
 * Portals and written histories for 36 States and Union Territories; data for 18 former units.
 * 2,029 terms of office, 135 spells of central rule, 134 coalitions, 556 dated events.
-* 224 party pages and 1,335 pages of people. 203 of them have a written biography: every Prime Minister, President, Vice President and Speaker, 43 other national figures and the main leaders of every large State.
+* 224 party pages and 1,335 pages of people. 293 of them have a written biography: every Prime Minister, Deputy Prime Minister, President, Vice President and Speaker; every Home, Finance, External Affairs and Defence Minister; every Leader of the Opposition in either House; every Chief Minister now in office, and everyone who led a State or territory for five and a half years or more.
 * 33 constitutional topics, 107 amendments, 44 judgments, 11 pages on Parliament.
 * 61 articles on national history, 58 on policies, 25 on movements, 18 on ideologies, 13 on Centre–State relations and 19 on developments since 2024.
 * 26 documents and 872 pictures with their licences.

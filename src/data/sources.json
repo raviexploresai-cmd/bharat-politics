@@ -5244,6 +5244,17 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "gulfnews-shinde-2003",
+"kind": "news",
+"title": "January 18, 2003: Shinde becomes first Dalit CM of Maharashtra",
+"author": "Abdul Kareem",
+"publisher": "Gulf News",
+"date": "2018-11-05",
+"url": "https://gulfnews.com/today-history/january-18-2003-shinde-becomes-first-dalit-cm-of-maharashtra-1.2158784",
+"accessed": "2026-12-25",
+"note": "From the newspaper's archive"
+},
+{
 "id": "hansindia-ncp-2026",
 "kind": "news",
 "title": "Supriya Sule's merger 'full stop' leaves two NCP factions to fight separate battles",
@@ -5987,6 +5998,17 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-hooda-2026",
+"kind": "news",
+"title": "Supreme Court Issues Notice On CBI Challenge To HC's Clean Chit To Bhupinder Hooda & AJL In Panchkula Land Allotment Case",
+"author": "Gursimran Kaur Bakshi",
+"publisher": "LiveLaw",
+"date": "2026-05-05",
+"url": "https://www.livelaw.in/amp/top-stories/supreme-court-issues-notice-on-cbi-challenge-to-hcs-clean-chit-to-bhupinder-hooda-ajl-in-panchkula-land-allotment-case-532851",
+"accessed": "2026-12-25",
+"note": "High Court order of 25 February 2026; Supreme Court notice of 4 May 2026."
+},
+{
 "id": "livelaw-jk-2025",
 "kind": "news",
 "title": "“Jammu & Kashmir has progressed, people are happy”: Union tells Supreme Court, gets 4 weeks to respond to plea for statehood",
@@ -6067,6 +6089,17 @@
 "date": "1990",
 "url": "https://eparlib.sansad.in/bitstream/123456789/58682/1/Eminent_Parliamentarians_Series_Ram_Manohar_Lohia.pdf",
 "accessed": "2026-12-25"
+},
+{
+"id": "ls-nnc-ban-1972",
+"kind": "official",
+"title": "Statement on the Naga National Council and the suspension of operations in Nagaland, 1 September 1972",
+"author": "K. C. Pant",
+"publisher": "Lok Sabha Secretariat",
+"date": "1972-09-01",
+"url": "https://eparlib.nic.in/bitstream/123456789/855898/1/05_V_01-09-1972_p123_p124_PII.pdf",
+"accessed": "2026-12-25",
+"note": "Statement to the Lok Sabha by the Minister of State for Home Affairs."
 },
 {
 "id": "ls-pondicherry-1991",
@@ -7134,6 +7167,17 @@
 "date": "2021-10-02",
 "url": "https://www.tribuneindia.com/news/nation/ec-freezes-ljp-poll-symbol-till-dispute-between-chirag-paswan-pashupati-paras-factions-is-settled-319226",
 "accessed": "2026-12-24"
+},
+{
+"id": "tribune-manesar-2026",
+"kind": "news",
+"title": "What is Manesar land scam and why CBI court has decided to start trial in case",
+"author": "Bhartesh Singh Thakur",
+"publisher": "The Tribune",
+"date": "2026-01-04",
+"url": "https://www.tribuneindia.com/news/haryana/what-is-manesar-land-scam-and-why-cbi-court-has-decided-to-start-trial-in-case/",
+"accessed": "2026-12-25",
+"note": "Charges framed against others on 2 January 2026; proceedings against Bhupinder Singh Hooda stayed by the Supreme Court on 17 November 2025."
 },
 {
 "id": "tribune-uc-waste",
@@ -8657,6 +8701,15 @@
 "note": "Revision 1342016341 of 2026-03-06."
 },
 {
+"id": "w:2013 Kerala solar panel scam",
+"kind": "encyclopedia",
+"title": "2013 Kerala solar panel scam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2013_Kerala_solar_panel_scam&oldid=1348263233",
+"accessed": "2026-12-24",
+"note": "Revision 1348263233 of 2026-04-11."
+},
+{
 "id": "w:2013 Muzaffarnagar riots",
 "kind": "encyclopedia",
 "title": "2013 Muzaffarnagar riots",
@@ -9170,6 +9223,15 @@
 "note": "Revision 1353584079 of 2026-05-11."
 },
 {
+"id": "w:2019 Union budget of India",
+"kind": "encyclopedia",
+"title": "2019 Union budget of India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2019_Union_budget_of_India&oldid=1238263330",
+"accessed": "2026-12-24",
+"note": "Revision 1238263330 of 2024-08-03."
+},
+{
 "id": "w:2019–2024 Amaravati protests",
 "kind": "encyclopedia",
 "title": "2019–2024 Amaravati protests",
@@ -9411,6 +9473,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2022_Himachal_Pradesh_Legislative_Assembly_election&oldid=1343611250",
 "accessed": "2026-12-24",
 "note": "Revision 1343611250 of 2026-03-15."
+},
+{
+"id": "w:2022 Indian presidential election",
+"kind": "encyclopedia",
+"title": "2022 Indian presidential election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2022_Indian_presidential_election&oldid=1343445984",
+"accessed": "2026-12-24",
+"note": "Revision 1343445984 of 2026-03-14."
 },
 {
 "id": "w:2022 Indian vice presidential election",
@@ -11310,6 +11381,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Anupriya_Patel&oldid=1349778191",
 "accessed": "2026-12-24",
 "note": "Revision 1349778191 of 2026-04-18."
+},
+{
+"id": "w:Anurag Thakur",
+"kind": "encyclopedia",
+"title": "Anurag Thakur",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Anurag_Thakur&oldid=1352157374",
+"accessed": "2026-12-24",
+"note": "Revision 1352157374 of 2026-05-02."
 },
 {
 "id": "w:Anushilan Samiti",
@@ -21005,6 +21085,15 @@
 "note": "Revision 1312415812 of 2025-09-20."
 },
 {
+"id": "w:Khunti Lok Sabha constituency",
+"kind": "encyclopedia",
+"title": "Khunti Lok Sabha constituency",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Khunti_Lok_Sabha_constituency&oldid=1349879422",
+"accessed": "2026-12-24",
+"note": "Revision 1349879422 of 2026-04-19."
+},
+{
 "id": "w:Khurshed Alam Khan",
 "kind": "encyclopedia",
 "title": "Khurshed Alam Khan",
@@ -27827,6 +27916,15 @@
 "note": "Revision 1348286796 of 2026-04-11."
 },
 {
+"id": "w:Raja Man Singh (politician)",
+"kind": "encyclopedia",
+"title": "Raja Man Singh (politician)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raja_Man_Singh_%28politician%29&oldid=1337544823",
+"accessed": "2026-12-24",
+"note": "Revision 1337544823 of 2026-02-10."
+},
+{
 "id": "w:Rajan case",
 "kind": "encyclopedia",
 "title": "Rajan case",
@@ -33135,6 +33233,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Veerappa_Moily&oldid=1349569875",
 "accessed": "2026-12-24",
 "note": "Revision 1349569875 of 2026-04-17."
+},
+{
+"id": "w:Veerappan",
+"kind": "encyclopedia",
+"title": "Veerappan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Veerappan&oldid=1349567038",
+"accessed": "2026-12-24",
+"note": "Revision 1349567038 of 2026-04-17."
 },
 {
 "id": "w:Veerendra Patil",

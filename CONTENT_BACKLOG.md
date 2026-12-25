@@ -10,7 +10,7 @@ What to write, collect or check next, most useful first. Each item says what is 
 
 ## 2. People
 
-* **Biographies.** The pages with a written life are counted in [README.md](README.md). Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Order: remaining Chief Ministers of large States who served five years or more, then all others, then Union ministers, Chief Justices and Chief Election Commissioners.
+* **Biographies.** 293 are written. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: 238 Chief Ministers, all of whom held the post for less than five and a half years; 52 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
 * **Portraits.** 806 of 1,335 people have a freely licensed photograph.
 * Comptrollers and Auditors General, Union ministers outside the four main ministries, and State ministers.
 * Rajpramukhs and Chief Commissioners of the units that ended by 1956.
