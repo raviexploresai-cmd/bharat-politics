@@ -24,6 +24,8 @@ Prashant Kishor worked on the campaigns of Narendra Modi in 2014, Nitish Kumar i
 
 It fought 238 of 243 seats in November 2025 and won none, with 3.4 per cent of the vote. Kishor himself did not stand [@w:2025 Bihar Legislative Assembly election; @w:Jan Suraaj Party].
 
+In August 2026 he stood at a by-election at Bankipur in Patna and won by 19,324 votes. The BJP had held the seat since 1995. He became the party’s first member of the Assembly [@newsfirst-bankipur-2026].
+
 ## How the party describes itself
 
 [[position]] It says that it follows Gandhi's ideas and wants voters to judge parties on schooling, health and jobs, and not on caste [@w:Jan Suraaj Party; @w:Prashant Kishor].

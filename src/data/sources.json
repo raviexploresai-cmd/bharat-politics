@@ -175,6 +175,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bb-azam-pan-2026",
+"kind": "news",
+"title": "Supreme Court refuses to stay Azam Khan’s conviction in dual PAN card case",
+"author": "Ritwik Choudhury",
+"publisher": "Bar & Bench",
+"date": "2026-12-16",
+"url": "https://www.barandbench.com/amp/story/news/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case",
+"accessed": "2026-12-25"
+},
+{
 "id": "bb-faizal-2023",
 "kind": "news",
 "title": "Supreme Court stays conviction of Lakshadweep MP PP Mohammed Faizal",
@@ -373,6 +383,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bs-sujata-2026",
+"kind": "news",
+"title": "Sujata joins BJD as Naveen reasserts leadership amid succession buzz",
+"author": "Hemant Kumar Rout",
+"publisher": "Business Standard",
+"date": "2026-06-25",
+"url": "https://www.business-standard.com/politics/sujata-joins-bjd-as-naveen-reasserts-leadership-amid-succession-buzz-126062501211_1.html",
+"accessed": "2026-12-25"
+},
+{
 "id": "bs-tamang-2019",
 "kind": "news",
 "title": "EC cuts Sikkim CM’s disqualification period by 5 years, paves way to contest assembly polls",
@@ -418,6 +438,15 @@
 "date": "2024-08-20",
 "url": "https://www.businesstoday.in/amp/india/story/upsc-cancels-lateral-entry-for-45-posts-of-level-of-joint-secretary-director-deputy-secretary-442221-2024-08-20",
 "accessed": "2026-12-24"
+},
+{
+"id": "bt-sad-bjp-2026",
+"kind": "news",
+"title": "Punjab elections 2027: BJP, Akali Dal revive alliance after six years, SAD to be the senior partner",
+"publisher": "Business Today",
+"date": "2026-11-24",
+"url": "https://www.businesstoday.in/india/story/punjab-elections-2027-bjp-akali-dal-revive-alliance-after-six-years-sad-to-be-the-senior-partner-569223-2026-11-24",
+"accessed": "2026-12-25"
 },
 {
 "id": "bt-tax-history",
@@ -553,6 +582,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "dh-jayant-2024",
+"kind": "news",
+"title": "Bharat Ratna for Charan Singh paved way for decision to join NDA: RLD chief Jayant Chaudhary",
+"author": "DHNS",
+"publisher": "Deccan Herald",
+"date": "2024-02-12",
+"url": "https://deccanherald.com/india/bharat-ratna-for-charan-singh-paved-way-for-decision-to-join-nda-rld-chief-jayant-chaudhary-2891313",
+"accessed": "2026-12-25"
+},
+{
 "id": "dh-khandu-cbi-2026",
 "kind": "news",
 "title": "Supreme Court orders CBI probe into allegations against Arunachal CM Pema Khandu over allotment of public contracts to his kin",
@@ -569,6 +608,16 @@
 "publisher": "Deccan Herald",
 "date": "2010-11-10",
 "url": "https://www.deccanherald.com/national/maharashtra-cms-have-rarely-lasted-full-term-107436.html",
+"accessed": "2026-12-25"
+},
+{
+"id": "dh-mevani-2023",
+"kind": "news",
+"title": "Gujarat court acquits Jignesh Mevani, six others in 2016 unlawful assembly, rioting case",
+"author": "PTI",
+"publisher": "Deccan Herald",
+"date": "2023-11-28",
+"url": "https://www.deccanherald.com/amp/story/india%2Fgujarat%2Fgujarat-court-acquits-jignesh-mevani-six-others-in-2016-unlawful-assembly-rioting-case-2788054",
 "accessed": "2026-12-25"
 },
 {
@@ -5277,6 +5326,26 @@
 "note": "Pages 826–832"
 },
 {
+"id": "fpj-abhishek-2026",
+"kind": "news",
+"title": "Abhishek Banerjee under siege: How agencies and internal rebels cornered TMC heir",
+"author": "Simantik Dowerah",
+"publisher": "Free Press Journal",
+"date": "2026-06-04",
+"url": "https://www.freepressjournal.in/india/abhishek-banerjee-under-siege-how-agencies-and-internal-rebels-cornered-tmc-heir",
+"accessed": "2026-12-25"
+},
+{
+"id": "fpj-azam-2026",
+"kind": "news",
+"title": "SP leader Azam Khan walks out of Dasna jail after Allahabad HC relief",
+"author": "Vinay Mishra",
+"publisher": "Free Press Journal",
+"date": "2026-11-18",
+"url": "https://www.freepressjournal.in/india/up-sp-leader-azam-khan-walks-out-of-dasna-jail-after-allahabad-hc-relief-video",
+"accessed": "2026-12-25"
+},
+{
 "id": "fpj-bap-2025",
 "kind": "news",
 "title": "Rajasthan: BAP Accorded State-Level Party Status, Becomes Third-Largest In Legislative Assembly With 1 MP And 4 MLAs",
@@ -5284,6 +5353,16 @@
 "publisher": "Free Press Journal",
 "date": "2025-01-13",
 "url": "https://www.freepressjournal.in/india/rajasthan-bap-accorded-state-level-party-status-becomes-third-largest-in-legislative-assembly-with-1-mp-and-4-mlas",
+"accessed": "2026-12-25"
+},
+{
+"id": "fpj-tejashwi-2026",
+"kind": "news",
+"title": "Bihar: Tejashwi Yadav appointed RJD’s national working president",
+"author": "Vinay Mishra",
+"publisher": "Free Press Journal",
+"date": "2026-01-25",
+"url": "https://www.freepressjournal.in/india/bihar-tejashwi-yadav-appointed-rjds-national-working-president",
 "accessed": "2026-12-25"
 },
 {
@@ -6152,6 +6231,33 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-abhishek-2026",
+"kind": "news",
+"title": "“Enough is enough”: Calcutta High Court grants interim relief to Abhishek Banerjee",
+"publisher": "LiveLaw",
+"date": "2026-09-07",
+"url": "https://www.livelaw.in/high-court/calcutta-high-court/enough-is-enough-calcutta-high-court-grants-interim-relief-to-abhishek-banerjee-mulls-restraining-future-firs-without-courts-leave-548866",
+"accessed": "2026-12-25"
+},
+{
+"id": "livelaw-abhishek-contempt-2026",
+"kind": "news",
+"title": "Calcutta High Court initiates suo motu criminal contempt against Abhishek Banerjee over remarks blaming judiciary after convoy attack",
+"publisher": "LiveLaw",
+"date": "2026-12-14",
+"url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-initiates-suo-motu-criminal-contempt-against-abhishek-banerjee-over-remarks-blaming-judiciary-after-convoy-attack-562405",
+"accessed": "2026-12-25"
+},
+{
+"id": "livelaw-azam-2023",
+"kind": "news",
+"title": "UP court acquits SP leader Azam Khan in 2019 hate speech case which led to his disqualification as an MLA",
+"publisher": "LiveLaw",
+"date": "2023-05-24",
+"url": "https://www.livelaw.in/news-updates/up-court-acquits-sp-leader-azam-khan-2019-hate-speech-case-disqualification-mla-229394",
+"accessed": "2026-12-25"
+},
+{
 "id": "livelaw-cg58",
 "kind": "news",
 "title": "Supreme Court stays HC order striking down Chhattisgarh law providing 58% reservation in jobs and admissions",
@@ -6218,6 +6324,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-mevani-2022",
+"kind": "news",
+"title": "Assam court grants bail to Jignesh Mevani in policewoman assault case",
+"author": "Sparsh Upadhyay",
+"publisher": "LiveLaw",
+"date": "2022-04-29",
+"url": "https://www.livelaw.in/top-stories/assam-court-grants-bail-to-jignesh-mevani-in-policewoman-assault-case-197897",
+"accessed": "2026-12-25"
+},
+{
 "id": "livelaw-patkar-2025",
 "kind": "news",
 "title": "Supreme Court affirms Medha Patkar's conviction in Delhi LG VK Saxena's defamation case; sets aside penalty",
@@ -6280,6 +6396,16 @@
 "date": "2026-09-23",
 "url": "https://www.livelaw.in/top-stories/speaker-expected-to-expediously-decide-disqualification-petitions-against-trinamool-rebel-mps-supreme-court-551401",
 "accessed": "2026-12-24"
+},
+{
+"id": "lokmat-tejashwi-2026",
+"kind": "news",
+"title": "Tejashwi Yadav pleads innocence, opts to face trial in land-for-jobs case",
+"author": "IANS",
+"publisher": "Lokmat Times",
+"date": "2026-02-09",
+"url": "https://www.lokmattimes.com/national/tejashwi-yadav-pleads-innocence-opts-to-face-trial-in-land-for-jobs-case/amp",
+"accessed": "2026-12-25"
 },
 {
 "id": "ls-lohia-1990",
@@ -6369,6 +6495,15 @@
 "url": "https://www.independent.org/tir/2024-fall/toward-a-free-economy/",
 "accessed": "2026-12-25",
 "note": "Review of a book published by Princeton University Press in 2023"
+},
+{
+"id": "newsfirst-bankipur-2026",
+"kind": "news",
+"title": "India’s best-known poll strategist Prashant Kishor makes stellar electoral debut, wins BJP’s stronghold Bankipur",
+"publisher": "News 1st (Sri Lanka)",
+"date": "2026-08-05",
+"url": "https://english.newsfirst.lk/2026/08/05/india-s-best-known-poll-strategist-prashant-kishor-makes-stellar-electoral-debut-wins-bjp-s-stronghold-bankipur",
+"accessed": "2026-12-25"
 },
 {
 "id": "newslaundry-132",
@@ -6508,6 +6643,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-land-jobs-2026",
+"kind": "news",
+"title": "Delhi court frames charges against RJD president Lalu Prasad Yadav and his family members in railways land-for-jobs corruption case",
+"publisher": "Akashvani News",
+"date": "2026-01-09",
+"url": "https://www.newsonair.gov.in/delhi-court-frames-charges-against-rjd-president-lalu-prasad-yadav-and-his-family-members-in-railways-land-for-jobs-corruption-case",
+"accessed": "2026-12-25"
+},
+{
 "id": "newsonair-mdmk-2026",
 "kind": "news",
 "title": "Tamil Nadu: MDMK ends nine-year alliance with DMK",
@@ -6524,6 +6668,15 @@
 "date": "2025-06-30",
 "url": "https://www.newsonair.gov.in/maharashtra-govt-withdraws-its-3-language-policy-for-schools",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsonair-mukul-2026",
+"kind": "news",
+"title": "Supreme Court stays Calcutta High Court order disqualifying Mukul Roy as West Bengal MLA",
+"publisher": "Akashvani News",
+"date": "2026-01-16",
+"url": "https://www.newsonair.gov.in/supreme-court-stays-calcutta-high-court-order-disqualifying-mukul-roy-as-west-bengal-mla",
+"accessed": "2026-12-25"
 },
 {
 "id": "newsonair-nagaland-2024",
@@ -6633,6 +6786,16 @@
 "date": "2026-07-25",
 "url": "https://www.onmanorama.com/news/india/2026/07/25/union-education-minister-dharmendra-pradhan-resigns-cjp-student-protests-live.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "open-azad-2026",
+"kind": "news",
+"title": "UP elections 2027: Owaisi picks Chandrashekhar Azad as CM face. Whose votes are in play?",
+"author": "Open Bureau",
+"publisher": "Open",
+"date": "2026-11-12",
+"url": "https://openthemagazine.com/politics/up-elections-2027-owaisi-picks-chandrashekhar-azad-as-cm-face-whose-votes-are-in-play",
+"accessed": "2026-12-25"
 },
 {
 "id": "open-census-2026",
@@ -6813,6 +6976,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "outlook-stokes-2024",
+"kind": "news",
+"title": "At 97, Vidya Stokes is unstoppable",
+"author": "Ashwani Sharma",
+"publisher": "Outlook",
+"date": "2024-03-08",
+"url": "https://outlookindia.com/national/at-97-vidya-stokes-is-unstoppable",
+"accessed": "2026-12-25"
+},
+{
 "id": "outlook-sunetra-2026",
 "kind": "news",
 "title": "Sunetra Pawar sworn in as Maharashtra Deputy CM: what is the future of NCP factions?",
@@ -6904,6 +7077,16 @@
 "date": "2026-07-27",
 "url": "https://thepienews.com/india-reforms-exams-after-protests-force-ministers-resignation/",
 "accessed": "2026-12-24"
+},
+{
+"id": "pioneer-hardik-2026",
+"kind": "news",
+"title": "Surat court allows withdrawal of 2018 case against Hardik Patel",
+"author": "Pioneer News Service",
+"publisher": "The Pioneer",
+"date": "2026-06-24",
+"url": "https://dailypioneer.com/law-justice/surat-court-allows-withdrawal-of-2018-case-against-hardik-patel",
+"accessed": "2026-12-25"
 },
 {
 "id": "pioneer-xi-2026",
@@ -7182,6 +7365,26 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "siasat-amarsingh-2013",
+"kind": "news",
+"title": "Amar Singh, three BJP MPs discharged in cash-for-vote case",
+"author": "IANS",
+"publisher": "The Siasat Daily",
+"date": "2013-11-22",
+"url": "https://archive.siasat.com/news/amar-singh-three-bjp-mps-discharged-cash-vote-case-506050",
+"accessed": "2026-12-25"
+},
+{
+"id": "siasat-azam-2026",
+"kind": "news",
+"title": "SC stays Azam Khan’s conviction, HC gives bail in ED case",
+"author": "PTI",
+"publisher": "The Siasat Daily",
+"date": "2026-11-17",
+"url": "https://www.siasat.com/sc-stays-azam-khans-conviction-hc-gives-bail-in-ed-case-3579899/",
+"accessed": "2026-12-25"
+},
+{
 "id": "siasat-bteam",
 "kind": "news",
 "title": "Asaduddin Owaisi blames Congress for Partition, rejects “B team” charge",
@@ -7426,6 +7629,16 @@
 "note": "Interview"
 },
 {
+"id": "theweek-pilot-2026",
+"kind": "news",
+"title": "What Sachin Pilot’s Punjab posting says about Gehlot’s Congress, Rajasthan",
+"author": "Badar Bashir",
+"publisher": "The Week",
+"date": "2026-09-09",
+"url": "https://www.theweek.in/news/india/2026/09/09/what-sachin-pilots-punjab-posting-says-about-gehlots-congress-rajasthan.html",
+"accessed": "2026-12-25"
+},
+{
 "id": "theweek-puducherry-2021",
 "kind": "magazine",
 "title": "Explained: Puducherry, the territory of coalitions and President's Rule",
@@ -7586,6 +7799,26 @@
 "note": "Charges framed against others on 2 January 2026; proceedings against Bhupinder Singh Hooda stayed by the Supreme Court on 17 November 2025."
 },
 {
+"id": "tribune-sidhu-2026",
+"kind": "news",
+"title": "Navjot Kaur Sidhu joins Bharatiya Rashtrawadi Party, says husband keeping away from politics",
+"author": "Rajmeet Singh",
+"publisher": "The Tribune",
+"date": "2026-04-08",
+"url": "https://www.tribuneindia.com/news/punjab/navjot-kaur-sidhu-joins-bharatiya-rashtrawadi-party-says-husband-keeping-away-from-politics/amp/",
+"accessed": "2026-12-25"
+},
+{
+"id": "tribune-sukhbir-2025",
+"kind": "news",
+"title": "Months after Takht rebuke, Sukhbir back at SAD helm",
+"author": "Neeraj Bagga",
+"publisher": "The Tribune",
+"date": "2025-04-13",
+"url": "https://www.tribuneindia.com/news/punjab/months-after-takht-rebuke-sukhbir-back-at-sad-helm",
+"accessed": "2026-12-25"
+},
+{
 "id": "tribune-uc-waste",
 "kind": "news",
 "title": "All 337 tonnes of waste of Union Carbide factory burnt to ashes at disposal unit in MP",
@@ -7646,6 +7879,16 @@
 "publisher": "Telangana Today",
 "date": "2024-07-23",
 "url": "https://telanganatoday.com/telangana-hc-discontent-over-progress-of-y-s-jagans-disproportionate-assets-case",
+"accessed": "2026-12-25"
+},
+{
+"id": "ummid-azam-2026",
+"kind": "news",
+"title": "“My only crime is…”: Azam Khan said this after released on bail",
+"author": "ummid.com News Network",
+"publisher": "ummid.com",
+"date": "2026-11-19",
+"url": "https://ummid.com/news/2026/11/18/my-only-crime-is-azam-khan-said-this-after-released-on-bail.html",
 "accessed": "2026-12-25"
 },
 {
@@ -9883,6 +10126,15 @@
 "note": "Revision 1340791223 of 2026-02-27."
 },
 {
+"id": "w:2017 Rajya Sabha elections",
+"kind": "encyclopedia",
+"title": "2017 Rajya Sabha elections",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2017_Rajya_Sabha_elections&oldid=1347298949",
+"accessed": "2026-12-24",
+"note": "Revision 1347298949 of 2026-04-05."
+},
+{
 "id": "w:2017 Tamil Nadu farmers' protest",
 "kind": "encyclopedia",
 "title": "2017 Tamil Nadu farmers' protest",
@@ -10034,6 +10286,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2019_Balakot_airstrike&oldid=1346843569",
 "accessed": "2026-12-24",
 "note": "Revision 1346843569 of 2026-04-03."
+},
+{
+"id": "w:2019 Haryana Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "2019 Haryana Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2019_Haryana_Legislative_Assembly_election&oldid=1351619905",
+"accessed": "2026-12-24",
+"note": "Revision 1351619905 of 2026-04-29."
 },
 {
 "id": "w:2019 Indian general election",
