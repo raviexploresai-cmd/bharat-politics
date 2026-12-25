@@ -165,6 +165,25 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bb-2g-2024",
+"kind": "news",
+"title": "2G spectrum case: Six years later, Delhi High Court admits CBI appeal against acquittal of A Raja",
+"author": "Prashant Jha",
+"publisher": "Bar & Bench",
+"date": "2024-03-22",
+"url": "https://www.barandbench.com/news/2g-spectrum-case-six-years-later-delhi-high-court-admits-cbi-appeal-acquittal-a-raja",
+"accessed": "2026-12-25"
+},
+{
+"id": "bb-faizal-2023",
+"kind": "news",
+"title": "Supreme Court stays conviction of Lakshadweep MP PP Mohammed Faizal",
+"publisher": "Bar & Bench",
+"date": "2023-10-09",
+"url": "https://www.barandbench.com/amp/story/news/supreme-court-stays-conviction-lakshadweep-mp-pp-mohammed-faizal",
+"accessed": "2026-12-25"
+},
+{
 "id": "bhattacharyya-command-2026",
 "kind": "analysis",
 "title": "Towards a Command Society in West Bengal",
@@ -800,6 +819,15 @@
 "publisher": "DT Next",
 "date": "2024-05-11",
 "url": "https://www.dtnext.in/news/national/our-hindutva-lights-stoves-in-houses-but-bjps-hindutva-burns-houses-uddhav-thackeray-784190",
+"accessed": "2026-12-25"
+},
+{
+"id": "dtnext-ramadoss-2026",
+"kind": "news",
+"title": "TN election results 2026: Ramadoss–Sasi tie-up draws blank, signals waning clout",
+"publisher": "DT Next",
+"date": "2026-05-05",
+"url": "https://www.dtnext.in/news/politics/tn-election-results-2026-ramadoss-sasi-tie-up-draws-blank-signals-waning-clout",
 "accessed": "2026-12-25"
 },
 {
@@ -6133,6 +6161,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-delkar-2025",
+"kind": "news",
+"title": "Supreme Court upholds quashing of FIR against Dadra & Nagar Haveli administrator and officials over suicide of MP Mohanbhai Delkar",
+"publisher": "LiveLaw",
+"date": "2025-08-18",
+"url": "https://www.livelaw.in/top-stories/supreme-court-upholds-quashing-of-fir-against-dadra-nagar-haveli-administrator-officials-over-suicide-of-mp-mohanbhai-delkar-301136",
+"accessed": "2026-12-25"
+},
+{
 "id": "livelaw-excise-2026",
 "kind": "news",
 "title": "Delhi High Court gives Arvind Kejriwal, Manish Sisodia last chance to reply to CBI plea against discharge",
@@ -6469,6 +6506,15 @@
 "date": "2026-02-09",
 "url": "https://www.newsonair.gov.in/narendra-jadhav-committee-presents-three-language-policy-for-schools-in-maharashtra",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsonair-mdmk-2026",
+"kind": "news",
+"title": "Tamil Nadu: MDMK ends nine-year alliance with DMK",
+"publisher": "Akashvani News",
+"date": "2026-06-27",
+"url": "https://newsonair.gov.in/tamil-nadu-mdmk-ends-nine-year-alliance-with-dmk/",
+"accessed": "2026-12-25"
 },
 {
 "id": "newsonair-mh-language",
@@ -7145,6 +7191,25 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "siasat-kavitha-2026",
+"kind": "news",
+"title": "In 2026, two new political parties took birth in Telugu states",
+"author": "IANS",
+"publisher": "The Siasat Daily",
+"date": "2026-12-23",
+"url": "https://www.siasat.com/in-2026-two-new-political-parties-took-birth-in-telugu-states-3606802/",
+"accessed": "2026-12-25"
+},
+{
+"id": "siasat-ktr-2026",
+"kind": "news",
+"title": "KTR files discharge petition in Formula E race case",
+"publisher": "The Siasat Daily",
+"date": "2026-10-12",
+"url": "https://www.siasat.com/ktr-files-discharge-petition-in-formula-e-race-case-3556895/",
+"accessed": "2026-12-25"
+},
+{
 "id": "siasat-speaker-1954",
 "kind": "news",
 "title": "1954 Speaker removal debate: Nehru said Congress MPs not bound by whip",
@@ -7445,6 +7510,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "tnm-udhayanidhi-2023",
+"kind": "news",
+"title": "Udhayanidhi Stalin’s comments on Sanatana Dharma stoke huge row",
+"author": "TNM Staff",
+"publisher": "The News Minute",
+"date": "2023-09-03",
+"url": "https://www.thenewsminute.com/tamil-nadu/udhayanidhi-stalin-s-comments-sanatana-dharma-stoke-huge-row-181835",
+"accessed": "2026-12-25"
+},
+{
 "id": "tnm-vck-cabinet-2026",
 "kind": "news",
 "title": "VCK's Vanni Arasu, IUML's Shahjahan join Tamil Nadu cabinet",
@@ -7554,6 +7629,15 @@
 "date": "2026-06-26",
 "url": "https://telanganatoday.com/ecs-electoral-roll-revision-drives-10-per-cent-voter-base-reduction-across-states",
 "accessed": "2026-12-24"
+},
+{
+"id": "tt-udhayanidhi-2026",
+"kind": "news",
+"title": "Udhayanidhi repeats “abolish Sanatana Dharma” remark in Assembly",
+"publisher": "Telangana Today",
+"date": "2026-05-12",
+"url": "https://telanganatoday.com/udhayanidhi-repeats-abolish-sanatana-dharma-remark-in-assembly",
+"accessed": "2026-12-25"
 },
 {
 "id": "ttoday-jagan-2024",
@@ -27455,6 +27539,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Panchayati_raj_in_India&oldid=1353145863",
 "accessed": "2026-12-24",
 "note": "Revision 1353145863 of 2026-05-08."
+},
+{
+"id": "w:Pankaja Munde",
+"kind": "encyclopedia",
+"title": "Pankaja Munde",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Pankaja_Munde&oldid=1346312412",
+"accessed": "2026-12-24",
+"note": "Revision 1346312412 of 2026-03-31."
 },
 {
 "id": "w:Paravoor T. K. Narayana Pillai",

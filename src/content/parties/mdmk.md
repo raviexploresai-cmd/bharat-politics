@@ -9,7 +9,7 @@ founders: [vaiko]
 leaders: [vaiko]
 headquarters: "Thayagam, Egmore, Chennai"
 eci: "Registered party"
-alliances: "Varying; with the DMK from 2017"
+alliances: "Varying; with the DMK from 2017 to June 2026"
 status: "registered"
 family: "dravidian"
 order: 57
@@ -40,4 +40,4 @@ It stayed out of the Assembly election of 2011 after a dispute over seats. It le
 
 ## Where it stands
 
-It won one Lok Sabha seat in 2024 [@india-election-data].
+It won one Lok Sabha seat in 2024 and two Assembly seats in 2026, as an ally of the DMK and, in 2026, on its symbol [@india-election-data; @w:Marumalarchi Dravida Munnetra Kazhagam]. On 27 June 2026 it left that alliance, after nine years [@newsonair-mdmk-2026].

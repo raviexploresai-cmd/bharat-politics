@@ -41,7 +41,7 @@ On 5 October 2022 it took the name Bharat Rashtra Samithi to seek a national rol
 
 ## Disputes
 
-[[allegation]] The Kaleshwaram irrigation project is under inquiry over its cost and the sinking of a barrage pier. Rao's daughter K. Kavitha was arrested in March 2024 in the Delhi liquor case and later given bail. The party suspended her in September 2025, after she had accused relatives of corruption [@w:Kaleshwaram Lift Irrigation Project; @w:K. Kavitha].
+[[allegation]] The Kaleshwaram irrigation project is under inquiry over its cost and the sinking of a barrage pier. Rao's daughter K. Kavitha was arrested in March 2024 in the Delhi liquor case and later given bail. The party suspended her in September 2025, after she had accused relatives of corruption [@w:Kaleshwaram Lift Irrigation Project; @w:K. Kavitha]. She started a party of her own in April 2026 [@siasat-kavitha-2026]. [[court]] A Delhi court discharged her and the other accused in February 2026, and the investigators have appealed [@w:2022 Delhi liquor policy case].
 
 ## Where it stands
 
