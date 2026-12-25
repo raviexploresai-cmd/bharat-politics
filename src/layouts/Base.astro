@@ -2,9 +2,11 @@
 import '@/styles/global.css';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
+import { kindOf } from '@/lib/kinds';
 
-interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; jsonld?: Record<string, unknown> | Record<string, unknown>[]; noindex?: boolean; kind?: string; aliases?: string[]; weight?: number }
+interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; jsonld?: Record<string, unknown> | Record<string, unknown>[]; noindex?: boolean; kind?: string | string[]; aliases?: string[]; weight?: number }
 const { title, description, image = '/img/og.png', type = 'article', jsonld, noindex, kind, aliases = [], weight } = Astro.props;
+const kinds = [kind ?? []].flat().map(kindOf);
 const home = Astro.url.pathname === '/';
 const full = home ? 'Bharat Politics: The Complete Political History of India' : `${title} | Bharat Politics`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -41,7 +43,7 @@ const ld = [
     <a class="skip" href="#main">Skip to content</a>
     <Header />
     <main id="main" data-pagefind-body={noindex ? undefined : ''} data-pagefind-weight={weight}>
-      {kind && <span hidden data-pagefind-filter="type">{kind}</span>}
+      {kinds.map((k) => <span hidden data-pagefind-filter="type">{k}</span>)}
       {aliases.length > 0 && <span hidden data-pagefind-weight="8">{aliases.join(', ')}</span>}
       <slot />
     </main>

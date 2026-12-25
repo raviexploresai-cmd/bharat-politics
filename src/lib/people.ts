@@ -23,11 +23,13 @@ export function headline(id: string, max = 3): string {
   if (!termsOf(id).length) return person(id).known ?? person(id).desc ?? '';
   const by = new Map<string, Term[]>();
   for (const t of [...termsOf(id)].sort((a, b) => rank(a) - rank(b) || a.start.localeCompare(b.start))) {
-    const k = t.unit ? `${OFFICE[t.office]} of ${unit(t.unit).name}` : OFFICE[t.office];
+    const k = t.office + (t.unit ?? '');
     by.set(k, [...(by.get(k) ?? []), t]);
   }
-  return [...by].slice(0, max).map(([k, ts]) => `${k} (${years(ts)})`).join('; ');
+  // A state is given the name it had when the last of the terms ended: Madras State for Kamaraj, Kerala for Namboodiripad.
+  return [...by.values()].slice(0, max).map((ts) => { const t = ts.at(-1)!; return `${OFFICE[t.office]}${t.unit ? ` of ${nameOn(t.unit, t.end ? dayBefore(t.end) : TODAY)}` : ''} (${years(ts)})`; }).join('; ');
 }
+const dayBefore = (d: string) => { const x = new Date(`${d.padEnd(10, '-01')}T00:00:00Z`); x.setUTCDate(x.getUTCDate() - 1); return x.toISOString().slice(0, 10); };
 function years(ts: Term[]): string {
   const out: [number, number | null][] = [];
   for (const t of ts) {

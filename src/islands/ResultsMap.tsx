@@ -21,6 +21,11 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
   const [hot, setHot] = useState<{ i: number; x: number; y: number }>();
   const box = useRef<HTMLDivElement>(null);
 
+  useEffect(() => {
+    const n = data?.acs ? Number(new URLSearchParams(location.search).get('seat')) : 0;
+    const s = n ? data!.acs!.find((x) => x.n === n) : undefined;
+    if (s?.g != null) setOn(s.g);
+  }, [data]);
   useEffect(() => { if (data?.map) Promise.all(data.map.map(loadLayer)).then(setShapes).catch(() => setShapes([])); }, [data]);
   const north = !!data?.map && (data.pcs ? !state || state === 'jammu-and-kashmir' || state === 'ladakh' : unit === 'jammu-and-kashmir');
   useEffect(() => { if (north) loadLayer('administered').then(setAdm, () => {}); }, [north]);

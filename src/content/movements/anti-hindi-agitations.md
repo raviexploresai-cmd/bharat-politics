@@ -4,7 +4,7 @@ summary: "Tamils protested against Hindi in 1937 and again in 1965, when about s
 type: "Dravidian"
 start: "1937-08-11"
 region: "Tamil Nadu"
-people: [periyar-e-v-ramasamy, c-n-annadurai, m-bhaktavatsalam, lal-bahadur-shastri, c-rajagopalachari]
+people: [periyar, c-n-annadurai, m-bhaktavatsalam, lal-bahadur-shastri, c-rajagopalachari]
 units: [tamil-nadu]
 related: [constitution/official-languages, movements/dravidian-movement, history/fourth-general-elections-1967, contemporary/language-policy]
 order: 3

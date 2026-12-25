@@ -14904,8 +14904,8 @@
 "National Democratic Alliance (since 2014) Janata Dal (United) (2014–2026)"
 ]
 },
-"sukumar-sen-civil-servant": {
-"id": "sukumar-sen-civil-servant",
+"sukumar-sen": {
+"id": "sukumar-sen",
 "name": "Sukumar Sen",
 "article": "Sukumar Sen (civil servant)",
 "url": "https://en.wikipedia.org/wiki/Sukumar_Sen_(civil_servant)",
@@ -15202,8 +15202,8 @@
 "birthPlace": "Chandausi, Uttar Pradesh, India",
 "edu": "IIT Roorkee (B-Tech), DAV College, Dehradun (LLB)"
 },
-"rajiv-kumar-civil-servant": {
-"id": "rajiv-kumar-civil-servant",
+"rajiv-kumar": {
+"id": "rajiv-kumar",
 "name": "Rajiv Kumar",
 "article": "Rajiv Kumar (civil servant)",
 "url": "https://en.wikipedia.org/wiki/Rajiv_Kumar_(civil_servant)",
@@ -18024,8 +18024,8 @@
 "Communist Party of India (before 1964)"
 ]
 },
-"periyar-e-v-ramasamy": {
-"id": "periyar-e-v-ramasamy",
+"periyar": {
+"id": "periyar",
 "name": "E. V. Ramasamy (Periyar)",
 "known": "Founder of the Self-Respect Movement and the Dravidar Kazhagam",
 "article": "Periyar",
@@ -18078,24 +18078,6 @@
 "edu": "University of Madras University of Edinburgh Jawaharlal Nehru University",
 "partyText": [
 "Communist Party of India (Marxist)"
-]
-},
-"priyanka-gandhi-vadra": {
-"id": "priyanka-gandhi-vadra",
-"name": "Priyanka Gandhi Vadra",
-"known": "Congress general secretary and MP for Wayanad",
-"article": "Priyanka Gandhi",
-"url": "https://en.wikipedia.org/wiki/Priyanka_Gandhi",
-"rev": 1349786022,
-"qid": "Q607685",
-"asof": "2026-04-18",
-"desc": "Indian politician (born 1972)",
-"image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Priyanka_Gandhi_Vadra_%287%29.jpg",
-"born": "1972-01-12",
-"birthPlace": "New Delhi, Delhi, India",
-"edu": "University of Delhi (B.A, M.A)",
-"partyText": [
-"Indian National Congress"
 ]
 },
 "r-s-sarkaria": {
@@ -18367,21 +18349,6 @@
 "birthPlace": "Manju Tea Estate, Mirik, Darjeeling, British India",
 "died": "2015-01-29",
 "deathPlace": "New Delhi"
-},
-"sukumar-sen": {
-"id": "sukumar-sen",
-"name": "Sukumar Sen",
-"known": "First Chief Election Commissioner",
-"article": "Sukumar Sen (civil servant)",
-"url": "https://en.wikipedia.org/wiki/Sukumar_Sen_(civil_servant)",
-"rev": 1351808389,
-"qid": "Q7635916",
-"asof": "2026-04-30",
-"desc": "Indian civil servant",
-"born": "1898-01-02",
-"died": "1963-05-13",
-"edu": "Presidency College, Calcutta University of London",
-"awards": "Padma Bhushan"
 },
 "sunderlal-bahuguna": {
 "id": "sunderlal-bahuguna",
@@ -18663,25 +18630,6 @@
 "deathPlace": "Guntur, Andhra Pradesh, India",
 "edu": "Oxford University"
 },
-"puchalapalli-sundarayya": {
-"id": "puchalapalli-sundarayya",
-"name": "Puchalapalli Sundarayya",
-"known": "Communist leader of the Telangana armed struggle and first general secretary of the CPI(M)",
-"article": "Puchalapalli Sundarayya",
-"url": "https://en.wikipedia.org/wiki/Puchalapalli_Sundarayya",
-"rev": 1349202785,
-"qid": "Q1846150",
-"asof": "2026-04-16",
-"desc": "Indian politician (1913–1985)",
-"image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sundaraiah-Puchalapalli.jpg",
-"born": "1913-05-01",
-"birthPlace": "Nellore, Madras Presidency, British India (now Andhra Pradesh, India",
-"died": "1985-05-19",
-"partyText": [
-"Communist Party of India (Marxist) (1964-1978)",
-"Communist Party of India (before 1964)"
-]
-},
 "konda-laxman-bapuji": {
 "id": "konda-laxman-bapuji",
 "name": "Konda Laxman Bapuji",
@@ -18751,27 +18699,6 @@
 "awards": "Padma Vibhushan (1992)",
 "partyText": [
 "Communist Party of India"
-]
-},
-"periyar": {
-"id": "periyar",
-"name": "Periyar",
-"known": "Founder of the Dravidar Kazhagam and the Self-Respect Movement",
-"article": "Periyar",
-"url": "https://en.wikipedia.org/wiki/Periyar",
-"rev": 1353683404,
-"qid": "Q737280",
-"asof": "2026-05-11",
-"desc": "Indian social activist and politician (1879–1973)",
-"image": "https://upload.wikimedia.org/wikipedia/commons/7/78/C._N._Annadurai_and_E._V._Ramasami_%28cropped%29.JPG",
-"born": "1879-09-17",
-"birthPlace": "Erode, Coimbatore District, Madras Presidency, British India",
-"died": "1973-12-24",
-"deathPlace": "Vellore, Tamil Nadu, India",
-"partyText": [
-"Dravidar Kazhagam (from 1944)",
-"Indian National Congress (1919–1925)",
-"Justice Party (1925–1944)"
 ]
 },
 "m-p-sivagnanam": {

@@ -1,0 +1,76 @@
+---
+import Base from '@/layouts/Base.astro';
+import Crumbs from '@/components/ui/Crumbs.astro';
+import { groups, about } from '@/lib/nav';
+---
+<Base title="Search" description="Search leaders, Chief Ministers, states, parties, elections, constituencies, laws, judgments, movements and years in the political history of India." type="website" noindex>
+  <header class="top">
+    <div class="wrap">
+      <Crumbs items={[{ title: 'Search' }]} />
+      <h1>Search</h1>
+      <form class="bigq" role="search" action="/search/" method="get" id="sf">
+        <label class="sr" for="q">Search the site</label>
+        <input id="q" type="search" name="q" placeholder="A leader, state, party, year, law or seat" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <p class="hint">Initials and other spellings work: MGR, Vajpai, Choudhary, Orissa. So do years, article numbers and amendments.</p>
+    </div>
+  </header>
+  <div class="wrap body">
+    <noscript><p class="nojs">Search needs JavaScript. Every page can also be reached from the lists below, and the <a href="/people/">people</a>, <a href="/parties/">parties</a> and <a href="/timeline/">timeline</a> pages can be searched with your browser's own find command.</p></noscript>
+    <div id="chips" class="chips" role="group" aria-label="Show only" hidden></div>
+    <p id="said" class="said" role="status"></p>
+    <div class="cols" id="cols" hidden>
+      <div class="main">
+        <section id="names" hidden><h2>Pages and names</h2><ul class="hits" id="hits"></ul><button class="btn ghost" id="more" type="button" hidden>Show more</button></section>
+        <section id="full" hidden><h2>In the text of the pages</h2><ol class="texts" id="texts"></ol><p class="label" id="fsaid" role="status"></p><button class="btn ghost" id="fmore" type="button" hidden>Show more</button></section>
+      </div>
+      <aside id="rel" hidden><h2>Related</h2><p class="label" id="relto"></p><ul class="hits" id="rels"></ul></aside>
+    </div>
+    <div id="start">
+      <section class="tries"><h2>Try one of these</h2>
+        <ul>{[['Who was Chief Minister of Kerala in 1957?', 'kerala 1957'], ['The Emergency', 'emergency'], ['Governments that fell on a floor test', 'floor test'], ['Reservation and the Mandal case', 'mandal'], ['Every article about Article 356', 'article 356'], ['The year Bangladesh was born', '1971'], ['River disputes', 'cauvery'], ['Language protests in Madras', 'anti-hindi']].map(([t, q]) => <li><a href={`/search/?q=${encodeURIComponent(q)}`}>{t}</a></li>)}</ul>
+      </section>
+      <section class="all"><h2>Or browse</h2>
+        <div class="grid">{[...groups, { id: 'about', title: 'About', items: about }].map((g) => <div><h3>{g.title}</h3><ul>{g.items.map((i) => <li><a href={i.href}>{i.title}</a></li>)}</ul></div>)}</div>
+      </section>
+    </div>
+  </div>
+</Base>
+<script>
+  import '@/styles/search.css';
+  import '@/scripts/search-page';
+</script>
+<style>
+  .top { background: var(--midnight-2); color: var(--on-dark); padding-block: 1.1rem 2.4rem; }
+  .top :global(a) { color: var(--gold-light); }
+  h1 { font-size: var(--step-4); padding-top: 1.6rem; }
+  .bigq { display: flex; gap: .6rem; margin-top: 1.1rem; max-width: 52rem; }
+  .bigq input { flex: 1; min-width: 0; font: 500 1.35rem/1.2 var(--sans); padding: .95rem 1.15rem .8rem; border: 1.5px solid var(--gold-light); border-radius: 3px; background: var(--card); color: var(--ink); }
+  .bigq .btn { background: var(--gold-light); border-color: var(--gold-light); color: var(--midnight); }
+  .hint { margin: .9rem 0 0; color: var(--on-dark-2); max-width: 44rem; }
+  .body { padding-block: 1.6rem 5rem; min-height: 60vh; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .said { margin: 1.1rem 0 0; } .said:empty { display: none; }
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 0 4rem; align-items: start; }
+  h2 { font-size: var(--step-2); margin: 2rem 0 .8rem; }
+  .hits { border-top: 1px solid var(--rule); }
+  .cols :global(.hit) { padding-inline: 0; } .cols :global(.hit:hover), .cols :global(.hit:focus-visible) { background: none; }
+  .main :global(.pics .hit) { grid-template-columns: 1fr auto 44px; }
+  .main :global(.hit img) { width: 44px; height: 55px; margin-block: -.15rem; object-fit: cover; object-position: 50% 20%; border-radius: 2px; background: var(--parchment); }
+  aside { position: sticky; top: 1rem; } aside h2 { margin-bottom: 0; } aside .label { margin: .3rem 0 .8rem; }
+  aside :global(.hit) { grid-template-columns: 1fr; gap: .1rem; } aside :global(.hit .kind) { order: -1; text-align: left; }
+  .texts { list-style: none; padding: 0; margin: 0; }
+  .texts :global(li) { border-top: 1px solid var(--rule); padding: 1rem 0 .95rem; }
+  .texts :global(h3) { font-size: 1.3rem; } .texts :global(p) { margin: .35rem 0 0; color: var(--ink-2); }
+  .texts :global(mark) { background: color-mix(in srgb, var(--gold-light) 55%, transparent); color: var(--ink); padding: 0 .1em; border-radius: 2px; }
+  .texts :global(.subs) { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-top: .4rem; font-size: 1rem; }
+  .btn.ghost { margin-top: 1.2rem; }
+  .tries ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2.5rem; }
+  .tries a { display: block; padding: .7rem 0 .6rem; border-top: 1px solid var(--rule); font-size: 1.12rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.6rem 2.5rem; }
+  .grid h3 { font-size: 1.2rem; } .grid ul { list-style: none; padding: 0; margin: .4rem 0 0; } .grid li { padding: .2rem 0; }
+  .nojs { max-width: 44rem; }
+  @media (max-width: 60rem) { .cols { grid-template-columns: minmax(0, 1fr); } aside { position: static; } }
+  @media (max-width: 34rem) { .bigq .btn { padding-inline: .9rem; } .main :global(.pics .hit) { grid-template-columns: 1fr 44px; } .main :global(.pics .hit .tx) { order: 0; grid-column: 1; } .main :global(.pics .hit .kind) { grid-column: 1; } .main :global(.pics .hit img) { grid-column: 2; grid-row: 1 / span 2; } }
+</style>

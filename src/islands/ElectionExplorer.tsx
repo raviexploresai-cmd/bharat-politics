@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { fmt, pc, useJson, useParties, type PartyMap } from './useJson';
 import './explorer.css';
 
@@ -25,6 +25,13 @@ export default function ElectionExplorer({ src, kind, title }: { src: string; ki
   const [party, setParty] = useState('');
   const [sort, setSort] = useState<'n' | 'm' | 'mp' | 'to'>('n');
   const [more, setMore] = useState(60);
+
+  // A link from the search box names one seat: ?seat=112
+  useEffect(() => {
+    const n = kind === 'ae' && data ? Number(new URLSearchParams(location.search).get('seat')) : 0;
+    const s = n && (data as AEFile).acs.find((x) => x.n === n);
+    if (s) setQ(s.name);
+  }, [data, kind]);
 
   const states = kind === 'ge' && data ? (data as GEFile).states : [];
   const rows = useMemo(() => {
@@ -73,7 +80,7 @@ export default function ElectionExplorer({ src, kind, title }: { src: string; ki
           <tbody>
             {rows.slice(0, more).map(([u, s]) => (
               <tr key={u + s.n + s.name}>
-                <th scope="row">{s.name}{RES[s.res] && <span className="res" title={s.res === 'SC' ? 'Reserved for Scheduled Castes' : 'Reserved for Scheduled Tribes'}>{s.res}</span>}{s.k > 1 && <span className="res">{s.k} members</span>}</th>
+                <th scope="row">{kind === 'ge' ? <a href={`/elections/constituencies/${u}/?find=${encodeURIComponent(s.name)}`} title="Every winner of this seat">{s.name}</a> : s.name}{RES[s.res] && <span className="res" title={s.res === 'SC' ? 'Reserved for Scheduled Castes' : 'Reserved for Scheduled Tribes'}>{s.res}</span>}{s.k > 1 && <span className="res">{s.k} members</span>}</th>
                 {kind === 'ge' && !state && <td>{name(u)}</td>}
                 <td>{s.w.map((w, k) => <div key={k}>{w[0]} <Tag id={w[1]} P={P} />{w[3] ? <span className="sh">{pc(w[3])}</span> : null}</div>)}</td>
                 <td>{s.unc ? 'Elected unopposed' : s.r ? <>{s.r[0]} <Tag id={s.r[1]} P={P} /><span className="sh">{pc(s.r[3])}</span></> : s.k > 1 ? 'Several candidates' : '–'}</td>

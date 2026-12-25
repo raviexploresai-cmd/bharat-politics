@@ -8957,7 +8957,7 @@
 {
 "id": "p-rajiv-kumar-civil-servant",
 "src": "/img/people/rajiv-kumar-civil-servant.webp",
-"subject": "Rajiv Kumar",
+"subject": "rajiv-kumar-civil-servant",
 "kind": "portrait",
 "file": "Chief Election Commissioner of India Rajiv Kumar (cropped).jpg",
 "page": "https://commons.wikimedia.org/wiki/File%3AChief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg",
@@ -10395,21 +10395,6 @@
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
-"id": "p-periyar-e-v-ramasamy",
-"src": "/img/people/periyar-e-v-ramasamy.webp",
-"subject": "E. V. Ramasamy (Periyar)",
-"kind": "portrait",
-"file": "C. N. Annadurai and E. V. Ramasami (cropped).JPG",
-"page": "https://commons.wikimedia.org/wiki/File%3AC._N._Annadurai_and_E._V._Ramasami_%28cropped%29.JPG",
-"licence": "Public domain",
-"licenceUrl": "",
-"artist": "Unknown author Unknown author",
-"credit": "https://4.bp.blogspot.com/_Tah3O188gGY/TB7OKEN3IbI/AAAAAAAAACY/MOqj4D_rd2g/s1600/anna-periyar.JPG",
-"date": "Unknown date, must have been before C. N. Annadurai's and E. V. Ramasamis split ",
-"desc": "E. V. Ramasamy (Periyar) in conversation with C. N. Annadurai (not shown)",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
 "id": "p-potti-sreeramulu",
 "src": "/img/people/potti-sreeramulu.webp",
 "subject": "Potti Sreeramulu",
@@ -10437,21 +10422,6 @@
 "credit": "Erfanebrahimsait",
 "date": "2013-03-16 19:41:05",
 "desc": "Prakash Karat of India",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
-"id": "p-priyanka-gandhi-vadra",
-"src": "/img/people/priyanka-gandhi-vadra.webp",
-"subject": "Priyanka Gandhi Vadra",
-"kind": "portrait",
-"file": "Priyanka Gandhi Vadra (7).jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3APriyanka_Gandhi_Vadra_%287%29.jpg",
-"licence": "CC BY 3.0",
-"licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-"artist": "The Times of India",
-"credit": "YouTube – View/save archived versions on archive.org",
-"date": "2019-04-16",
-"desc": "Priyanka Gandhi Vadra",
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
@@ -10830,21 +10800,6 @@
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
-"id": "p-puchalapalli-sundarayya",
-"src": "/img/people/puchalapalli-sundarayya.webp",
-"subject": "Puchalapalli Sundarayya",
-"kind": "portrait",
-"file": "Sundaraiah-Puchalapalli.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3ASundaraiah-Puchalapalli.jpg",
-"licence": "GODL-India",
-"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-"artist": "Government of India",
-"credit": "https://amritmahotsav.nic.in/writereaddata/Portal/Images/Sundaraiah-Puchalapalli.jpg",
-"date": "1946-01-02",
-"desc": "Puchalapalli Sundarayya",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
 "id": "p-konda-laxman-bapuji",
 "src": "/img/people/konda-laxman-bapuji.webp",
 "subject": "Konda Laxman Bapuji",
@@ -10892,7 +10847,7 @@
 {
 "id": "p-periyar",
 "src": "/img/people/periyar.webp",
-"subject": "Periyar",
+"subject": "E. V. Ramasamy (Periyar)",
 "kind": "portrait",
 "file": "C. N. Annadurai and E. V. Ramasami (cropped).JPG",
 "page": "https://commons.wikimedia.org/wiki/File%3AC._N._Annadurai_and_E._V._Ramasami_%28cropped%29.JPG",

@@ -17,6 +17,7 @@ export const groups: Group[] = [
     items: [
       { title: 'General Elections', href: '/elections/general/', about: 'All 18 Lok Sabha elections, seat by seat' },
       { title: 'State Assembly elections', href: '/elections/states/', about: 'More than 400 elections since 1951' },
+      { title: 'Constituencies', href: '/elections/constituencies/', about: 'Every winner of every Lok Sabha seat' },
       { title: 'Compare elections', href: '/elections/compare/', about: 'Seats, votes and swings between two years' },
       { title: 'Party performance', href: '/data/parties/', about: 'How any party has fared over time' },
     ],

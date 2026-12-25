@@ -1,0 +1,24 @@
+---
+/** Finds a Lok Sabha or Assembly seat by name. Without scripts it sends the reader to the search page. */
+---
+<form class="bigq" action="/search/" method="get" role="search">
+  <label for="seat-q">Name of a seat</label>
+  <input id="seat-q" type="search" name="q" placeholder="Rae Bareli, Baramati, Wayanad …" autocomplete="off" />
+  <input type="hidden" name="type" value="seat" />
+  <p class="label" role="status" id="seat-s"></p>
+  <ul class="hits drop" id="seat-l"></ul>
+</form>
+<script>
+  import '@/styles/search.css';
+  import { suggest } from '@/scripts/search';
+  import { bit } from '@/lib/kinds';
+  const g = (i: string) => document.getElementById(i)!;
+  suggest(g('seat-q') as HTMLInputElement, g('seat-l'), g('seat-s'), { kinds: bit('seat'), limit: 10 });
+</script>
+<style>
+  .bigq { position: relative; margin-top: 1.8rem; max-width: 36rem; }
+  label { display: block; font-family: var(--cond); font-weight: 600; margin-bottom: .35rem; color: var(--on-dark-2); }
+  input[type='search'] { width: 100%; font: 500 1.25rem/1.2 var(--sans); padding: .85rem 1.1rem .7rem; border: 1.5px solid var(--gold-light); border-radius: 3px; background: var(--card); color: var(--ink); }
+  p { margin: .5rem 0 0; min-height: 1.3em; }
+  .drop { background: var(--ivory); color: var(--ink); border-radius: 0 0 3px 3px; }
+</style>

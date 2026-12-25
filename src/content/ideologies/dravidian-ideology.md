@@ -1,7 +1,7 @@
 ---
 title: "Dravidian ideology"
 summary: "Self-respect, equality of castes, rational thought and pride in Tamil have formed the creed of Tamil Nadu’s main parties."
-people: [periyar-e-v-ramasamy, c-n-annadurai, m-karunanidhi]
+people: [periyar, c-n-annadurai, m-karunanidhi]
 units: [tamil-nadu]
 related: [movements/dravidian-movement, movements/anti-hindi-agitations, ideologies/regionalism, ideologies/social-justice]
 order: 11

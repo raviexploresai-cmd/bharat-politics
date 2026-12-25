@@ -36,8 +36,11 @@ const rel = [...(entry ? await resolve(entry.data.related) : []), ...seen].filte
 const crumbs = main?.office === 'prime-minister' ? [{ title: 'Prime Ministers', href: '/prime-ministers/' }] : main?.office === 'president' ? [{ title: 'Presidents', href: '/presidents/' }] : main?.office === 'chief-minister' ? [{ title: 'Chief Ministers', href: '/chief-ministers/' }] : [{ title: 'People', href: '/people/' }];
 const im = p.img && hasImage('p-' + p.id) ? image('p-' + p.id) : null;
 const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, description: summary, ...(p.born && { birthDate: p.born }), ...(p.died && { deathDate: p.died }), ...(p.birthPlace && { birthPlace: p.birthPlace }), ...(im && { image: new URL(im.src, Astro.site).href }), jobTitle: main ? officeOf(main) : undefined, nationality: 'Indian', url: new URL(Astro.url.pathname, Astro.site).href };
+const held = (o: string) => ts.some((t) => t.office === o);
+const kinds = [held('prime-minister') && 'pm', held('president') && 'president', held('chief-minister') && 'cm'].filter(Boolean) as string[];
+if (!kinds.length) kinds.push('leader');
 ---
-<Base title={p.name} description={summary.slice(0, 300)} kind="Person" aliases={entry?.data.aliases ?? []} image={im?.src} weight={main && rank(main) < 4 ? 3 : 1} jsonld={ld}>
+<Base title={p.name} description={summary.slice(0, 300)} kind={kinds} aliases={entry?.data.aliases ?? []} image={im?.src} weight={main && rank(main) < 4 ? 3 : 1} jsonld={ld}>
   <header class="hd">
     <div class="wrap">
       <Crumbs items={[...crumbs, { title: p.name }]} />

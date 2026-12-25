@@ -121,7 +121,7 @@ people, terms = {}, []
 
 def pid(name, ctx):
     disp, art = resolve(name, ctx)
-    key = w.slug(re.sub(r'\s*\((politician|general|judge|administrator|actor|freedom fighter|Congress politician|Punjab politician|born \d+|politician, born \d+)\)$', '', art or disp))
+    key = w.slug(re.sub(r'\s*\((politician|civil servant|general|judge|administrator|actor|freedom fighter|Congress politician|Punjab politician|born \d+|politician, born \d+)\)$', '', art or disp))
     p = people.setdefault(key, dict(id=key, name=disp, article=art))
     if art and p['article'] and p['article'] != art:
         print('!! id clash', key, p['article'], art)

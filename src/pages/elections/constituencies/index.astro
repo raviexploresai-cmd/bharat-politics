@@ -1,0 +1,50 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import Sources from '@/components/ui/Sources.astro';
+import SeatFinder from '@/components/data/SeatFinder.astro';
+import { current, former, unit, VERIFIED, type Unit } from '@/lib/data';
+import { seatsOf, seatsUrl, seatUnits, seatYears, membersIn } from '@/lib/seats';
+import { yearOf, geLabel } from '@/lib/format';
+
+const has = (u: Unit) => seatUnits.includes(u.id);
+const now = current.filter(has).sort((a, b) => (b.ls ?? 0) - (a.ls ?? 0) || a.name.localeCompare(b.name));
+const old = former.filter(has).sort((a, b) => a.name.localeCompare(b.name));
+const names = seatUnits.reduce((n, u) => n + seatsOf(u).length, 0);
+const span = (u: string) => { const y = seatYears.filter((x) => membersIn(u, x)); return y.length === 1 ? geLabel(y[0]) : `${geLabel(y[0])} to ${geLabel(y.at(-1)!)}`; };
+const cites = ['w:List of constituencies of the Lok Sabha', 'w:Delimitation Commission of India', 'w:Lok Sabha', ...seatYears.map((y) => `eci-ge-${y}`)];
+---
+<Base title="Constituencies" description="Every Lok Sabha constituency since 1951–52, state by state, with the winner, party, vote share and margin at each general election." kind="Constituencies" aliases={['Lok Sabha seats', 'parliamentary constituencies', 'MPs', 'list of constituencies']} weight={3}>
+  <PageHead tone="dark" title="Constituencies" lead={`${new Intl.NumberFormat('en-IN').format(names)} Lok Sabha seats, counted by state and name, have been fought since 1951. Find one, or start with a state.`} crumbs={[{ title: 'Elections' }, { title: 'Constituencies' }]}>
+    <SeatFinder />
+  </PageHead>
+  <div class="wrap">
+    <section class="sec">
+      <h2>States and Union Territories today</h2>
+      <ul class="grid">{now.map((u) => <li><a href={seatsUrl(u.id)}><span class="k year">{u.ls}</span><span><b>{u.name}</b><span class="label">{span(u.id)}</span></span></a></li>)}</ul>
+      <p class="label">The number is the seats each has in the Lok Sabha now.</p>
+    </section>
+    <section class="sec">
+      <h2>States that no longer exist</h2>
+      <p class="intro">Seats are listed under the state they belonged to on polling day. Ahmedabad voted in Bombay State in 1951–52 and 1957, and in Gujarat from 1962.</p>
+      <ul class="grid">{old.map((u) => <li><a href={seatsUrl(u.id)}><span class="k year">{Math.max(...seatYears.map((y) => membersIn(u.id, y)))}</span><span><b>{u.name}</b><span class="label">{span(u.id)}{u.ended && `, ended ${yearOf(u.ended)}`}</span></span></a></li>)}</ul>
+    </section>
+    <section class="sec">
+      <h2>Why one name can mean two places</h2>
+      <div class="two">
+        <p>A Lok Sabha seat is redrawn by a Delimitation Commission after a census. Commissions were set up in 1952, 1962, 1972 and 2002. The last one used the 2001 census and its map was first used for a general election in 2009. The Amethi seat of 1967 and the Amethi seat of 2024 do not cover the same set of villages.</p>
+        <p>The number of seats per state has been fixed on the 1971 census since the 42nd Amendment of 1976. The <a href="/contemporary/delimitation/">Delimitation Act of 2026</a> has opened the way for a new map. Assembly seats are on the page of each <a href="/elections/states/">state election</a>.</p>
+      </div>
+    </section>
+    <Sources cites={cites} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .sec { padding-top: var(--sec); }
+  .intro { max-width: 42rem; margin: .7rem 0 0; }
+  .grid { list-style: none; padding: 0; margin: 1.6rem 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
+  .grid a { display: grid; grid-template-columns: 3.4rem 1fr; align-items: center; gap: .6rem; padding: .7rem 0 .6rem; border-top: 1px solid var(--rule); text-decoration: none; color: var(--ink); height: 100%; }
+  .grid b { display: block; font-weight: 600; line-height: 1.2; } .grid a:hover b { color: var(--terracotta); }
+  .k { font-size: 2.1rem; line-height: 1; color: var(--gold-text); }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 0 3rem; margin-top: 1rem; }
+</style>

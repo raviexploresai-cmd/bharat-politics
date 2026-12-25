@@ -12236,25 +12236,6 @@
 },
 {
 "id": "periyar",
-"name": "Periyar",
-"born": "1879-09-17",
-"birthPlace": "Erode, Coimbatore District, Madras Presidency, British India",
-"died": "1973-12-24",
-"deathPlace": "Vellore, Tamil Nadu, India",
-"desc": "Indian social activist and politician (1879–1973)",
-"article": "Periyar",
-"rev": 1353683404,
-"asof": "2026-05-11",
-"partyText": [
-"Dravidar Kazhagam (from 1944)",
-"Indian National Congress (1919–1925)",
-"Justice Party (1925–1944)"
-],
-"known": "Founder of the Dravidar Kazhagam and the Self-Respect Movement",
-"img": "/img/people/periyar.webp"
-},
-{
-"id": "periyar-e-v-ramasamy",
 "name": "E. V. Ramasamy (Periyar)",
 "born": "1879-09-17",
 "birthPlace": "Erode, Coimbatore District, Madras Presidency, British India",
@@ -12270,7 +12251,7 @@
 "Justice Party (1925–1944)"
 ],
 "known": "Founder of the Self-Respect Movement and the Dravidar Kazhagam",
-"img": "/img/people/periyar-e-v-ramasamy.webp"
+"img": "/img/people/periyar.webp"
 },
 {
 "id": "phagu-chauhan",
@@ -12785,22 +12766,6 @@
 "img": "/img/people/priyanka-gandhi.webp"
 },
 {
-"id": "priyanka-gandhi-vadra",
-"name": "Priyanka Gandhi Vadra",
-"born": "1972-01-12",
-"birthPlace": "New Delhi, Delhi, India",
-"edu": "University of Delhi (B.A, M.A)",
-"desc": "Indian politician (born 1972)",
-"article": "Priyanka Gandhi",
-"rev": 1349786022,
-"asof": "2026-04-18",
-"partyText": [
-"Indian National Congress"
-],
-"known": "Congress general secretary and MP for Wayanad",
-"img": "/img/people/priyanka-gandhi-vadra.webp"
-},
-{
 "id": "promode-dasgupta",
 "name": "Promode Dasgupta",
 "born": "1910-07-13",
@@ -12812,23 +12777,6 @@
 "rev": 1350817505,
 "asof": "2026-04-24",
 "known": "First state secretary of the CPI(M) in West Bengal, 1964–82"
-},
-{
-"id": "puchalapalli-sundarayya",
-"name": "Puchalapalli Sundarayya",
-"born": "1913-05-01",
-"birthPlace": "Nellore, Madras Presidency, British India (now Andhra Pradesh, India)",
-"died": "1985-05-19",
-"desc": "Indian politician (1913–1985)",
-"article": "Puchalapalli Sundarayya",
-"rev": 1349202785,
-"asof": "2026-04-16",
-"partyText": [
-"Communist Party of India (Marxist) (1964-1978)",
-"Communist Party of India (before 1964)"
-],
-"known": "Communist leader of the Telangana armed struggle and first general secretary of the CPI(M)",
-"img": "/img/people/puchalapalli-sundarayya.webp"
 },
 {
 "id": "purushottam-kakodkar",
@@ -13365,7 +13313,7 @@
 "img": "/img/people/rajiv-gandhi.webp"
 },
 {
-"id": "rajiv-kumar-civil-servant",
+"id": "rajiv-kumar",
 "name": "Rajiv Kumar",
 "born": "1960-02-19",
 "birthPlace": "Hasanpur, Uttar Pradesh, India",
@@ -13373,8 +13321,7 @@
 "desc": "25th Chief Election Commissioner of India",
 "article": "Rajiv Kumar (civil servant)",
 "rev": 1351589701,
-"asof": "2026-04-28",
-"img": "/img/people/rajiv-kumar-civil-servant.webp"
+"asof": "2026-04-28"
 },
 {
 "id": "rajkumar-dorendra-singh",
@@ -15902,19 +15849,6 @@
 },
 {
 "id": "sukumar-sen",
-"name": "Sukumar Sen",
-"born": "1898-01-02",
-"died": "1963-05-13",
-"edu": "Presidency College, Calcutta University of London",
-"awards": "Padma Bhushan",
-"desc": "Indian civil servant",
-"article": "Sukumar Sen (civil servant)",
-"rev": 1351808389,
-"asof": "2026-04-30",
-"known": "First Chief Election Commissioner"
-},
-{
-"id": "sukumar-sen-civil-servant",
 "name": "Sukumar Sen",
 "born": "1898-01-02",
 "died": "1963-05-13",

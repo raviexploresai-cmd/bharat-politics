@@ -14,7 +14,7 @@ const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }
         <details name="site-menu" class="grp">
           <summary class:list={{ on: g.id === best }}>{g.title}</summary>
           <div class="panel">
-            <ul>
+            <ul style={`--n:${g.items.length}`}>
               {g.items.map((i) => (
                 <li><a href={i.href} aria-current={path === i.href ? 'page' : undefined}><b>{i.title}</b><span>{i.about}</span></a></li>
               ))}
@@ -24,7 +24,7 @@ const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }
       ))}
       <a class="plain" href={about[0].href} aria-current={path.startsWith('/about/') ? 'page' : undefined}>About</a>
     </nav>
-    <a class="search" href="/search/" data-search><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg><span>Search</span></a>
+    <a class="search" href="/search/" data-search aria-keyshortcuts="/"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg><span>Search</span></a>
   </div>
 </header>
 <noscript><style>#site-nav { display: flex !important; }.menu-btn { display: none !important; }</style></noscript>
@@ -48,6 +48,15 @@ const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }
     if (d) { d.open = false; d.querySelector('summary')!.focus(); }
     else if (nav.classList.contains('open')) { btn.click(); btn.focus(); }
   });
+  // The search box is loaded when it is first asked for. Without scripts the link goes to the search page.
+  const find = async () => { close(); try { (await import('@/scripts/search-dialog')).open(); } catch { location.href = '/search/'; } };
+  if (location.pathname !== '/search/') {
+    head.querySelector('[data-search]')!.addEventListener('click', (e) => { const m = e as MouseEvent; if (m.ctrlKey || m.metaKey || m.shiftKey || m.button) return; e.preventDefault(); find(); });
+    document.addEventListener('keydown', (e) => {
+      const typing = (e.target as HTMLElement).closest('input, select, textarea, [contenteditable]');
+      if ((e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) || (e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey))) { e.preventDefault(); find(); }
+    });
+  }
   // With a mouse, panels follow the pointer once one of them is open.
   groups.forEach((d) => d.addEventListener('pointerenter', (e) => { if (wide.matches && e.pointerType === 'mouse' && groups.some((g) => g.open && g !== d)) d.open = true; }));
 </script>
@@ -66,7 +75,7 @@ const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }
   summary.on, .plain[aria-current] { border-bottom-color: var(--gold-light); }
   .grp[open] > summary { background: var(--parchment); color: var(--ink); border-bottom-color: var(--parchment); }
   .panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--parchment); color: var(--ink); border-bottom: 3px double var(--gold); box-shadow: 0 24px 40px -24px rgb(14 18 48 / .5); }
-  .panel ul { list-style: none; margin: 0 auto; max-width: calc(var(--wrap) + 2 * var(--gut)); padding: 1.8rem var(--gut) 2rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; }
+  .panel ul { list-style: none; margin: 0 auto; max-width: calc(var(--wrap) + 2 * var(--gut)); padding: 1.8rem var(--gut) 2rem; display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 1.75rem; }
   .panel a { display: block; color: var(--ink); text-decoration: none; border-top: 1.5px solid var(--rule-strong); padding-top: .8rem; height: 100%; }
   .panel b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.3rem; line-height: 1.15; margin-bottom: .3rem; }
   .panel span { font-size: .98rem; line-height: 1.4; color: var(--ink-2); display: block; }

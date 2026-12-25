@@ -2,7 +2,7 @@
 title: "Andhra Pradesh"
 summary: "The first state formed on the basis of language, enlarged in 1956 and divided in 2014. Its politics turn on regional parties, irrigation, welfare schemes and a long argument over where the capital should be."
 aliases: [Andhra politics, Seemandhra]
-people: [tanguturi-prakasam, potti-sreeramulu, n-g-ranga, puchalapalli-sundarayya, neelam-sanjiva-reddy, p-v-narasimha-rao, n-t-rama-rao, n-chandrababu-naidu, y-s-rajasekhara-reddy, y-s-jagan-mohan-reddy, pawan-kalyan]
+people: [tanguturi-prakasam, potti-sreeramulu, n-g-ranga, p-sundarayya, neelam-sanjiva-reddy, p-v-narasimha-rao, n-t-rama-rao, n-chandrababu-naidu, y-s-rajasekhara-reddy, y-s-jagan-mohan-reddy, pawan-kalyan]
 parties: [tdp, ysrcp, inc, jana-sena, bjp, cpi, cpim, prp]
 related: [history/telangana, history/states-reorganisation, movements/statehood-movements, centre-state/creating-states, policies/health-insurance, centre-state/special-provisions, history/new-states-2000]
 verified: "2026-12-24"

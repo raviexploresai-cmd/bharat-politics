@@ -1,0 +1,162 @@
+unit	name	variants
+andaman-and-nicobar-islands	Andaman & Nicobar Islands	Andaman Nicobar; A And N Islands
+andhra-pradesh	Amalapuram	Amalapruam
+andhra-pradesh	Anakapalli	Anakapalle
+andhra-pradesh	Anantapur	Ananthapur; Anantpur
+andhra-pradesh	Araku	Aruku
+andhra-pradesh	Chevella	Chelvella
+andhra-pradesh	Chittoor	Chittor
+andhra-pradesh	Hyderabad	Hydrabad
+andhra-pradesh	Kadapa	Cuddapah
+andhra-pradesh	Kurnool	Kurnoolu
+andhra-pradesh	Machilipatnam	Masulipatnam
+andhra-pradesh	Mahabubabad	Mahbubabad
+andhra-pradesh	Mahbubnagar	Mahabubnagar
+andhra-pradesh	Narasaraopet	Narsaraopet
+andhra-pradesh	Narsapuram	Narsapur; Narasapur
+andhra-pradesh	Parvathipuram	Paravathipuram
+andhra-pradesh	Peddapalle	Padapalli; Peddapalli
+andhra-pradesh	Rajahmundry	Rajamundry
+andhra-pradesh	Secunderabad	Secundrabad
+andhra-pradesh	Tirupati	Tirupathi; Thirupathi
+andhra-pradesh	Vijayawada	Vijaywada
+andhra-pradesh	Warangal	Warrangal
+assam	Autonomous District	Autonomous Districts; Autonomous Dists
+assam	Guwahati	Gauhati
+assam	Mangaldoi	Mangaldai
+assam	Nagaon	Nowgong
+bihar	Godda	Bodda
+bihar	Hazaribagh	Hazari Bagh
+bihar	Jahanabad	Jehanabad
+bihar	Kesaria	Kessaria
+bihar	Madhepura	Madhipura
+bihar	Munger	Monghyr; Monger
+bihar	Palamu	Palamau
+bihar	Pataliputra	Patliputra
+bihar	Pupri	Pupari
+bihar	Purnia	Purnea
+bombay-state	Bombay City North	Bombay Cith North
+chhattisgarh	Surguja	Sarguja
+dadra-and-nagar-haveli	Dadra & Nagar Haveli	Dadra Nagar Haveli; D And N Haveli; Dadar & Nagar Haveli; Dadra And Nagar Haveli
+dadra-and-nagar-haveli-and-daman-and-diu	Dadra & Nagar Haveli	Dadar & Nagar Haveli
+daman-and-diu	Daman & Diu	Daman And Diu
+delhi	New Delhi	Newdelhi
+goa-daman-and-diu	Mormugao	Marmagao; Marmagoa
+goa-daman-and-diu	Panaji	Panjim
+gujarat	Bharuch	Broach
+gujarat	Dahod	Dohad
+gujarat	Kachchh	Kutch
+gujarat	Kheda	Kaira
+gujarat	Mahesana	Mehsana
+gujarat	Panchmahal	Panchmahals
+gujarat	Vadodara	Baroda
+gujarat	Valsad	Bulsar
+haryana	Hisar	Hissar
+haryana	Sonipat	Sonepat
+himachal-pradesh	Shimla	Simla
+jharkhand	Palamu	Palamau
+karnataka	Bangalore	Banglore
+karnataka	Chikkballapur	Chikballapur
+karnataka	Chikkodi	Chikodi
+karnataka	Davanagere	Davangere
+karnataka	Dharwad North	Dharwar North
+karnataka	Dharwad South	Dharwar South
+karnataka	Madhugiri	Nadhugiri
+karnataka	Udupi	Udipi
+karnataka	Uttara Kannada	Kanara
+kerala	Alappuzha	Alleppey
+kerala	Kannur	Cannanore
+kerala	Kasaragod	Kasargod; Kasergod
+kerala	Kollam	Quilon; Qullon
+kerala	Kozhikode	Calicut
+kerala	Mavelikkara	Mavelikara; Mavilekara
+kerala	Muvattupuzha	Muvattpuzha; Muvattu Puzha
+kerala	Palakkad	Palghat
+kerala	Ponnani	Poonani
+kerala	Tellicherry	Telli Cherry
+kerala	Thiruvananthapuram	Trivandrum; Trivanduram
+kerala	Thrissur	Trichur
+kerala	Vadakara	Badagara
+lakshadweep	Lakshadweep	L M And A Islands; Laccadive Minicoy And Amindivi
+madhya-pradesh	Mandsaur	Mandasur; Mandsour
+madhya-pradesh	Shajapur	Shahjapur
+madhya-pradesh	Shivpuri	Shiv Puri
+maharashtra	Ahmednagar	Ahmadnagar
+maharashtra	Beed	Bhir
+maharashtra	Buldhana	Buldana
+maharashtra	Chandrapur	Chanda
+maharashtra	Dhule	Dhulia
+maharashtra	Hatkanangle	Hatkanangale
+maharashtra	Mumbai North	Bombay North
+maharashtra	Mumbai North Central	Bombay North Central
+maharashtra	Mumbai North East	Bombay North East
+maharashtra	Mumbai North West	Bombay North West
+maharashtra	Mumbai South	Bombay South
+maharashtra	Mumbai South Central	Bombay South Central
+maharashtra	Nanded	Nandeo
+maharashtra	Nashik	Nasik
+maharashtra	Pune	Poona
+maharashtra	Solapur	Sholapur
+maharashtra	Thane	Thana
+maharashtra	Yavatmal	Yeotmal
+odisha	Dhenkanal	Dhenkanai
+odisha	Nabarangpur	Nowrangpur
+odisha	Sundargarh	Sundergarh
+puducherry	Puducherry	Pondicherry
+punjab	Bathinda	Bhatinda
+punjab	Firozpur	Ferozepur; Ferozpur
+punjab	Jalandhar	Jullundur
+punjab	Ropar	Rupar
+rajasthan	Chittorgarh	Chittor; Chitorgarh
+rajasthan	Jhunjhunu	Jhun Jhunu
+rajasthan	Kota	Kotah
+tamil-nadu	Chengalpattu	Chingleput
+tamil-nadu	Chennai Central	Madras Central
+tamil-nadu	Chennai North	Madras North
+tamil-nadu	Chennai South	Madras South
+tamil-nadu	Gobichettipalayam	Gohichettipalayam
+tamil-nadu	Mayiladuthurai	Mayiladuturai; Mayuram
+tamil-nadu	Nagercoil	Negercoil
+tamil-nadu	Periyakulam	Periakulam
+tamil-nadu	Tenkasi	Tenkasai
+tamil-nadu	Thanjavur	Tanjore
+tamil-nadu	Thiruvallur	Tiruvallur
+tamil-nadu	Tiruchirappalli	Tiruchirapali; Tiruchirapalli
+tamil-nadu	Tiruppattur	Tirupattur
+tamil-nadu	Tiruvannamalai	Thiruvannamalai
+tamil-nadu	Vandavasi	Wandiwash
+telangana	Secunderabad	Secundrabad
+uttar-pradesh	Badaun	Budaun
+uttar-pradesh	Bahraich	Baharaich
+uttar-pradesh	Barabanki	Bara Banki
+uttar-pradesh	Bulandshahr	Bulandsahar
+uttar-pradesh	Domariyaganj	Domariaganj
+uttar-pradesh	Gautam Buddha Nagar	Gautam Buddh Nagar
+uttar-pradesh	Ghazipur	Gazipur
+uttar-pradesh	Hathras	Hatras
+uttar-pradesh	Kaiserganj	Kaisarganj
+uttar-pradesh	Machhlishahr	Machhalishahr
+uttar-pradesh	Maharajganj	Mahrajganj
+uttar-pradesh	Meerut	Merut
+uttar-pradesh	Misrikh	Mishrikh
+uttar-pradesh	Moradabad	Marodabad
+uttar-pradesh	Nainital	Naini Tal
+uttar-pradesh	Robertsganj	Robertganj
+uttar-pradesh	Tehri Garhwal	Tehri Garhawal; Tehri Garwal
+uttarakhand	Haridwar	Hardwar
+west-bengal	Arambagh	Arambag
+west-bengal	Baharampur	Berhampore; Berhampur
+west-bengal	Bardhaman-Durgapur	Burdwan - Durgapur; Bardhaman Durgapur
+west-bengal	Barrackpore	Barrackpur
+west-bengal	Bishnupur	Vishnupur
+west-bengal	Bolpur	Bholpur
+west-bengal	Cooch Behar	Coochbehar
+west-bengal	Diamond Harbour	Daimond Harbour
+west-bengal	Jaynagar	Joynagar
+west-bengal	Kanthi	Contai
+west-bengal	Kolkata Dakshin	Calcutta South
+west-bengal	Krishnanagar	Krishnagar
+west-bengal	Medinipur	Midnapore; Midnapur
+west-bengal	Nabadwip	Nebadwip
+west-bengal	Serampore	Srerampur; Sreerampur
+west-bengal	Tamluk	Tamulk

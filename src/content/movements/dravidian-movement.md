@@ -4,7 +4,7 @@ summary: "It began in Madras in 1916 as a protest against Brahmin dominance and 
 type: "Dravidian"
 start: "1916-11-20"
 region: "Tamil Nadu"
-people: [periyar-e-v-ramasamy, c-n-annadurai, m-karunanidhi, m-g-ramachandran, j-jayalalithaa]
+people: [periyar, c-n-annadurai, m-karunanidhi, m-g-ramachandran, j-jayalalithaa]
 units: [tamil-nadu]
 related: [movements/anti-hindi-agitations, ideologies/dravidian-ideology, policies/midday-meals, policies/reservations]
 order: 2

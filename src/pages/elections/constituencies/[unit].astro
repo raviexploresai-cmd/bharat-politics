@@ -1,0 +1,91 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { party, unit, VERIFIED, electionsIn } from '@/lib/data';
+import { aeHref, aeLabel } from '@/lib/ae';
+import { membersIn, seatsOf, seatsUrl, seatUnits, seatYears, spanOf } from '@/lib/seats';
+import { fmtDate, geLabel, num, pct } from '@/lib/format';
+
+export const getStaticPaths = () => seatUnits.map((u) => ({ params: { unit: u } }));
+const u = unit(Astro.params.unit!);
+const seats = seatsOf(u.id);
+const years = seatYears.filter((y) => seats.some((s) => s.wins.some((w) => w.year === y)));
+const used = new Set(seats.flatMap((s) => s.wins.flatMap((w) => w.w.map((x) => x[1]))));
+const css = [...used].map((p) => `.p-${p}{--c:${party(p).color}}`).join('');
+const short = (p: string) => party(p).abbr || party(p).name;
+const last = years.at(-1)!;
+const ae = electionsIn(u.id).at(-1);
+const cites = ['w:List of constituencies of the Lok Sabha', ...years.map((y) => `eci-ge-${y}`)];
+const before = u.from.filter((f) => seatUnits.includes(f)), after = (u.into ?? []).filter((f) => seatUnits.includes(f));
+const res: Record<string, string> = { SC: 'Reserved for the Scheduled Castes', ST: 'Reserved for the Scheduled Tribes' };
+const paint = (ps: string[]) => (new Set(ps).size < 2 ? undefined : `background:linear-gradient(90deg,${ps.map((p, i) => `${party(p).color} ${(100 * i) / ps.length}% ${(100 * (i + 1)) / ps.length}%`).join(',')})`);
+---
+<Base title={`Lok Sabha seats in ${u.name}`} description={`Every Lok Sabha constituency of ${u.name} at the general elections of ${years[0]} to ${last}: winner, party, share of the vote and margin at each one.`} kind="Constituencies" aliases={[`${u.name} constituencies`, `${u.name} MPs`, ...u.alias]}>
+  <PageHead title={`Lok Sabha seats in ${u.name}`} mark={u.native} markLang={u.lang} crumbs={[{ title: 'Elections' }, { title: 'Constituencies', href: '/elections/constituencies/' }, { title: u.name }]}
+    lead={`${seats.length === 1 ? 'One seat' : `${seats.length} seat names`} at ${years.length === 1 ? `the general election of ${geLabel(last)}` : `${years.length} general elections`}. Open a seat to see everyone who has won it.`} />
+  <div class="wrap">
+    <p class="note">The same name does not mean the same area. Boundaries were redrawn before the elections of 1957, 1962, 1967, 1977 and 2009{u.id === 'assam' ? ', and in Assam again before 2024' : u.id === 'jammu-and-kashmir' ? ', and in Jammu and Kashmir again before 2024' : ''}. By-elections are not included.
+      {before.length > 0 && <Fragment> For earlier elections see {before.map((f, i) => <Fragment>{i > 0 && (i === before.length - 1 ? ' and ' : ', ')}<a href={seatsUrl(f)}>{unit(f).name}</a></Fragment>)}.</Fragment>}
+      {after.length > 0 && <Fragment> For later elections see {after.map((f, i) => <Fragment>{i > 0 && (i === after.length - 1 ? ' and ' : ', ')}<a href={seatsUrl(f)}>{unit(f).name}</a></Fragment>)}.</Fragment>}
+      {ae && <Fragment> The results of <a href={`${aeHref(ae)}#constituencies`}>every Assembly seat in {aeLabel(ae)}</a> are on that election's page.</Fragment>}</p>
+    {seats.length > 6 && <ListFilter target="#seats" label="Find a seat" placeholder="Name, winner or party" noun={['seat', 'seats']} />}
+    <div class="reg" id="seats" style={`--n:${years.length}`}>
+      <div class="top" aria-hidden="true"><span></span><span class="strip">{years.map((y) => <a href={`/elections/general/${y}/`} tabindex="-1" title={`${geLabel(y)}: ${membersIn(u.id, y)} members`}>{String(y).slice(2)}</a>)}</span><span class="h">Won in {last} by</span></div>
+      {seats.map((s) => { const at = new Map(s.wins.map((w) => [w.year, w])); const l = at.get(last); return (
+        <details id={s.slug} data-f={`${s.name} ${s.was.join(' ')} ${s.wins.map((w) => w.w.map((x) => `${x[0]} ${short(x[1])}`).join(' ')).join(' ')}`}>
+          <summary><span class="n">{s.name}{s.was.length > 0 && <small>also {s.was.join(', ')}</small>}</span>
+            <span class="strip" aria-hidden="true">{years.map((y) => { const w = at.get(y); return w ? <i class={`p-${w.w[0][1]}`} style={paint(w.w.map((x) => x[1]))} title={`${geLabel(y)}: ${w.w.map((x) => `${x[0]}, ${short(x[1])}`).join('; ')}`} /> : <i class="no" />; })}</span>
+            <span class="l">{l ? <Fragment>{l.w.map((x) => <span><i class={`sw p-${x[1]}`} /><b>{short(x[1])}</b> {x[0]}</span>)}</Fragment> : <span class="gone">Last used {geLabel(s.wins.at(-1)!.year)}</span>}</span></summary>
+          <div class="tbl-scroll"><table class="data"><caption class="sr">Winners in {s.name}, {spanOf(s)}</caption>
+            <thead><tr><th scope="col">Election</th><th scope="col">Winner</th><th scope="col">Party</th><th scope="col" class="r">Share</th><th scope="col" class="r">Margin</th></tr></thead>
+            <tbody>{[...s.wins].reverse().map((w) => w.w.map((x, i) => (
+              <tr>{i === 0 && <th scope="row" rowspan={w.w.length > 1 ? w.w.length : undefined}><a href={`/elections/general/${w.year}/`}>{geLabel(w.year)}</a>{(w.as || res[w.res]) && <small>{w.as && `as ${w.as}`}{w.as && res[w.res] && ', '}{res[w.res] && <abbr title={res[w.res]}>{w.res}</abbr>}</small>}</th>}<td>{x[0]}</td><td><i class={`sw p-${x[1]}`} />{short(x[1])}</td><td class="r">{w.unc ? 'unopposed' : pct(x[3])}</td><td class="r">{w.w.length > 1 || w.m == null ? '–' : num(w.m)}</td></tr>)))}</tbody></table></div>
+        </details>); })}
+    </div>
+    <p class="label key">SC and ST mark seats reserved for candidates of the Scheduled Castes and Scheduled Tribes. {years[0] <= 1957 && 'In 1951–52 and 1957 some seats elected two or three members, so no single margin can be given. '}Names are spelled as in the Election Commission's reports; different spellings of one name have been joined.</p>
+    <Sources cites={cites} verified={VERIFIED} />
+    <p class="other label">{u.ended ? `${u.name} existed until ${fmtDate(u.ended)}.` : ''} <a href={`/states/${u.id}/`}>Political history of {u.name}</a> · <a href="/elections/constituencies/">All states and territories</a></p>
+  </div>
+</Base>
+<style is:inline set:html={css}></style>
+<script>
+  const open = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d instanceof HTMLDetailsElement) { d.open = true; d.scrollIntoView({ block: 'start' }); } };
+  addEventListener('hashchange', open); open();
+  // One match after a search from another page: show it straight away.
+  if (new URLSearchParams(location.search).has('find')) requestAnimationFrame(() => { const v = document.querySelectorAll<HTMLDetailsElement>('#seats details:not([hidden])'); if (v.length === 1) v[0].open = true; });
+</script>
+<style>
+  .note { max-width: 46rem; margin: 2.2rem 0 1.4rem; }
+  .reg { margin-top: 1.6rem; border-bottom: 1px solid var(--rule); }
+  .top, summary { display: grid; grid-template-columns: minmax(10rem, 1.1fr) minmax(0, 2fr) minmax(12rem, 1.3fr); gap: 0 1.6rem; align-items: center; }
+  .top { position: sticky; top: 0; z-index: 2; background: var(--ivory); border-bottom: 1.5px solid var(--rule-strong); padding-block: .55rem .4rem; }
+  .strip { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 2px; max-width: calc(var(--n) * 2.4rem); }
+  .top a { font-family: var(--cond); font-stretch: 78%; font-weight: 600; font-size: .92rem; text-align: center; color: var(--ink-2); text-decoration: none; }
+  .top a:hover { color: var(--terracotta); }
+  .h { font-family: var(--cond); font-weight: 600; font-size: .92rem; color: var(--ink-2); }
+  summary { cursor: pointer; list-style: none; padding-block: .5rem; border-top: 1px solid var(--rule); min-height: 2.75rem; }
+  .top + details summary { border-top: 0; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover .n, details[open] .n { color: var(--terracotta); }
+  .strip i { display: block; height: 1.15rem; border-radius: 1px; background: var(--c); }
+  .strip .no { background: none; border-bottom: 1px solid var(--rule); }
+  .n { font-weight: 600; line-height: 1.25; }
+  small { display: block; font-size: .85rem; font-weight: 400; color: var(--ink-3); line-height: 1.3; }
+  .l { font-size: .98rem; line-height: 1.3; display: grid; gap: .1rem; }
+  .l b { font-family: var(--cond); font-weight: 650; }
+  .gone { color: var(--ink-3); }
+  .sw { display: inline-block; width: .75em; height: .75em; border-radius: 2px; background: var(--c); margin-right: .45em; vertical-align: -.02em; }
+  details .tbl-scroll { padding: .2rem 0 1.6rem; max-width: 50rem; }
+  abbr { text-decoration: none; }
+  .key { max-width: 46rem; margin-top: 1.2rem; }
+  .other { margin-top: 2rem; }
+  details { scroll-margin-top: 3rem; }
+  @media (max-width: 52rem) {
+    .top { grid-template-columns: minmax(0, 1fr); } .top .h, .top > span:first-child { display: none; }
+    summary { grid-template-columns: minmax(0, 1fr); gap: .35rem; padding-block: .7rem; }
+    .strip { max-width: none; } .strip i { height: .85rem; }
+    .top a { font-size: .8rem; }
+  }
+</style>
