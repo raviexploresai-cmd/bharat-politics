@@ -9,7 +9,7 @@ order: 8
 people: [manmohan-singh, sonia-gandhi, pranab-mukherjee, p-chidambaram, anna-hazare, arvind-kejriwal]
 parties: [inc, ncp, dmk, rjd, cpim, cpi, aitc, bjp, aap]
 related: [elections/2004, elections/2009, elections/2014, history/upa-2004, history/indo-us-nuclear-deal, history/mumbai-attacks-2008, history/anti-corruption-movement, history/telangana, policies/right-to-information, policies/mgnrega, policies/right-to-education, policies/food-security]
-verified: "2026-12-24"
+verified: "2026-12-25"
 ---
 
 ## A surprise result
@@ -19,6 +19,8 @@ Sonia Gandhi led the winning alliance in May 2004 but declined to become Prime M
 ## Laws that gave rights
 
 Several laws made claims on the state enforceable: the Right to Information Act and the rural employment guarantee (2005), the Forest Rights Act (2006), the Right to Education Act (2009) and the National Food Security Act (2013). The National Rural Health Mission began in 2005 [@w:Right to Information Act, 2005; @w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005; @w:Forest Rights Act (India); @w:Right of Children to Free and Compulsory Education Act, 2009; @w:National Food Security Act, 2013; @w:National Health Mission].
+
+In 2005 the government asked a committee under the former judge Rajinder Sachar to study the condition of Muslims. Its report, laid before Parliament on 30 November 2006, found that they were 14 per cent of the population but held only 2.5 per cent of posts in the bureaucracy. It recommended a commission to hear complaints of discrimination [@w:Sachar Committee].
 
 [[scholarly]] Supporters describe a new form of social citizenship. Critics argue that the programmes were costly and leaked money, and that growth would have done more for the poor [@w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005; @w:National Food Security Act, 2013].
 

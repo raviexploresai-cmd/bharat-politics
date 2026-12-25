@@ -11,7 +11,7 @@ over = load(C + 'people-overrides.json', {})
 images = {}
 for k, m in IMG.items():
     if os.path.exists(f'{ROOT}/public/img/people/{k}.webp'):
-        images['p-' + k] = dict(id='p-' + k, src=f'/img/people/{k}.webp', subject=F.get(k, {}).get('name', k), kind='portrait', file=m['file'], page=m['page'], licence=m['licence'], licenceUrl=m['licenceUrl'], artist=m['artist'], credit=m['credit'], date=m['date'], desc=m['desc'], status='licence read from Commons on 24 Dec 2026')
+        images['p-' + k] = dict(id='p-' + k, src=f'/img/people/{k}.webp', subject=F.get(k, {}).get('name', k), kind='portrait', file=m['file'], page=m['page'], licence=m['licence'], licenceUrl=m['licenceUrl'], artist=m['artist'], credit=m['credit'], date=m['date'], desc=m['desc'], status='licence read from Commons on 24 Dec 2026', **({'cropped': True} if m.get('cropped') else {}))
 for f in ('images-archive.json',):
     for k, m in (load(C + f, {}) or {}).items(): images[k] = m
 

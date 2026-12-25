@@ -1,0 +1,52 @@
+---
+import About from '@/layouts/About.astro';
+import { EVIDENCE } from '@/lib/remark-evidence.mjs';
+const means: Record<string, string> = {
+  fact: 'Not seriously disputed, or shown by more than one reliable source.',
+  official: 'What a government, a ministry or an agency says about its own work.',
+  allegation: 'A charge that has been made but not proved. The page says who made it and what the reply was.',
+  court: 'What a court or a commission of inquiry held, with the case or report named.',
+  scholarly: 'An interpretation argued by historians or political scientists.',
+  analysis: 'A conclusion drawn on this site from the data shown.',
+  position: 'What a party or a group itself argues.',
+  disputed: 'Sources disagree and the matter is not settled. The competing accounts are given.',
+};
+---
+<About title="Neutrality and labels" lead="The rules this site follows on parties, communities, allegations and events that people still argue about." description="How Bharat Politics handles disputed events, allegations, party positions and contested names.">
+  <h2>The rules</h2>
+  <ul>
+    <li>No party, religion, caste, region or language group is favoured or attacked.</li>
+    <li>An allegation is called an allegation, with the name of whoever made it and the reply. A charge sheet is not a conviction. An acquittal or discharge is reported as plainly as the charge was.</li>
+    <li>Established facts are stated as facts, even when a party finds them unwelcome. Balance does not mean giving a disproved claim the same room as a proved one.</li>
+    <li>Governments are not ranked. Where figures are set side by side, the page says what else was going on: oil prices, wars, droughts, decisions taken by earlier governments and by the states.</li>
+    <li>Words are quoted only when a source gives them, and the source is numbered.</li>
+  </ul>
+
+  <h2>What the labels mean</h2>
+  <p>On subjects that are contested, a sentence or paragraph may open with one of these labels.</p>
+  <dl class="labels">{Object.entries(EVIDENCE as Record<string, [string, string]>).map(([k, [t, c]]) => <div><dt><span class={`ev ev-${c}`}>{t}</span></dt><dd>{means[k]}</dd></div>)}</dl>
+
+  <h2>Party positions</h2>
+  <p>A party page keeps two things apart: how the party describes itself, and how scholars and opponents describe it. Terms such as “secular”, “communal”, “Hindutva”, “left” and “right” are used where a source uses them, and the page says whose word it is.</p>
+
+  <h2>Names</h2>
+  <p>Many events have more than one name, and the choice can itself take a side. Titles here describe what happened in plain words: “The killings of Sikhs in 1984”, “Violence in Gujarat, 2002”. Other names in common use are given in the text and can be searched for.</p>
+  <p>States and cities have the name they had at the time. The state of Madras becomes Tamil Nadu in 1969, the city of Bombay becomes Mumbai in 1995, and Kerala becomes Keralam on 25 August 2026.</p>
+
+  <h2>Numbers of dead</h2>
+  <p>Official counts and other counts often differ by thousands. Where they do, the pages give both and name the source of each.</p>
+
+  <h2>Kashmir and the borders</h2>
+  <p>Maps show the borders that India claims. Areas claimed by India and administered by Pakistan or China are hatched, with a note, because no Indian election is held there. The hatching records who administers the land. It takes no position on the dispute.</p>
+
+  <h2>Party colours</h2>
+  <p>Each party keeps one colour across the whole site so that charts can be compared. The colours were picked to be told apart on a screen. They follow a party's usual colour where that was possible and carry no other meaning.</p>
+
+  <h2>Portraits</h2>
+  <p>Photographs were chosen by one test only: whether they may be reused freely. A missing picture means that no free one was found, not that the person matters less.</p>
+</About>
+<style>
+  .labels { margin: 1.2rem 0; } .labels div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding: .65rem 0; border-top: 1px solid var(--rule); align-items: baseline; }
+  dd { margin: 0; }
+  @media (max-width: 34rem) { .labels div { grid-template-columns: 1fr; gap: .15rem; } }
+</style>

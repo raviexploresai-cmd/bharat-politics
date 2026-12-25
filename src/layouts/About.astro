@@ -1,0 +1,29 @@
+---
+/** Shared frame of the five About pages: title band, side menu, prose. */
+import Base from './Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import { about } from '@/lib/nav';
+interface Props { title: string; lead: string; description: string; wide?: boolean }
+const { title, lead, description, wide } = Astro.props;
+const path = Astro.url.pathname;
+const home = path === '/about/';
+---
+<Base title={title} description={description} kind="About" type="website">
+  <PageHead title={title} lead={lead} crumbs={home ? [{ title: 'About' }] : [{ title: 'About', href: '/about/' }, { title }]} />
+  <div class:list={['wrap', 'frame', { wide }]}>
+    <nav aria-label="About pages" data-pagefind-ignore><ul>{about.map((a) => <li><a href={a.href} aria-current={a.href === path ? 'page' : undefined}>{a.title}</a></li>)}</ul></nav>
+    <div class="body"><slot /></div>
+  </div>
+</Base>
+<style>
+  .frame { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0 4.5rem; padding-top: clamp(1.8rem, 4vw, 3.2rem); align-items: start; }
+  nav { position: sticky; top: 1.5rem; }
+  ul { list-style: none; padding: 0; margin: 0; border-bottom: 1px solid var(--rule); }
+  nav a { display: block; padding: .7rem 0 .6rem; border-top: 1px solid var(--rule); text-decoration: none; font-family: var(--cond); font-weight: 600; font-size: 1.05rem; line-height: 1.25; }
+  nav a[aria-current] { color: var(--ink); border-top: 2px solid var(--gold); }
+  .body { min-width: 0; max-width: 46rem; } .wide .body { max-width: none; }
+  .body :global(> h2) { font-size: var(--step-3); margin: 2.6rem 0 .6rem; } .body :global(> h2:first-child) { margin-top: 0; }
+  .body :global(> p), .body :global(> ul), .body :global(> ol), .body :global(> dl) { max-width: 46rem; }
+  .body :global(> ul li), .body :global(> ol li) { margin: .35em 0; }
+  @media (max-width: 60rem) { .frame { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; } nav { position: static; } nav ul { display: flex; flex-wrap: wrap; gap: 0 1.4rem; border-top: 1px solid var(--rule); } nav a, nav a[aria-current] { border-top: 0; padding: .7rem 0 .55rem; } nav a[aria-current] { box-shadow: inset 0 -2px var(--gold); } }
+</style>

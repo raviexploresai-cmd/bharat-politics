@@ -14,7 +14,7 @@ export default defineConfig({
   trailingSlash: 'always',
   compressHTML: true,
   build: { format: 'directory', inlineStylesheets: 'never', concurrency: 4 },
-  integrations: [react(), sitemap({ filter: (page) => !page.includes('/404') })],
+  integrations: [react(), sitemap({ filter: (page) => !/\/(404|search)/.test(page) })],
   markdown: {
     syntaxHighlight: false,
     processor: unified({ remarkPlugins: [remarkEvidence], smartypants: true }),

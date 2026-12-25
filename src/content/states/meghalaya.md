@@ -32,7 +32,7 @@ The Voice of the People Party, founded in 2021, has grown quickly in the Khasi h
 
 ## Questions that remain
 
-- **Coal.** The National Green Tribunal banned the narrow, hand-dug pits known as rat-hole mines in 2014. Fifteen miners were trapped in one in December 2018 [@w:Rat-hole mining; @w:2018 Meghalaya mining accident]. On 5 February 2026 an explosion in an illegal mine in the East Jaintia Hills killed 27 people. The Chief Minister ordered a judicial inquiry [@outlook-meghalaya-2026].
+- **Coal.** The National Green Tribunal banned the narrow, hand-dug pits known as rat-hole mines in 2014. Fifteen miners were trapped in one in December 2018 [@w:Rat-hole mining; @w:2018 Meghalaya mining accident]. In early February 2026 an explosion in an illegal mine in the East Jaintia Hills killed 27 people. The Chief Minister ordered a judicial inquiry [@outlook-meghalaya-2026].
 - **Outsiders.** Many people ask for entry permits like those of Nagaland and Mizoram. On 19 December 2019 the assembly unanimously asked the Union for them. They have not been granted [@bs-meghalaya-ilp-2019; @w:Inner Line Permit].
 - **The border with Assam.** An agreement of 29 March 2022 settled six of twelve disputed areas [@pib-assam-meghalaya-2022]. See [Border disputes](/centre-state/border-disputes/).
 - **Income.** People in Meghalaya earned 88 per cent of the national average in 2000 and 74 per cent in 2023 [@eacpm-2024].

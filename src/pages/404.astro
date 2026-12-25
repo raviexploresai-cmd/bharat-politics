@@ -1,0 +1,30 @@
+---
+import Base from '@/layouts/Base.astro';
+const go: [string, string, string][] = [['/timeline/', 'Timeline', 'Every event by year'], ['/states/', 'States', '36 state and territory portals'], ['/elections/general/', 'General elections', '1951–52 to 2024'], ['/people/', 'People', 'Office holders and campaigners'], ['/parties/', 'Parties', 'National, state and vanished']];
+---
+<Base title="Page not found" description="This address does not lead to a page on Bharat Politics." type="website" noindex>
+  <div class="wrap nf">
+    <svg viewBox="0 0 600 310" role="img" aria-label="A chamber of seats with one of them empty">{[0, 1, 2, 3, 4, 5].flatMap((r) => { const n = 13 + r * 5, R = 120 + r * 32; return Array.from({ length: n }, (_, i) => { const a = Math.PI * (1 - i / (n - 1)); const gap = r === 3 && i === Math.floor(n * 0.62); return <circle cx={(300 + R * Math.cos(a)).toFixed(1)} cy={(296 - R * Math.sin(a)).toFixed(1)} r="8" class={gap ? 'gap' : ''} />; }); })}</svg>
+    <div>
+      <h1>This seat is empty</h1>
+      <p class="lead">There is no page at this address. It may have moved, or the link may be mistyped.</p>
+      <form action="/search/" method="get" role="search"><label for="nq">Search for it</label><div><input id="nq" type="search" name="q" autocomplete="off" /><button class="btn" type="submit">Search</button></div></form>
+    </div>
+    <ul>{go.map(([h, t, d]) => <li><a href={h}><b>{t}</b><span>{d}</span></a></li>)}</ul>
+  </div>
+</Base>
+<script>
+  // Offer the words of the broken address as a search.
+  const w = decodeURIComponent(location.pathname).split('/').filter(Boolean).at(-1)?.replace(/\.html?$/, '').replace(/[-_]+/g, ' ');
+  const q = document.querySelector<HTMLInputElement>('#nq')!; if (w && w !== '404') q.value = w;
+</script>
+<style>
+  .nf { padding-block: clamp(2.5rem, 6vw, 5rem) 3rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem 4rem; align-items: center; }
+  svg { width: 100%; height: auto; } circle { fill: var(--indigo); } .gap { fill: none; stroke: var(--terracotta); stroke-width: 2.5; stroke-dasharray: 4 3; }
+  h1 { font-size: var(--step-5); } .lead { font-size: 1.25rem; line-height: 1.5; margin: 1rem 0 1.6rem; max-width: 32rem; }
+  label { display: block; font-family: var(--cond); font-weight: 600; margin-bottom: .35rem; } form div { display: flex; gap: .6rem; max-width: 32rem; }
+  input { flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: .7rem .95rem; border: 1px solid var(--rule-strong); border-radius: 3px; background: var(--card); color: var(--ink); }
+  ul { grid-column: 1 / -1; list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0 2rem; }
+  li a { display: block; border-top: 1.5px solid var(--rule-strong); padding: .8rem 0 1rem; text-decoration: none; color: var(--ink); } li b { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; display: block; } li span { color: var(--ink-2); } li a:hover b { color: var(--terracotta); }
+  @media (max-width: 52rem) { .nf { grid-template-columns: minmax(0, 1fr); } svg { max-width: 22rem; } }
+</style>

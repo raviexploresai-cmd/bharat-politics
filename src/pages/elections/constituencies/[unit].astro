@@ -1,10 +1,11 @@
 ---
+import fs from 'node:fs';
 import Base from '@/layouts/Base.astro';
 import PageHead from '@/components/ui/PageHead.astro';
 import ListFilter from '@/components/ui/ListFilter.astro';
 import Sources from '@/components/ui/Sources.astro';
 import { party, unit, VERIFIED, electionsIn } from '@/lib/data';
-import { aeHref, aeLabel } from '@/lib/ae';
+import { aeHref, aeKey, aeLabel } from '@/lib/ae';
 import { membersIn, seatsOf, seatsUrl, seatUnits, seatYears, spanOf } from '@/lib/seats';
 import { fmtDate, geLabel, num, pct } from '@/lib/format';
 
@@ -16,7 +17,7 @@ const used = new Set(seats.flatMap((s) => s.wins.flatMap((w) => w.w.map((x) => x
 const css = [...used].map((p) => `.p-${p}{--c:${party(p).color}}`).join('');
 const short = (p: string) => party(p).abbr || party(p).name;
 const last = years.at(-1)!;
-const ae = electionsIn(u.id).at(-1);
+const ae = electionsIn(u.id).findLast((a) => { const f = `public/data/ae/${u.id}-${aeKey(a)}.json`; return fs.existsSync(f) && JSON.parse(fs.readFileSync(f, 'utf8')).acs?.length; });
 const cites = ['w:List of constituencies of the Lok Sabha', ...years.map((y) => `eci-ge-${y}`)];
 const before = u.from.filter((f) => seatUnits.includes(f)), after = (u.into ?? []).filter((f) => seatUnits.includes(f));
 const res: Record<string, string> = { SC: 'Reserved for the Scheduled Castes', ST: 'Reserved for the Scheduled Tribes' };

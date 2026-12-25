@@ -1,6 +1,6 @@
 ---
 title: "Mizoram"
-summary: "A famine that the government did not prepare for led to a declaration of independence in 1966, air strikes on Aizawl and twenty years of war. The accord of 1986 is the most lasting peace that India has made with an armed movement."
+summary: "A famine that the government did not prepare for led to a declaration of independence in 1966, air strikes on Aizawl and twenty years of war. The accord of 1986 ended the revolt and made Mizoram a state, and the peace has held since."
 aliases: [Mizoram politics, Lushai Hills, Aizawl, Mizo]
 people: [ch-chhunga, t-sailo, laldenga, lal-thanhawla, zoramthanga, lalduhoma]
 parties: [mnf, inc, zpm, bjp]

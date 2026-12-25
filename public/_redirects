@@ -1,0 +1,11 @@
+# Read by Cloudflare Pages. https://developers.cloudflare.com/pages/configuration/redirects/
+/elections/ /elections/general/ 301
+/judiciary/cases/ /judiciary/ 301
+/archive/documents/ /archive/ 301
+/states/keralam/ /states/kerala/ 301
+/elections/constituencies/keralam/ /elections/constituencies/kerala/ 301
+/constitution/election-commission-of-india/ /constitution/election-commission/ 301
+/presidents-rule/ /centre-state/presidents-rule/ 301
+/amendments/ /constitution/amendments/ 301
+/sources/ /about/sources/ 301
+/elections/states/:unit/ /states/:unit/#elections 302

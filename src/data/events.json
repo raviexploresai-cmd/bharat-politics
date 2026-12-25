@@ -554,6 +554,17 @@
 ]
 },
 {
+"id": "1961-10-national-integration-council-grows-out-of-a-conference-calle",
+"date": "1961-10",
+"title": "National Integration Council grows out of a conference called by Nehru",
+"type": "government",
+"text": "The conference met in September and October 1961 to consider communalism, casteism and regionalism.",
+"link": "history/nehru-era",
+"cites": [
+"w:National Integration Council"
+]
+},
+{
 "id": "1961-12-19-portuguese-rule-in-goa-ends",
 "date": "1961-12-19",
 "title": "Portuguese rule in Goa ends",
@@ -824,6 +835,42 @@
 ]
 },
 {
+"id": "1968-01-08-official-languages-act-amended-to-protect-the-use-of-english",
+"date": "1968-01-08",
+"title": "Official Languages Act amended to protect the use of English",
+"type": "law",
+"text": "The change followed protests against Hindi in Madras State. New agitation followed in the state in 1968.",
+"link": "constitution/official-languages",
+"cites": [
+"w:Anti-Hindi agitations of Tamil Nadu"
+]
+},
+{
+"id": "1968-12-25-families-of-striking-dalit-labourers-killed-at-kilvenmani",
+"date": "1968-12-25",
+"title": "Families of striking Dalit labourers killed at Kilvenmani",
+"type": "conflict",
+"text": "Forty-four people died in a village of Thanjavur district. The Madras High Court overturned the conviction of the landlord in 1975.",
+"units": [
+"tamil-nadu"
+],
+"link": "movements/dalit-movement",
+"cites": [
+"w:Kilvenmani massacre"
+]
+},
+{
+"id": "1968-first-national-policy-on-education-announced",
+"date": "1968",
+"title": "First National Policy on Education announced",
+"type": "government",
+"text": "Indira Gandhi’s government drew on the Kothari Commission’s report and set a goal of spending six per cent of national income on education.",
+"link": "policies/education-policy",
+"cites": [
+"w:National Policy on Education"
+]
+},
+{
 "id": "1969-07-19-fourteen-banks-nationalised",
 "date": "1969-07-19",
 "title": "Fourteen banks nationalised",
@@ -857,6 +904,21 @@
 ]
 },
 {
+"id": "1970-04-02-meghalaya-becomes-an-autonomous-state-within-assam",
+"date": "1970-04-02",
+"title": "Meghalaya becomes an autonomous state within Assam",
+"type": "reorganisation",
+"text": "It had its own legislature of 37 members. It became a full state in January 1972.",
+"units": [
+"meghalaya",
+"assam"
+],
+"link": "centre-state/creating-states",
+"cites": [
+"w:Meghalaya"
+]
+},
+{
 "id": "1970-09-06-president-withdraws-recognition-of-the-princes",
 "date": "1970-09-06",
 "title": "President withdraws recognition of the princes",
@@ -865,6 +927,17 @@
 "link": "history/privy-purses",
 "cites": [
 "w:Nalagarh State"
+]
+},
+{
+"id": "1970-operation-flood-begins",
+"date": "1970",
+"title": "Operation Flood begins",
+"type": "economy",
+"text": "The National Dairy Development Board linked village milk co-operatives with cities. It was the base of the “White Revolution”.",
+"link": "policies/white-revolution",
+"cites": [
+"w:National Dairy Development Board"
 ]
 },
 {
@@ -963,6 +1036,20 @@
 ]
 },
 {
+"id": "1972-dalit-panthers-founded-in-bombay",
+"date": "1972",
+"title": "Dalit Panthers founded in Bombay",
+"type": "movement",
+"text": "Young Mahar writers, among them Namdeo Dhasal and Raja Dhale, took their name from the Black Panthers of the United States.",
+"units": [
+"maharashtra"
+],
+"link": "movements/dalit-movement",
+"cites": [
+"w:Dalit Panthers"
+]
+},
+{
 "id": "1973-04-24-kesavananda-bharati-judgment",
 "date": "1973-04-24",
 "title": "Kesavananda Bharati judgment",
@@ -974,6 +1061,21 @@
 "link": "cases/kesavananda-bharati",
 "cites": [
 "w:Kesavananda Bharati v. State of Kerala"
+]
+},
+{
+"id": "1973-04-24-villagers-stop-tree-felling-at-mandal-in-the-garhwal-hills",
+"date": "1973-04-24",
+"title": "Villagers stop tree felling at Mandal in the Garhwal hills",
+"type": "movement",
+"text": "The confrontation is counted as the first action of the Chipko movement.",
+"units": [
+"uttar-pradesh",
+"uttarakhand"
+],
+"link": "movements/environmental-movements",
+"cites": [
+"w:Chipko movement"
 ]
 },
 {
@@ -1138,6 +1240,17 @@
 ]
 },
 {
+"id": "1978-12-07-parliament-completes-the-forty-fourth-amendment",
+"date": "1978-12-07",
+"title": "Parliament completes the Forty-fourth Amendment",
+"type": "constitution",
+"text": "It undid much of the Forty-second Amendment and made it harder to declare an emergency.",
+"link": "constitution/emergency-provisions",
+"cites": [
+"w:Forty-fourth Amendment of the Constitution of India"
+]
+},
+{
 "id": "1978-maneka-gandhi-judgment",
 "date": "1978",
 "title": "Maneka Gandhi judgment",
@@ -1238,6 +1351,20 @@
 ]
 },
 {
+"id": "1981-02-19-dalit-families-convert-to-islam-at-meenakshipuram",
+"date": "1981-02-19",
+"title": "Dalit families convert to Islam at Meenakshipuram",
+"type": "society",
+"text": "About 180 families took part in the ceremony. It set off a national debate on caste, conversion and freedom of religion.",
+"units": [
+"tamil-nadu"
+],
+"link": "ideologies/secularism",
+"cites": [
+"w:1981 Meenakshipuram conversion"
+]
+},
+{
 "id": "1981-judges-transfer-case-decided",
 "date": "1981",
 "title": "Judges’ transfer case decided",
@@ -1246,6 +1373,45 @@
 "link": "cases/judges-cases",
 "cites": [
 "w:Collegium system"
+]
+},
+{
+"id": "1982-03-29-telugu-desam-party-founded",
+"date": "1982-03-29",
+"title": "Telugu Desam Party founded",
+"type": "party",
+"text": "The film actor N. T. Rama Rao led it to power in Andhra Pradesh within a year.",
+"units": [
+"andhra-pradesh"
+],
+"link": "parties/tdp",
+"cites": [
+"w:Telugu Desam Party"
+]
+},
+{
+"id": "1982-07-25-zail-singh-becomes-president",
+"date": "1982-07-25",
+"title": "Zail Singh becomes President",
+"type": "government",
+"text": "The former Chief Minister of Punjab was the first Sikh to hold the office.",
+"link": "people/zail-singh",
+"cites": [
+"w:Zail Singh"
+]
+},
+{
+"id": "1982-08-04-akali-dal-launches-the-dharam-yudh-morcha-in-punjab",
+"date": "1982-08-04",
+"title": "Akali Dal launches the Dharam Yudh Morcha in Punjab",
+"type": "movement",
+"text": "The campaign asked for the devolution of powers set out in the Anandpur Sahib Resolution.",
+"units": [
+"punjab"
+],
+"link": "history/punjab-crisis",
+"cites": [
+"w:Dharam Yudh Morcha"
 ]
 },
 {
@@ -1449,6 +1615,20 @@
 ]
 },
 {
+"id": "1987-05-22-policemen-kill-muslim-men-of-hashimpura-in-meerut",
+"date": "1987-05-22",
+"title": "Policemen kill Muslim men of Hashimpura in Meerut",
+"type": "conflict",
+"text": "Forty-two men were killed. The Delhi High Court convicted 16 former policemen in October 2018.",
+"units": [
+"uttar-pradesh"
+],
+"link": "states/uttar-pradesh",
+"cites": [
+"w:Hashimpura massacre"
+]
+},
+{
 "id": "1987-05-30-goa-becomes-the-25th-state",
 "date": "1987-05-30",
 "title": "Goa becomes the 25th state",
@@ -1474,6 +1654,42 @@
 ]
 },
 {
+"id": "1988-05-09-operation-black-thunder-begins-at-the-golden-temple",
+"date": "1988-05-09",
+"title": "Operation Black Thunder begins at the Golden Temple",
+"type": "conflict",
+"text": "Militants inside the complex surrendered on 18 May after a siege.",
+"units": [
+"punjab"
+],
+"link": "history/punjab-crisis",
+"cites": [
+"w:Operation Black Thunder"
+]
+},
+{
+"id": "1988-10-11-janata-dal-founded",
+"date": "1988-10-11",
+"title": "Janata Dal founded",
+"type": "party",
+"text": "V. P. Singh’s Jan Morcha merged with sections of the old Janata and Lok Dal groups to oppose the Congress.",
+"link": "parties/janata-dal",
+"cites": [
+"w:Janata Dal"
+]
+},
+{
+"id": "1988-11-03-indian-troops-sent-to-the-maldives",
+"date": "1988-11-03",
+"title": "Indian troops sent to the Maldives",
+"type": "foreign",
+"text": "Paratroopers helped President Gayoom defeat an attempted coup.",
+"link": "history/rajiv-gandhi-years",
+"cites": [
+"w:1988 Maldives coup attempt"
+]
+},
+{
 "id": "1989-03-28-voting-age-lowered-to-18",
 "date": "1989-03-28",
 "title": "Voting age lowered to 18",
@@ -1482,6 +1698,20 @@
 "link": "constitution/amendments",
 "cites": [
 "w:Sixty-first Amendment of the Constitution of India"
+]
+},
+{
+"id": "1989-10-24-violence-begins-at-bhagalpur",
+"date": "1989-10-24",
+"title": "Violence begins at Bhagalpur",
+"type": "conflict",
+"text": "About 1,000 people were killed over two months, of whom about 900 were Muslims.",
+"units": [
+"bihar"
+],
+"link": "states/bihar",
+"cites": [
+"w:1989 Bhagalpur violence"
 ]
 },
 {
@@ -1694,6 +1924,20 @@
 ]
 },
 {
+"id": "1994-01-14-marathwada-university-renamed-after-b-r-ambedkar",
+"date": "1994-01-14",
+"title": "Marathwada University renamed after B. R. Ambedkar",
+"type": "movement",
+"text": "The change ended a campaign that had begun in 1978.",
+"units": [
+"maharashtra"
+],
+"link": "movements/dalit-movement",
+"cites": [
+"w:Namantar Andolan"
+]
+},
+{
 "id": "1994-03-11-s-r-bommai-judgment",
 "date": "1994-03-11",
 "title": "S. R. Bommai judgment",
@@ -1716,6 +1960,45 @@
 "link": "history/economic-liberalisation",
 "cites": [
 "w:Five-Year Plans of India"
+]
+},
+{
+"id": "1995-06-03-mayawati-becomes-chief-minister-of-uttar-pradesh",
+"date": "1995-06-03",
+"title": "Mayawati becomes Chief Minister of Uttar Pradesh",
+"type": "government",
+"text": "She was the first Dalit woman to be Chief Minister of an Indian state.",
+"units": [
+"uttar-pradesh"
+],
+"link": "people/mayawati",
+"cites": [
+"w:Mayawati"
+]
+},
+{
+"id": "1995-08-31-chief-minister-of-punjab-assassinated",
+"date": "1995-08-31",
+"title": "Chief Minister of Punjab assassinated",
+"type": "conflict",
+"text": "Beant Singh was killed by a bomb at the state secretariat in Chandigarh.",
+"units": [
+"punjab"
+],
+"link": "history/punjab-crisis",
+"cites": [
+"w:Beant Singh (politician)"
+]
+},
+{
+"id": "1995-anti-terrorism-law-of-1985-allowed-to-lapse",
+"date": "1995",
+"title": "Anti-terrorism law of 1985 allowed to lapse",
+"type": "law",
+"text": "Parliament did not renew the Terrorist and Disruptive Activities (Prevention) Act after many complaints of abuse.",
+"link": "policies/anti-terror-law",
+"cites": [
+"w:Terrorist and Disruptive Activities (Prevention) Act, 1987"
 ]
 },
 {
@@ -1772,6 +2055,20 @@
 "link": "people/k-r-narayanan",
 "cites": [
 "w:K. R. Narayanan"
+]
+},
+{
+"id": "1998-01-01-trinamool-congress-founded",
+"date": "1998-01-01",
+"title": "Trinamool Congress founded",
+"type": "party",
+"text": "Mamata Banerjee formed the party after leaving the Congress.",
+"units": [
+"west-bengal"
+],
+"link": "parties/aitc",
+"cites": [
+"w:Trinamool Congress"
 ]
 },
 {
@@ -1891,6 +2188,20 @@
 "link": "history/new-states-2000",
 "cites": [
 "w:Chhattisgarh"
+]
+},
+{
+"id": "2000-12-22-gunmen-attack-the-red-fort",
+"date": "2000-12-22",
+"title": "Gunmen attack the Red Fort",
+"type": "conflict",
+"text": "Two soldiers and a civilian guard were killed. The attackers belonged to Lashkar-e-Taiba.",
+"units": [
+"delhi"
+],
+"link": "policies/anti-terror-law",
+"cites": [
+"w:2000 Red Fort attack"
 ]
 },
 {
@@ -2034,6 +2345,42 @@
 "link": "policies/mgnrega",
 "cites": [
 "w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+]
+},
+{
+"id": "2006-02-02-rural-employment-guarantee-comes-into-force",
+"date": "2006-02-02",
+"title": "Rural employment guarantee comes into force",
+"type": "economy",
+"text": "The Act promised a hundred days of paid work a year to every rural household that asked for it.",
+"link": "policies/mgnrega",
+"cites": [
+"w:Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+]
+},
+{
+"id": "2006-07-11-bombs-on-mumbai-s-suburban-trains",
+"date": "2006-07-11",
+"title": "Bombs on Mumbai’s suburban trains",
+"type": "conflict",
+"text": "Seven bombs exploded within eleven minutes in the evening rush.",
+"units": [
+"maharashtra"
+],
+"link": "policies/anti-terror-law",
+"cites": [
+"w:2006 Mumbai train bombings"
+]
+},
+{
+"id": "2006-11-30-sachar-committee-report-on-muslims-laid-before-parliament",
+"date": "2006-11-30",
+"title": "Sachar Committee report on Muslims laid before Parliament",
+"type": "society",
+"text": "The report gathered figures on the income, schooling and jobs of Muslims across the country.",
+"link": "history/upa-years",
+"cites": [
+"w:Sachar Committee"
 ]
 },
 {
@@ -2359,6 +2706,20 @@
 ]
 },
 {
+"id": "2016-09-29-army-announces-strikes-across-the-line-of-control",
+"date": "2016-09-29",
+"title": "Army announces strikes across the Line of Control",
+"type": "conflict",
+"text": "India said that its soldiers had hit launch pads used by militants in Pakistani-administered Kashmir. Pakistan denied that they had crossed the line.",
+"units": [
+"jammu-and-kashmir"
+],
+"link": "history/pulwama-balakot",
+"cites": [
+"w:2016 Indian Line of Control strike"
+]
+},
+{
 "id": "2016-11-08-500-and-1-000-notes-withdrawn",
 "date": "2016-11-08",
 "title": "₹500 and ₹1,000 notes withdrawn",
@@ -2411,6 +2772,20 @@
 "link": "cases/navtej-johar",
 "cites": [
 "w:Navtej Singh Johar v. Union of India"
+]
+},
+{
+"id": "2018-09-28-supreme-court-opens-sabarimala-temple-to-women-of-all-ages",
+"date": "2018-09-28",
+"title": "Supreme Court opens Sabarimala temple to women of all ages",
+"type": "court",
+"text": "The verdict was four to one. Large protests followed in Kerala, and in November 2019 the questions were sent to a larger bench.",
+"units": [
+"kerala"
+],
+"link": "movements/womens-movement",
+"cites": [
+"w:Entry of women to Sabarimala"
 ]
 },
 {
@@ -2545,6 +2920,31 @@
 ]
 },
 {
+"id": "2021-04-second-wave-of-covid-19-overwhelms-hospitals",
+"date": "2021-04",
+"title": "Second wave of COVID-19 overwhelms hospitals",
+"type": "crisis",
+"text": "Hospital beds, oxygen and medicines ran short in many cities in April and May.",
+"link": "history/covid-19",
+"cites": [
+"w:COVID-19 pandemic in India"
+]
+},
+{
+"id": "2021-05-02-trinamool-congress-wins-a-third-term-in-west-bengal",
+"date": "2021-05-02",
+"title": "Trinamool Congress wins a third term in West Bengal",
+"type": "election",
+"text": "Results for five Assemblies were declared on the same day.",
+"units": [
+"west-bengal"
+],
+"link": "states/west-bengal",
+"cites": [
+"w:2021 West Bengal Legislative Assembly election"
+]
+},
+{
 "id": "2021-11-19-prime-minister-announces-repeal-of-the-farm-laws",
 "date": "2021-11-19",
 "title": "Prime Minister announces repeal of the farm laws",
@@ -2561,6 +2961,17 @@
 ]
 },
 {
+"id": "2022-06-14-agnipath-scheme-of-short-service-in-the-forces-announced",
+"date": "2022-06-14",
+"title": "Agnipath scheme of short service in the forces announced",
+"type": "government",
+"text": "Most recruits below officer rank now serve for four years. Protests broke out in several states.",
+"link": "policies/military-reform",
+"cites": [
+"w:Agnipath Scheme"
+]
+},
+{
 "id": "2022-07-25-droupadi-murmu-becomes-president",
 "date": "2022-07-25",
 "title": "Droupadi Murmu becomes President",
@@ -2572,6 +2983,39 @@
 "link": "people/droupadi-murmu",
 "cites": [
 "w:Droupadi Murmu"
+]
+},
+{
+"id": "2022-09-07-rahul-gandhi-begins-the-bharat-jodo-yatra",
+"date": "2022-09-07",
+"title": "Rahul Gandhi begins the Bharat Jodo Yatra",
+"type": "movement",
+"text": "The march from Kanyakumari to Srinagar ended on 30 January 2023.",
+"link": "history/since-2014",
+"cites": [
+"w:Bharat Jodo Yatra"
+]
+},
+{
+"id": "2022-09-28-popular-front-of-india-banned-for-five-years",
+"date": "2022-09-28",
+"title": "Popular Front of India banned for five years",
+"type": "law",
+"text": "The Union Government acted under the Unlawful Activities (Prevention) Act.",
+"link": "policies/anti-terror-law",
+"cites": [
+"w:Popular Front of India"
+]
+},
+{
+"id": "2023-03-23-rahul-gandhi-disqualified-from-the-lok-sabha",
+"date": "2023-03-23",
+"title": "Rahul Gandhi disqualified from the Lok Sabha",
+"type": "court",
+"text": "A court in Surat had convicted him of defamation. The Supreme Court stayed the conviction in August and his seat was restored.",
+"link": "parliament/anti-defection",
+"cites": [
+"w:Rahul Gandhi"
 ]
 },
 {
@@ -2600,6 +3044,31 @@
 "link": "parliament/buildings",
 "cites": [
 "w:Parliament House, New Delhi"
+]
+},
+{
+"id": "2023-07-18-twenty-eight-parties-take-the-name-india",
+"date": "2023-07-18",
+"title": "Twenty-eight parties take the name INDIA",
+"type": "party",
+"text": "Opposition parties meeting in Bengaluru agreed to fight the 2024 election together against the National Democratic Alliance.",
+"link": "history/since-2014",
+"cites": [
+"w:Indian National Developmental Inclusive Alliance"
+]
+},
+{
+"id": "2023-09-09-g20-leaders-meet-in-new-delhi",
+"date": "2023-09-09",
+"title": "G20 leaders meet in New Delhi",
+"type": "foreign",
+"text": "India held the group’s presidency for the year.",
+"units": [
+"delhi"
+],
+"link": "policies/non-alignment",
+"cites": [
+"w:2023 G20 New Delhi summit"
 ]
 },
 {

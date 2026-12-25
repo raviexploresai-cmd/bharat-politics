@@ -8,7 +8,7 @@ order: 9
 people: [narendra-modi, amit-shah, arun-jaitley, nirmala-sitharaman, rajnath-singh, rahul-gandhi, mallikarjun-kharge, mamata-banerjee]
 parties: [bjp, inc, tdp, jdu, shs, aitc, aap, sp, dmk]
 related: [elections/2014, elections/2019, elections/2024, history/demonetisation, policies/gst, policies/aadhaar, history/article-370, history/citizenship-amendment, history/covid-19, history/farm-laws, contemporary/coalition-government-2024, contemporary/delimitation]
-verified: "2026-12-24"
+verified: "2026-12-25"
 ---
 
 ## First term, 2014–19
@@ -34,6 +34,8 @@ Three laws on farm trade were passed in September 2020 and repealed in December 
 In 2023 ethnic violence broke out in Manipur, Parliament moved to a new building, a third of legislative seats was reserved for women, and new criminal codes were passed. A temple was consecrated at Ayodhya on 22 January 2024 [@w:2023–2026 Manipur conflict; @w:Parliament House, New Delhi; @w:One Hundred and Sixth Amendment of the Constitution of India; @w:Bharatiya Nyaya Sanhita, 2023; @w:Ram Mandir].
 
 ## A coalition since 2024
+
+Rahul Gandhi walked from Kanyakumari to Srinagar between September 2022 and January 2023 in the Bharat Jodo Yatra. In July 2023, 28 opposition parties meeting in Bengaluru agreed to contest the general election together and took the name INDIA [@w:Bharat Jodo Yatra; @w:Indian National Developmental Inclusive Alliance].
 
 The Bharatiya Janata Party won 240 seats in 2024 and formed a government with the Telugu Desam, the Janata Dal (United) and others. Congress rose to 99, and Rahul Gandhi became Leader of the Opposition [@w:2024 Indian general election; @eci-ge-2024].
 

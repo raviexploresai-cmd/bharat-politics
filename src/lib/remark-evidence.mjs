@@ -13,7 +13,7 @@ import { visit, SKIP } from 'unist-util-visit';
 export const EVIDENCE = {
   fact: ['Verified fact', 'official'],
   official: ['Official claim', 'official'],
-  allegation: ['Opposition allegation', 'allegation'],
+  allegation: ['Allegation', 'allegation'],
   court: ['Court finding', 'court'],
   scholarly: ['Scholarly interpretation', 'scholarly'],
   analysis: ['Editorial analysis', 'position'],

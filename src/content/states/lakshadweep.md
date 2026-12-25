@@ -29,7 +29,7 @@ Praful Khoda Patel, a former minister in Gujarat, took charge in December 2020 [
 - a development law that allows land to be taken without consent;
 - a rule against candidates with more than two children in village council elections [@outlook-bitra-2025].
 
-[[official]] The Administration says that it wants to develop tourism and keep order. [[position]] The islanders' joint forum and the member of Parliament say that it is erasing their way of life and that nobody consulted them [@outlook-bitra-2025; @southfirst-lakshadweep-2026].
+[[official]] The government says that it is promoting tourism to raise the islanders’ incomes [@w:Lakshadweep]. [[position]] The islanders' joint forum and the member of Parliament say that it is erasing their way of life and that nobody consulted them [@outlook-bitra-2025; @southfirst-lakshadweep-2026].
 
 ## Questions that remain
 

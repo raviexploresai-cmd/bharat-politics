@@ -1,0 +1,45 @@
+---
+import About from '@/layouts/About.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import { images, hasPerson } from '@/lib/data';
+import { maker } from '@/lib/credit';
+import { num } from '@/lib/format';
+import { REPO } from '@/lib/site';
+
+interface Img { id: string; kind: string; subject: string; file: string; page: string; licence: string; licenceUrl?: string; artist?: string; cropped?: boolean }
+const all = (images as Img[]).slice().sort((a, b) => a.subject.localeCompare(b.subject));
+const kinds = Object.entries(all.reduce<Record<string, number>>((m, i) => ({ ...m, [i.licence]: (m[i.licence] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]);
+const href = (i: Img) => (i.kind === 'archive' ? `/archive/${i.id}/` : hasPerson(i.id.slice(2)) ? `/people/${i.id.slice(2)}/` : i.page);
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const URLS = new Map(all.filter((i) => i.licenceUrl).map((i) => [i.licence, i.licenceUrl!]));
+const rows: [string, string, string, string][] = [
+  ['Written articles and compiled tables', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/', 'Reuse freely, credit “Bharat Politics”, and share changes under the same licence. The text adapts Wikipedia articles, which carry this licence too.'],
+  ['Program code', 'MIT', 'https://opensource.org/license/mit', 'Reuse freely and keep the notice.'],
+  ['Constituency results, 1951 to 2026', 'Election Commission statistics', 'https://github.com/sameerumralkar/india-lok-sabha-results', 'The Commission’s published figures, put into tables by Sameer Umralkar, whose code is under the MIT licence. The Commission remains the authority. Results since November 2023 were compared with the in-rolls tables by Gaurav Sood, also MIT.'],
+  ['Constituency boundaries', 'MIT, with a caution', 'https://github.com/skthewimp/india-constituency-maps', 'Brought to one format by Karthik Shashidhar under the MIT licence. The shapes go back to older public files whose makers did not state clear terms, so he asks that they be treated as reference data. Check them before any legal or commercial use.'],
+  ['State and district boundaries', 'CC BY 2.5 IN', 'https://github.com/datameet/maps', 'DataMeet community maps, districts of the 2011 census. Older states were drawn by joining whole districts, so their borders are approximate.'],
+  ['Typefaces', 'SIL Open Font License 1.1', 'https://openfontlicense.org/', 'Eczar, Mukta, Anek and Tiro Devanagari Hindi.'],
+  ['Program libraries', 'MIT, ISC and similar', '/third-party-licences.txt', 'React, D3, TopoJSON, Pagefind and others. The file gives each notice in full.'],
+];
+---
+<About wide title="Data and image licences" lead="Who made the maps, the data and the photographs, and what you may do with them." description="Licences for the text, code, election data, maps, fonts and photographs on Bharat Politics, with the maker of every picture.">
+  <h2>In short</h2>
+  <div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">What</th><th scope="col">Licence</th><th scope="col">Notes</th></tr></thead>
+    <tbody>{rows.map(([a, b, u, c]) => <tr><th scope="row">{a}</th><td class="nb"><a href={u}>{b}</a></td><td>{c}</td></tr>)}<tr><th scope="row">Photographs and stamps</th><td>By picture</td><td>Each keeps the licence its maker gave it. All {num(all.length)} are listed below.</td></tr></tbody></table></div>
+
+  <h2>Photographs</h2>
+  <p>Every picture comes from Wikimedia Commons, where its licence was read from the file's own page on 24 December 2026. Pictures of the Government of India are used under the Government Open Data Licence, only where Commons records that the release covers them. A photograph being on a government website was not taken as permission.</p>
+  <p>Pictures have been reduced in size and saved in a smaller format. {num(all.filter((i) => i.cropped).length)} portraits were cropped to one person and are marked in the list. Nothing else was altered. No picture was made or changed by an image generator. Under share-alike licences the smaller copies carry the licence of the original.</p>
+  <ul class="kinds">{kinds.map(([k, n]) => <li>{URLS.has(k) ? <a href={URLS.get(k)}>{k}</a> : k} <span class="label">{n}</span></li>)}</ul>
+
+  <h2 id="pictures">Every picture</h2>
+  <ListFilter target="#pics" label="Find a picture" placeholder="Person, event or photographer" groups={kinds.map(([k]) => [slug(k), k] as [string, string])} groupLabel="Licence" noun={['picture', 'pictures']} />
+  <div class="tbl-scroll"><table class="data" id="pics"><thead><tr><th scope="col">Picture of</th><th scope="col">Made by</th><th scope="col">Licence</th><th scope="col">Original</th></tr></thead>
+    <tbody>{all.map((i) => <tr data-f={`${i.subject} ${i.artist ?? ''} ${i.file}`} data-g={slug(i.licence)}><th scope="row"><a href={href(i)}>{i.subject}</a>{i.cropped && <span class="label"> cropped</span>}</th><td>{maker(i.artist) || 'Not recorded'}</td><td class="nb">{i.licenceUrl ? <a href={i.licenceUrl}>{i.licence}</a> : i.licence}</td><td><a href={i.page} class="file">{i.file}</a></td></tr>)}</tbody></table></div>
+  {REPO && <p class="label end">The same list is kept as <a href={`${REPO}/blob/main/IMAGE_ATTRIBUTION.md`}>IMAGE_ATTRIBUTION.md</a> in the project's repository.</p>}
+</About>
+<style>
+  .nb { white-space: nowrap; } .file { overflow-wrap: anywhere; font-size: .92rem; }
+  .kinds { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; max-width: none !important; } .kinds li { margin: 0 !important; }
+  .end { margin-top: 1.4rem; } td { min-width: 8rem; }
+</style>

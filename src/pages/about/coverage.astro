@@ -1,0 +1,57 @@
+---
+import fs from 'node:fs';
+import { getCollection } from 'astro:content';
+import About from '@/layouts/About.astro';
+import { assembly, current, general, people, parties, rulesIn, terms, unit } from '@/lib/data';
+import { aeKey } from '@/lib/ae';
+import { seatsUrl, seatUnits } from '@/lib/seats';
+import { incomeUnits } from '@/lib/coverage';
+import { num, yearOf } from '@/lib/format';
+
+const read = (f: string) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : undefined);
+const rows = current.map((u) => {
+  const ae = assembly.filter((a) => a.u === u.id);
+  const files = ae.map((a) => read(`public/data/ae/${u.id}-${aeKey(a)}.json`));
+  const cm = terms('chief-minister', u.id);
+  return { u, ae: ae.length, first: ae.length ? Math.min(...ae.map((a) => a.year)) : 0, seats: files.filter((f) => f?.acs?.length).length, maps: files.filter((f) => f?.map).length, cm: cm.length, from: cm.length ? yearOf(cm[0].start) : 0, pr: rulesIn(u.id).length, ls: seatUnits.includes(u.id), inc: incomeUnits.has(u.id) };
+});
+const sum = (k: 'ae' | 'seats' | 'maps' | 'cm' | 'pr') => rows.reduce((a, r) => a + r[k], 0);
+const c = async (x: string) => (await getCollection(x as 'history')).length;
+const [hist, pol, mov, cases, amend, contemp, docs] = await Promise.all([c('history'), c('policies'), c('movements'), c('cases'), 107, c('contemporary'), c('documents')]);
+const bios = await c('people');
+const main = parties.filter((p) => !p.auto).length;
+const withArt = await c('parties');
+---
+<About wide title="Coverage and gaps" lead="What is complete, what is partial and what is missing, so that nobody mistakes a gap here for a gap in history." description="A table of what Bharat Politics covers for each state and Union Territory, and a list of its known gaps.">
+  <h2>By subject</h2>
+  <ul>
+    <li><strong>General elections:</strong> all {general.length}, with the winner and runner-up in every seat. By-elections are not included.</li>
+    <li><strong>Assembly elections:</strong> {assembly.length}, of which {sum('seats') + assembly.filter((a) => unit(a.u).kind === 'former').filter((a) => read(`public/data/ae/${a.u}-${aeKey(a)}.json`)?.acs?.length).length} have results for every seat.</li>
+    <li><strong>Heads of government:</strong> every Prime Minister and every Chief Minister since 1947, with dates, party and how each term ended.</li>
+    <li><strong>National history:</strong> {hist} articles. <strong>Policies:</strong> {pol}. <strong>Movements:</strong> {mov}. <strong>Judgments:</strong> {cases}. <strong>Constitutional amendments:</strong> all {amend}. <strong>Developments since 2024:</strong> {contemp}. <strong>Documents:</strong> {docs}.</li>
+    <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {bios} have a written biography, and the rest are records only.</li>
+    <li><strong>Parties:</strong> {main} have a page with their record, colour and line of descent. {withArt} have a written profile.</li>
+  </ul>
+
+  <h2>By state and Union Territory</h2>
+  <p>Every state and territory has a written political history. The numbers count records in the database.</p>
+  <div class="tbl-scroll"><table class="data"><caption class="sr">Coverage by state and Union Territory</caption>
+    <thead><tr><th scope="col">State or territory</th><th scope="col" class="r">Terms of Chief Ministers</th><th scope="col" class="r">from</th><th scope="col" class="r">Assembly elections</th><th scope="col" class="r">seat by seat</th><th scope="col" class="r">mapped</th><th scope="col" class="r">Spells of central rule</th><th scope="col">Lok Sabha seats</th><th scope="col">Income since 1960</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><th scope="row"><a href={`/states/${r.u.id}/`}>{r.u.name}</a></th><td class="r">{r.cm || '–'}</td><td class="r">{r.from || ''}</td><td class="r">{r.ae || 'no assembly'}</td><td class="r">{r.ae ? r.seats : ''}</td><td class="r">{r.ae ? r.maps : ''}</td><td class="r">{r.pr || '–'}</td><td>{r.ls ? <a href={seatsUrl(r.u.id)}>yes</a> : 'no'}</td><td>{r.inc ? 'yes' : 'no figures'}</td></tr>)}</tbody>
+    <tfoot><tr><th scope="row">All</th><td class="r">{num(sum('cm'))}</td><td></td><td class="r">{sum('ae')}</td><td class="r">{sum('seats')}</td><td class="r">{sum('maps')}</td><td class="r">{sum('pr')}</td><td></td><td></td></tr></tfoot></table></div>
+
+  <h2>Known gaps</h2>
+  <ul>
+    <li><strong>Turnout in 1951–52 and 1957</strong> cannot be worked out exactly, because electors in seats with two or three members had several votes.</li>
+    <li><strong>Early elections:</strong> the source has no results for Puducherry before 1964 or Sikkim before 1979. It lacks 5 of the 315 seats of Bombay in 1951–52 and 6 of the 60 of Manipur in 1990. Voting was not held in 17 seats of Assam in 1983.</li>
+    <li><strong>Maps before 1977:</strong> no open file has the constituency boundaries, so elections up to 1972 have tables but no map. The same is true of Assam in 2026, Goa, Arunachal Pradesh and Delhi around 1980, and Jammu and Kashmir from 1977 to 2014.</li>
+    <li><strong>Old state borders</strong> are drawn from whole districts of 2011, so they are close but not exact.</li>
+    <li><strong>Polling dates</strong> are missing for 72 state elections.</li>
+    <li><strong>Assembly totals:</strong> 363 match the figures in a second source, 47 differ from it by a few seats, and 16 could not be compared. The Election Commission's figure is the one shown.</li>
+    <li><strong>State ministers:</strong> only Chief Ministers and Governors are recorded for the states. Other ministers and legislators are not in the database.</li>
+    <li><strong>District history, panchayat and municipal elections</strong> are described in articles but have no tables.</li>
+    <li><strong>Economic series</strong> for the Union start in 1980. No income figures were found for Lakshadweep, Ladakh, or Dadra and Nagar Haveli and Daman and Diu.</li>
+    <li><strong>Languages:</strong> the site is in English only.</li>
+  </ul>
+</About>
+<style>table { min-width: 56rem; } tfoot th, tfoot td { font-weight: 600; border-bottom: 0; }</style>

@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import About from '@/layouts/About.astro';
+import { assembly, general, people, parties, tenures, current, VERIFIED } from '@/lib/data';
+import { sources } from '@/lib/sources';
+import { photos } from '@/lib/archive';
+import { fmtDate, num } from '@/lib/format';
+import { REPO, ISSUES } from '@/lib/site';
+const n = async (c: string) => (await getCollection(c as 'history')).length;
+const articles = (await Promise.all(['history', 'constitution', 'cases', 'elections', 'people', 'parliament', 'policies', 'movements', 'ideologies', 'centre-state', 'contemporary', 'documents', 'states', 'parties'].map(n))).reduce((a, b) => a + b, 0);
+const facts: [string, string][] = [
+  [num(articles), 'written articles'], [num(general.length), 'general elections, seat by seat'], [num(assembly.length), 'Assembly elections'], [num(people.length), 'people, each with offices and dates'],
+  [num(tenures.filter((t) => t.office === 'chief-minister').length), 'terms of Chief Ministers'], [num(parties.filter((p) => !p.auto).length), 'party pages'], [num(sources.length), 'sources'], [num(photos.length + people.filter((p) => p.img).length), 'licensed pictures'],
+];
+---
+<About title="About and research methodology" lead="A free reference work on Indian politics from 1947 to the present: what it is, how it was made, and how far to trust it." description="What Bharat Politics is, how its articles and data were researched and checked, and what its limits are.">
+  <h2>What this is</h2>
+  <p>Bharat Politics is an encyclopaedia of the political history of independent India. It joins written articles to a database of elections, governments, office holders and laws, so that a reader can move from a Chief Minister to the election that brought them in, the party they led, the state they governed and the day they left.</p>
+  <ul class="nums">{facts.map(([v, l]) => <li><b class="year">{v}</b><span>{l}</span></li>)}</ul>
+  <p>It has no link to a political party, a government or the Election Commission of India. It carries no advertising, and its pages set no cookies and contain no trackers.</p>
+
+  <h2>How it was made</h2>
+  <p>The articles were written by an AI model, Claude, working from the sources listed at the foot of each page. The tables were built by programs from open data. <strong>No historian or lawyer has reviewed the text.</strong> Treat it as a well-referenced starting point. Follow the numbered references before relying on a fact, above all in a dispute that is still open.</p>
+  <ol>
+    <li><strong>Reading.</strong> Sources were read first and the article written from them. Each paragraph carries a number that leads to its source.</li>
+    <li><strong>Checking figures.</strong> A program compared every date and number in each article with the text of the works it cites. Anything it could not find was traced to another source, corrected or removed.</li>
+    <li><strong>Checking tables.</strong> Seat totals were compared with a second source. Terms of office were tested for gaps and overlaps against the dates of elections and of central rule.</li>
+    <li><strong>Checking links.</strong> Every person, party, state and page named in an article has to exist in the database, or the site does not build.</li>
+  </ol>
+
+  <h2>What it rests on</h2>
+  <p>The aim is to use the original record first: the Constitution, the Election Commission's reports, judgments and Acts. In practice the mix is this:</p>
+  <ul>
+    <li><strong>Election results</strong> come from the Election Commission's statistical reports, through open datasets that have transcribed them.</li>
+    <li><strong>Provisions of the Constitution</strong> were read in the official text of May 2024, with later amendments taken from the Gazette or reports of it.</li>
+    <li><strong>Most of the history</strong> rests on Wikipedia articles, read in a copy dated May 2026. They cite books, newspapers and official papers which were not themselves reopened here. This is the main weakness of the present edition.</li>
+    <li><strong>Events of 2025 and 2026</strong> come from news reports, official notices and court reporting, each with the date it was read.</li>
+  </ul>
+  <p>The full list is in the <a href="/about/sources/">register of sources</a>.</p>
+
+  <h2>History and the present</h2>
+  <p>The records run to {fmtDate(VERIFIED)}. Anything described as current, such as who holds an office or which case is pending, was true on that day. Articles under <a href="/contemporary/">Contemporary Developments</a> carry their own dates and can go out of date first.</p>
+  <p>Places keep the names and borders they had at the time. A result from 1957 is filed under Bombay State or Mysore, not under the states that came later. The <a href="/atlas/">atlas</a> redraws the map for any date you choose.</p>
+
+  <h2>Mistakes</h2>
+  <p>There will be some. {ISSUES ? <Fragment>Report one on the <a href={ISSUES}>project's public issue list</a>, with the page, the sentence and a source. The text, the data and the programs that built them are all in the <a href={REPO}>same repository</a>, with a record of every change.</Fragment> : <Fragment>The text, the data and the programs that built them are kept together, with a record of every change.</Fragment>}</p>
+  <p>Known gaps are set out on the <a href="/about/coverage/">coverage page</a>. The rules for disputed subjects are under <a href="/about/neutrality/">neutrality and labels</a>. Terms for reuse are under <a href="/about/licences/">licences</a>.</p>
+</About>
+<style>
+  .nums { list-style: none; padding: 0; margin: 1.6rem 0 1.8rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); gap: 1.2rem 2rem; }
+  .nums li { border-top: 1px solid var(--rule); padding-top: .7rem; margin: 0; } .nums b { display: block; font-size: 2.4rem; line-height: 1; color: var(--gold-text); } .nums span { line-height: 1.35; display: block; margin-top: .25rem; }
+</style>

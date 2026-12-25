@@ -1,0 +1,41 @@
+---
+import About from '@/layouts/About.astro';
+import ListFilter from '@/components/ui/ListFilter.astro';
+import { sources, KIND, type Source } from '@/lib/sources';
+import { fmtDate, num } from '@/lib/format';
+
+const ORDER: [string, string[], string][] = [
+  ['Constitution, Acts and official documents', ['law', 'constitution', 'document', 'official'], 'Read in the original or in an official copy.'],
+  ['Election Commission of India', ['eci'], 'Statistical reports on each election. The Commission’s own site could not be opened by the tools used here, so the figures were taken from open datasets that transcribe these reports.'],
+  ['Judgments', ['judgment', 'law-report', 'court'], 'Judgments of the Supreme Court, and law reports that print or summarise them.'],
+  ['Reports, papers and data', ['report', 'paper', 'data', 'analysis', 'book'], 'Audit reports, commissions, research institutes, academic papers and open datasets.'],
+  ['Newspapers and magazines', ['news', 'magazine'], 'Used mostly for 2024 to 2026, and for state politics that books have not yet covered.'],
+  ['Encyclopaedia articles', ['encyclopedia'], 'Wikipedia, read in a copy dated 13 May 2026. Each link leads to the exact revision that was read.'],
+];
+const rest = [...new Set(sources.map((s) => s.kind))].filter((k) => !ORDER.some((o) => o[1].includes(k)));
+if (rest.length) throw new Error(`Source kinds without a heading on the sources page: ${rest}`);
+const groups = ORDER.map(([title, kinds, note]) => ({ title, note, list: sources.filter((s) => kinds.includes(s.kind)).sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })) })).filter((g) => g.list.length);
+const line = (s: Source) => [s.author, s.publisher, s.date && (/^\d{4}(-\d\d)*$/.test(s.date) ? fmtDate(s.date) : s.date)].filter(Boolean).join(', ');
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<About wide title="Sources" lead={`All ${num(sources.length)} works consulted, by kind. Every article numbers the ones it uses.`} description="The register of every source used on Bharat Politics: official records, election reports, judgments, papers, newspapers and encyclopaedia articles.">
+  <p>Sources are ranked. The Constitution, election records, Acts and judgments come first, then official reports, academic work, and newspapers for recent events. Encyclopaedia articles were used where the record behind them could not be opened.</p>
+  <ul class="jump">{groups.map((g) => <li><a href={`#${slug(g.title)}`}>{g.title}</a> <span class="label">{num(g.list.length)}</span></li>)}</ul>
+  <ListFilter target="#register" label="Find a source" placeholder="Title, author or publisher" noun={['source', 'sources']} />
+  <div id="register">
+    {groups.map((g) => (
+      <section data-block>
+        <h2 id={slug(g.title)}>{g.title}</h2><p>{g.note}</p>
+        <ul class:list={['list', { tight: g.list.length > 300 }]}>{g.list.map((s) => <li data-f={`${s.title} ${s.author ?? ''} ${s.publisher ?? ''} ${s.date ?? ''}`}>{s.url ? <a href={s.url}>{s.title}</a> : <cite>{s.title}</cite>}{s.kind !== 'encyclopedia' && s.kind !== 'eci' && <span class="label">{line(s)}{s.accessed && `. Read ${fmtDate(s.accessed)}`}{s.note && `. ${s.note}`}</span>}</li>)}</ul>
+      </section>
+    ))}
+  </div>
+</About>
+<style>
+  .jump { list-style: none; padding: 0; margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; }
+  h2 { font-size: var(--step-3); margin: 2.4rem 0 .5rem; } section > p { max-width: 46rem; margin: 0 0 1rem; color: var(--ink-2); }
+  .list { list-style: none; padding: 0; margin: 0; columns: 24rem 2; column-gap: 3rem; }
+  .list.tight { columns: 15rem 4; column-gap: 2rem; font-size: .98rem; line-height: 1.35; }
+  .list li { break-inside: avoid; border-top: 1px solid var(--rule); padding: .5rem 0 .45rem; overflow-wrap: anywhere; } .tight li { padding: .3rem 0 .25rem; }
+  .list .label { display: block; margin-top: .15rem; font-weight: 500; }
+</style>
