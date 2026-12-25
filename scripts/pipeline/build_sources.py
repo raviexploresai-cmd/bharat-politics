@@ -8,8 +8,7 @@
 Prints ids that content cites but that cannot be resolved, with close titles, and exits 1 if there are any.
 """
 import csv, difflib, glob, json, os, pickle, re, sys, urllib.parse
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SNAP = os.environ.get('WIKI_TITLES', '/home/user/research/wiki/titles.pkl')
+from paths import ROOT, WIKI_TITLES as SNAP
 OUT = os.path.join(ROOT, 'src/data/sources.json')
 VERIFIED = json.load(open(os.path.join(ROOT, 'src/data/meta.json')))['verified']
 

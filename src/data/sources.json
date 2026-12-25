@@ -418,7 +418,7 @@
 "date": "2024",
 "url": "https://github.com/skthewimp/india-constituency-maps",
 "accessed": "2026-12-24",
-"note": "Lok Sabha and assembly constituency boundaries before and after the 2008 delimitation."
+"note": "Constituency boundaries before the 2008 delimitation, the assembly seats of Gujarat and Sikkim since then, and the seats redrawn in 2022 and 2023."
 },
 {
 "id": "constitution-text",
@@ -433,13 +433,13 @@
 {
 "id": "datameet-maps",
 "kind": "data",
-"title": "DataMeet community maps: districts of the 2011 census",
+"title": "DataMeet community maps: districts of the 2011 census, and constituencies since 2008",
 "author": "DataMeet",
-"publisher": "GitHub (CC BY 2.5 IN)",
-"date": "2011",
+"publisher": "GitHub (CC BY 2.5 IN, Lok Sabha seats CC BY-SA 2.5 IN)",
+"date": "2019",
 "url": "https://github.com/datameet/maps",
-"accessed": "2026-12-24",
-"note": "District boundaries behind every map of states and territories."
+"accessed": "2026-12-25",
+"note": "District boundaries behind every map of states and territories, and most constituency boundaries since 2008."
 },
 {
 "id": "dawn-gadkari-2013",
@@ -9853,9 +9853,9 @@
 "kind": "encyclopedia",
 "title": "2026 in India",
 "publisher": "Wikipedia",
-"url": "https://en.wikipedia.org/w/index.php?title=2026_in_India&oldid=1353802640",
+"url": "https://en.wikipedia.org/wiki/2026_in_India",
 "accessed": "2026-12-24",
-"note": "Revision 1353802640 of 2026-05-12."
+"note": "Read on the web on that date."
 },
 {
 "id": "w:2027 census of India",

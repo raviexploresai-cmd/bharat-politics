@@ -1,7 +1,7 @@
 """Party splits, mergers and renamings (india-lok-sabha-results, MIT) -> src/data/party-lineage.json with this site's party ids."""
 import csv, json, os, re, sys
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/home/user/sameerumralkar/india-lok-sabha-results/data'
+from paths import ELECTIONS, ROOT
+SRC = ELECTIONS
 C = {l.split('\t')[0]: l.rstrip('\n').split('\t') for l in open(ROOT + '/data/curated-parties.tsv', encoding='utf8') if l.strip()}
 low = {v[2].lower(): k for k, v in C.items()}; ab = {v[1].lower(): k for k, v in C.items()}
 M = {'JNP': 'janata', 'SOCP': 'socialist', 'SOC71': 'socialist-1971', 'TMC': 'tmc-m', 'TMC2': 'tmc-m', 'JD': 'janata-dal', 'TRS': 'brs', 'PDP': 'jkpdp', 'CPIML': '', 'CPIMLL': 'cpiml', 'AIML': '', 'CSP': '', 'LKD': 'lok-dal', 'ADMK': 'aiadmk', 'SSPS': 'ssp-sikkim', 'SP': 'sp', 'NC': 'jkn'}

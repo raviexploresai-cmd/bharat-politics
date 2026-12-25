@@ -1,19 +1,66 @@
-key	date	text	why
+key	date	text	why	article
+arunachal-pradesh-2019	2019-04-11	11 April 2019	The article gives the day in its text; its table has none.	2019 Arunachal Pradesh Legislative Assembly election
+assam-2006	2006-04-10	3 and 10 April 2006	The text of the article gives these two days; its table gives 4 and 11 April.	2006 Assam Legislative Assembly election
+bihar-1977	1977-06	June 1977	Month only, from the list of the elections of 1977.	1977 elections in India
+delhi-1993	1993-11-06	6 November 1993	The article gives the day in its text; its table has none.	1993 Delhi Legislative Assembly election
+goa-2012	2012-03-03	3 March 2012	The article gives the day in its text; its table has none.	2012 Goa Legislative Assembly election
 haryana-1977	1977-06-10	10 June 1977	The article gives 6 October 1977, with day and month exchanged: the new Chief Minister took office on 21 June 1977.
+haryana-2005	2005-02-03	3 February 2005	The text of the article gives this day; its table gives 27 February, when the votes were counted.	2005 Haryana Legislative Assembly election
+himachal-pradesh-1977	1977-06	June 1977	Month only, from the list of the elections of 1977.	1977 elections in India
 himachal-pradesh-1993	1993-11-09	9 November 1993	The article gives 11 September 1993, with day and month exchanged: the new Chief Minister took office on 3 December 1993.
 himachal-pradesh-1998	1998-02-28	28 February 1998 (three snowbound seats in June)	Main polling day kept. The new Chief Minister took office on 24 March 1998.
+jammu-and-kashmir-1957	1957-03-30	25 and 30 March 1957 (seven snowbound seats in May)	The text of the article gives these days. The main polling day is kept.	1957 Jammu and Kashmir Legislative Assembly election
+jammu-and-kashmir-1972	-	-	Left out. The article gives January 1972 in its text and 17 June 1972, the day the ministry took office, in its table; Kashmir Life gives 8 February 1972.	1972 Jammu and Kashmir Legislative Assembly election
+jammu-and-kashmir-1977	1977-07-03	3 July 1977	The article gives 9 July 1977, the day the new ministry took office. The day is from Kashmir Life, https://kashmirlife.net/jumhooriyat-116280/	1977 Jammu and Kashmir Legislative Assembly election
+jammu-and-kashmir-1983	1983-06	June 1983	The article gives October in its text and November in its table. The election was in June: see the article on the National Conference, Kashmir Life and the Christian Science Monitor of 6 June 1983. The day is not certain, so only the month is kept.	Jammu & Kashmir National Conference
+jammu-and-kashmir-1996	1996-09-30	7, 16, 21 and 30 September 1996	The article gives only 17 September. The four days are from an Amnesty International report of 6 September 1996, https://www.amnesty.org/en/wp-content/uploads/2021/06/asa200421996en.pdf	1996 Jammu and Kashmir Legislative Assembly election
+karnataka-1978	1978-02-25	25 February 1978	From the list of the elections of 1978.	1978 elections in India
+karnataka-1989	1989-11	November 1989	Month only, from the list of the elections of 1989.	1989 elections in India
+karnataka-1994	1994-12-01	26 November and 1 December 1994	The text of the article gives these two days; its table gives 13 December 1994, after the new Chief Minister had taken office.
+karnataka-2004	2004-04-26	20 and 26 April 2004	The text of the article gives these two days; its table gives 20 and 24 April.	2004 Karnataka Legislative Assembly election
+kerala-1980	1980-01	January 1980	The article gives 3 and 5 January, which are not the days of the general election (3 and 6 January), and other accounts give a later day. The ministry took office on 25 January 1980. Only the month is kept.	1980 Kerala Legislative Assembly election
+kerala-1991	1991-06	June 1991	The article gives 18 June, which was not a polling day of the general election held with it (12 and 15 June). Only the month is kept.	1991 Kerala Legislative Assembly election
 madhya-pradesh-1977	1977-06-10	10 June 1977	The article gives 6 October 1977, with day and month exchanged: the new Chief Minister took office on 24 June 1977.
 madhya-pradesh-1985	1985-03-02	2 March 1985	The article gives 3 February 1985, with day and month exchanged: the new ministry took office in March 1985.
+madhya-pradesh-2013	2013-11-25	25 November 2013	The article gives the day in its text; its table has none.	2013 Madhya Pradesh Legislative Assembly election
+meghalaya-1993	1993-02	February 1993	The article gives 19 February, the day the new ministry took office. Only the month is kept.	1993 Meghalaya Legislative Assembly election
+meghalaya-2003	2003-02-26	26 February 2003	The article gives the day in its text; its table has none.	2003 Meghalaya Legislative Assembly election
+meghalaya-2008	2008-03-03	3 March 2008	The article gives the day in its text; its table has none.	2008 Meghalaya Legislative Assembly election
+meghalaya-2023	2023-02-27	27 February 2023 (one seat on 10 May 2023)	Main polling day kept.
+mizoram-1989	1989-01-21	21 January 1989	The article gives 22 November 1989, but the new ministry took office on 24 January 1989. The day is from the Legislative Assembly's own publication, https://mizoramassembly.in/storage/assemblies/July2020/8vt72CYXaC3O1JvUK4Qc.pdf	1989 Mizoram Legislative Assembly election
+odisha-1967	1967-02-21	21 February 1967	The article gives the day in its text; its table has none.	1967 Orissa Legislative Assembly election
+odisha-1971	1971-03-05	5 March 1971	The article gives the day in its text; its table has none.	1971 Orissa Legislative Assembly election
+odisha-1977	1977-06	June 1977	Month only, from the list of the elections of 1977.	1977 elections in India
+odisha-1990	1990-02	February 1990	The article gives only the month.	1990 Orissa Legislative Assembly election
 puducherry-1977	1977-06-10	10 June 1977	The article gives 6 October 1977, with day and month exchanged: the new Chief Minister took office on 2 July 1977.
 puducherry-1980	1980-01-03	3 January 1980	The article gives 1 March 1980, with day and month exchanged: the new Chief Minister took office on 16 January 1980.
 puducherry-1985	1985-03-05	5 March 1985	The article gives 3 May 1985, with day and month exchanged: the new Chief Minister took office on 17 March 1985.
+punjab-1977	1977-06	June 1977	Month only, from the list of the elections of 1977.	1977 elections in India
+punjab-2007	2007-02-13	13 February 2007	The table of the article gives 30 January 2007. The Daily Star of 14 February 2007 reports that Punjab voted on Tuesday, 13 February, https://archive.thedailystar.net/2007/02/14/d702141318121.htm	2007 Punjab Legislative Assembly election
+punjab-2012	2012-01-30	30 January 2012	The text of the article gives this day; its table gives 30 May 2012, after the result had been declared.	2012 Punjab Legislative Assembly election
 rajasthan-1985	1985-03-05	5 March 1985	The article gives 3 May 1985, with day and month exchanged: the new Chief Minister took office on 10 March 1985.
+rajasthan-2008	2008-12-04	4 December 2008	The article gives the day in its text; its table has none.	2008 Rajasthan Legislative Assembly election
+rajasthan-2013	2013-12-01	1 December 2013 (one seat on 13 December 2013)	Main polling day kept.
 sikkim-1985	1985-03-05	5 March 1985	The article gives 3 May 1985, with day and month exchanged: the new Chief Minister took office on 8 March 1985.
-karnataka-1994	1994-12-01	26 November and 1 December 1994	The text of the article gives these two days; its table gives 13 December 1994, after the new Chief Minister had taken office.
 tamil-nadu-1989	1989-01-21	21 January 1989 (two seats on 11 March 1989)	Main polling day kept.
 tamil-nadu-1996	1996-05-02	2 May 1996 (one seat on 1 June 1996)	Main polling day kept.
 tamil-nadu-2016	2016-05-16	16 May 2016 (two seats on 19 November 2016)	Main polling day kept.
+telangana-2014	2014-04-30	30 April 2014	Telangana voted with the rest of undivided Andhra Pradesh, on the first of the two polling days.	2014 Andhra Pradesh Legislative Assembly election
+tripura-1967	1967-02-21	21 February 1967	The article gives the day in its text; its table has none.	1967 Tripura Legislative Assembly election
+tripura-1983	1983-01-05	5 January 1983	The article gives 1 May 1983, with day and month exchanged. Andhra Pradesh voted on the same day.	1983 Tripura Legislative Assembly election
+tripura-1988	1988-02-02	2 February 1988	The article gives the day in its text; its table has none.	1988 Tripura Legislative Assembly election
+tripura-1993	1993-04-03	3 April 1993	The article gives 15 February 1993, the day first fixed. The poll was put off to 3 April: Lok Sabha debate of 1 March 1993, https://eparlib.nic.in/bitstream/123456789/823700/1/10_VI_01-03-1993_p282_p284_PII.pdf	1993 Tripura Legislative Assembly election
+tripura-1998	1998-02-16	16 February 1998	The article gives the day in its text; its table has none.	1998 Tripura Legislative Assembly election
+tripura-2003	2003-02-26	26 February 2003	The article gives the day in its text; its table has none.	2003 Tripura Legislative Assembly election
+tripura-2008	2008-02-23	23 February 2008	The article gives the day in its text; its table has none.	2008 Tripura Legislative Assembly election
+uttar-pradesh-1957	1957-02-25	25 February 1957	The article gives the day in its text; its table has none.	1957 Uttar Pradesh Legislative Assembly election
+uttar-pradesh-1985	1985-03-05	2 and 5 March 1985	The article gives 3 February and 3 May 1985, with day and month exchanged. Bihar and Maharashtra voted on the same two days.	1985 Uttar Pradesh Legislative Assembly election
+uttar-pradesh-1991	1991-06	June 1991	Month only, from the list of the elections of 1991.	1991 elections in India
+uttar-pradesh-1993	1993-11	November 1993	Month only, from the list of the elections of 1993.	1993 elections in India
+uttar-pradesh-2002	2002-02-21	14, 18 and 21 February 2002	The table of the article gives only "February - March 2002". The days are from the Election Commission's programme, https://archive.pib.gov.in/release02/lyr2002/rjan2002/15012002/r150120021.html	2002 Uttar Pradesh Legislative Assembly election
+west-bengal-1962	1962-02-25	with the general election, 19 to 25 February 1962	The article gives 8 May 1962, which cannot be a polling day: the general election ended on 25 February 1962.	1962 Indian general election
+west-bengal-1987	1987-03-23	23 March 1987	The article gives 10 April 1987. The day is from the Election Commission's programme, read out in the Lok Sabha on 24 February 1987, https://eparlib.nic.in/bitstream/123456789/2557032/1/08_VIII_24-02-1987_p33_p34_u10.pdf	1987 West Bengal Legislative Assembly election
+west-bengal-1991	1991-05-20	with the general election, which began on 20 May 1991	The article gives 24 April 1991 in its table, but says that the election was held with the general election.	1991 West Bengal Legislative Assembly election
+west-bengal-1996	1996-05-07	with the general election, 27 April to 7 May 1996	The article gives 13 May 1996 in its table, but says that the election was held with the general election.	1996 West Bengal Legislative Assembly election
 west-bengal-2021	2021-04-29	27 March – 29 April 2021 (two seats on 30 September 2021)	Main polling days kept.
 west-bengal-2026	2026-04-29	23 and 29 April 2026 (one seat on 21 May 2026)	Main polling days kept.
-meghalaya-2023	2023-02-27	27 February 2023 (one seat on 10 May 2023)	Main polling day kept.
-rajasthan-2013	2013-12-01	1 December 2013 (one seat on 13 December 2013)	Main polling day kept.

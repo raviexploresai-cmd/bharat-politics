@@ -1,12 +1,13 @@
 """Coalition and outside-support arrangements in the Union ("india") and the states: data/curated/coalitions.tsv -> src/data/coalitions.json.
 
-    build_coalitions.py [wiki.duckdb]
+    build_coalitions.py
 
 With the research snapshot given, each row is also checked: the articles named must exist and must mention every
 partner by name or abbreviation. Rows are also compared with the Chief Minister table, so that no spell starts or
 ends on a day when no ministry changed, unless a partner joined or left in mid-term.
 """
 import csv, json, os, re, sys
+from paths import WIKI_DB
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); D = ROOT + '/src/data/'
 R = list(csv.DictReader(open(ROOT + '/data/curated/coalitions.tsv', encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE))
 P = json.load(open(D + 'parties.json', encoding='utf8')); T = json.load(open(D + 'tenures.json', encoding='utf8')); PR = json.load(open(D + 'presidents-rule.json', encoding='utf8'))
@@ -23,9 +24,9 @@ for n, r in enumerate(R, 2):
 for u, l in out.items():
     l.sort()
     bad += [f'{u}: {a[0]} overlaps {b[0]}' for a, b in zip(l, l[1:]) if not a[1] or a[1] > b[0]]
-if len(sys.argv) > 1:
+if os.path.exists(WIKI_DB):
     import duckdb
-    db = duckdb.connect(sys.argv[1], read_only=True); names = sorted({s for l in out.values() for x in l for s in x[5]})
+    db = duckdb.connect(WIKI_DB, read_only=True); names = sorted({s for l in out.values() for x in l for s in x[5]})
     text = {n: ' '.join(str(v) for v in v_) for n, *v_ in db.execute(f"select name, abstract, sections, tables, infoboxes from a where name in ({','.join('?' * len(names))})", names).fetchall()}
     warn += [f'article not found: {n}' for n in names if n not in text]
     for u, l in out.items():

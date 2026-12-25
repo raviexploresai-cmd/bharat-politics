@@ -133,20 +133,33 @@ def eras():
     rows = list(csv.DictReader(open(ROOT + '/data/curated/capitals.tsv'), delimiter='\t'))
     pts = prep(gpd.GeoDataFrame(rows, geometry=gpd.points_from_xy([float(r['lon']) for r in rows], [float(r['lat']) for r in rows]), crs=4326))
     caps = [[r['unit'], r['place'], round(g.x, 1), round(g.y, 1), r['from'], r['to']] for r, g in zip(rows, pts.geometry)]
-    json.dump(dict(width=1000, height=HEIGHT, units=names, eras=res, capitals=caps), open(OUT + '/eras.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+    json.dump(dict(width=1000, height=HEIGHT, frame=[round(x0, 1), round(y1, 1), K], units=names, eras=res, capitals=caps), open(OUT + '/eras.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     return now, out
 
 now, E = eras()
 print('eras', len(E), 'height', HEIGHT, 'units in 1950', len(set(E[1]['units'])))
+# Who administers what in the north. The part held by Pakistan is one polygon of the census file. The part held by China is the
+# Aksai Chin and Shaksgam areas of the dispute layer, and the corner of Leh that they cut off from the rest of the district.
+flatd = D.geometry.make_valid().map(flat)
+PAK = unary_union(list(flatd[D.DISTRICT.str.startswith('Pakistan-administered')])); LEH = flatd[D.DISTRICT.str.startswith('Leh')].iloc[0]
+_ls = gpd.read_file(DM + '/Country/disputed/india-disputed-lsib.geojson').set_crs(4326, allow_override=True); _sh = gpd.read_file(DM + '/Country/disputed/shaksgam-ne.geojson').set_crs(4326, allow_override=True)
+_c = prep(gpd.GeoDataFrame(geometry=[unary_union(list(_ls[_ls.COUNTRY_NA.str.startswith('Aksai')].geometry.make_valid()) + list(_sh.geometry.make_valid()))], crs=4326)).geometry.iloc[0]
+_p = sorted(gpd.GeoSeries([LEH.difference(_c)]).explode(index_parts=False), key=lambda g: -g.area)
+CHN = unary_union([_c.intersection(flatd.union_all()), *[g for g in _p[1:] if g.area > .5]]).buffer(0); PAK = PAK.difference(CHN)
+HELD = unary_union([g for g, u in zip(flatd, now) if u in ('jammu-and-kashmir', 'ladakh')]).difference(unary_union([PAK, CHN]))
+def held(g):
+    """Constituency files draw the northern seats up to the claimed frontier; no vote is held beyond the two lines of control."""
+    n = g.u.isin(['jammu-and-kashmir', 'ladakh']); g.loc[n, 'geometry'] = g.geometry[n].intersection(HELD).buffer(0); return g
+def exchange(g, unit, a, b):
+    """Two shapes that carry each other's name and number in the source file."""
+    i, j = (g.index[(g.u == unit) & (g.k == k)][0] for k in (a, b))
+    x, y = g.loc[i, ['k', 'n', 'r']].tolist(), g.loc[j, ['k', 'n', 'r']].tolist()
+    g.loc[i, ['k', 'n', 'r']] = y; g.loc[j, ['k', 'n', 'r']] = x
 if STEP in ('all', 'districts'):
     d = D.copy(); d['geometry'] = d.geometry.make_valid().map(flat)
     d['i'] = range(len(d)); d['n'] = [NAMES.get(x.strip(), x.strip()) for x in d.DISTRICT]; d['s'] = now
     d[['i', 'n', 's', 'geometry']].to_file(WORK + '/d.geojson', driver='GeoJSON')
-    dis = DM + '/Country/disputed/'
-    pok = gpd.read_file(dis + 'pok-districts-alhasan.geojson').set_crs(4326, allow_override=True); ls = gpd.read_file(dis + 'india-disputed-lsib.geojson').set_crs(4326, allow_override=True); sh = gpd.read_file(dis + 'shaksgam-ne.geojson').set_crs(4326, allow_override=True)
-    P = prep(gpd.GeoDataFrame(geometry=[unary_union(pok.geometry.make_valid())], crs=4326)); C = prep(gpd.GeoDataFrame(geometry=[unary_union(list(ls[ls.COUNTRY_NA.str.startswith('Aksai')].geometry.make_valid()) + list(sh.geometry.make_valid()))], crs=4326))
-    land = d.geometry.union_all()
-    A = gpd.GeoDataFrame({'k': ['pakistan', 'china']}, geometry=[P.geometry.iloc[0].intersection(land), C.geometry.iloc[0].intersection(land)])
+    A = gpd.GeoDataFrame({'k': ['pakistan', 'china']}, geometry=[PAK, CHN])
     A.to_file(WORK + '/adm.geojson', driver='GeoJSON')
     ms([WORK + '/d.geojson'], OUT + '/districts.json', '6%', snap='0.005')
     ms([WORK + '/adm.geojson'], OUT + '/administered.json', '5%', q='4000')
@@ -154,24 +167,33 @@ UN = lambda s: {'Orissa': 'odisha', 'Pondicherry': 'puducherry', 'Uttaranchal': 
 if STEP in ('all', 'pc'):
     for era in ('pre2008', 'post2008'):
         p = prep(gpd.read_file(f'{IC}/{era}/parliamentary/india_parliamentary.shp'))
-        p['u'] = p.ST_NAME.map(UN); p['k'] = p.PC_NO.astype(int); p['n'] = p.PC_NAME; p['r'] = p.PC_TYPE
+        p['u'] = p.ST_NAME.map(UN); p['k'] = p.PC_NO.astype(int); p['n'] = p.PC_NAME; p['r'] = p.PC_TYPE; p = held(p)
+        if era == 'pre2008': exchange(p, 'madhya-pradesh', 18, 19)   # Bhopal and Hoshangabad
         p[['u', 'k', 'n', 'r', 'geometry']].to_file(f'{WORK}/{era}.geojson', driver='GeoJSON')
         ms([f'{WORK}/{era}.geojson'], f'{OUT}/pc-{era}.json', '5%' if era == 'post2008' else '6%', q='8000')
     p = p[~p.u.isin(['jammu-and-kashmir', 'assam'])][['u', 'k', 'n', 'r', 'geometry']]
     import pandas as pd
     R = []
     for f in ('U08_PC', 'U09_PC', 'S03_PC'):
-        x = prep(gpd.read_file(f'{IC}/redelimited/parliamentary/{f}.shp')); x['u'] = x.ST_NAME.map(UN); x['k'] = x.PC_NO.astype(int); x['n'] = x.PC_NAME.str.replace(r' \(ex .*\)', '', regex=True); x['r'] = x.PC_TYPE; R.append(x[['u', 'k', 'n', 'r', 'geometry']])
+        x = prep(gpd.read_file(f'{IC}/redelimited/parliamentary/{f}.shp')); x['u'] = x.ST_NAME.map(UN); x['k'] = x.PC_NO.astype(int); x['n'] = x.PC_NAME.str.replace(r' \(ex .*\)', '', regex=True); x['r'] = x.PC_TYPE; x = held(x); R.append(x[['u', 'k', 'n', 'r', 'geometry']])
     q = gpd.GeoDataFrame(pd.concat([p, *R]), geometry='geometry'); q.to_file(WORK + '/2024.geojson', driver='GeoJSON')
     ms([WORK + '/2024.geojson'], OUT + '/pc-2024.json', '5%', q='8000')
 if STEP in ('all', 'ac'):
     from concurrent.futures import ThreadPoolExecutor
     jobs = []
     for era in ('pre2008', 'post2008'):
-        a = prep(gpd.read_file(f'{IC}/{era}/assembly/india_assembly.shp')); a['u'] = a.ST_NAME.map(UN); a['k'] = a.AC_NO.astype(int); a['n'] = a.AC_NAME; a['r'] = a.AC_TYPE
+        a = prep(gpd.read_file(f'{IC}/{era}/assembly/india_assembly.shp')); a['u'] = a.ST_NAME.map(UN); a['k'] = a.AC_NO.astype(int); a['n'] = a.AC_NAME; a['r'] = a.AC_TYPE; a = held(a)
+        # the order of 2008 numbered the seats of undivided Andhra Pradesh from the north-west: 1 to 119 became Telangana's in 2014
+        if era == 'post2008': a.loc[(a.u == 'andhra-pradesh') & (a.k <= 119), 'u'] = 'telangana'
+        # In Madhya Pradesh about one shape in six did not hold the town it is named after. DataMeet's own file does better, but lacks four seats of Indore.
+        if era == 'post2008':
+            m = gpd.read_file(DM + '/assembly-constituencies/India_AC.shp'); m = m[(m.ST_NAME == 'MADHYA PRADESH') & (m.AC_NO > 0)].dissolve(by='AC_NO', aggfunc='first').reset_index()
+            m = prep(m); m['u'] = 'madhya-pradesh'; m['k'] = m.AC_NO.astype(int); m['n'] = m.AC_NAME.str.replace(r'\s*\((SC|ST)\)', '', regex=True); m['r'] = m.AC_NAME.str.extract(r'\((SC|ST)\)')[0]
+            a = gpd.GeoDataFrame(__import__('pandas').concat([a[a.u != 'madhya-pradesh'], m[['u', 'k', 'n', 'r', 'geometry']]]), geometry='geometry')
         for u, x in a.groupby('u'):
+            if (era, u) == ('pre2008', 'jammu-and-kashmir'): continue   # its names are on the wrong shapes throughout
             f = f'{WORK}/ac-{u}-{era}.geojson'; x[['k', 'n', 'r', 'geometry']].to_file(f, driver='GeoJSON'); jobs.append((f, f'{OUT}/ac/{u}-{era}.json'))
-    x = prep(gpd.read_file(f'{IC}/redelimited/assembly/U08_AC.shp')); x['k'] = x.AC_NO.astype(int); x['n'] = x.AC_NAME; x['r'] = x.AC_TYPE
+    x = prep(gpd.read_file(f'{IC}/redelimited/assembly/U08_AC.shp')); x['k'] = x.AC_NO.astype(int); x['n'] = x.AC_NAME; x['r'] = x.AC_TYPE; x['u'] = 'jammu-and-kashmir'; x = held(x)
     f = WORK + '/ac-jk22.geojson'; x[['k', 'n', 'r', 'geometry']].to_file(f, driver='GeoJSON'); jobs.append((f, OUT + '/ac/jammu-and-kashmir-2022.json'))
     with ThreadPoolExecutor(4) as ex: list(ex.map(lambda j: ms([j[0]], j[1], '12%', q='5000'), jobs))
     print('assembly layers', len(jobs))

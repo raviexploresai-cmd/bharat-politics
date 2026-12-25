@@ -1,6 +1,6 @@
 """Economic and social series used on the government comparison pages -> src/data/indicators.json.
 
-    build_indicators.py <wiki.duckdb>
+    build_indicators.py
 
 Read from tables in the research snapshot: IMF growth and inflation (1980 on), United Nations estimates of life
 expectancy, infant deaths and fertility (1950 on), and literacy at each census. Average growth during the first
@@ -8,7 +8,8 @@ five plans is entered by hand from the article on the plans, because it appears 
 """
 import json, os, re, sys, duckdb
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-db = duckdb.connect(sys.argv[1], read_only=True)
+from paths import WIKI_DB
+db = duckdb.connect(WIKI_DB, read_only=True)
 def table(title, key):
     for t in json.loads(db.execute('select tables from a where name = ?', [title]).fetchone()[0]):
         if t['identifier'] == key: return [[c.get('value', '') for c in r] for r in t['headers'][:1] + t['rows']]

@@ -81,6 +81,9 @@ const personOf = new Map(people.map((p) => [p.id, p]));
 for (const t of tenures) { const p = personOf.get(t.person); if (!p) continue; if (p.born?.length >= 4) ok(Number(t.start.slice(0, 4)) - Number(p.born.slice(0, 4)) >= 24, `${t.office} ${t.unit ?? ''} ${t.person}: took office at under 24`); if (p.died) ok(pad(t.start) <= pad(p.died, true) && (!t.end || pad(t.end) <= `${Number(p.died.slice(0, 4)) + (p.died.length < 10 ? 1 : 0)}${pad(p.died, true).slice(4)}` || span(pad(p.died), pad(t.end)) <= 3), `${t.office} ${t.unit ?? ''} ${t.person}: in office to ${t.end} but died ${p.died}`); }
 for (const u of units) { dated(`unit ${u.id}`, u.formed); if (u.ended) { dated(`unit ${u.id}`, u.ended); ok(u.formed < u.ended, `unit ${u.id}: ended before it was formed`); } }
 for (const [k, [d]] of Object.entries(aeDates)) { dated(`polling ${k}`, d); ok(Math.abs(Number(d.slice(0, 4)) - Number(k.match(/-(\d{4})(-\d\d)?$/)[1])) <= 1, `polling day ${d} does not fit ${k}`); }
+// A ministry takes office some days after the last vote. A polling day equal to the oath, or later than it, is a slip in the source.
+const oaths = tenures.filter((t) => t.office === 'chief-minister' && t.start.length === 10);
+for (const [k, [d]] of Object.entries(aeDates)) if (d.length === 10) { const u = k.replace(/-\d{4}(-\d\d)?$/, ''); for (const t of oaths) if (t.unit === u) ok(span(d, t.start) !== 0 && span(d, t.start) !== 1, `polling day ${d} in ${u} is also the day ${t.person} took office`); }
 
 /* ------------------------------------------------------------ 3 sources */
 begin('Sources');

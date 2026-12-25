@@ -1,0 +1,8 @@
+duckdb==2.0.1
+RapidFuzz==4.0.1
+# only for fetch_images.py and build_archive.py
+Pillow==13.0.0
+# only for build_geo.py, which also needs "npm install -g mapshaper"
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0

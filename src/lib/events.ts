@@ -1,5 +1,6 @@
 /** Dated events: hand-written ones from data/curated/events, joined with those that follow from the records. */
 import json from '@/data/events.json';
+import aeDates from '@/data/elections/assembly-dates.json';
 import { terms, rulesIn, electionsIn, party, person, unit, units, general, officeName, ruleName } from './data';
 import { aeHref, leader, majority } from './ae';
 import { geLabel } from './format';
@@ -22,8 +23,8 @@ export function autoEvents(u: string): Ev[] {
   });
   for (const r of rulesIn(u)) out.push({ id: `pr-${r.id}`, date: r.start, type: 'constitution', auto: true, units: [u], href: `/centre-state/presidents-rule/#${r.id}`, title: `${ruleName(r)} imposed`, text: r.reason });
   for (const a of electionsIn(u)) {
-    const l = leader(a);
-    out.push({ id: `ae-${u}-${a.key ?? a.year}`, date: a.key ?? String(a.year), type: 'election', auto: true, units: [u], href: aeHref(a), title: `Assembly election${a.label ? `, ${a.label}` : ''}`, text: `${party(l[0]).name} won ${l[2]} of ${a.seats} seats${l[2] < majority(a.seats) ? ', short of a majority' : ''}.` });
+    const l = leader(a), polled = (aeDates as Record<string, string[]>)[`${u}-${a.key ?? a.year}`]?.[0];
+    out.push({ id: `ae-${u}-${a.key ?? a.year}`, date: polled ?? a.key ?? String(a.year), type: 'election', auto: true, units: [u], href: aeHref(a), title: `Assembly election${a.label ? `, ${a.label}` : ''}`, text: `${polled ? 'Last day of polling. ' : ''}${party(l[0]).name} won ${l[2]} of ${a.seats} seats${l[2] < majority(a.seats) ? ', short of a majority' : ''}.` });
   }
   return out;
 }

@@ -2,6 +2,7 @@
 import csv, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from partymap import ROOT
+from paths import WIKI_TITLES as SNAP
 sys.path.insert(0, os.path.join(ROOT, 'data', 'curated'))
 END = {'ajmer': '1956-11-01', 'andhra-state': '1956-11-01', 'bhopal': '1956-11-01', 'bilaspur': '1954-07-01', 'bombay-state': '1960-05-01', 'coorg': '1956-11-01', 'hyderabad-state': '1956-11-01', 'kutch': '1956-11-01', 'madhya-bharat': '1956-11-01',
        'madras-state': '1969-01-14', 'mysore-state': '1956-11-01', 'pepsu': '1956-11-01', 'saurashtra': '1956-11-01', 'travancore-cochin': '1956-11-01', 'vindhya-pradesh': '1956-11-01', 'goa-daman-and-diu': '1987-05-30', 'daman-and-diu': '2020-01-26', 'dadra-and-nagar-haveli': '2020-01-26'}
@@ -24,7 +25,6 @@ extra = {'bilaspur': ['Bilaspur State (1950–1954)'], 'jammu-and-kashmir': ['Ja
 pages = [(p, set(m.values())) for p, m in ov.CM_PAGES] + [(p, {u for u, _ in m.values()}) for p, m in ov.GOV_PAGES]
 WIKI = {'kerala': 'Kerala'}
 import pickle
-SNAP = os.environ.get('WIKI_TITLES', '/home/user/research/wiki/titles.pkl')
 known = pickle.load(open(SNAP, 'rb')) if os.path.exists(SNAP) else None
 old = {u['id']: u.get('cites', []) for u in json.load(open(ROOT + '/src/data/units.json'))} if known is None else {}
 for o in out:

@@ -7,7 +7,7 @@ and public/data/{ge,ae}/*.json (loaded by the explorers).
 import difflib, csv, gzip, json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from partymap import NAMES, eci, registry, ROOT
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/home/user/sameerumralkar/india-lok-sabha-results/data'
+from paths import ASSEMBLY_DB, ELECTIONS as SRC
 OUT_B = os.path.join(ROOT, 'src/data/elections'); OUT_P = os.path.join(ROOT, 'public/data')
 for d in (OUT_B, OUT_P + '/ge', OUT_P + '/ae'): os.makedirs(d, exist_ok=True)
 
@@ -69,8 +69,7 @@ def plain(n): return re.sub(r'[^a-z]', '', n.lower().replace('bhartiya', 'bharat
 def alike(a, b): return difflib.SequenceMatcher(None, plain(a), plain(b)).ratio() >= .55
 for r in csv.DictReader(open(SRC + '/parties.csv', encoding='utf8')):
     if r['name'] and r['name'].lower() not in ('xxx', 'abc'): code_names[eci(r['party'], r['year'])][r['name']] += 1; printed['', r['year'], r['party']] = r['name']
-aedb = '/home/user/research/elections/ae.db'
-for st, y, p, nm in sqlite3.connect(aedb).execute('select state,year,party,name from ae_parties'):
+for st, y, p, nm in sqlite3.connect(ASSEMBLY_DB).execute('select state,year,party,name from ae_parties'):
     if nm and nm.lower() not in ('xxx', 'abc'): code_names[eci(p, y, st)][nm] += 1; printed[st, str(y), p] = nm
 def pid(code, year, state):
     """Site id for a party code. The Commission reuses codes, so an unlisted code is split by the name printed beside it."""
@@ -238,7 +237,7 @@ def main():
     C, E = load(csv.DictReader(gzip.open(SRC + '/ae_candidates.csv.gz', 'rt', encoding='utf8')), csv.DictReader(open(SRC + '/ae_constituencies.csv', encoding='utf8')), 'ac_no')
     undouble(C, E, 'ac'); two_member(C, E)
     notes = collections.defaultdict(list)
-    for (n,) in sqlite3.connect(aedb).execute('select * from ae_data_notes'):
+    for (n,) in sqlite3.connect(ASSEMBLY_DB).execute('select * from ae_data_notes'):
         m = re.match(r'(.+?) (\d{4}): (.+)', n)
         if m and 'multi-member seat' not in m.group(3): notes[(m.group(2), m.group(1))].append(m.group(3))
     ae = []

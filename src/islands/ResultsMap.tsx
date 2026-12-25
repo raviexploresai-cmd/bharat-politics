@@ -7,6 +7,8 @@ type W = [name: string, party: string, votes: number, share: number];
 interface Seat { n: number; name: string; res: string; k: number; to: number; valid: number; w: W[]; r?: W; m?: number; c: number; unc?: 1; g?: number }
 interface File { map?: string[]; states?: { s: string; name: string; seats: number }[]; pcs?: [string, Seat][]; acs?: Seat[] }
 const MODES = { party: 'Winning party', margin: 'Winning margin', turnout: 'Turnout' } as const;
+/** Districts of Jammu and Kashmir and Ladakh that India claims and Pakistan administers. */
+const beyond = (s: Shape) => /^Administered/.test(s.p.n);
 const CUTS = { margin: [2, 5, 10, 15, 25, 40], turnout: [45, 52, 58, 64, 70, 78] };
 
 /** Constituency map for one election. The table under it carries the same data for keyboard and screen-reader users. */
@@ -15,6 +17,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
   const P = useParties();
   const [shapes, setShapes] = useState<Shape[][]>();
   const [adm, setAdm] = useState<Shape[]>([]);
+  const [land, setLand] = useState<Shape[]>([]);
   const [mode, setMode] = useState<keyof typeof MODES>('party');
   const [state, setState] = useState(unit);
   const [on, setOn] = useState<number>();
@@ -27,16 +30,25 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
     if (s?.g != null) setOn(s.g);
   }, [data]);
   useEffect(() => { if (data?.map) Promise.all(data.map.map(loadLayer)).then(setShapes).catch(() => setShapes([])); }, [data]);
-  const north = !!data?.map && (data.pcs ? !state || state === 'jammu-and-kashmir' || state === 'ladakh' : unit === 'jammu-and-kashmir');
-  useEffect(() => { if (north) loadLayer('administered').then(setAdm, () => {}); }, [north]);
+  const jk = !!data?.acs && !!data.map?.some((l) => l.includes('jammu-and-kashmir'));
+  const north = !!data?.map && (data.pcs ? !state || state === 'jammu-and-kashmir' || state === 'ladakh' : jk);
+  // The boundary file for Jammu and Kashmir before 2019 lacks 11 seats, so the land of the state is drawn behind them.
+  const old = jk && !data?.map?.some((l) => l.includes('2022'));
+  useEffect(() => {
+    if (north && (!jk || old)) loadLayer('administered').then(setAdm, () => {});
+    if (jk) loadLayer('districts').then((l) => {
+      const own = l.filter((s) => s.p.s === 'jammu-and-kashmir' || (old && s.p.s === 'ladakh'));
+      setLand(own); if (!old) setAdm(own.filter(beyond));
+    }, () => {});
+  }, [north, jk, old]);
   const seats = useMemo(() => (data?.pcs ? data.pcs.map(([u, s]) => ({ ...s, u })) : (data?.acs ?? []).map((s) => ({ ...s, u: '' }))), [data]);
   const byShape = useMemo(() => new Map(seats.filter((s) => s.g != null).map((s) => [s.g!, s])), [seats]);
   const all = useMemo(() => (shapes ?? []).flatMap((l, li) => l.map((s) => ({ ...s, id: li * 1000 + s.i }))), [shapes]);
   const view = useMemo(() => {
     if (!all.length) return undefined;
     const pick = state ? all.filter((s) => byShape.get(s.id)?.u === state) : all;
-    return pad(union([...(pick.length ? pick : all), ...(north ? adm : [])].map((s) => s.box)));
-  }, [all, state, byShape, north, adm]);
+    return pad(union((land.length ? land : [...(pick.length ? pick : all), ...(north ? adm : [])]).map((s) => s.box)));
+  }, [all, state, byShape, north, adm, land]);
   const legend = useMemo(() => {
     const c = new Map<string, number>();
     seats.filter((s) => !state || s.u === state).forEach((s) => s.w.forEach((w) => c.set(w[1], (c.get(w[1]) ?? 0) + 1)));
@@ -54,7 +66,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
     return v == null ? '#e8e0cd' : step(v, CUTS[mode]);
   };
   const cur = byShape.get(hot?.i ?? on ?? -1);
-  const sw = Math.max(view[2], view[3]) / 1500;
+  const span = Math.max(view[2], view[3]), sw = span / 1500, hatch = span / 170;
   const missing = seats.filter((s) => s.g == null).length;
   const move = (e: React.PointerEvent) => {
     const t = (e.target as Element).getAttribute('data-i');
@@ -70,8 +82,9 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
       <div className="body">
         <div className="canvas" ref={box} onPointerMove={move} onPointerLeave={() => setHot(undefined)} onClick={(e) => { const t = (e.target as Element).getAttribute('data-i'); setOn(t ? Number(t) : undefined); }}>
           <svg viewBox={view.map((n) => n.toFixed(1)).join(' ')} role="img" aria-label={`${title}: map coloured by ${MODES[mode].toLowerCase()}. The table below lists every seat.`}>
+            {land.map((s) => <path key={`l${s.i}`} d={s.d} fill="var(--parchment)" stroke="var(--ivory)" strokeWidth={sw} pointerEvents="none" />)}
             {all.map((s) => { const r = byShape.get(s.id); const dim = state && r?.u !== state; return <path key={s.id} d={s.d} data-i={s.id} fill={pick(r)} opacity={dim ? 0.16 : 1} stroke="var(--ivory)" strokeWidth={sw} />; })}
-            {north && <g pointerEvents="none"><defs><pattern id="adm-h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--ivory)" /><path d="M0 0v5" stroke="var(--ink-3)" strokeWidth="1.5" /></pattern></defs>{adm.map((s) => <path key={s.i} d={s.d} fill="url(#adm-h)" stroke="var(--ivory)" strokeWidth={sw} />)}</g>}
+            {north && <g pointerEvents="none"><defs><pattern id="adm-h" width={hatch} height={hatch} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width={hatch} height={hatch} fill="var(--ivory)" /><path d={`M0 0v${hatch}`} stroke="var(--ink-3)" strokeWidth={hatch * 0.25} /></pattern></defs>{adm.map((s) => <path key={s.i} d={s.d} fill="url(#adm-h)" stroke="var(--ivory)" strokeWidth={sw} />)}</g>}
             {(hot?.i ?? on) != null && <path d={all.find((s) => s.id === (hot?.i ?? on))?.d} fill="none" stroke="var(--ink)" strokeWidth={sw * 3.2} pointerEvents="none" />}
           </svg>
           {hot && byShape.get(hot.i) && <p className="tip" style={{ left: Math.min(hot.x + 14, (box.current?.clientWidth ?? 400) - 210), top: hot.y + 14 }}><b>{byShape.get(hot.i)!.name}</b>{P[byShape.get(hot.i)!.w[0][1]]?.[0]}, {byShape.get(hot.i)!.w[0][0]}</p>}
@@ -94,7 +107,7 @@ export default function ResultsMap({ src, title, unit = '' }: { src: string; tit
           </div>
         </div>
       </div>
-      <p className="label">Boundaries: india-constituency-maps (MIT licence), simplified and approximate, not for legal use.{north && ' Hatched areas are claimed by India and administered by Pakistan or China. No Indian election is held there.'}{missing ? ` ${missing} ${missing === 1 ? 'seat is' : 'seats are'} not drawn because no open boundary was found.` : ''}</p>
+      <p className="label">Boundaries: DataMeet and india-constituency-maps, simplified and approximate, not for legal use. <a href="/about/licences/">Licences</a>.{north && ' Hatched areas are claimed by India and administered by Pakistan or China. No Indian election is held there.'}{missing ? ` ${missing} ${missing === 1 ? 'seat is' : 'seats are'} not drawn because no open boundary was found.` : ''}</p>
     </div>
   );
 }

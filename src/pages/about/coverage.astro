@@ -32,7 +32,7 @@ const withArt = await c('parties');
     <li><strong>Heads of government:</strong> every Prime Minister and every Chief Minister since 1947, with dates, party and how each term ended.</li>
     <li><strong>National history:</strong> {hist} articles. <strong>Policies:</strong> {pol}. <strong>Movements:</strong> {mov}. <strong>Judgments:</strong> {cases}. <strong>Constitutional amendments:</strong> all {amend}. <strong>Developments since 2024:</strong> {contemp}. <strong>Documents:</strong> {docs}.</li>
     <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {bios} have a written biography, and the rest are records only.</li>
-    <li><strong>Parties:</strong> {main} have a page with their record, colour and line of descent. {withArt} have a written profile.</li>
+    <li><strong>Parties:</strong> {main} have a page with their record, colour and line of descent. {withArt} have a written profile, and the others a short note with its sources.</li>
   </ul>
 
   <h2>By state and Union Territory</h2>
@@ -47,10 +47,11 @@ const withArt = await c('parties');
     <li><strong>Turnout in 1951–52 and 1957</strong> cannot be worked out exactly, because electors in seats with two or three members had several votes.</li>
     <li><strong>Early elections:</strong> the source has no results for Puducherry before 1964 or Sikkim before 1979. It lacks 6 of the 60 seats of Manipur in 1990. Voting was not held in 17 seats of Assam in 1983.</li>
     <li><strong>State seats with two members, 1951–57:</strong> one of the two seats was reserved, so the second member was often not the candidate in second place. The open data ignored this. The members of 182 such seats have been corrected from lists of members. For Madras State and Hyderabad in 1951–52 the lists are incomplete, so some second members there may be wrong.</li>
-    <li><strong>Maps before 1977:</strong> no open file has the constituency boundaries, so elections up to 1972 have tables but no map. The same is true of Assam in 2026, Goa, Arunachal Pradesh and Delhi around 1980, and Jammu and Kashmir from 1977 to 2014.</li>
+    <li><strong>Maps before 1977:</strong> no open file has the constituency boundaries, so elections up to 1972 have tables but no map. The same is true of Assam in 2026, Goa, Arunachal Pradesh and Delhi around 1980, and Jammu and Kashmir from 1977 to 1987. Four seats of Indore are missing from the maps of Madhya Pradesh since 2008.</li>
+    <li><strong>Constituency shapes</strong> are approximate. Each map was tested with the positions of towns that give their name to a seat. Some files had names on the wrong shapes, and these were corrected or replaced.</li>
     <li><strong>Old state borders</strong> are drawn from whole districts of 2011, so they are close but not exact.</li>
-    <li><strong>Polling dates</strong> are missing for {undated} state elections.</li>
-    <li><strong>Assembly totals:</strong> 363 match the figures in a second source, 47 differ from it by a few seats, and 16 could not be compared. The Election Commission's figure is the one shown.</li>
+    <li><strong>Polling dates</strong> of state elections come from articles on each election, checked against a second source. About one in ten was wrong and has been corrected. {undated} elections have no date we trust and show only the year.</li>
+    <li><strong>Assembly totals:</strong> 369 match the figures in a second source, 41 differ from it by a few seats, and 16 could not be compared. The Election Commission's figure is the one shown.</li>
     <li><strong>State ministers:</strong> only Chief Ministers and Governors are recorded for the states. Other ministers and legislators are not in the database.</li>
     <li><strong>District history, panchayat and municipal elections</strong> are described in articles but have no tables.</li>
     <li><strong>Economic series</strong> for the Union start in 1980. No income figures were found for Lakshadweep, Ladakh, or Dadra and Nagar Haveli and Daman and Diu.</li>

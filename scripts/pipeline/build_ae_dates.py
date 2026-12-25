@@ -1,16 +1,18 @@
 """Polling dates of assembly elections, read from the infobox of the matching Wikipedia article.
 
-    build_ae_dates.py <wiki.duckdb>  ->  src/data/elections/assembly-dates.json   {"bihar-2020": ["2020-11-07", "28 October – 7 November 2020", "2020 Bihar Legislative Assembly election"]}
+    build_ae_dates.py  ->  src/data/elections/assembly-dates.json   {"bihar-2020": ["2020-11-07", "28 October – 7 November 2020", "2020 Bihar Legislative Assembly election"]}
 
 The date kept is the last day of polling. Elections without a dated article are left out and shown by year only.
-Two corrections are applied. data/curated/assembly-dates-fix.tsv replaces dates that the articles give with day and month
-exchanged, and keeps the main polling day where a few seats voted later. The first state elections were held with the
-general election that ended on 21 February 1952; many articles give a day in March 1952, which cannot be a polling day,
-so those elections get the closing day of the general election.
+Two corrections are applied. The infoboxes are wrong for about one election in ten: day and month exchanged, or the day the
+votes were counted or the ministry took office given as the polling day. data/curated/assembly-dates-fix.tsv replaces those
+dates and says where each new one comes from. "-" removes a date on which the sources disagree. The first state elections
+were held with the general election that ended on 21 February 1952; many articles give a day in March 1952, which cannot be
+a polling day, so those elections get the closing day of the general election.
 """
 import duckdb, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-db = duckdb.connect(sys.argv[1], read_only=True)
+from paths import WIKI_DB
+db = duckdb.connect(WIKI_DB, read_only=True)
 A = json.load(open(ROOT + '/src/data/elections/assembly.json')); U = {u['id']: u['name'] for u in json.load(open(ROOT + '/src/data/units.json'))}
 OLD = {'odisha': ['Orissa', 'Odisha'], 'tamil-nadu': ['Madras', 'Tamil Nadu', 'Madras State'], 'karnataka': ['Mysore State', 'Karnataka', 'Mysore'], 'uttarakhand': ['Uttaranchal', 'Uttarakhand'], 'puducherry': ['Pondicherry', 'Puducherry'], 'kerala': ['Kerala'],
        'bombay-state': ['Bombay', 'Bombay State'], 'madras-state': ['Madras', 'Madras State'], 'mysore-state': ['Mysore', 'Mysore State'], 'hyderabad-state': ['Hyderabad', 'Hyderabad State'], 'pepsu': ['PEPSU', 'Patiala & East Punjab States Union', 'Patiala and East Punjab States Union'],
@@ -63,9 +65,10 @@ for a in A:
     if a['year'] == 1951 and a['u'] != 'jammu-and-kashmir' and (not got or got[0] > '1952-02-10'):
         out[k] = ['1952-02-21', 'with the first general election, 25 October 1951 – 21 February 1952', '1951–52 Indian general election']
 fixes = [r.rstrip('\n').split('\t') for r in open(ROOT + '/data/curated/assembly-dates-fix.tsv', encoding='utf8')][1:]
-for k, day, text, why in fixes:
+for k, day, text, why, *article in fixes:
     assert k in {key(a) for a in A} and why, k
-    out[k] = [day, text, (out.get(k) or [0, 0, ''])[2]]
+    if day == '-': out.pop(k, None); continue   # the sources disagree: show the year only
+    out[k] = [day, text, article[0] if article else (out.get(k) or [0, 0, ''])[2]]
 none = [key(a) for a in A if key(a) not in out]
 json.dump(out, open(ROOT + '/src/data/elections/assembly-dates.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 print(len(out), 'dated;', len(none), 'without a date:', none); print('other years found:', odd[:12])

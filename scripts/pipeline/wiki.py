@@ -6,8 +6,9 @@ feed the curated JSON files under src/data, which are the reviewed source of tru
 """
 import datetime, json, os, re, unicodedata
 import duckdb
+from paths import WIKI_DB
 
-DB = os.environ.get('WIKI_DB', '/home/user/research/wiki/wiki.duckdb')
+DB = WIKI_DB
 _c = duckdb.connect(DB, read_only=True)
 
 

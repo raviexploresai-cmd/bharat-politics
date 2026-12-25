@@ -55,11 +55,13 @@ def ae(path):
     for s in d.get('acs', []): s.pop('g', None)
     d.pop('map', None)
     if y < 1977 or not d.get('acs') or any(s.get('k', 1) > 1 for s in d['acs']): layers = []
-    elif u == 'jammu-and-kashmir': layers = ['ac/jammu-and-kashmir-2022'] if y == 2024 else ['ac/jammu-and-kashmir-pre2008']
+    # Jammu and Kashmir was outside the order of 2008: one set of 87 seats served from 1996 to 2014. No open file has the 76 seats before that.
+    elif u == 'jammu-and-kashmir': layers = ['ac/jammu-and-kashmir-2022'] if y == 2024 else ['ac/jammu-and-kashmir-post2008'] if y >= 1996 else []
     else:
         era = 'post2008' if (y > 2008 or (y == 2008 and u in ('karnataka', 'madhya-pradesh', 'chhattisgarh', 'rajasthan', 'delhi', 'mizoram'))) else 'pre2008'
-        layers = [f'ac/{x}-{era}' for x in [u, *(SPLIT.get(u, []) if (y < 2001 or u in ('andhra-pradesh', 'goa-daman-and-diu') and y < 2014.5) else [])]]
+        layers = [f'ac/{x}-{era}' for x in [u, *(SPLIT.get(u, []) if (y < 2001 or u in ('andhra-pradesh', 'goa-daman-and-diu') and y < 2014) else [])]]
         layers = [l for l in layers if os.path.exists(GEO + l + '.json')]
+        if not layers: print('no constituency map for', u, y)
     res = None
     if layers:
         F = [(li * 1000 + i, k, n) for li, l in enumerate(layers) for i, _, k, n in feats(l)]
@@ -76,4 +78,4 @@ if __name__ == '__main__':
         R = [x for x in ex.map(ae, sorted(glob.glob(ROOT + '/public/data/ae/*.json')), chunksize=8) if x]
     ok = [r for r in R if r[2] >= .9 * r[3]]
     print(len(ok), 'state elections mapped of', len(R), 'tried;', sum(r[2] for r in ok), 'of', sum(r[3] for r in ok), 'seats')
-    print('not mapped:', '; '.join(f'{u} {y} {a}/{b}' for u, y, a, b, c in R if a < .9 * b))
+    print('not mapped:', '; '.join(f'{u} {y} {a}/{b}' for u, y, a, b, c in R if .9 * b > a))
