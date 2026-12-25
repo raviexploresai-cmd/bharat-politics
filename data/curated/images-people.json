@@ -4955,20 +4955,6 @@
 "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/Surendranath_Dwivedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "restrictions": ""
 },
-"mata-prasad": {
-"file": "Mata prasad ias.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AMata_prasad_ias.jpg",
-"licence": "CC BY-SA 4.0",
-"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"artist": "Sanjay00881",
-"credit": "Own work",
-"date": "2016-07-29 22:37:35",
-"desc": "mata prasad ias",
-"w": 884,
-"h": 888,
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mata_prasad_ias.jpg/500px-Mata_prasad_ias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"restrictions": ""
-},
 "srinivas-kumar-sinha": {
 "file": "Former Governor S. K. Sinha (cropped).jpg",
 "page": "https://commons.wikimedia.org/wiki/File%3AFormer_Governor_S._K._Sinha_%28cropped%29.jpg",
@@ -7615,20 +7601,6 @@
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sardar_Ujjal_Singh_portrait.jpg/500px-Sardar_Ujjal_Singh_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "restrictions": ""
 },
-"mehar-singh-commodore": {
-"file": "Air Cmde Mehar Singh.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AAir_Cmde_Mehar_Singh.jpg",
-"licence": "GODL-India",
-"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-"artist": "Indian Air Force",
-"credit": "Indian Air Force website",
-"date": "2014-10-25",
-"desc": "Air Commodore Mehar Singh, MVC, DSO",
-"w": 450,
-"h": 400,
-"thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Air_Cmde_Mehar_Singh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-"restrictions": ""
-},
 "anant-sharma": {
 "file": "Anant Sharma Lok Sabha photo.jpg",
 "page": "https://commons.wikimedia.org/wiki/File%3AAnant_Sharma_Lok_Sabha_photo.jpg",
@@ -8453,20 +8425,6 @@
 "w": 2760,
 "h": 4912,
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chandigarh%2C_India_rose_garden_bust_of_Dr_Randhawa_5.jpg/500px-Chandigarh%2C_India_rose_garden_bust_of_Dr_Randhawa_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"restrictions": ""
-},
-"arjun-mathur": {
-"file": "Arjun mathur.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AArjun_mathur.jpg",
-"licence": "CC BY-SA 3.0",
-"licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"artist": "Neharaj26 at English Wikipedia",
-"credit": "Own work",
-"date": "21 February 2010 (original upload date)",
-"desc": "Indian Bollywood actor Arjun Mathur",
-"w": 1993,
-"h": 3000,
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Arjun_mathur.jpg/500px-Arjun_mathur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
 "restrictions": ""
 },
 "praful-khoda-patel": {
@@ -9783,20 +9741,6 @@
 "w": 311,
 "h": 350,
 "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sushil_Chandra%2C_Election_Commissioner_of_India_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-"restrictions": ""
-},
-"rajiv-kumar-civil-servant": {
-"file": "Chief Election Commissioner of India Rajiv Kumar (cropped).jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AChief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg",
-"licence": "GODL-India",
-"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-"artist": "Election Commission of India",
-"credit": "This file or its source was published by Press Information Bureau on behalf of Election Commission, Government of India under the ID 154850 . ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still ",
-"date": "2024-02-26 13:07:52",
-"desc": "The Chief Election Commissioner, Shri Rajiv Kumar addressing at the signing of MoU between Election Commission of India (ECI) with two prominent organizations, the Indian Banks’ Association (IBA) and the Department of Posts (DoP), in New Delhi on February 26, 2024.",
-"w": 447,
-"h": 559,
-"thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Chief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "restrictions": ""
 },
 "gyanesh-kumar": {
@@ -12815,6 +12759,20 @@
 "w": 939,
 "h": 1072,
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Shri_Ahmed_Patel.jpg/500px-Shri_Ahmed_Patel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"restrictions": ""
+},
+"rajiv-kumar": {
+"file": "Chief Election Commissioner of India Rajiv Kumar (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File%3AChief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg",
+"licence": "GODL-India",
+"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"artist": "Election Commission of India",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Election Commission, Government of India under the ID 154850 . ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still ",
+"date": "2024-02-26 13:07:52",
+"desc": "The Chief Election Commissioner, Shri Rajiv Kumar addressing at the signing of MoU between Election Commission of India (ECI) with two prominent organizations, the Indian Banks’ Association (IBA) and the Department of Posts (DoP), in New Delhi on February 26, 2024.",
+"w": 447,
+"h": 559,
+"thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Chief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
 "restrictions": ""
 }
 }

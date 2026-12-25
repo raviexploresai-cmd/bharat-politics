@@ -796,6 +796,18 @@
 "img": "/img/people/anna-hazare.webp"
 },
 {
+"id": "anshuman-singh",
+"name": "Anshuman Singh (politician)",
+"born": "1935-07-07",
+"birthPlace": "Allahabad, United Provinces of British India, British Raj",
+"died": "2021-03-08",
+"deathPlace": "Prayagraj, Uttar Pradesh, India",
+"desc": "Indian judge and politician (1935–2021)",
+"article": "Anshuman Singh (politician)",
+"rev": 1349776057,
+"asof": "2026-04-18"
+},
+{
 "id": "anthony-lancelot-dias",
 "name": "Anthony Lancelot Dias",
 "born": "1910-03-14",
@@ -938,19 +950,6 @@
 "img": "/img/people/arjan-singh.webp"
 },
 {
-"id": "arjun-mathur",
-"name": "Arjun Mathur",
-"born": "1981-10-18",
-"birthPlace": "London, England",
-"edu": "St. Columbas School, New Delhi St. Mary's School I.S.C., Mumbai The British School, New Delhi",
-"awards": "International Emmy Nomination for 'Best Performance by an Actor' (2020)",
-"desc": "Indian–British actor",
-"article": "Arjun Mathur",
-"rev": 1353811436,
-"asof": "2026-05-12",
-"img": "/img/people/arjun-mathur.webp"
-},
-{
 "id": "arjun-munda",
 "name": "Arjun Munda",
 "born": "1968-05-03",
@@ -1011,6 +1010,10 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/arun-jaitley.webp"
+},
+{
+"id": "arun-mathur",
+"name": "Arun Mathur"
 },
 {
 "id": "arun-prasad-mukherjee",
@@ -1666,14 +1669,18 @@
 "asof": "2025-11-01"
 },
 {
-"id": "babubhai-patel",
-"name": "Babubhai Patel",
-"desc": "Indian politician",
-"article": "Babubhai Patel (politician)",
-"rev": 1352276025,
-"asof": "2026-05-03",
+"id": "babubhai-j-patel",
+"name": "Babubhai J. Patel",
+"born": "1911-02-09",
+"birthPlace": "Nadiad, Bombay Presidency, British India",
+"died": "2002-12-19",
+"deathPlace": "Gandhinagar, Gujarat, India",
+"desc": "Indian politician (1911–2002)",
+"article": "Babubhai J. Patel",
+"rev": 1353360506,
+"asof": "2026-05-09",
 "partyText": [
-"Bharatiya Janata Party"
+"Janata Morcha, Janata Party"
 ]
 },
 {
@@ -2190,16 +2197,7 @@
 },
 {
 "id": "bhanu-pratap-singh",
-"name": "Bhanu Pratap Singh",
-"born": "1935-02-03",
-"birthPlace": "Agras Village, Bareilly District, Uttar Pradesh",
-"desc": "Indian politician",
-"article": "Bhanu Pratap Singh",
-"rev": 1349793924,
-"asof": "2026-04-18",
-"partyText": [
-"Indian National Congress"
-]
+"name": "Bhanu Pratap Singh"
 },
 {
 "id": "bhavanam-venkatarami-reddy",
@@ -3722,6 +3720,22 @@
 "img": "/img/people/darbara-singh.webp"
 },
 {
+"id": "darbara-singh-speaker",
+"name": "Darbara Singh",
+"born": "1927-02-25",
+"birthPlace": "Lyallpur, British India (now in Pakistan)",
+"died": "1998-05-24",
+"deathPlace": "Rajasthan, India",
+"desc": "Indian politician (1927–1998)",
+"article": "Darbara Singh (speaker)",
+"rev": 1348943710,
+"asof": "2026-04-15",
+"partyText": [
+"Shiromani Akali Dal (1996–1998)",
+"Indian National Congress (1972–1996), Independent (until 1972)"
+]
+},
+{
 "id": "daroga-prasad-rai",
 "name": "Daroga Prasad Rai",
 "born": "1922-09-02",
@@ -4466,6 +4480,17 @@
 "article": "Fathima Beevi",
 "rev": 1352126888,
 "asof": "2026-05-02"
+},
+{
+"id": "fazl-ali",
+"name": "Fazl Ali",
+"born": "1886-09-19",
+"died": "1959-08-22",
+"edu": "Muir Central College",
+"desc": "Indian judge and politician (1886 – 1959)",
+"article": "Fazl Ali",
+"rev": 1350649763,
+"asof": "2026-04-23"
 },
 {
 "id": "feroze-gandhi",
@@ -6063,6 +6088,21 @@
 "img": "/img/people/hukam-singh.webp"
 },
 {
+"id": "hukam-singh-haryana-politician",
+"name": "Hukam Singh",
+"born": "1926-02-26",
+"birthPlace": "Dhani Phogat, Punjab, British India",
+"died": "2015-02-26",
+"deathPlace": "Gurgaon, Haryana, India",
+"desc": "8th Chief Minister of Haryana",
+"article": "Hukam Singh (Haryana politician)",
+"rev": 1349907054,
+"asof": "2026-04-19",
+"partyText": [
+"Janata Dal"
+]
+},
+{
 "id": "idris-hasan-latif",
 "name": "Idris Hasan Latif",
 "born": "1923-06-09",
@@ -6749,6 +6789,22 @@
 "img": "/img/people/jayachamarajendra-wadiyar.webp"
 },
 {
+"id": "jayant-chaudhary",
+"name": "Jayant Chaudhary",
+"born": "1978-12-27",
+"birthPlace": "Dallas, Texas, U.S.",
+"edu": "London School of Economics University of Delhi",
+"desc": "Indian politician (born 1978)",
+"article": "Jayant Chaudhary",
+"rev": 1350853157,
+"asof": "2026-04-24",
+"partyText": [
+"Rashtriya Lok Dal",
+"National Democratic Alliance (2024–present)"
+],
+"known": "President of the Rashtriya Lok Dal since 2021 and a Union minister since 2024"
+},
+{
 "id": "jayantibhai-desai",
 "name": "Jayantibhai Desai"
 },
@@ -7076,14 +7132,7 @@
 },
 {
 "id": "k-d-sharma",
-"name": "K. D. Sharma",
-"born": "1931-09-06",
-"birthPlace": "Pratapgarh, Uttar Pradesh",
-"died": "2010-04-15",
-"desc": "Indian politician",
-"article": "K. D. Sharma",
-"rev": 1347637109,
-"asof": "2026-04-07"
+"name": "K. D. Sharma"
 },
 {
 "id": "k-g-balakrishnan",
@@ -9887,6 +9936,10 @@
 "img": "/img/people/margaret-alva.webp"
 },
 {
+"id": "markandey-singh",
+"name": "Markandey Singh"
+},
+{
 "id": "marotrao-kannamwar",
 "name": "Marotrao Kannamwar",
 "born": "1900-01-10",
@@ -9917,19 +9970,6 @@
 "img": "/img/people/marri-chenna-reddy.webp"
 },
 {
-"id": "martand-singh",
-"name": "Martand Singh",
-"born": "1923-03-15",
-"birthPlace": "Rewa, Bagelkhand Agency, British India",
-"died": "1995-11-20",
-"deathPlace": "India",
-"awards": "Padma Bhushan",
-"desc": "Indian conservationist and politician (1923–1995)",
-"article": "Martand Singh",
-"rev": 1350866141,
-"asof": "2026-04-24"
-},
-{
 "id": "master-tara-singh",
 "name": "Master Tara Singh",
 "born": "1885-06-24",
@@ -9946,16 +9986,7 @@
 },
 {
 "id": "mata-prasad",
-"name": "Mata Prasad",
-"born": "1925",
-"birthPlace": "Uttar Pradesh, India",
-"died": "2021-01-19",
-"awards": "Padma Bhushan",
-"desc": "Indian Administrative Service Officer",
-"article": "Mata Prasad",
-"rev": 1353279969,
-"asof": "2026-05-09",
-"img": "/img/people/mata-prasad.webp"
+"name": "Mata Prasad"
 },
 {
 "id": "mayawati",
@@ -9987,18 +10018,8 @@
 "img": "/img/people/medha-patkar.webp"
 },
 {
-"id": "mehar-singh-commodore",
-"name": "Mehar Singh",
-"born": "1915-03-20",
-"birthPlace": "Lyallpur, Punjab, British India",
-"died": "1952-03-11",
-"deathPlace": "Delhi, India",
-"awards": "Maha Vir Chakra Distinguished Service Order",
-"desc": "Indian fighter pilot (1915–1952)",
-"article": "Mehar Singh (commodore)",
-"rev": 1353334946,
-"asof": "2026-05-09",
-"img": "/img/people/mehar-singh-commodore.webp"
+"id": "mehar-singh",
+"name": "Mehar Singh"
 },
 {
 "id": "mehbooba-mufti",
@@ -10951,15 +10972,7 @@
 },
 {
 "id": "narendra-kumar",
-"name": "Narendra Kumar",
-"born": "1960-06-29",
-"desc": "Indian politician",
-"article": "Narendra Kumar (politician)",
-"rev": 1350896107,
-"asof": "2026-04-24",
-"partyText": [
-"Bharatiya Janata Party"
-]
+"name": "Narendra Kumar"
 },
 {
 "id": "narendra-modi",
@@ -11731,15 +11744,8 @@
 ]
 },
 {
-"id": "p-k-banerjee-diplomat",
-"name": "P. K. Banerjee",
-"born": "1917-12-07",
-"birthPlace": "Kolkata, India",
-"died": "2003",
-"desc": "Indian diplomat",
-"article": "P. K. Banerjee (diplomat)",
-"rev": 1349580524,
-"asof": "2026-04-18"
+"id": "p-k-banerjee",
+"name": "P. K. Banerjee"
 },
 {
 "id": "p-k-dave",
@@ -13321,7 +13327,8 @@
 "desc": "25th Chief Election Commissioner of India",
 "article": "Rajiv Kumar (civil servant)",
 "rev": 1351589701,
-"asof": "2026-04-28"
+"asof": "2026-04-28",
+"img": "/img/people/rajiv-kumar.webp"
 },
 {
 "id": "rajkumar-dorendra-singh",
@@ -13605,6 +13612,22 @@
 ],
 "known": "Dalit leader and minister under six Prime Ministers",
 "img": "/img/people/ram-vilas-paswan.webp"
+},
+{
+"id": "rama-jois",
+"name": "Rama Jois",
+"born": "1931-07-27",
+"birthPlace": "Araga, Kingdom of Mysore, British India",
+"died": "2021-02-16",
+"deathPlace": "Bengaluru, Karnataka, India",
+"edu": "Government Law College, Bengaluru University of Mysore",
+"desc": "Indian politician (1931–2021)",
+"article": "Rama Jois",
+"rev": 1349712031,
+"asof": "2026-04-18",
+"partyText": [
+"Bharatiya Janata Party"
+]
 },
 {
 "id": "ramakrishna-hegde",
@@ -15833,6 +15856,18 @@
 "img": "/img/people/sukhdev-prasad.webp"
 },
 {
+"id": "sukhdev-singh-kang",
+"name": "Sukhdev Singh Kang",
+"born": "1931-05-15",
+"died": "2012-10-12",
+"deathPlace": "Chandigarh",
+"awards": "Padma Shri (1974)",
+"desc": "Indian judge and politician (1931–2012)",
+"article": "Sukhdev Singh Kang",
+"rev": 1346551403,
+"asof": "2026-04-01"
+},
+{
 "id": "sukhvinder-singh-sukhu",
 "name": "Sukhvinder Singh Sukhu",
 "born": "1964-03-27",
@@ -16192,7 +16227,7 @@
 },
 {
 "id": "syed-abdul-nazeer",
-"name": "S. Abdul Nazeer",
+"name": "Syed Abdul Nazeer",
 "born": "1958-01-05",
 "birthPlace": "Beluvai, Mysore State, India (now Karnataka)",
 "edu": "S.D.M. Law College Mahaveera College",
@@ -17874,6 +17909,17 @@
 "rev": 1342009323,
 "asof": "2026-03-06",
 "img": "/img/people/vishnu-kant-shastri.webp"
+},
+{
+"id": "vishnu-sadashiv-kokje",
+"name": "Vishnu Sadashiv Kokje",
+"born": "1939-09-06",
+"birthPlace": "present-day Madhya Pradesh",
+"edu": "B.A. LLB",
+"desc": "Indian judge (born 1939)",
+"article": "Vishnu Sadashiv Kokje",
+"rev": 1348700213,
+"asof": "2026-04-13"
 },
 {
 "id": "vishnu-sahay",

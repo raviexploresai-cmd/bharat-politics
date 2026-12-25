@@ -2,7 +2,7 @@
 title: "Gujarat"
 summary: "Created with Maharashtra on 1 May 1960 from bilingual Bombay. The Congress governed for most of the first 35 years and the BJP has governed for almost all of the years since 1995."
 aliases: [Saurashtra, Kutch, Gujarat politics]
-people: [morarji-desai, indulal-yagnik, jivraj-narayan-mehta, balwantrai-mehta, babubhai-patel, madhav-singh-solanki, chimanbhai-patel, keshubhai-patel, shankersinh-vaghela, ela-bhatt, ahmed-patel, narendra-modi, hardik-patel, jignesh-mevani, bhupendrabhai-patel]
+people: [morarji-desai, indulal-yagnik, jivraj-narayan-mehta, balwantrai-mehta, babubhai-j-patel, madhav-singh-solanki, chimanbhai-patel, keshubhai-patel, shankersinh-vaghela, ela-bhatt, ahmed-patel, narendra-modi, hardik-patel, jignesh-mevani, bhupendrabhai-patel]
 parties: [bjp, inc, janata, janata-dal, swatantra, gpp, aap]
 related: [history/gujarat-2002, movements/jp-movement, movements/student-movements, policies/white-revolution, policies/reservations, policies/uniform-civil-code, movements/environmental-movements]
 verified: "2026-12-24"

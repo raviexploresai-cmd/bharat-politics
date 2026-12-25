@@ -53,7 +53,14 @@ FIX = {}
 ADD = []
 
 PERSON.update({
- 'Justice': ('S. Abdul Nazeer', 'Syed Abdul Nazeer'), 'Narayan Dutt Tiwari': 'N. D. Tiwari', 'K. A. A. Raja': ('K. A. A. Raja', ''), 'R. N. Haldipur': ('R. N. Haldipur', ''), 'Thanjavelu Rajeshwar': 'T. V. Rajeswar', 'Kateekal Sankaranarayanan': 'K. Sankaranarayanan', 'Justice Brij Mohan Lal': ('Brij Mohan Lal', ''),
+ # Two people of one name: the second value of the key is the State of the list being read.
+ ('Hukam Singh', 'Haryana'): ('Hukam Singh', 'Hukam Singh (Haryana politician)'), ('Darbara Singh', 'Rajasthan'): ('Darbara Singh', 'Darbara Singh (speaker)'),
+ # Officials whose nearest match by name is somebody else; they have no article of their own.
+ 'Justice Mehar Singh': ('Mehar Singh', ''), 'Arun Mathur': ('Arun Mathur', ''), 'Narendra Kumar, IAS': ('Narendra Kumar', ''), 'Markandey Singh, IPS': ('Markandey Singh', ''), 'Mata Prasad': ('Mata Prasad', ''),
+ 'Justice K. D. Sharma': ('K. D. Sharma', ''), 'Justice P. K. Banerjee': ('P. K. Banerjee', ''), ('Bhanu Pratap Singh', 'Karnataka'): ('Bhanu Pratap Singh', ''),
+ 'Babubhai Patel': 'Babubhai J. Patel', 'Babubhai J. Patel': 'Babubhai J. Patel', 'Babubhai Jashbhai Patel': 'Babubhai J. Patel',
+ 'Justice Anshuman Singh': 'Anshuman Singh (politician)', 'Justice Saiyid Fazl Ali': 'Fazl Ali', 'Justice Mandagadde Rama Jois': 'Rama Jois', 'Justice Om Prakash Verma': 'O. P. Verma',
+'Narayan Dutt Tiwari': 'N. D. Tiwari', 'K. A. A. Raja': ('K. A. A. Raja', ''), 'R. N. Haldipur': ('R. N. Haldipur', ''), 'Thanjavelu Rajeshwar': 'T. V. Rajeswar', 'Kateekal Sankaranarayanan': 'K. Sankaranarayanan', 'Justice Brij Mohan Lal': ('Brij Mohan Lal', ''),
  'Tumkur Sivasankar': ('Tumkur Sivasankar', ''), 'K. R. Damle': ('K. R. Damle', ''), 'Nakul Sen': ('Nakul Sen', ''), 'S. K. Banerji': ('S. K. Banerji', ''), 'P. S. Gill': ('P. S. Gill', ''), 'Bharat Vir Wanchoo IPS': 'B. V. Wanchoo', 'Ram Krishna Trivedi ICS': 'R. K. Trivedi', 'Om Parkash': ('Om Prakash', ''),
  'Lt. Gen. K. Bhadur Singh': ('K. Bahadur Singh', ''), 'S. Chakravarti ICS': ('S. Chakravarti', ''), 'Amin ud-din Ahmad Khan': 'Amin ud-din Ahmad Khan', 'Justice Guru Prasanna Singh': 'G. P. Singh', 'Justice Hashmatrai Khubchand Chainani': 'H. K. Chainani', 'Sadiq Ali': ('Sadiq Ali', 'Sadiq Ali (freedom fighter)'),
  'Justice S. K. Desai': ('S. K. Desai', ''), 'A. A. Rahim': 'A. A. Rahim', 'Ravindra Narayana Ravi IPS': 'R. N. Ravi', 'S. K. Chibber': ('S. K. Chibber', ''), 'N. P. Mathur': ('N. P. Mathur', ''), 'S. N. Kohli': 'Sourendra Nath Kohli', 'General Vijay Kumar Singh': 'V. K. Singh', 'Yashwant Narayan Sukthankar CIE ICS': ('Y. N. Sukthankar', ''),
@@ -75,8 +82,8 @@ GOV_PAGES += [
 def gov(unit, title, rows):
     out = []
     for r in rows.strip().splitlines():
-        n, a, b = [x.strip() for x in r.split('|')]
-        out.append(dict(office='governor', unit=unit, title=title, name=n, start=a, end=b or None, ctx=(unit.replace('-', ' ').title(), 'governor')))
+        n, a, b, *more = [x.strip() for x in r.split('|')]   # a fourth field, "acting", marks additional charge
+        out.append(dict(office='governor', unit=unit, title=title, name=n, start=a, end=b or None, ctx=(unit.replace('-', ' ').title(), 'governor'), **({'acting': True} if more else {})))
     return out
 # Lists read from the live Wikipedia articles on 24 Dec 2026 (not in the May 2026 snapshot as parseable tables)
 ADD += gov('andaman-and-nicobar-islands', L, '''
@@ -89,7 +96,7 @@ Vakkom Purushothaman|1993-03-19|1996-03-18
 Ishwari Prasad Gupta|1996-12-23|2001-05-25
 Nagendra Nath Jha|2001-05-26|2004-01-04
 Ram Kapse|2004-01-05|2006-05-30
-Madan Mohan Lakhera|2006-02-12|2006-12-29
+Madan Mohan Lakhera|2006-02-12|2006-12-29|acting
 Bhopinder Singh|2006-12-29|2013-06-30
 Ajay Kumar Singh|2013-07-08|2016-08-17
 Jagdish Mukhi|2016-08-22|2017-10-07
@@ -177,3 +184,5 @@ FIX.update({
  (CM, 'west-bengal', 'ajoy-mukherjee', '1969-02-25'): dict(end='1970-03-19'), (CM, 'punjab', 'surjit-singh-barnala', '1985-09-29'): dict(end='1987-05-11'),
  (CM, 'puducherry', 'm-d-r-ramachandran', '1990-03-08'): dict(end='1991-01-12'),
 })
+# Raghbir Singh died in office on 7 January 1955; the list runs his term on to the day his successor was sworn in.
+FIX[('chief-minister', 'pepsu', 'raghbir-singh', '1954-03-08')] = {'end': '1955-01-07'}

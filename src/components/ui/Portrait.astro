@@ -6,7 +6,7 @@ interface Props { id: string; size?: 's' | 'm' | 'l'; credit?: boolean; eager?: 
 const { id, size = 'm', credit = false, eager = false } = Astro.props;
 const p = person(id);
 const im = p.img && hasImage('p-' + id) ? image('p-' + id) : null;
-const initials = p.name.replace(/\(.*\)/, '').split(/[\s.]+/).filter(Boolean).map((w) => w[0]).filter((c) => /[A-Z]/i.test(c)).slice(0, 3).join('');
+const initials = p.name.replace(/\(.*\)/, '').split(/[\s.]+/).filter(Boolean).map((w) => w[0]).filter((c) => /[A-Z]/i.test(c)).filter((_, i, all) => i === 0 || i === all.length - 1).join(''); // two letters: three can spell a party (B. J. P.)
 ---
 <figure class:list={['po', size]}>
   {im ? <img src={im.src} alt={`Portrait of ${p.name}`} width="400" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <span class="mono" role="img" aria-label={`${p.name}. No freely licensed photograph found`}>{initials}</span>}

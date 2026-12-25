@@ -19,7 +19,7 @@ for r in csv.DictReader(open(ROOT + '/data/curated/units.tsv', encoding='utf-8')
     out.append(o)
 # the articles from which each unit's offices and elections were compiled
 import office_overrides as ov
-extra = {'bilaspur': ['Bilaspur State (1948–1954)'], 'jammu-and-kashmir': ['Jammu and Kashmir (union territory)', 'Jammu and Kashmir (state)'], 'pepsu': ['Patiala and East Punjab States Union'], 'bhopal': ['Bhopal State (1949–1956)'], 'andaman-and-nicobar-islands': ['List of lieutenant governors of the Andaman and Nicobar Islands'],
+extra = {'bilaspur': ['Bilaspur State (1950–1954)'], 'jammu-and-kashmir': ['Jammu and Kashmir (union territory)', 'Jammu and Kashmir (state)'], 'pepsu': ['Patiala and East Punjab States Union'], 'bhopal': ['Bhopal State (1949–1956)'], 'andaman-and-nicobar-islands': ['List of lieutenant governors of the Andaman and Nicobar Islands'],
          'puducherry': ['Puducherry (union territory)'], 'saurashtra': ['Saurashtra (state)'], 'madras-state': ['Chief Minister of Tamil Nadu'], 'travancore-cochin': ['Travancore–Cochin'], 'coorg': ['Coorg State'], 'kutch': ['Kutch State'], 'ajmer': ['Ajmer State', 'Ajmer Legislative Assembly']}
 pages = [(p, set(m.values())) for p, m in ov.CM_PAGES] + [(p, {u for u, _ in m.values()}) for p, m in ov.GOV_PAGES]
 WIKI = {'kerala': 'Kerala'}

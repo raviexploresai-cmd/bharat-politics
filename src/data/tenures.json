@@ -3083,7 +3083,7 @@
 },
 {
 "office": "chief-minister",
-"person": "babubhai-patel",
+"person": "babubhai-j-patel",
 "start": "1975-06-18",
 "end": "1976-03-12",
 "party": [
@@ -3115,7 +3115,7 @@
 },
 {
 "office": "chief-minister",
-"person": "babubhai-patel",
+"person": "babubhai-j-patel",
 "start": "1977-04-11",
 "end": "1980-02-17",
 "party": [
@@ -3620,7 +3620,7 @@
 },
 {
 "office": "chief-minister",
-"person": "hukam-singh",
+"person": "hukam-singh-haryana-politician",
 "start": "1990-07-17",
 "end": "1991-03-22",
 "party": [
@@ -8137,7 +8137,7 @@
 "office": "chief-minister",
 "person": "raghbir-singh",
 "start": "1954-03-08",
-"end": "1955-01-12",
+"end": "1955-01-07",
 "party": [
 "inc"
 ],
@@ -13423,6 +13423,7 @@
 "title": "Lieutenant Governor",
 "start": "2006-02-12",
 "end": "2006-12-29",
+"acting": true,
 "person": "madan-mohan-lakhera"
 },
 {
@@ -14077,7 +14078,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "fazl-ali",
 "start": "1956-05-15",
 "end": "1959-08-22",
 "unit": "assam",
@@ -14642,7 +14643,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "rama-jois",
 "start": "2003-06-12",
 "end": "2004-10-31",
 "unit": "bihar",
@@ -15441,7 +15442,7 @@
 },
 {
 "office": "governor",
-"person": "arjun-mathur",
+"person": "arun-mathur",
 "start": "2003",
 "end": "2006",
 "unit": "dadra-and-nagar-haveli",
@@ -15603,7 +15604,7 @@
 },
 {
 "office": "governor",
-"person": "arjun-mathur",
+"person": "arun-mathur",
 "start": "2003",
 "end": "2006",
 "unit": "daman-and-diu",
@@ -15771,7 +15772,7 @@
 },
 {
 "office": "governor",
-"person": "martand-singh",
+"person": "markandey-singh",
 "start": "1990-12",
 "end": "1992-05-04",
 "unit": "delhi",
@@ -16353,7 +16354,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "anshuman-singh",
 "start": "1998-04-25",
 "end": "1999-01-16",
 "unit": "gujarat",
@@ -16588,7 +16589,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "o-p-verma",
 "start": "2004-07-02",
 "end": "2004-07-07",
 "unit": "haryana",
@@ -16952,7 +16953,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "vishnu-sadashiv-kokje",
 "start": "2003-05-08",
 "end": "2008-07-19",
 "unit": "himachal-pradesh",
@@ -17230,7 +17231,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "rama-jois",
 "start": "2002-07-15",
 "end": "2003-06-11",
 "unit": "jharkhand",
@@ -17712,7 +17713,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "sukhdev-singh-kang",
 "start": "1997-01-25",
 "end": "2000-02-29",
 "unit": "kerala",
@@ -17733,7 +17734,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "sukhdev-singh-kang",
 "start": "2000-04-23",
 "end": "2000-10-19",
 "unit": "kerala",
@@ -17754,7 +17755,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "sukhdev-singh-kang",
 "start": "2000-11-07",
 "end": "2001-09-14",
 "unit": "kerala",
@@ -17775,7 +17776,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "sukhdev-singh-kang",
 "start": "2001-09-28",
 "end": "2002-02-16",
 "unit": "kerala",
@@ -17796,7 +17797,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "sukhdev-singh-kang",
 "start": "2002-02-28",
 "end": "2002-04-18",
 "unit": "kerala",
@@ -17888,7 +17889,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "p-sathasivam",
 "start": "2014-09-05",
 "end": "2019-09-05",
 "unit": "kerala",
@@ -18577,7 +18578,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "h-k-chainani",
 "start": "1962-10-06",
 "end": "1962-11-28",
 "unit": "maharashtra",
@@ -20054,7 +20055,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "fazl-ali",
 "start": "1952-06-07",
 "end": "1954-02-09",
 "unit": "odisha",
@@ -20879,7 +20880,7 @@
 },
 {
 "office": "governor",
-"person": "mehar-singh-commodore",
+"person": "mehar-singh",
 "start": "1967-06-01",
 "end": "1967-10-16",
 "unit": "punjab",
@@ -21104,7 +21105,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "o-p-verma",
 "start": "2003-05-08",
 "end": "2004-11-03",
 "unit": "punjab",
@@ -21316,7 +21317,7 @@
 },
 {
 "office": "governor",
-"person": "p-k-banerjee-diplomat",
+"person": "p-k-banerjee",
 "start": "1985-01-04",
 "end": "1985-01-31",
 "unit": "rajasthan",
@@ -21463,7 +21464,7 @@
 },
 {
 "office": "governor",
-"person": "darbara-singh",
+"person": "darbara-singh-speaker",
 "start": "1998-05-01",
 "end": "1998-05-24",
 "unit": "rajasthan",
@@ -21484,7 +21485,7 @@
 },
 {
 "office": "governor",
-"person": "syed-abdul-nazeer",
+"person": "anshuman-singh",
 "start": "1999-01-16",
 "end": "2003-05-13",
 "unit": "rajasthan",

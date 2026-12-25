@@ -76,7 +76,8 @@ def rows_of(t):
         a, b = w.date(c[tc[0]]), w.date(c[tc[1]])
         if a is None or a[0] == '?':
             continue
-        nm = w.nonlatin(raw)
+        # "Justice (Retd) A. B. Name (1931–2012)": the bracket after the title is not the end of the name.
+        nm = re.sub(r'^(\s*[A-Za-z.]+(?:\s+General)?)\s*\((?:Retd?|Retired|Dr)\.?\)\s*', r'\1 ', w.nonlatin(raw), flags=re.I)
         m = re.match(r'\s*([^(\[]+)', nm)
         name = re.sub(r'\s+', ' ', m.group(1) if m else nm).strip(' *†#')
         yrs = re.search(r'\((?:b\.|born|c\.)?\s*(\d{4})?\s*[–-]?\s*(\d{4})?\s*\)', nm)
@@ -100,7 +101,8 @@ def clean_name(n):
 
 def resolve(name, ctx):
     """(display name, article) for a holder; article '' when none is found."""
-    for k in (name, clean_name(name)):
+    # An entry keyed (name, place) wins over one keyed by the name alone: two people can share a name.
+    for k in ((name, ctx[0] if ctx else ''), name, clean_name(name)):
         if k in ov.PERSON:
             v = ov.PERSON[k]
             return (v if isinstance(v, tuple) else (v, v))

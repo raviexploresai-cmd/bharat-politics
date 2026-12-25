@@ -4785,21 +4785,6 @@
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
-"id": "p-mata-prasad",
-"src": "/img/people/mata-prasad.webp",
-"subject": "Mata Prasad",
-"kind": "portrait",
-"file": "Mata prasad ias.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AMata_prasad_ias.jpg",
-"licence": "CC BY-SA 4.0",
-"licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"artist": "Sanjay00881",
-"credit": "Own work",
-"date": "2016-07-29 22:37:35",
-"desc": "mata prasad ias",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
 "id": "p-srinivas-kumar-sinha",
 "src": "/img/people/srinivas-kumar-sinha.webp",
 "subject": "Srinivas Kumar Sinha",
@@ -6960,21 +6945,6 @@
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
-"id": "p-mehar-singh-commodore",
-"src": "/img/people/mehar-singh-commodore.webp",
-"subject": "Mehar Singh",
-"kind": "portrait",
-"file": "Air Cmde Mehar Singh.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AAir_Cmde_Mehar_Singh.jpg",
-"licence": "GODL-India",
-"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-"artist": "Indian Air Force",
-"credit": "Indian Air Force website",
-"date": "2014-10-25",
-"desc": "Air Commodore Mehar Singh, MVC, DSO",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
 "id": "p-om-prakash-malhotra",
 "src": "/img/people/om-prakash-malhotra.webp",
 "subject": "Om Prakash Malhotra",
@@ -7662,21 +7632,6 @@
 "credit": "Own work",
 "date": "2016-08-07 18:29:54",
 "desc": "Zakir Hussain Rose Garden, is a botanical garden located in Chandigarh, India and spread over 30 acres (120,000 m2) of land, with 50,000 rose-bushes of 1600 different species. Named after India's former president, Zakir Hussain and created in 1967 under the guidance of Dr M.S. Randhawa, Chandigarh's first chief commissioner, the garden has the distinction of being Asia's largest. The garden has no",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
-"id": "p-arjun-mathur",
-"src": "/img/people/arjun-mathur.webp",
-"subject": "Arjun Mathur",
-"kind": "portrait",
-"file": "Arjun mathur.jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AArjun_mathur.jpg",
-"licence": "CC BY-SA 3.0",
-"licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"artist": "Neharaj26 at English Wikipedia",
-"credit": "Own work",
-"date": "21 February 2010 (original upload date)",
-"desc": "Indian Bollywood actor Arjun Mathur",
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
@@ -8952,21 +8907,6 @@
 "credit": "Election Commision of India",
 "date": "2019-02-15",
 "desc": "Sushil Chandra , a retired 1980 batch IRS (IT) officer, appointed as Election Commissioner of India .",
-"status": "licence read from Commons on 24 Dec 2026"
-},
-{
-"id": "p-rajiv-kumar-civil-servant",
-"src": "/img/people/rajiv-kumar-civil-servant.webp",
-"subject": "rajiv-kumar-civil-servant",
-"kind": "portrait",
-"file": "Chief Election Commissioner of India Rajiv Kumar (cropped).jpg",
-"page": "https://commons.wikimedia.org/wiki/File%3AChief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg",
-"licence": "GODL-India",
-"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-"artist": "Election Commission of India",
-"credit": "This file or its source was published by Press Information Bureau on behalf of Election Commission, Government of India under the ID 154850 . ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still ",
-"date": "2024-02-26 13:07:52",
-"desc": "The Chief Election Commissioner, Shri Rajiv Kumar addressing at the signing of MoU between Election Commission of India (ECI) with two prominent organizations, the Indian Banks’ Association (IBA) and the Department of Posts (DoP), in New Delhi on February 26, 2024.",
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
@@ -12140,6 +12080,21 @@
 "credit": "This file or its source was published by Press Information Bureau on behalf of Vice President's Secretariat, Government of India under the ID 112528 and CNR 101062. ( direct link ) This tag does not indicate the copyright status of the attached work. A normal ",
 "date": "2017-08-28 11:14:20",
 "desc": "The Vice President and Chairman, Rajya Sabha, Shri M. Venkaiah Naidu congratulating the newly elected Member of Rajya Sabha, Shri Ahmed Patel, at a Swearing-in Ceremony, at Parliament House, in New Delhi on August 28, 2017.",
+"status": "licence read from Commons on 24 Dec 2026"
+},
+{
+"id": "p-rajiv-kumar",
+"src": "/img/people/rajiv-kumar.webp",
+"subject": "Rajiv Kumar",
+"kind": "portrait",
+"file": "Chief Election Commissioner of India Rajiv Kumar (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File%3AChief_Election_Commissioner_of_India_Rajiv_Kumar_%28cropped%29.jpg",
+"licence": "GODL-India",
+"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"artist": "Election Commission of India",
+"credit": "This file or its source was published by Press Information Bureau on behalf of Election Commission, Government of India under the ID 154850 . ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still ",
+"date": "2024-02-26 13:07:52",
+"desc": "The Chief Election Commissioner, Shri Rajiv Kumar addressing at the signing of MoU between Election Commission of India (ECI) with two prominent organizations, the Indian Banks’ Association (IBA) and the Department of Posts (DoP), in New Delhi on February 26, 2024.",
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {

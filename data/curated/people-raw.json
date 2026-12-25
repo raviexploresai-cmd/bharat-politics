@@ -454,10 +454,10 @@
 "name": "Chimanbhai Patel",
 "article": "Chimanbhai Patel"
 },
-"babubhai-patel": {
-"id": "babubhai-patel",
-"name": "Babubhai Patel",
-"article": "Babubhai Patel (politician)"
+"babubhai-j-patel": {
+"id": "babubhai-j-patel",
+"name": "Babubhai J. Patel",
+"article": "Babubhai J. Patel"
 },
 "madhav-singh-solanki": {
 "id": "madhav-singh-solanki",
@@ -549,10 +549,10 @@
 "name": "Om Prakash Chautala",
 "article": "Om Prakash Chautala"
 },
-"hukam-singh": {
-"id": "hukam-singh",
+"hukam-singh-haryana-politician": {
+"id": "hukam-singh-haryana-politician",
 "name": "Hukam Singh",
-"article": "Hukam Singh (Punjab politician)"
+"article": "Hukam Singh (Haryana politician)"
 },
 "bhupinder-singh-hooda": {
 "id": "bhupinder-singh-hooda",
@@ -2146,7 +2146,7 @@
 },
 "syed-abdul-nazeer": {
 "id": "syed-abdul-nazeer",
-"name": "S. Abdul Nazeer",
+"name": "Syed Abdul Nazeer",
 "article": "Syed Abdul Nazeer"
 },
 "k-a-a-raja": {
@@ -2217,7 +2217,7 @@
 "mata-prasad": {
 "id": "mata-prasad",
 "name": "Mata Prasad",
-"article": "Mata Prasad"
+"article": ""
 },
 "srinivas-kumar-sinha": {
 "id": "srinivas-kumar-sinha",
@@ -2308,6 +2308,11 @@
 "id": "jairamdas-daulatram",
 "name": "Jairamdas Daulatram",
 "article": "Jairamdas Daulatram"
+},
+"fazl-ali": {
+"id": "fazl-ali",
+"name": "Fazl Ali",
+"article": "Fazl Ali"
 },
 "chandreswar-prasad-sinha": {
 "id": "chandreswar-prasad-sinha",
@@ -2473,6 +2478,11 @@
 "id": "suraj-bhan",
 "name": "Suraj Bhan",
 "article": "Suraj Bhan"
+},
+"rama-jois": {
+"id": "rama-jois",
+"name": "Rama Jois",
+"article": "Rama Jois"
 },
 "ved-marwah": {
 "id": "ved-marwah",
@@ -2764,6 +2774,11 @@
 "name": "Krishna Pal Singh",
 "article": "Krishna Pal Singh"
 },
+"anshuman-singh": {
+"id": "anshuman-singh",
+"name": "Anshuman Singh (politician)",
+"article": "Anshuman Singh (politician)"
+},
 "k-g-balakrishnan": {
 "id": "k-g-balakrishnan",
 "name": "K. G. Balakrishnan",
@@ -2848,6 +2863,11 @@
 "id": "babu-parmanand",
 "name": "Babu Parmanand",
 "article": "Babu Parmanand"
+},
+"o-p-verma": {
+"id": "o-p-verma",
+"name": "O. P. Verma",
+"article": "O. P. Verma"
 },
 "kaptan-singh-solanki": {
 "id": "kaptan-singh-solanki",
@@ -2964,6 +2984,11 @@
 "name": "Vishnu Kant Shastri",
 "article": "Vishnu Kant Shastri"
 },
+"vishnu-sadashiv-kokje": {
+"id": "vishnu-sadashiv-kokje",
+"name": "Vishnu Sadashiv Kokje",
+"article": "Vishnu Sadashiv Kokje"
+},
 "prabha-rau": {
 "id": "prabha-rau",
 "name": "Prabha Rau",
@@ -3057,7 +3082,7 @@
 "bhanu-pratap-singh": {
 "id": "bhanu-pratap-singh",
 "name": "Bhanu Pratap Singh",
-"article": "Bhanu Pratap Singh"
+"article": ""
 },
 "t-n-chaturvedi": {
 "id": "t-n-chaturvedi",
@@ -3114,6 +3139,11 @@
 "name": "P. Shiv Shankar",
 "article": "P. Shiv Shankar"
 },
+"sukhdev-singh-kang": {
+"id": "sukhdev-singh-kang",
+"name": "Sukhdev Singh Kang",
+"article": "Sukhdev Singh Kang"
+},
 "sikander-bakht": {
 "id": "sikander-bakht",
 "name": "Sikander Bakht",
@@ -3123,6 +3153,11 @@
 "id": "nikhil-kumar-governor",
 "name": "Nikhil Kumar",
 "article": "Nikhil Kumar (governor)"
+},
+"p-sathasivam": {
+"id": "p-sathasivam",
+"name": "P. Sathasivam",
+"article": "P. Sathasivam"
 },
 "bhogaraju-pattabhi-sitaramayya": {
 "id": "bhogaraju-pattabhi-sitaramayya",
@@ -3199,15 +3234,15 @@
 "name": "P. Subbarayan",
 "article": "P. Subbarayan"
 },
-"vijaya-lakshmi-pandit": {
-"id": "vijaya-lakshmi-pandit",
-"name": "Vijaya Lakshmi Pandit",
-"article": "Vijaya Lakshmi Pandit"
-},
 "h-k-chainani": {
 "id": "h-k-chainani",
 "name": "H. K. Chainani",
 "article": "H. K. Chainani"
+},
+"vijaya-lakshmi-pandit": {
+"id": "vijaya-lakshmi-pandit",
+"name": "Vijaya Lakshmi Pandit",
+"article": "Vijaya Lakshmi Pandit"
 },
 "p-v-cherian": {
 "id": "p-v-cherian",
@@ -3584,10 +3619,10 @@
 "name": "Ujjal Singh",
 "article": "Ujjal Singh"
 },
-"mehar-singh-commodore": {
-"id": "mehar-singh-commodore",
+"mehar-singh": {
+"id": "mehar-singh",
 "name": "Mehar Singh",
-"article": "Mehar Singh (commodore)"
+"article": ""
 },
 "d-c-pavate": {
 "id": "d-c-pavate",
@@ -3654,6 +3689,11 @@
 "name": "Man Singh II",
 "article": "Man Singh II"
 },
+"hukam-singh": {
+"id": "hukam-singh",
+"name": "Hukam Singh",
+"article": "Hukam Singh (Punjab politician)"
+},
 "jagat-narain": {
 "id": "jagat-narain",
 "name": "Jagat Narain",
@@ -3672,12 +3712,12 @@
 "k-d-sharma": {
 "id": "k-d-sharma",
 "name": "K. D. Sharma",
-"article": "K. D. Sharma"
+"article": ""
 },
-"p-k-banerjee-diplomat": {
-"id": "p-k-banerjee-diplomat",
+"p-k-banerjee": {
+"id": "p-k-banerjee",
 "name": "P. K. Banerjee",
-"article": "P. K. Banerjee (diplomat)"
+"article": ""
 },
 "d-p-gupta": {
 "id": "d-p-gupta",
@@ -3703,6 +3743,11 @@
 "id": "d-p-chattopadhyaya",
 "name": "D. P. Chattopadhyaya",
 "article": "D. P. Chattopadhyaya"
+},
+"darbara-singh-speaker": {
+"id": "darbara-singh-speaker",
+"name": "Darbara Singh",
+"article": "Darbara Singh (speaker)"
 },
 "navrang-lal-tibrewal": {
 "id": "navrang-lal-tibrewal",
@@ -4009,10 +4054,10 @@
 "name": "Arjan Singh",
 "article": "Arjan Singh"
 },
-"martand-singh": {
-"id": "martand-singh",
-"name": "Martand Singh",
-"article": "Martand Singh"
+"markandey-singh": {
+"id": "markandey-singh",
+"name": "Markandey Singh",
+"article": ""
 },
 "p-k-dave": {
 "id": "p-k-dave",
@@ -4189,11 +4234,6 @@
 "name": "Krishna Banerjee",
 "article": ""
 },
-"o-p-verma": {
-"id": "o-p-verma",
-"name": "O. P. Verma",
-"article": "O. P. Verma"
-},
 "r-v-mudras": {
 "id": "r-v-mudras",
 "name": "R. V. Mudras",
@@ -4254,10 +4294,10 @@
 "name": "O. P. Kelkar",
 "article": ""
 },
-"arjun-mathur": {
-"id": "arjun-mathur",
-"name": "Arjun Mathur",
-"article": "Arjun Mathur"
+"arun-mathur": {
+"id": "arun-mathur",
+"name": "Arun Mathur",
+"article": ""
 },
 "r-k-verma": {
 "id": "r-k-verma",
@@ -4272,7 +4312,7 @@
 "narendra-kumar": {
 "id": "narendra-kumar",
 "name": "Narendra Kumar",
-"article": "Narendra Kumar (politician)"
+"article": ""
 },
 "b-s-bhalla": {
 "id": "b-s-bhalla",
@@ -5008,11 +5048,6 @@
 "id": "altamas-kabir",
 "name": "Altamas Kabir",
 "article": "Altamas Kabir"
-},
-"p-sathasivam": {
-"id": "p-sathasivam",
-"name": "P. Sathasivam",
-"article": "P. Sathasivam"
 },
 "rajendra-mal-lodha": {
 "id": "rajendra-mal-lodha",

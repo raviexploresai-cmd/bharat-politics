@@ -109,13 +109,51 @@ def load(cand_iter, cons_iter, key):
                     print('dropped duplicate', y, st, no, c[nk + '_name'], '| kept', full[0][nk + '_name'])
     return C, E
 
+def undouble(C, E, nk):
+    """A few seats list every candidate twice, which doubles the votes. Keep one of each and add the votes up again."""
+    for (y, st), cons in E.items():
+        for c in cons:
+            rows = [r for r in C.of(y, st, c, nk)]; seen = {}
+            for r in rows: seen.setdefault((bare(r['candidate']), r['party'], r['votes']), []).append(r)
+            if len(rows) < 4 or len(seen) > 0.6 * len(rows): continue
+            for same in seen.values():
+                for r in same[1:]: C[(y, st, int(c[nk + '_no']))].remove(r); same[0]['won'] = max(same[0]['won'], r['won'])
+            kept = [x[0] for x in seen.values()]; tot = sum(num(r['votes']) or 0 for r in kept if r['party'] != 'NOTA')
+            for r in kept: r['vote_share'] = str(100 * (num(r['votes']) or 0) / tot)
+            c['valid_votes'] = str(tot); print('doubled rows removed', y, st, c[nk + '_no'], c[nk + '_name'], len(rows), '->', len(kept))
+TWO = json.load(open(os.path.join(ROOT, 'data/curated/assembly-two-member.json'))); FIXED2 = collections.defaultdict(collections.Counter)
+def two_member_note(y, st):
+    n = FIXED2.get((y, st))
+    if not n: return ''
+    many = lambda k: 'one such seat' if k == 1 else f'{k} such seats'
+    how = 'from the list of members in the article listed below' if not n['rule'] else 'by this rule, from the reserved candidates marked in the report' if not n['article'] else 'from the list of members in the article listed below or, where that is unclear, by this rule'
+    return f"Some seats elected two members, one of them reserved. The reserved seat went to the reserved candidate with the most votes, who often came third or lower, but the open data marks the first two candidates as elected. The members of {many(sum(n.values()))} have been corrected {how}."
+def two_member(C, E):
+    """Members of the two-member seats of 1951-57 and clean names, from data/curated/assembly-two-member.json."""
+    for p in TWO['rows']:
+        cons = [c for c in E[(p['y'], p['st'])] if c['ac_no'] == p['no'] and c['ac_name'] == p['was']]; assert len(cons) == 1, p
+        c = cons[0]; rows = C.of(p['y'], p['st'], c, 'ac')
+        if 'won' in p:
+            assert len(p['won']) == p.get('seats', 2), p
+            for r in rows: r['won'] = '0'
+            for w in p['won']:   # the name alone, or "name|party" where two candidates share a name
+                hit = [r for r in rows if w in (r['candidate'], r['candidate'] + '|' + r['party'])]; assert hit, (p, w)
+                max(hit, key=lambda r: num(r['votes']) or 0)['won'] = '1'
+            FIXED2[(p['y'], p['st'])][p['from']] += 1
+        if 'seats' in p: c['seats'] = str(p['seats'])
+        if 'res' in p: c['reserved'] = p['res']
+        if 'name' in p:
+            c['ac_name'] = p['name']
+            for r in rows: r['ac_name'] = p['name']
 def seat(rows, c, nk, year, state):
     rows = [r for r in rows if r['party'] not in ('NOTA',)]
     rows.sort(key=lambda r: -(num(r['votes']) or 0))
     W = [r for r in rows if r['won'] == '1']; L = [r for r in rows if r['won'] != '1']
     k = int(c['seats'] or 1)
+    # a number of electors smaller than the votes cast is a slip in the source: leave it out
+    if k == 1 and num(c['electors']) and max(num(c['valid_votes']) or 0, num(c['voters']) or 0) > num(c['electors']): c = dict(c, electors='', turnout='')
     out = dict(n=int(c['pc_no' if nk == 'pc' else 'ac_no']), name=place(c['pc_name' if nk == 'pc' else 'ac_name']), res=c['reserved'] if c['reserved'] in ('SC', 'ST') else '', k=k,
-               el=num(c['electors']), to=num(c['turnout'], float) if k == 1 else None, valid=num(c['valid_votes']))
+               el=num(c['electors']) or None, to=(num(c['turnout'], float) or None) if k == 1 else None, valid=num(c['valid_votes']))
     out['w'] = [[person(r['candidate'], year), pid(r['party'], year, state), num(r['votes']), round(num(r['vote_share'], float) or 0, 2)] for r in W]
     if L and k == 1: r = L[0]; out['r'] = [person(r['candidate'], year), pid(r['party'], year, state), num(r['votes']), round(num(r['vote_share'], float) or 0, 2)]
     if k == 1 and W and L and num(W[0]['votes']) is not None and num(L[0]['votes']) is not None: out['m'] = num(W[0]['votes']) - num(L[0]['votes'])
@@ -197,6 +235,7 @@ def main():
     json.dump(ge, open(OUT_B + '/general.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     # ---------------------------------------------------------------- assembly elections
     C, E = load(csv.DictReader(gzip.open(SRC + '/ae_candidates.csv.gz', 'rt', encoding='utf8')), csv.DictReader(open(SRC + '/ae_constituencies.csv', encoding='utf8')), 'ac_no')
+    undouble(C, E, 'ac'); two_member(C, E)
     notes = collections.defaultdict(list)
     for (n,) in sqlite3.connect(aedb).execute('select * from ae_data_notes'):
         m = re.match(r'(.+?) (\d{4}): (.+)', n)
@@ -204,17 +243,24 @@ def main():
     ae = []
     def emit(y, st, cons, name=None, label=None, renum=0):
         rows = [r for c in cons for r in C.of(y, st, c, 'ac')]
-        t, tv = party_table(rows, y, st); el = sum(num(c['electors']) or 0 for c in cons)
+        t, tv = party_table(rows, y, st)
+        slip = [c for c in cons if int(c['seats'] or 1) == 1 and num(c['electors']) and max(num(c['valid_votes']) or 0, num(c['voters']) or 0) > num(c['electors'])]
+        el = sum(num(c['electors']) or 0 for c in cons if c not in slip)
         multi = any(int(c['seats'] or 1) > 1 for c in cons)
-        cc = [c for c in cons if num(c['voters']) and num(c['electors'])]
+        cc = [c for c in cons if num(c['voters']) and num(c['electors']) and c not in slip]
         u = unit(name or st)
-        rec = dict(u=u, name=name or st, year=int(y), seats=sum(int(c['seats'] or 1) for c in cons), constituencies=len(cons), candidates=sum(a[1] for a in t), electors=el, valid=tv,
+        rec = dict(u=u, name=name or st, year=int(y), seats=sum(int(c['seats'] or 1) for c in cons), constituencies=len(cons), candidates=sum(a[1] for a in t), electors=el or None, valid=tv,
                    turnout=None if multi or not cc else round(100 * sum(num(c['voters']) for c in cc) / sum(num(c['electors']) for c in cc), 2),
                    parties=[a for a in t if a[2] > 0 or (a[4] or 0) >= 0.5], source=collections.Counter(c['source'] for c in cons).most_common(1)[0][0])
         if notes.get((y, st)): rec['notes'] = notes[(y, st)]
         if label: rec['label'] = label
         fx = FIXES.pop((u, str(y)), None)
         if fx: apply_fix(rec, fx)
+        extra = [two_member_note(y, st)] if u != 'telangana' else []
+        if slip and el: extra.append(f"The number of electors printed for {' and '.join(place(c['ac_name']) for c in slip)} is smaller than the votes cast there. It has been left out, so the total number of electors is slightly low.")
+        if any(extra): rec['note'] = ' '.join(x for x in [rec.get('note'), *extra] if x)
+        if extra and extra[0] and f'{u}-{y}' in TWO['articles']: rec.setdefault('wiki', TWO['articles'][f'{u}-{y}'])
+        if not rec.get('note', 1): del rec['note']
         ae.append(rec)
         acs = [seat(C.of(y, st, c, 'ac'), c, 'ac', y, st) for c in sorted(cons, key=lambda c: int(c['ac_no']))]
         for a in acs:
@@ -228,10 +274,11 @@ def main():
         elif st == 'Bombay' and y == '1957': emit(y, st, cons, label='bilingual Bombay')
         else: emit(y, st, cons)
     # elections the dataset lacks: party totals entered by hand, no constituency table
+    names = {r['u']: r['name'] for r in ae}
     for x in json.load(open(os.path.join(ROOT, 'data/curated/assembly-extra.json')))['elections']:
         assert sum(p[2] for p in x['p']) == x['seats'], (x['u'], x['year'])
         for p in x['p']: assert p[0] in reg, p[0]
-        rec = dict(u=x['u'], name=x['u'], year=x['year'], seats=x['seats'], parties=x['p'], turnout=x.get('turnout'), wiki=x['w'], extra=1)
+        rec = dict(u=x['u'], name=names.get(x['u'], x['u'].replace('-', ' ').title().replace(' And ', ' and ')), year=x['year'], seats=x['seats'], parties=x['p'], turnout=x.get('turnout'), wiki=x['w'], extra=1)
         rec.update({k: x[k] for k in ('key', 'label', 'note') if k in x and x.get(k) != str(x['year'])})
         ae.append(rec)
     assert not FIXES, FIXES
