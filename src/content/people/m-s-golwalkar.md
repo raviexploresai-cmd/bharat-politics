@@ -19,6 +19,6 @@ In his time members set up a family of organisations for students, workers and o
 
 ## Ideas and criticism
 
-He held that the Indian nation is Hindu. [[disputed]] *We, or Our Nationhood Defined*, a book of 1939 published under his name, spoke with approval of Nazi Germany’s "race pride". It said that minorities must adopt Hindu culture or stay "claiming nothing", not even a citizen’s rights. In 1963 he said that it was an abridged translation of another man’s book; scholars who have compared the two do not agree [@w:M. S. Golwalkar].
+He held that the Indian nation is Hindu. [[disputed]] *We, or Our Nationhood Defined*, a book of 1939 published under his name, held up Nazi Germany’s treatment of its Jews as "a good lesson for us in Hindustan to learn and profit by". It said that minorities must adopt Hindu culture or stay "claiming nothing", not even a citizen’s rights. In 1963 he said that it was an abridged translation of another man’s book; scholars who have compared the two do not agree [@w:M. S. Golwalkar].
 
 He died on 5 June 1973 [@w:M. S. Golwalkar].

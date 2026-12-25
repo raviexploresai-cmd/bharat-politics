@@ -19,6 +19,33 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "air-land-jobs-2026",
+"kind": "news",
+"title": "Delhi court frames charges against RJD president Lalu Prasad Yadav and his family members in railways land-for-jobs corruption case",
+"publisher": "News On AIR",
+"date": "2026-01-09",
+"url": "https://www.newsonair.gov.in/delhi-court-frames-charges-against-rjd-president-lalu-prasad-yadav-and-his-family-members-in-railways-land-for-jobs-corruption-case",
+"accessed": "2026-12-25"
+},
+{
+"id": "air-nh-2025",
+"kind": "news",
+"title": "Delhi court refuses to take cognisance of ED's money laundering case against Sonia, Rahul Gandhi",
+"publisher": "News On AIR",
+"date": "2025-12-16",
+"url": "https://www.newsonair.gov.in/delhi-court-refuses-to-take-cognisance-of-eds-money-laundering-case-against-sonia-rahul-gandhi",
+"accessed": "2026-12-25"
+},
+{
+"id": "air-nh-2026",
+"kind": "news",
+"title": "National Herald case: Delhi HC grants three weeks to Sonia Gandhi, Rahul Gandhi to respond to ED plea",
+"publisher": "News On AIR",
+"date": "2026-07-27",
+"url": "https://newsonair.gov.in/national-herald-case-delhi-hc-grants-three-weeks-to-sonia-gandhi-rahul-gandhi-to-respond-to-ed-plea/",
+"accessed": "2026-12-25"
+},
+{
 "id": "aj-assam-mizoram",
 "kind": "news",
 "title": "Why seven people died in clash between two northeast India states",
@@ -224,6 +251,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bs-gadkari-2013",
+"kind": "news",
+"title": "BJP dumps Nitin Gadkari, gives Rajnath Singh his job",
+"publisher": "Business Standard",
+"date": "2013-01-22",
+"url": "https://business-standard.com/amp/article/current-affairs/bjp-dumps-nitin-gadkari-gives-rajnath-singh-his-job-113012200591_1.html",
+"accessed": "2026-12-25"
+},
+{
 "id": "bs-ladakh-2025",
 "kind": "news",
 "title": "Ladakh in 2025: unrest, governance concerns and economic setbacks",
@@ -269,6 +305,16 @@
 "date": "2026-02-17",
 "url": "https://www.business-standard.com/india-news/ngt-clears-great-nicobar-infra-project-says-adequate-safeguards-provided-126021700429_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-ordinance-2013",
+"kind": "news",
+"title": "Rahul Gandhi's war cry: tear the ordinance and throw it away",
+"author": "Kavita Chowdhury",
+"publisher": "Business Standard",
+"date": "2013-09-28",
+"url": "https://www.business-standard.com/article/politics/rahul-gandhi-s-war-cry-tear-the-ordinance-and-throw-it-away-113092700395_1.html",
+"accessed": "2026-12-25"
 },
 {
 "id": "bs-posco-2017",
@@ -394,6 +440,16 @@
 "url": "https://github.com/datameet/maps",
 "accessed": "2026-12-24",
 "note": "District boundaries behind every map of states and territories."
+},
+{
+"id": "dawn-gadkari-2013",
+"kind": "news",
+"title": "Report on the resignation of Nitin Gadkari as BJP president",
+"author": "Agence France-Presse",
+"publisher": "Dawn",
+"date": "2013-01-23",
+"url": "https://www.dawn.com/news/780899",
+"accessed": "2026-12-25"
 },
 {
 "id": "dc-odisha-2026",
@@ -5070,6 +5126,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "federal-arrack-2026",
+"kind": "news",
+"title": "Essay on thirty years of the ban on arrack in Kerala",
+"author": "Rajeev Ramachandran",
+"publisher": "The Federal",
+"date": "2026-04-01",
+"url": "https://thefederal.com/category/the-eighth-column/kerala-arrack-ban-liquor-udf-alcohol-prohibition-toddy-indian-made-foreign-liquor-a-k-antony-spurious-drinks-237057",
+"accessed": "2026-12-25"
+},
+{
 "id": "federal-dmk-2026",
 "kind": "news",
 "title": "DMK exits INDIA bloc, eyes new anti-BJP alliance",
@@ -5853,6 +5919,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "jpi-1976",
+"kind": "paper",
+"title": "Journal of Parliamentary Information, July 1976 (editorial note on the committee headed by Swaran Singh)",
+"publisher": "Lok Sabha Secretariat",
+"date": "1976-07",
+"url": "https://eparlib.nic.in/bitstream/123456789/764122/1/jpi_July_1976.pdf",
+"accessed": "2026-12-25"
+},
+{
 "id": "kothari-1964",
 "kind": "paper",
 "title": "The Congress “System” in India",
@@ -6341,6 +6416,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "outlook-indigenisation-2026",
+"kind": "news",
+"title": "India bans import of 405 defence items to boost local production",
+"publisher": "Outlook",
+"date": "2026-08-19",
+"url": "https://www.outlookindia.com/national/india-bans-import-of-405-defence-items-to-boost-local-production",
+"accessed": "2026-12-25"
+},
+{
 "id": "outlook-mdc-2025",
 "kind": "news",
 "title": "Meghalaya MDC Election 2025 Result: VPP ousts ruling NPP in Khasi tribal council, bags 2nd place in JHADC",
@@ -6478,6 +6562,15 @@
 "date": "2025-11-17",
 "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655",
 "accessed": "2026-12-24"
+},
+{
+"id": "pib-indigenisation-2022",
+"kind": "official",
+"title": "Raksha Mantri releases third positive indigenisation list of 101 weapons and platforms",
+"publisher": "Press Information Bureau, Ministry of Defence",
+"date": "2022-04-07",
+"url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1814446",
+"accessed": "2026-12-25"
 },
 {
 "id": "pie-neet-2026",
@@ -7009,6 +7102,15 @@
 "date": "2026-07-12",
 "url": "https://telanganatoday.com/parliamentary-panel-suggests-suspension-instead-of-removal-of-ministers",
 "accessed": "2026-12-24"
+},
+{
+"id": "tt-land-jobs-2026",
+"kind": "news",
+"title": "Lalu, Rabri plead innocence, opt to face trial in land-for-job case",
+"publisher": "Telangana Today",
+"date": "2026-02-16",
+"url": "https://telanganatoday.com/lalu-rabri-plead-innocence-opt-to-face-trial-in-land-for-job-case",
+"accessed": "2026-12-25"
 },
 {
 "id": "tt-naga-2026",
@@ -7911,6 +8013,15 @@
 "note": "Revision 1327454964 of 2025-12-14."
 },
 {
+"id": "w:1998 Delhi Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1998 Delhi Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1998_Delhi_Legislative_Assembly_election&oldid=1352272949",
+"accessed": "2026-12-24",
+"note": "Revision 1352272949 of 2026-05-03."
+},
+{
 "id": "w:1998 Indian general election",
 "kind": "encyclopedia",
 "title": "1998 Indian general election",
@@ -8377,6 +8488,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2014_Indian_general_election&oldid=1348605278",
 "accessed": "2026-12-24",
 "note": "Revision 1348605278 of 2026-04-13."
+},
+{
+"id": "w:2014 Indian general election in Uttar Pradesh",
+"kind": "encyclopedia",
+"title": "2014 Indian general election in Uttar Pradesh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2014_Indian_general_election_in_Uttar_Pradesh&oldid=1351519659",
+"accessed": "2026-12-24",
+"note": "Revision 1351519659 of 2026-04-28."
 },
 {
 "id": "w:2014 Jammu and Kashmir Legislative Assembly election",
@@ -9495,6 +9615,15 @@
 "note": "Revision 1352446850 of 2026-05-04."
 },
 {
+"id": "w:2025 Indian electoral controversy",
+"kind": "encyclopedia",
+"title": "2025 Indian electoral controversy",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2025_Indian_electoral_controversy&oldid=1353521319",
+"accessed": "2026-12-24",
+"note": "Revision 1353521319 of 2026-05-10."
+},
+{
 "id": "w:2025 India–Pakistan conflict",
 "kind": "encyclopedia",
 "title": "2025 India–Pakistan conflict",
@@ -10321,6 +10450,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=All_India_Ganatantra_Parishad&oldid=1343598750",
 "accessed": "2026-12-24",
 "note": "Revision 1343598750 of 2026-03-15."
+},
+{
+"id": "w:All India Indira Congress (Tiwari)",
+"kind": "encyclopedia",
+"title": "All India Indira Congress (Tiwari)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=All_India_Indira_Congress_%28Tiwari%29&oldid=1322962509",
+"accessed": "2026-12-24",
+"note": "Revision 1322962509 of 2025-11-18."
 },
 {
 "id": "w:All India Kisan Sabha",
@@ -12157,6 +12295,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Bharat_Adivasi_Party&oldid=1352288733",
 "accessed": "2026-12-24",
 "note": "Revision 1352288733 of 2026-05-03."
+},
+{
+"id": "w:Bharat Jodo Nyay Yatra",
+"kind": "encyclopedia",
+"title": "Bharat Jodo Nyay Yatra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bharat_Jodo_Nyay_Yatra&oldid=1348484723",
+"accessed": "2026-12-24",
+"note": "Revision 1348484723 of 2026-04-12."
 },
 {
 "id": "w:Bharat Jodo Yatra",
@@ -15300,6 +15447,15 @@
 "note": "Revision 1353473438 of 2026-05-10."
 },
 {
+"id": "w:Ekta Yatra",
+"kind": "encyclopedia",
+"title": "Ekta Yatra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ekta_Yatra&oldid=1336239717",
+"accessed": "2026-12-24",
+"note": "Revision 1336239717 of 2026-02-02."
+},
+{
 "id": "w:Ela Bhatt",
 "kind": "encyclopedia",
 "title": "Ela Bhatt",
@@ -15424,6 +15580,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Exodus_of_Kashmiri_Hindus&oldid=1353635973",
 "accessed": "2026-12-24",
 "note": "Revision 1353635973 of 2026-05-11."
+},
+{
+"id": "w:FASTag",
+"kind": "encyclopedia",
+"title": "FASTag",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=FASTag&oldid=1321137654",
+"accessed": "2026-12-24",
+"note": "Revision 1321137654 of 2025-11-08."
 },
 {
 "id": "w:Fakhruddin Ali Ahmed",
@@ -17521,6 +17686,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=I._C._Golaknath_and_Others_v._State_of_Punjab_and_Anothers&oldid=1320690200",
 "accessed": "2026-12-24",
 "note": "Revision 1320690200 of 2025-11-06."
+},
+{
+"id": "w:INX Media case",
+"kind": "encyclopedia",
+"title": "INX Media case",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=INX_Media_case&oldid=1324043606",
+"accessed": "2026-12-24",
+"note": "Revision 1324043606 of 2025-11-25."
 },
 {
 "id": "w:ISRO",
@@ -23193,6 +23367,15 @@
 "note": "Revision 1353819008 of 2026-05-12."
 },
 {
+"id": "w:Motor Vehicles Act",
+"kind": "encyclopedia",
+"title": "Motor Vehicles Act",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Motor_Vehicles_Act&oldid=1351636764",
+"accessed": "2026-12-24",
+"note": "Revision 1351636764 of 2026-04-29."
+},
+{
 "id": "w:Mridula Sinha",
 "kind": "encyclopedia",
 "title": "Mridula Sinha",
@@ -23643,6 +23826,15 @@
 "note": "Revision 1347264538 of 2026-04-05."
 },
 {
+"id": "w:Nagpur Lok Sabha constituency",
+"kind": "encyclopedia",
+"title": "Nagpur Lok Sabha constituency",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nagpur_Lok_Sabha_constituency&oldid=1343304782",
+"accessed": "2026-12-24",
+"note": "Revision 1343304782 of 2026-03-13."
+},
+{
 "id": "w:Nagpur Pact",
 "kind": "encyclopedia",
 "title": "Nagpur Pact",
@@ -24001,6 +24193,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=National_Health_Mission&oldid=1337610393",
 "accessed": "2026-12-24",
 "note": "Revision 1337610393 of 2026-02-10."
+},
+{
+"id": "w:National Herald case",
+"kind": "encyclopedia",
+"title": "National Herald case",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=National_Herald_case&oldid=1345273525",
+"accessed": "2026-12-24",
+"note": "Revision 1345273525 of 2026-03-25."
 },
 {
 "id": "w:National Highways Development Project",
@@ -28285,6 +28486,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sarup_Singh&oldid=1346549795",
 "accessed": "2026-12-24",
 "note": "Revision 1346549795 of 2026-04-01."
+},
+{
+"id": "w:Sarva Shiksha Abhiyan",
+"kind": "encyclopedia",
+"title": "Sarva Shiksha Abhiyan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sarva_Shiksha_Abhiyan&oldid=1335148125",
+"accessed": "2026-12-24",
+"note": "Revision 1335148125 of 2026-01-27."
 },
 {
 "id": "w:Sarvepalli Radhakrishnan",

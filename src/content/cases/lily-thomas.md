@@ -24,4 +24,4 @@ The Court held that the Constitution gives Parliament one power to lay down disq
 
 ## What followed
 
-Manmohan Singh's Cabinet approved an ordinance to undo the judgment. In September 2013 Rahul Gandhi called it "complete nonsense" in public and it was withdrawn. Lalu Prasad Yadav lost his seat weeks later, and J. Jayalalithaa hers in 2014. Rahul Gandhi himself was disqualified in March 2023 after a conviction for defamation, and returned that August when the Supreme Court suspended it [@w:Lalu Prasad Yadav; @w:J. Jayalalithaa; @w:Rahul Gandhi].
+Manmohan Singh's Cabinet approved an ordinance to undo the judgment. In September 2013 Rahul Gandhi called it "complete nonsense" in public and it was withdrawn [@bs-ordinance-2013]. Lalu Prasad Yadav lost his seat weeks later, and J. Jayalalithaa hers in 2014. Rahul Gandhi himself was disqualified in March 2023 after a conviction for defamation, and returned that August when the Supreme Court suspended it [@w:Lalu Prasad Yadav; @w:J. Jayalalithaa; @w:Rahul Gandhi].
