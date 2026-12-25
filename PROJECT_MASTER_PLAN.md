@@ -53,7 +53,7 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 | Decision | Why | What was rejected |
 |---|---|---|
 | Astro with Markdown and JSON files | Pages are ready-made HTML, and every article's fields are checked at build time | Next.js (more JavaScript than a reference work needs), a hosted database or CMS (cost, upkeep) |
-| Cloudflare Pages, Free plan | Enough room for 20,000 files, no limit on visitors | Cloudflare Workers, which Cloudflare now suggests for new projects, works too but adds nothing here |
+| Cloudflare Pages, Free plan | Enough room for 20,000 files, no limit on visitors | A paid host. Cloudflare Workers, which Cloudflare now suggests for new projects, is free too, and the repository is ready for it |
 | Own maps from open shape files | No key, no cost, past borders can be shown | Google Maps, Mapbox |
 | Pagefind and a small index of names | Search works without a server | Algolia, which has a free tier but needs an account and a key |
 | A snapshot of Wikipedia as the ground layer for dates and offices, with the Commission's data for elections | Official sites could not be reached from the building environment, and the licence allows reuse | Copying figures from memory or from pages without a licence |

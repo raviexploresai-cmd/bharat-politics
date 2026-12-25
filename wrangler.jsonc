@@ -1,0 +1,9 @@
+// Read only by Cloudflare Workers, the second free way to host the site. Cloudflare Pages does not need this file and skips it.
+{
+  "name": "bharat-politics",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

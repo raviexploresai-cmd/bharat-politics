@@ -8,8 +8,8 @@ The site is a folder of finished files. Any web host can serve it. This guide us
 
 You need a free Cloudflare account ([sign up](https://dash.cloudflare.com/sign-up)) and the GitHub account that owns the repository.
 
-1. Sign in to the [Cloudflare dashboard](https://dash.cloudflare.com/) and open **Workers & Pages**.
-2. Select **Create application**. At the bottom of that page, follow the link to **Cloudflare Pages**. The page may first offer you a Worker: do not take it.
+1. Sign in to the [Cloudflare dashboard](https://dash.cloudflare.com/) and open [**Workers & Pages**](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
+2. Select **Create application**. If you do not see that button, the page is already the right one: an account without projects opens on it. Scroll to the bottom and follow the link to **Pages**, which is labelled "Get started" or "Continue to Pages". If you cannot find it, use [the other way](#the-other-way-a-worker) below, which is just as good and also free.
 3. Choose **Import an existing Git repository**, then **GitHub**, and sign in to GitHub. When GitHub asks which repositories Cloudflare may see, choose **Only select repositories** and pick `bharat-politics`.
 4. Select the repository and then **Begin setup**. Enter:
 
@@ -33,6 +33,15 @@ You need a free Cloudflare account ([sign up](https://dash.cloudflare.com/sign-u
 | `SITE_URL` | the full address, such as `https://bharat-politics-abc.pages.dev` |
 
 It takes effect at the next deployment, so open **Deployments** and run the last one again from its menu of three dots. The address is used in the sitemap, in the canonical link of each page and in previews on social media.
+
+## The other way: a Worker
+
+Cloudflare now offers new accounts a **Worker** first. It serves the same files at no cost: requests to static files are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/). The repository has the settings for it in `wrangler.jsonc`, so either way works. Do one of the two, not both.
+
+1. In **Workers & Pages**, choose to import an existing Git repository, sign in to **GitHub**, choose **Only select repositories** and pick `bharat-politics`.
+2. Keep the project name `bharat-politics`. The build command is `npm run build` and the deploy command `npx wrangler deploy`.
+3. Select **Deploy** and wait a few minutes. The address ends in `.workers.dev`.
+4. Because that address is not the one the site expects, add a build variable `SITE_URL` with the full address, and deploy once more.
 
 ## Check it once
 
@@ -61,6 +70,7 @@ To be found by search engines sooner, add the address in [Google Search Console]
 | File | What it does |
 |---|---|
 | `.node-version` | Node.js 22.23.4, which Cloudflare already has installed and Astro needs at least |
+| `wrangler.jsonc` | Settings for a Cloudflare Worker, if you choose that way. Cloudflare Pages skips the file and says so in its log |
 | `public/_headers` | Security headers, caching times, and "do not index" for preview addresses |
 | `public/_redirects` | Ten short or old addresses that lead to the right page |
 | `src/pages/404.astro` | The "Page not found" page |
