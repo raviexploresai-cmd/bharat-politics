@@ -10233,7 +10233,7 @@
 {
 "id": "mohammed-alimuddin",
 "name": "Mohammed Alimuddin",
-"born": "1920-01-01",
+"born": "1920",
 "birthPlace": "Lilong Turel Ahanbi, Lilong",
 "died": "1983-02-03",
 "desc": "3rd Chief Minister of Manipur",
@@ -13065,6 +13065,7 @@
 {
 "id": "radhika-ranjan-gupta",
 "name": "Radhika Ranjan Gupta",
+"died": "1998-05-15",
 "desc": "Indian politician",
 "article": "Radhika Ranjan Gupta",
 "rev": 1353823000,
@@ -13347,6 +13348,7 @@
 "id": "rajkumar-jaichandra-singh",
 "name": "Rajkumar Jaichandra Singh",
 "born": "1942-02",
+"died": "1994-06-13",
 "desc": "7th Chief Minister of Manipur",
 "article": "Rajkumar Jaichandra Singh",
 "rev": 1350679476,
@@ -14621,7 +14623,9 @@
 },
 {
 "id": "sanchaman-limboo",
-"name": "Sanchaman Limboo"
+"name": "Sanchaman Limboo",
+"born": "1947-01-15",
+"died": "2020-11-08"
 },
 {
 "id": "sanjay-gandhi",
@@ -16704,7 +16708,6 @@
 {
 "id": "tomo-riba",
 "name": "Tomo Riba",
-"born": "1937-10-16",
 "birthPlace": "Hyderabad, British India",
 "died": "2000",
 "deathPlace": "Downtown Hospital, Guwahati, Assam, India",

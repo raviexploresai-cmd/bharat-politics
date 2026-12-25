@@ -127,7 +127,8 @@
   "died": "1999"
  },
  "rajkumar-jaichandra-singh": {
-  "born": "1942-02"
+  "born": "1942-02",
+  "died": "1994-06-13"
  },
  "ram-kapse": {
   "died": "2015-09"
@@ -149,5 +150,18 @@
  },
  "shambhu-nath-shukla": {
   "died": "1978-10-21"
+ },
+ "sanchaman-limboo": {
+  "born": "1947-01-15",
+  "died": "2020-11-08"
+ },
+ "radhika-ranjan-gupta": {
+  "died": "1998-05-15"
+ },
+ "mohammed-alimuddin": {
+  "born": "1920"
+ },
+ "tomo-riba": {
+  "born": null
  }
 }
