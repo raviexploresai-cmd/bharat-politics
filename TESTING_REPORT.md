@@ -16,7 +16,7 @@ What was tested, how, and what came out. A test that was not run is listed as no
 | Types | `npm run check` | Passed: no errors. Its first run found 13, which were corrected |
 | Links inside the site | `npm run links` | Passed: 1,75,354 links and anchors, none broken |
 | Speed and search engines | Lighthouse 13.9.1, phone, slow 4G | Speed 100 on the homepage, a biography, a general election and search; 99 on the atlas and a State. Accessibility and good practice 100 on all six. Search engines 100 on five; the search page scores 66 because it asks not to be listed |
-| Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed: a new copy from GitHub built the same 2,523 pages and 6,799 files in 28 seconds, installation included |
+| Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed: a new copy from GitHub built the same 2,523 pages and 6,802 files in 21 seconds, installation included |
 | Links to other sites | `npm run links:external` | All 872 picture pages on Wikimedia Commons still answer. The addresses of the other sources were **not checked** as a set, because the network where the site was built blocks most of them. Run `npm run links:external` on an ordinary connection |
 | On Cloudflare itself | | **Not run.** The site has not been deployed |
 
