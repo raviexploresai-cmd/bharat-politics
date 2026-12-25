@@ -163,5 +163,40 @@
  },
  "tomo-riba": {
   "born": null
+ },
+ "hansa-mehta": {
+  "article": "Hansa Mehta",
+  "born": "1897-07-03",
+  "birthPlace": "Surat, Bombay Presidency",
+  "died": "1995-04-04"
+ },
+ "k-t-shah": {
+  "born": "1888",
+  "died": "1953-03"
+ },
+ "h-n-kunzru": {
+  "died": "1978-04-03"
+ },
+ "omem-moyong-deori": {
+  "born": "1943-07-02",
+  "died": "2007-12-19"
+ },
+ "gokulbhai-bhatt": {
+  "born": "1898-02-19",
+  "birthPlace": "Hathal, Sirohi",
+  "died": "1986-10-06"
+ },
+ "prem-nath-dogra": {
+  "born": "1884-10-24",
+  "birthPlace": "Smailpur, Jammu",
+  "died": "1972-03-21"
+ },
+ "hijam-irabot": {
+  "born": "1896-09-30",
+  "died": "1951-09-26"
+ },
+ "jitendra-singh": {
+  "article": "Jitendra Singh Rana",
+  "born": "1956-11-06"
  }
 }

@@ -38,7 +38,7 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 | Tamil Nadu | 1956-11-01 | 880 | 16 | 1957 | 16 | 12 | 16 | 26 | 36 | 4 | 26 | 2 | yes |
 | Telangana | 2014-06-02 | 613 | 3 | 2014 | 3 | 3 | 3 | 2 | 5 | – | 12 | – | yes |
 | Tripura | 1972-01-21 | 506 | 12 | 1967 | 12 | 10 | 12 | 11 | 23 | 3 | 12 | 4 | yes |
-| Uttar Pradesh | 1950-01-26 | 903 | 18 | 1951 | 18 | 12 | 16 | 32 | 25 | 9 | 28 | 11 | yes |
+| Uttar Pradesh | 1950-01-26 | 903 | 18 | 1951 | 18 | 12 | 16 | 32 | 27 | 9 | 28 | 11 | yes |
 | Uttarakhand | 2000-11-09 | 635 | 5 | 2002 | 5 | 5 | 5 | 13 | 9 | 2 | 10 | 2 | yes |
 | West Bengal | 1947-08-15 | 832 | 18 | 1951 | 18 | 11 | 16 | 12 | 35 | 4 | 25 | 6 | yes |
 | Andaman and Nicobar Islands (UT) | 1956-11-01 | 381 | – | – | – | – | – | – | 15 | – | 5 | – | yes |
@@ -49,7 +49,7 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 | Ladakh (UT) | 2019-10-31 | 472 | – | – | – | – | – | – | 4 | – | 10 | – | no |
 | Lakshadweep (UT) | 1956-11-01 | 420 | – | – | – | – | – | – | 36 | – | 5 | – | no |
 | Puducherry (UT) | 1962-08-16 | 434 | 15 | 1964 | 15 | 12 | 15 | 18 | 33 | 7 | 7 | 6 | yes |
-| **All** |  | **23,630** | **409** |  | **399** | **291** | **367** | **574** | **935** | **130** |  | **118** | **33** |
+| **All** |  | **23,630** | **409** |  | **399** | **291** | **367** | **574** | **937** | **130** |  | **118** | **33** |
 
 An event can belong to more than one state, so events are not added up.
 
@@ -63,7 +63,7 @@ These have a page with their dates, successors, elections and heads of governmen
 | Andhra State | 1953-10-01 | 1956-11-01 | Andhra Pradesh | 1955 | 1 | 2 | 1 | 1 |
 | Bhopal State | 1949-06-01 | 1956-11-01 | Madhya Pradesh | 1951–52 | 1 | 1 | – | – |
 | Bilaspur State | 1948-10-12 | 1954-07-01 | Himachal Pradesh | – | – | – | – | – |
-| Bombay State | 1950-01-26 | 1960-05-01 | Maharashtra, Gujarat, Karnataka | 1951–52, bilingual Bombay | 2 | 3 | 6 | – |
+| Bombay State | 1950-01-26 | 1960-05-01 | Maharashtra, Gujarat, Karnataka | 1951–52, bilingual Bombay | 2 | 3 | 7 | – |
 | Coorg State | 1950-01-26 | 1956-11-01 | Karnataka | 1951–52 | 1 | 1 | – | – |
 | Hyderabad State | 1948-09-18 | 1956-11-01 | Andhra Pradesh, Telangana, Karnataka, Maharashtra | 1951–52 | 1 | 2 | – | – |
 | Kutch State | 1948-06-01 | 1956-11-01 | Gujarat | – | – | – | – | – |

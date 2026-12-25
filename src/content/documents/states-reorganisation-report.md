@@ -20,7 +20,7 @@ The commission was appointed in December 1953 under Fazl Ali, with H. N. Kunzru 
 - Language matters, but the unity of the country, administration and money matter too. “One language, one state” was rejected as a rule.
 - The division of states into Parts A, B and C should end.
 - It proposed 16 states and three territories administered by the centre.
-- Hyderabad’s Telugu districts should stay a separate state for some years. Panikkar added a note that Uttar Pradesh was too large and should be divided [@w:States Reorganisation Commission; @w:Telangana].
+- Hyderabad’s Telugu districts should stay a separate state for some years. Panikkar added a note that a separate State should be formed in the west of Uttar Pradesh [@w:States Reorganisation Commission; @w:Telangana; @w:Harit Pradesh].
 
 ## What happened to it
 

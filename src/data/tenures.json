@@ -15309,6 +15309,17 @@
 },
 {
 "office": "governor",
+"person": "john-colville",
+"start": "1947-08-15",
+"end": "1948-01-05",
+"unit": "bombay-state",
+"title": "Governor",
+"cites": [
+"w:List of governors of the Bombay Presidency"
+]
+},
+{
+"office": "governor",
 "person": "raja-maharaj-singh",
 "start": "1948-01-06",
 "end": "1952-05-30",
@@ -23018,8 +23029,32 @@
 },
 {
 "office": "governor",
+"person": "sarojini-naidu",
+"start": "1947-08-15",
+"end": "1949-03-02",
+"unit": "uttar-pradesh",
+"title": "Governor",
+"exit": "Died in office.",
+"cites": [
+"w:List of governors of the United Provinces"
+]
+},
+{
+"office": "governor",
+"person": "bidhu-bhushan-malik",
+"start": "1949-03-03",
+"end": "1949-05-01",
+"unit": "uttar-pradesh",
+"title": "Governor",
+"acting": true,
+"cites": [
+"w:List of governors of the United Provinces"
+]
+},
+{
+"office": "governor",
 "person": "homi-mody",
-"start": "1950-01-26",
+"start": "1949-05-02",
 "end": "1952-06-01",
 "unit": "uttar-pradesh",
 "title": "Governor",

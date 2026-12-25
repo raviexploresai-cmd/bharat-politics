@@ -196,3 +196,13 @@ for _p, _d in (('v-v-giri', '1969-05-03'), ('mohammad-hidayatullah', '1969-07-20
 # The list of heads of government gives Mahajan three days, to 30 October 1947, when Sheikh Abdullah took charge of an emergency administration. Mahajan stayed Prime Minister until 5 March 1948.
 FIX[('chief-minister', 'jammu-and-kashmir', 'mehr-chand-mahajan', '1947-10-27')] = {'end': '1948-03-05'}
 FIX[('chief-minister', 'jammu-and-kashmir', 'sheikh-abdullah', '1947-10-30')] = {'start': '1948-03-05'}
+# Governors of 1947-50 whom the lists of Uttar Pradesh and Bombay State leave out, because they start in 1950 or in 1948.
+# From "List of governors of the United Provinces" and "List of governors of the Bombay Presidency", read in the snapshot of May 2026.
+_UP, _BY = ['w:List of governors of the United Provinces'], ['w:List of governors of the Bombay Presidency']
+ADD += [
+ dict(office=GV, unit='uttar-pradesh', title=G, name='Sarojini Naidu', start='1947-08-15', end='1949-03-02', exit='Died in office.', cites=_UP),
+ dict(office=GV, unit='uttar-pradesh', title=G, name='Bidhu Bhushan Malik', start='1949-03-03', end='1949-05-01', acting=True, cites=_UP),
+ dict(office=GV, unit='bombay-state', title=G, name='John Colville', start='1947-08-15', end='1948-01-05', cites=_BY),
+]
+PERSON.update({'Bidhu Bhushan Malik': ('Bidhu Bhushan Malik', ''), 'John Colville': ('John Colville', '')})
+FIX[(GV, 'uttar-pradesh', 'homi-mody', '1950-01-26')] = dict(start='1949-05-02')

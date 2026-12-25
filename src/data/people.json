@@ -2445,6 +2445,10 @@
 "img": "/img/people/bidhan-chandra-roy.webp"
 },
 {
+"id": "bidhu-bhushan-malik",
+"name": "Bidhu Bhushan Malik"
+},
+{
 "id": "bijan-kumar-mukherjea",
 "name": "Bijan Kumar Mukherjea",
 "born": "1891-08-15",
@@ -4939,6 +4943,9 @@
 {
 "id": "gokulbhai-bhatt",
 "name": "Gokulbhai Bhatt",
+"born": "1898-02-19",
+"birthPlace": "Hathal, Sirohi",
+"died": "1986-10-06",
 "desc": "Indian activist (1898–1986)",
 "article": "Gokulbhai Bhatt",
 "rev": 1334598431,
@@ -5423,6 +5430,7 @@
 "name": "H. N. Kunzru",
 "born": "1887-10-01",
 "birthPlace": "Allahabad",
+"died": "1978-04-03",
 "edu": "Agra College, London School of Economics",
 "awards": "Bharat Ratna (1968) refused to accept",
 "desc": "Indian politician (1887–1978)",
@@ -5501,6 +5509,10 @@
 {
 "id": "hansa-mehta",
 "name": "Hansa Mehta",
+"born": "1897-07-03",
+"birthPlace": "Surat, Bombay Presidency",
+"died": "1995-04-04",
+"article": "Hansa Mehta",
 "known": "Member of the Constituent Assembly who worked on the Universal Declaration of Human Rights"
 },
 {
@@ -5877,6 +5889,8 @@
 {
 "id": "hijam-irabot",
 "name": "Hijam Irabot",
+"born": "1896-09-30",
+"died": "1951-09-26",
 "desc": "Freedom fighter, social activist and politician from Manipur",
 "article": "Hijam Irabot",
 "rev": 1314932461,
@@ -6901,6 +6915,8 @@
 {
 "id": "jitendra-singh",
 "name": "Jitendra Singh",
+"born": "1956-11-06",
+"article": "Jitendra Singh Rana",
 "known": "Minister of state in the Prime Minister’s Office"
 },
 {
@@ -6978,6 +6994,10 @@
 "partyText": [
 "Naga National Democratic Party"
 ]
+},
+{
+"id": "john-colville",
+"name": "John Colville"
 },
 {
 "id": "john-matthai",
@@ -7466,6 +7486,8 @@
 {
 "id": "k-t-shah",
 "name": "K. T. Shah",
+"born": "1888",
+"died": "1953-03",
 "desc": "Indian economist, advocate and socialist (1888–1953)",
 "article": "K. T. Shah",
 "rev": 1344460680,
@@ -11592,6 +11614,8 @@
 {
 "id": "omem-moyong-deori",
 "name": "Omem Moyong Deori",
+"born": "1943-07-02",
+"died": "2007-12-19",
 "desc": "Indian politician",
 "article": "Omem Moyong Deori",
 "rev": 1292484398,
@@ -12698,6 +12722,9 @@
 {
 "id": "prem-nath-dogra",
 "name": "Prem Nath Dogra",
+"born": "1884-10-24",
+"birthPlace": "Smailpur, Jammu",
+"died": "1972-03-21",
 "desc": "Indian politician",
 "article": "Prem Nath Dogra",
 "rev": 1327797110,
