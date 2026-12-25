@@ -22,7 +22,7 @@ Akhil Gogoi led the Krishak Mukti Sangram Samiti, a union of poor farmers that f
 
 ## Record
 
-Gogoi won Sibsagar in 2021 while in prison. A special court cleared him on 1 July, after 567 days in custody. The party won two seats in 2026 [@w:Akhil Gogoi; @w:Raijor Dal; @india-election-data].
+Gogoi won Sibsagar in 2021 while in prison. A special court cleared him on 1 July, after 567 days in custody. In 2023 the higher courts sent one of the two cases back for trial and gave him bail. The party won two seats in 2026 [@w:Akhil Gogoi; @w:Raijor Dal; @herald-gogoi-2023; @india-election-data].
 
 ## How the party describes itself
 
