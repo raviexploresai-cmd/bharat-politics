@@ -2,23 +2,23 @@
 
 What was tested, how, and what came out. A test that was not run is listed as not run.
 
-**Last full run: 25 December 2026**, on Linux with Node.js 22.24 and Google Chrome.
+**Last full run: 26 December 2026** (Indian time), on Linux with Node.js 22.24 and Google Chrome. Speed and the links to other sites were last measured on 25 December, before the newest 232 biographies.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Build | `npm run build` | Passed: 2,523 pages in about 15 seconds, 6,802 files, 169 MB, no file over 25 MiB |
-| Data and articles | `npm run validate` | Passed: about 7,58,000 checks, no errors, 61 notes on overlaps and gaps that are in the record itself |
-| Automatic tests | `npm test` | 33 of 33 passed. The last one, on the pages of Chief Ministers, was added after the full run and passed on its own |
+| Build | `npm run build` | Passed: 2,525 pages in about 15 seconds, 6,807 files, 170 MB, no file over 25 MiB |
+| Data and articles | `npm run validate` | Passed: about 7,63,000 checks, no errors, 62 notes on overlaps and gaps that are in the record itself |
+| Automatic tests | `npm test` | 33 of 33 passed. In the first run one failed, because two new biographies linked to addresses that did not exist. They were corrected, and the whole set was run again |
 | In a real browser | `npm run test:browser` | 16 of 16 passed in one run |
 | Accessibility | `npm run a11y` | Passed: 110 page views, no problem found. An earlier run found two kinds of problem, which were corrected |
 | Types | `npm run check` | Passed: no errors. Its first run found 13, which were corrected |
-| Links inside the site | `npm run links` | Passed: 1,75,354 links and anchors, none broken |
+| Links inside the site | `npm run links` | Passed: 1,77,062 links and anchors, none broken, after the two just mentioned were corrected |
 | Speed and search engines | Lighthouse 13.9.1, phone, slow 4G | Speed 100 on the homepage, a biography, a general election and search; 99 on the atlas and a State. Accessibility and good practice 100 on all six. Search engines 100 on five; the search page scores 66 because it asks not to be listed |
-| Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed: a new copy from GitHub built the same 2,523 pages and 6,802 files in 21 seconds, installation included |
+| Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed on 25 December with everything installed anew, in 21 seconds. Since then each version is built, validated and checked for broken links in a clean copy before it is pushed |
 | Links to other sites | `npm run links:external` | All 872 picture pages on Wikimedia Commons still answer. The addresses of the other sources were **not checked** as a set, because the network where the site was built blocks most of them. Run `npm run links:external` on an ordinary connection |
-| On Cloudflare itself | | **Not run.** The site has not been deployed |
+| On Cloudflare itself | By hand, in the browser of the Claude desktop app, 26 December 2026, 01:40 Indian time | Passed: main pages, the map of the election of 2024 with its 543 constituencies, the atlas at the width of a phone, search, seven redirects, the 404 page, the security headers, and the sitemap with the right address. The automatic browser tests were **not** run against the live address, because the place where they run cannot open it |
 
 ## What the tests look at
 

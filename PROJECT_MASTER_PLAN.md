@@ -31,7 +31,7 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 | 4 | Historical timeline | Done. More events for small States would help |
 | 5 | National election database | Done: 18 general elections, every seat |
 | 6 | Encyclopaedia of States and Union Territories | Done: 36 portals with written histories. District history is thin |
-| 7 | Chief Ministers and political personalities | Done as a first release: all terms of all 417 Chief Ministers, each with a written biography, and 531 biographies in all. The other 804 people have offices and dates, or a short note, only |
+| 7 | Chief Ministers and political personalities | Done as a first release: all terms of all 417 Chief Ministers, each with a written biography, and 763 biographies in all. The other 574 people, most of them Governors, have offices and dates, or a short note, only |
 | 8 | Parties | Partly done. 115 full profiles, 109 short notes |
 | 9 | Constitution, Parliament, judiciary | Done: 33 topics, 107 amendments, 44 judgments, 11 pages on Parliament |
 | 10 | Policies and movements | Done: 58 and 25 articles, and 18 on ideologies |
@@ -43,7 +43,7 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 | 16 | Phones and accessibility | Done and tested automatically. Not yet tested by people who use a screen reader |
 | 17 | Tests | Done: see [TESTING_REPORT.md](TESTING_REPORT.md) |
 | 18 | Speed and search engines | Done |
-| 19 | GitHub and Cloudflare | Repository published. The site itself waits for the owner's sign-in: see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) |
+| 19 | GitHub and Cloudflare | Done. Online since 25 December 2026 at https://bharat-politics.bharat-equity-intelligence.workers.dev/: see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) |
 | 20 | Documents and handover | Done, and kept up to date |
 
 [PROJECT_STATUS.md](PROJECT_STATUS.md) has the details.
@@ -53,7 +53,7 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 | Decision | Why | What was rejected |
 |---|---|---|
 | Astro with Markdown and JSON files | Pages are ready-made HTML, and every article's fields are checked at build time | Next.js (more JavaScript than a reference work needs), a hosted database or CMS (cost, upkeep) |
-| Cloudflare Pages, Free plan | Enough room for 20,000 files, no limit on visitors | A paid host. Cloudflare Workers, which Cloudflare now suggests for new projects, is free too, and the repository is ready for it |
+| A Cloudflare Worker that only serves files, Free plan | Enough room for 20,000 files, no limit on visitors, and it is what Cloudflare offers new accounts first | A paid host. Cloudflare Pages is just as good and free, and the repository works there too |
 | Own maps from open shape files | No key, no cost, past borders can be shown | Google Maps, Mapbox |
 | Pagefind and a small index of names | Search works without a server | Algolia, which has a free tier but needs an account and a key |
 | A snapshot of Wikipedia as the ground layer for dates and offices, with the Commission's data for elections | Official sites could not be reached from the building environment, and the licence allows reuse | Copying figures from memory or from pages without a licence |
@@ -67,6 +67,6 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 
 1. A review by a historian and a lawyer, beginning with the most contested pages.
 2. Encyclopaedia references replaced by official or academic ones on the 50 most read pages.
-3. Written biographies of the 232 leaders of parties and movements who held no office recorded here, then of the Chief Justices, Chief Election Commissioners and Attorneys General.
+3. Written biographies of the Chief Justices, Chief Election Commissioners and Attorneys General, and then of the Governors.
 4. State Council of Ministers lists and Legislative Assembly members for recent terms.
 5. Hindi, then other languages.

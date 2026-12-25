@@ -82,6 +82,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "aljazeera-joshi-2026",
+"kind": "news",
+"title": "Who is India’s new education minister Pralhad Joshi?",
+"publisher": "Al Jazeera",
+"date": "2026-07-26",
+"url": "https://aljazeera.com/news/2026/7/26/who-is-indias-new-education-minister-pralhad-joshi",
+"accessed": "2026-12-25"
+},
+{
 "id": "anandan-maximus",
 "kind": "book",
 "title": "Have Maharashtra's political Dalit leaders really helped the cause of Dalits?",
@@ -135,6 +144,15 @@
 "date": "2025-11-05",
 "url": "https://newsable.asianetnews.com/amp/india/bjp-wins-91-of-122-local-body-seats-unopposed-in-daman-diu-congress-cries-foul-articleshow-eptqunh",
 "accessed": "2026-12-24"
+},
+{
+"id": "asianet-gogoi-2026",
+"kind": "news",
+"title": "Assam SIT probe on Gaurav Gogoi’s wife to be handed to central agency",
+"publisher": "Asianet Newsable",
+"date": "2026-02-08",
+"url": "https://newsable.asianetnews.com/india/assam-sit-probe-on-gaurav-gogois-wife-to-be-handed-to-central-agency-articleshow-zrrspg0",
+"accessed": "2026-12-25"
 },
 {
 "id": "asianet-hatti-2026",
@@ -868,6 +886,15 @@
 "publisher": "DT Next",
 "date": "2024-05-11",
 "url": "https://www.dtnext.in/news/national/our-hindutva-lights-stoves-in-houses-but-bjps-hindutva-burns-houses-uddhav-thackeray-784190",
+"accessed": "2026-12-25"
+},
+{
+"id": "dtnext-meghwal-2026",
+"kind": "news",
+"title": "Law Minister Meghwal tables bills including one on delimitation in Rajya Sabha",
+"publisher": "DT Next",
+"date": "2026-12-02",
+"url": "https://www.dtnext.in/news/national/law-minister-meghwal-tables-bills-including-one-on-delimitation-in-rajya-sabha",
 "accessed": "2026-12-25"
 },
 {
@@ -5433,6 +5460,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "gulfnews-gowda-1997",
+"kind": "news",
+"title": "April 11, 1997: Deve Gowda loses confidence vote",
+"publisher": "Gulf News",
+"date": "1997-04-11",
+"url": "https://gulfnews.com/today-history/april-11-1997-deve-gowda-loses-confidence-vote-1.2009205",
+"accessed": "2026-12-25"
+},
+{
 "id": "gulfnews-shinde-2003",
 "kind": "news",
 "title": "January 18, 2003: Shinde becomes first Dalit CM of Maharashtra",
@@ -6111,6 +6147,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "indiatv-priyanka-2026",
+"kind": "news",
+"title": "Priyanka Gandhi to head Congress panel for seat-sharing talks with Samajwadi Party for 2027 UP polls",
+"publisher": "India TV News",
+"date": "2026-11-17",
+"url": "https://www.indiatvnews.com/uttar-pradesh/priyanka-gandhi-to-head-congress-panel-for-seat-sharing-talks-with-samajwadi-party-for-2027-up-polls-2026-11-17-1059689",
+"accessed": "2026-12-25"
+},
+{
 "id": "isas-eci-2026",
 "kind": "paper",
 "title": "India’s Election Commission Under Fire",
@@ -6315,6 +6360,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-maneka-2026",
+"kind": "news",
+"title": "“Contempt of court”: Supreme Court flays Maneka Gandhi for remarks on stray dog case order",
+"author": "Debby Jain",
+"publisher": "LiveLaw",
+"date": "2026-01-20",
+"url": "https://www.livelaw.in/top-stories/contempt-of-court-supreme-court-flays-maneka-gandhi-for-remarks-on-stray-dog-case-order-519733",
+"accessed": "2026-12-25"
+},
+{
 "id": "livelaw-marital-2024",
 "kind": "news",
 "title": "Centre opposes challenge to marital rape exception, says married women already protected",
@@ -6350,6 +6405,16 @@
 "date": "2025-12-18",
 "url": "https://livelaw.in/news-updates/parliament-passes-shanti-bill-to-overhaul-nuclear-law-open-sector-to-private-participation-513876",
 "accessed": "2026-12-24"
+},
+{
+"id": "livelaw-shourie-2020",
+"kind": "news",
+"title": "Udaipur hotel case: Rajasthan HC stays proceedings against Arun Shourie and four others",
+"author": "Sparsh Upadhyay",
+"publisher": "LiveLaw",
+"date": "2020-10-22",
+"url": "https://www.livelaw.in/top-stories/udaipur-hotel-case-rajasthan-hc-stays-proceedings-against-arun-shourie-and-4-others-calls-for-record-from-cbi-court-164850",
+"accessed": "2026-12-25"
 },
 {
 "id": "livelaw-sp-2017",
@@ -6396,6 +6461,16 @@
 "date": "2026-09-23",
 "url": "https://www.livelaw.in/top-stories/speaker-expected-to-expediously-decide-disqualification-petitions-against-trinamool-rebel-mps-supreme-court-551401",
 "accessed": "2026-12-24"
+},
+{
+"id": "livelaw-yadav-2026",
+"kind": "news",
+"title": "SIR: lack of formal appeals doesn’t mean there were no wrongful deletions, Yogendra Yadav to Supreme Court",
+"author": "Amisha Shrivastava",
+"publisher": "LiveLaw",
+"date": "2026-01-28",
+"url": "https://www.livelaw.in/top-stories/sir-lack-of-formal-appeals-doesnt-mean-there-were-no-wrongful-deletions-yogendra-yadav-to-supreme-court-520963",
+"accessed": "2026-12-25"
 },
 {
 "id": "lokmat-tejashwi-2026",
@@ -6724,6 +6799,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-vaishnaw-2026",
+"kind": "news",
+"title": "Govt placed special emphasis on modernisation of Railways, its expansion over last decade: Ashwini Vaishnaw",
+"publisher": "All India Radio News",
+"date": "2026-12-23",
+"url": "https://newsonair.gov.in/govt-placed-special-emphasis-on-modernisation-of-railways-its-expansion-over-last-decade-ashwini-vaishnaw/",
+"accessed": "2026-12-25"
+},
+{
 "id": "newsonair-vbgramg",
 "kind": "news",
 "title": "Centre notifies implementation of VB–G RAM G Act from 1st of July",
@@ -6786,6 +6870,24 @@
 "date": "2026-07-25",
 "url": "https://www.onmanorama.com/news/india/2026/07/25/union-education-minister-dharmendra-pradhan-resigns-cjp-student-protests-live.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "onmanorama-raja-2025",
+"kind": "news",
+"title": "D Raja to stay on as CPI general secretary for third term, age limit rule relaxed",
+"publisher": "Onmanorama",
+"date": "2025-09-25",
+"url": "https://www.onmanorama.com/news/kerala/2025/09/25/d-raja-cpi-general-secretary.html",
+"accessed": "2026-12-25"
+},
+{
+"id": "onmanorama-vardhan-2024",
+"kind": "news",
+"title": "Former union minister Dr Harsh Vardhan quits politics; says returning to his ENT clinic",
+"publisher": "Onmanorama",
+"date": "2024-03-03",
+"url": "https://www.onmanorama.com/news/india/2024/03/03/harsh-vardhan-former-minister-and-bjp-leader-quits-politics.html",
+"accessed": "2026-12-25"
 },
 {
 "id": "open-azad-2026",
@@ -6928,6 +7030,15 @@
 "date": "2026-02-09",
 "url": "https://www.outlookindia.com/national/meghalaya-announces-judicial-inquiry-into-illegal-coal-mine-blast-that-killed-27",
 "accessed": "2026-12-24"
+},
+{
+"id": "outlook-nabin-2026",
+"kind": "news",
+"title": "Nitin Nabin elected BJP national president unopposed",
+"publisher": "Outlook",
+"date": "2026-01-20",
+"url": "https://www.outlookindia.com/national/nitin-nabin-elected-bjp-national-president-unopposed",
+"accessed": "2026-12-25"
 },
 {
 "id": "outlook-nicobar-2026",
@@ -7086,6 +7197,15 @@
 "publisher": "The Pioneer",
 "date": "2026-06-24",
 "url": "https://dailypioneer.com/law-justice/surat-court-allows-withdrawal-of-2018-case-against-hardik-patel",
+"accessed": "2026-12-25"
+},
+{
+"id": "pioneer-mandaviya-2026",
+"kind": "news",
+"title": "Labour reforms fully operationalised: Mandaviya",
+"publisher": "The Pioneer",
+"date": "2026-05-13",
+"url": "https://www.dailypioneer.com/news/labour-reforms-fully-operationalised-mandaviya",
 "accessed": "2026-12-25"
 },
 {
@@ -7750,6 +7870,15 @@
 "date": "2026-04-28",
 "url": "https://www.tribuneindia.com/news/punjab/jolt-to-aap-as-rs-chairman-okays-merger-of-its-seven-mps-with-bjp/",
 "accessed": "2026-12-24"
+},
+{
+"id": "tribune-bhagat-2000",
+"kind": "news",
+"title": "Bhagat acquitted in riots case (report of 24 December 2000)",
+"publisher": "The Tribune",
+"date": "2000-12-24",
+"url": "https://www.tribuneindia.com/2000/20001224/main2.htm",
+"accessed": "2026-12-25"
 },
 {
 "id": "tribune-dpdp",
@@ -9253,6 +9382,15 @@
 "note": "Revision 1327454964 of 2025-12-14."
 },
 {
+"id": "w:1997 in India",
+"kind": "encyclopedia",
+"title": "1997 in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1997_in_India&oldid=1302261816",
+"accessed": "2026-12-24",
+"note": "Revision 1302261816 of 2025-07-24."
+},
+{
 "id": "w:1998 Delhi Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "1998 Delhi Legislative Assembly election",
@@ -9872,6 +10010,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2014_Indian_general_election&oldid=1348605278",
 "accessed": "2026-12-24",
 "note": "Revision 1348605278 of 2026-04-13."
+},
+{
+"id": "w:2014 Indian general election in Delhi",
+"kind": "encyclopedia",
+"title": "2014 Indian general election in Delhi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2014_Indian_general_election_in_Delhi&oldid=1351567075",
+"accessed": "2026-12-24",
+"note": "Revision 1351567075 of 2026-04-28."
 },
 {
 "id": "w:2014 Indian general election in Uttar Pradesh",
@@ -11024,6 +11171,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2024_Tripura_Peace_Accord&oldid=1347617997",
 "accessed": "2026-12-24",
 "note": "Revision 1347617997 of 2026-04-07."
+},
+{
+"id": "w:2024 Wayanad by-election",
+"kind": "encyclopedia",
+"title": "2024 Wayanad by-election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2024_Wayanad_by-election&oldid=1339388118",
+"accessed": "2026-12-24",
+"note": "Revision 1339388118 of 2026-02-20."
 },
 {
 "id": "w:2024 Wayanad landslides",
@@ -15958,6 +16114,15 @@
 "note": "Revision 1353552687 of 2026-05-10."
 },
 {
+"id": "w:Constitution (131st Amendment) Bill, 2026",
+"kind": "encyclopedia",
+"title": "Constitution (131st Amendment) Bill, 2026",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Constitution_%28131st_Amendment%29_Bill%2C_2026&oldid=1353718027",
+"accessed": "2026-12-24",
+"note": "Revision 1353718027 of 2026-05-11."
+},
+{
 "id": "w:Constitution Day (India)",
 "kind": "encyclopedia",
 "title": "Constitution Day (India)",
@@ -18026,6 +18191,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Gegong_Apang&oldid=1347282935",
 "accessed": "2026-12-24",
 "note": "Revision 1347282935 of 2026-04-05."
+},
+{
+"id": "w:Genetically modified brinjal",
+"kind": "encyclopedia",
+"title": "Genetically modified brinjal",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Genetically_modified_brinjal&oldid=1324041484",
+"accessed": "2026-12-24",
+"note": "Revision 1324041484 of 2025-11-25."
 },
 {
 "id": "w:Gentlemen's Agreement of 1956",
@@ -26668,6 +26842,15 @@
 "note": "Revision 1353329956 of 2026-05-09."
 },
 {
+"id": "w:National Sports Governance Act, 2025",
+"kind": "encyclopedia",
+"title": "National Sports Governance Act, 2025",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=National_Sports_Governance_Act%2C_2025&oldid=1344911500",
+"accessed": "2026-12-24",
+"note": "Revision 1344911500 of 2026-03-23."
+},
+{
 "id": "w:National Students' Union of India",
 "kind": "encyclopedia",
 "title": "National Students' Union of India",
@@ -30160,6 +30343,15 @@
 "note": "Revision 1348224260 of 2026-04-11."
 },
 {
+"id": "w:Rashtriya Sanjay Manch",
+"kind": "encyclopedia",
+"title": "Rashtriya Sanjay Manch",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Sanjay_Manch&oldid=1304988422",
+"accessed": "2026-12-24",
+"note": "Revision 1304988422 of 2025-08-09."
+},
+{
 "id": "w:Rashtriya Swasthya Bima Yojana",
 "kind": "encyclopedia",
 "title": "Rashtriya Swasthya Bima Yojana",
@@ -33038,6 +33230,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Swami_Karpatri&oldid=1346282611",
 "accessed": "2026-12-24",
 "note": "Revision 1346282611 of 2026-03-31."
+},
+{
+"id": "w:Swaraj Abhiyan",
+"kind": "encyclopedia",
+"title": "Swaraj Abhiyan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Swaraj_Abhiyan&oldid=1324054510",
+"accessed": "2026-12-24",
+"note": "Revision 1324054510 of 2025-11-25."
 },
 {
 "id": "w:Swaraj Kaushal",

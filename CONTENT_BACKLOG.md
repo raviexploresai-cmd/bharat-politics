@@ -10,10 +10,12 @@ What to write, collect or check next, most useful first. Each item says what is 
 
 ## 2. People
 
-* **Biographies.** 531 are written, among them all 417 Chief Ministers. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: the 232 leaders of parties and movements who held none of the offices recorded here, such as Vinoba Bhave, Master Tara Singh, M. N. Roy and S. A. Dange; 51 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
-* **Portraits.** 806 of 1,335 people have a freely licensed photograph.
+* **Biographies.** 763 are written, among them all 417 Chief Ministers and everybody who is here for another reason than an office: leaders of parties and movements, makers of the Constitution, scientists and officials. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: 51 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
+* **Portraits.** 806 of 1,337 people have a freely licensed photograph.
 * Comptrollers and Auditors General, Union ministers outside the four main ministries, and State ministers.
 * Rajpramukhs and Chief Commissioners of the units that ended by 1956.
+* Governors of the Central Provinces, later Madhya Pradesh, before 1 November 1956: exact dates for Mangaldas Pakvasa and Pattabhi Sitaramayya, which the sources used do not give.
+* The lives of living people change. Reread the biographies of about 90 party leaders of today together with the contemporary pages.
 
 ## 3. States
 

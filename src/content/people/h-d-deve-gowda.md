@@ -22,7 +22,7 @@ The United Front turned to him after V. P. Singh declined and the CPI(M) refused
 
 ## Fall
 
-Congress, under its new president Sitaram Kesri, withdrew support on 30 March 1997. Deve Gowda lost a confidence vote on 11 April and handed over to Inder Kumar Gujral on 21 April [@w:H. D. Deve Gowda].
+Congress, under its new president Sitaram Kesri, withdrew support on 30 March 1997. Deve Gowda lost a confidence vote on 11 April and handed over to Inder Kumar Gujral on 21 April [@w:H. D. Deve Gowda; @w:1997 in India; @gulfnews-gowda-1997].
 
 ## Later career
 

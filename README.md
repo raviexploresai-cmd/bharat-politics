@@ -2,9 +2,11 @@
 
 **The Complete Political History of India.** An encyclopaedia of Indian politics from Independence in 1947 to December 2026: governments, elections, states, parties, leaders, laws, courts and movements, with numbered sources in every article.
 
-It is a static website. It needs no server, no database, no account and no paid service, and it can be hosted free on Cloudflare Pages.
+It is a static website. It needs no server, no database, no account and no paid service, and it is hosted free on Cloudflare.
 
-> **Status:** complete enough to publish, and not yet deployed. [PROJECT_STATUS.md](PROJECT_STATUS.md) says what is finished and what is missing. [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) gives the steps for putting it online.
+**Read it here: https://bharat-politics.bharat-equity-intelligence.workers.dev/**
+
+> **Status:** online since 25 December 2026. [PROJECT_STATUS.md](PROJECT_STATUS.md) says what is finished and what is missing. [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) says how it is hosted and how a change gets online.
 
 ## What is on it
 
@@ -15,7 +17,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 | State elections, 1951–52 to 2026 | 426, of which 415 seat by seat |
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
-| People | 1,337 with offices and dates, of whom 739 have a written biography |
+| People | 1,337 with offices and dates, of whom 763 have a written biography |
 | Parties | 224 with a page: 115 written profiles and 109 short notes |
 | Timeline | 556 events, 283 of them in the states |
 | Constitution | 33 topics, all 107 amendments and 44 judgments |
@@ -23,7 +25,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 872, each with its maker and licence |
-| Sources | 3,916 |
+| Sources | 3,938 |
 <!-- counts:end -->
 
 Things a reader can do with it:
@@ -46,7 +48,7 @@ cd bharat-politics
 npm ci
 npm run dev        # http://localhost:4321, changes appear at once (search needs a build)
 npm run build      # writes the finished site to dist/
-npm run serve      # serves dist/ the way Cloudflare Pages does
+npm run serve      # serves dist/ the way Cloudflare does
 ```
 
 | Command | What it does |
@@ -78,7 +80,7 @@ npm run serve      # serves dist/ the way Cloudflare Pages does
 | [STATE_COVERAGE_MATRIX.md](STATE_COVERAGE_MATRIX.md) | What there is for each state and territory |
 | [SOURCE_REGISTER.md](SOURCE_REGISTER.md) | Every source |
 | [IMAGE_ATTRIBUTION.md](IMAGE_ATTRIBUTION.md) | Maker and licence of every picture |
-| [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) | Putting it on Cloudflare Pages, free |
+| [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) | How it is hosted on Cloudflare, free, and how to change or move it |
 | [TESTING_REPORT.md](TESTING_REPORT.md) | What was tested, with results |
 | [CHANGELOG.md](CHANGELOG.md) | What changed |
 

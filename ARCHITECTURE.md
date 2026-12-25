@@ -7,7 +7,7 @@ Bharat Politics is a static site built with [Astro](https://astro.build/). Artic
 ```
 data/curated/*.tsv ─┐
 open data sets ─────┼─ scripts/pipeline/*.py ─→ src/data/*.json ─┐
-research snapshot ──┘                       └→ public/data, geo ─┼─ astro build ─→ dist/ ─→ Cloudflare Pages
+research snapshot ──┘                       └→ public/data, geo ─┼─ astro build ─→ dist/ ─→ Cloudflare
 src/content/**/*.md ─────────────────────────────────────────────┘      └ pagefind (full-text index)
 ```
 

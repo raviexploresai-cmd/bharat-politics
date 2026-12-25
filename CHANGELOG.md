@@ -4,14 +4,14 @@ Changes that a reader would notice, and corrections of fact. Newest first.
 
 ## 1.0.0 — December 2026
 
-First public release.
+First public release, online since 25 December 2026 at https://bharat-politics.bharat-equity-intelligence.workers.dev/
 
 ### Contents
 
 * 18 general elections and 426 State elections, with maps from 1977.
 * Portals and written histories for 36 States and Union Territories; data for 18 former units.
-* 2,029 terms of office, 135 spells of central rule, 134 coalitions, 556 dated events.
-* 224 party pages and 1,335 pages of people. 531 of them have a written biography: every Prime Minister, Deputy Prime Minister, President, Vice President and Speaker; every Home, Finance, External Affairs and Defence Minister; every Leader of the Opposition in either House; and all 417 Chief Ministers since 1947.
+* 2,032 terms of office, 135 spells of central rule, 134 coalitions, 556 dated events.
+* 224 party pages and 1,337 pages of people. 763 of them have a written biography: every Prime Minister, Deputy Prime Minister, President, Vice President and Speaker; every Home, Finance, External Affairs and Defence Minister; every Leader of the Opposition in either House; all 417 Chief Ministers since 1947; and 255 leaders of parties and movements, makers of the Constitution, scientists and officials.
 * For each term of a Chief Minister: party, the Assembly it rested on, the coalition, written events in the State during the term, how the term ended (575 of the 578 that have ended) and who came next.
 * 33 constitutional topics, 107 amendments, 44 judgments, 11 pages on Parliament.
 * 61 articles on national history, 58 on policies, 25 on movements, 18 on ideologies, 13 on Centre–State relations and 19 on developments since 2024.
@@ -35,5 +35,5 @@ These were wrong in the open data or in the reference articles, or had been misr
 
 ### Site
 
-* Static site for Cloudflare Pages, with security headers, redirects, sitemap and its own 404 page.
+* Static site on Cloudflare's Free plan, with security headers, redirects, sitemap and its own 404 page.
 * Automatic tests of facts, data, links, maps, search and pages in a real browser.

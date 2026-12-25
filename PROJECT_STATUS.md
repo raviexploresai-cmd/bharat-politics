@@ -1,6 +1,6 @@
 # Project status
 
-**As of 25 December 2026.** Version 1.0.0 is built, tested and published on GitHub. It is not online yet, because the last step needs the owner to sign in to Cloudflare: see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md).
+**As of 26 December 2026.** Version 1.0.0 is online at https://bharat-politics.bharat-equity-intelligence.workers.dev/. Every change that is pushed to `main` on GitHub is built and published by Cloudflare within about a minute: see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md).
 
 The site covers a great deal, but not everything. It does not claim that every political event or person since 1947 is in it.
 
@@ -13,7 +13,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | State elections, 1951–52 to 2026 | 426, of which 415 seat by seat |
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
-| People | 1,337 with offices and dates, of whom 739 have a written biography |
+| People | 1,337 with offices and dates, of whom 763 have a written biography |
 | Parties | 224 with a page: 115 written profiles and 109 short notes |
 | Timeline | 556 events, 283 of them in the states |
 | Constitution | 33 topics, all 107 amendments and 44 judgments |
@@ -21,7 +21,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 872, each with its maker and licence |
-| Sources | 3,916 |
+| Sources | 3,938 |
 <!-- counts:end -->
 
 [STATE_COVERAGE_MATRIX.md](STATE_COVERAGE_MATRIX.md) gives the same for each State.
@@ -40,7 +40,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 
 | Part | What is there | What is missing |
 |---|---|---|
-| People | Offices, dates, party and sources for all 1,335. A written life for 531, among them every Prime Minister, President and Chief Minister | A written life for the other 804: 472 Governors, 232 leaders of parties and movements, and most Chief Justices, Chief Election Commissioners and Attorneys General. A free portrait for four in ten |
+| People | Offices, dates, party and sources for all 1,337. A written life for 763: every Prime Minister, President and Chief Minister, the holders of the four main ministries, and 255 leaders of parties and movements, makers of the Constitution, scientists and officials who held none of the offices recorded here | A written life for the other 574, all of them holders of offices recorded here: 474 were Governors, and most of the others Chief Justices, Chief Election Commissioners or Attorneys General. A free portrait for four in ten |
 | Parties | 224 pages | 109 of them have only a short sourced note. About 576 very small parties appear in tables by short name only |
 | State elections | 426 with party totals, 415 seat by seat | Stories of the campaigns. 42 have no polling day |
 | Chief Ministers' terms | Dates, parties, elections, coalitions and how it ended, for all 609 | The reason for the end of three. Events during the term for about two in three, because the timeline has none in those years |
@@ -77,8 +77,11 @@ By-elections, local elections, Rajya Sabha elections, lists of legislators, arti
 
 ## Next task
 
-1. Deploy: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md), about ten minutes for the owner.
-2. Then the first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md): review of contested pages, official sources for the main references, biographies of 232 leaders of parties and movements.
+The first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md):
+
+1. A review of the most contested pages by people who know the subject.
+2. Official sources for the main references.
+3. Biographies of the Chief Justices and Chief Election Commissioners.
 
 ## Taking up the work again
 

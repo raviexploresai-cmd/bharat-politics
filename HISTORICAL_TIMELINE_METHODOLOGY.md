@@ -5,7 +5,7 @@
 | Table | Rows | File read by the site | Made from |
 |---|--:|---|---|
 | Events | 556 | `src/data/events.json` | `data/curated/events/*.tsv` |
-| Terms of office | 2,029 | `src/data/tenures.json` | Lists of office holders, with corrections in `data/curated/office_overrides.py` |
+| Terms of office | 2,032 | `src/data/tenures.json` | Lists of office holders, with corrections in `data/curated/office_overrides.py` |
 | Spells of central rule | 135 | `src/data/presidents-rule.json` | `data/curated/presidents-rule.tsv` |
 | States and territories, present and former | 54 | `src/data/units.json` | `data/curated/units.tsv` |
 | Governments of the Union | 18 | `src/data/governments.json` | `data/curated/governments.txt` |
