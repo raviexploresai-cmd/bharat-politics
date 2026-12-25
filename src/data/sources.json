@@ -6433,6 +6433,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "outlook-baghel-2026",
+"kind": "news",
+"title": "SC Dismisses ED, Chhattisgarh Government Pleas Against Chaitanya Baghel's Bail",
+"publisher": "Outlook India",
+"date": "2026-07-22",
+"url": "https://www.outlookindia.com/national/sc-dismisses-ed-chhattisgarh-government-pleas-against-chaitanya-baghels-bail",
+"accessed": "2026-12-25",
+"note": "Says that the High Court had granted bail on 2 January."
+},
+{
 "id": "outlook-bitra-2025",
 "kind": "news",
 "title": "“Part of a larger design”: why people in Lakshadweep oppose island takeover bid by authorities",
@@ -6726,6 +6736,17 @@
 "date": "2012",
 "url": "https://prsindia.org/theprsblog/supreme-court-upholds-25-reservation-in-private-schools",
 "accessed": "2026-12-24"
+},
+{
+"id": "pti-jaggi-2026",
+"kind": "news",
+"title": "Amit Jogi convicted in 2-decade-old murder case",
+"author": "Press Trust of India",
+"publisher": "The Pioneer",
+"date": "2026-04-03",
+"url": "https://dailypioneer.com/news/amit-jogi-convicted-in-2-decade-old-murder-case",
+"accessed": "2026-12-25",
+"note": "The High Court set aside the acquittal of 2007."
 },
 {
 "id": "scc-hp-2024",
@@ -7255,6 +7276,26 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "verdictum-jaggi-2026",
+"kind": "news",
+"title": "Supreme Court Stays Conviction Of Amit Jogi In Murder Case Of NCP Leader",
+"author": "Aastha Kaushik",
+"publisher": "Verdictum",
+"date": "2026-04-23",
+"url": "https://www.verdictum.in/supreme-court/stays-conviction-ex-chhattisgarh-cm-son-amit-jogi-ncp-leader-ram-avtar-jaggi-1612645",
+"accessed": "2026-12-25"
+},
+{
+"id": "verdictum-koda-2024",
+"kind": "news",
+"title": "Supreme Court Refuses To Stay Madhu Koda's Conviction, Won't Be Able To Contest State Election",
+"author": "Tushar Kohli",
+"publisher": "Verdictum",
+"date": "2024-10-25",
+"url": "https://www.verdictum.in/court-updates/supreme-court/madhu-koda-cbi-coal-block-allocation-case-1555956",
+"accessed": "2026-12-25"
+},
+{
 "id": "w:11th Lok Sabha",
 "kind": "encyclopedia",
 "title": "11th Lok Sabha",
@@ -7478,6 +7519,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1952_Uttar_Pradesh_Legislative_Assembly_election&oldid=1352009981",
 "accessed": "2026-12-24",
 "note": "Revision 1352009981 of 2026-05-01."
+},
+{
+"id": "w:1952 Vindhya Pradesh Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1952 Vindhya Pradesh Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1952_Vindhya_Pradesh_Legislative_Assembly_election&oldid=1347036607",
+"accessed": "2026-12-24",
+"note": "Revision 1347036607 of 2026-04-04."
 },
 {
 "id": "w:1952 West Bengal Legislative Assembly election",
@@ -7741,6 +7791,15 @@
 "note": "Revision 1346174905 of 2026-03-30."
 },
 {
+"id": "w:1967 Bihar Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1967 Bihar Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1967_Bihar_Legislative_Assembly_election&oldid=1286871949",
+"accessed": "2026-12-24",
+"note": "Revision 1286871949 of 2025-04-22."
+},
+{
 "id": "w:1967 Indian general election",
 "kind": "encyclopedia",
 "title": "1967 Indian general election",
@@ -7840,6 +7899,15 @@
 "note": "Revision 1350428437 of 2026-04-21."
 },
 {
+"id": "w:1972 Bihar Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1972 Bihar Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1972_Bihar_Legislative_Assembly_election&oldid=1343617480",
+"accessed": "2026-12-24",
+"note": "Revision 1343617480 of 2026-03-15."
+},
+{
 "id": "w:1972 Rajasthan Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "1972 Rajasthan Legislative Assembly election",
@@ -7928,6 +7996,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1977_Jammu_and_Kashmir_Legislative_Assembly_election&oldid=1332169014",
 "accessed": "2026-12-24",
 "note": "Revision 1332169014 of 2026-01-10."
+},
+{
+"id": "w:1977 Madhya Pradesh Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1977 Madhya Pradesh Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1977_Madhya_Pradesh_Legislative_Assembly_election&oldid=1326944307",
+"accessed": "2026-12-24",
+"note": "Revision 1326944307 of 2025-12-11."
 },
 {
 "id": "w:1977 in India",
@@ -8092,6 +8169,15 @@
 "note": "Revision 1327439791 of 2025-12-14."
 },
 {
+"id": "w:1985 Madhya Pradesh Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1985 Madhya Pradesh Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1985_Madhya_Pradesh_Legislative_Assembly_election&oldid=1326944291",
+"accessed": "2026-12-24",
+"note": "Revision 1326944291 of 2025-12-11."
+},
+{
 "id": "w:1985 Punjab Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "1985 Punjab Legislative Assembly election",
@@ -8207,6 +8293,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1990_Himachal_Pradesh_Legislative_Assembly_election&oldid=1325579714",
 "accessed": "2026-12-24",
 "note": "Revision 1325579714 of 2025-12-03."
+},
+{
+"id": "w:1990 Madhya Pradesh Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1990 Madhya Pradesh Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1990_Madhya_Pradesh_Legislative_Assembly_election&oldid=1342939598",
+"accessed": "2026-12-24",
+"note": "Revision 1342939598 of 2026-03-11."
 },
 {
 "id": "w:1990 Pondicherry Legislative Assembly election",
@@ -8936,6 +9031,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2014_Jammu_and_Kashmir_Legislative_Assembly_election&oldid=1352287681",
 "accessed": "2026-12-24",
 "note": "Revision 1352287681 of 2026-05-03."
+},
+{
+"id": "w:2014 Jharkhand Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "2014 Jharkhand Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2014_Jharkhand_Legislative_Assembly_election&oldid=1350969226",
+"accessed": "2026-12-24",
+"note": "Revision 1350969226 of 2026-04-25."
 },
 {
 "id": "w:2014 Maharashtra Legislative Assembly election",
@@ -12113,6 +12217,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Autonomous_administrative_divisions_of_India&oldid=1349879899",
 "accessed": "2026-12-24",
 "note": "Revision 1349879899 of 2026-04-19."
+},
+{
+"id": "w:Awadhesh Pratap Singh",
+"kind": "encyclopedia",
+"title": "Awadhesh Pratap Singh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Awadhesh_Pratap_Singh&oldid=1334594944",
+"accessed": "2026-12-24",
+"note": "Revision 1334594944 of 2026-01-24."
 },
 {
 "id": "w:Ayodhya dispute",
@@ -16658,6 +16771,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Frank_Anthony&oldid=1337143070",
 "accessed": "2026-12-24",
 "note": "Revision 1337143070 of 2026-02-07."
+},
+{
+"id": "w:Freedom of religion in India",
+"kind": "encyclopedia",
+"title": "Freedom of religion in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Freedom_of_religion_in_India&oldid=1330610645",
+"accessed": "2026-12-24",
+"note": "Revision 1330610645 of 2026-01-01."
 },
 {
 "id": "w:Freight equalisation policy",
@@ -21412,6 +21534,15 @@
 "note": "Revision 1352443994 of 2026-05-04."
 },
 {
+"id": "w:Kirti Azad",
+"kind": "encyclopedia",
+"title": "Kirti Azad",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kirti_Azad&oldid=1347349670",
+"accessed": "2026-12-24",
+"note": "Revision 1347349670 of 2026-04-06."
+},
+{
 "id": "w:Kisan Long March",
 "kind": "encyclopedia",
 "title": "Kisan Long March",
@@ -22265,6 +22396,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=List_of_Indian_vice_presidential_elections&oldid=1330599190",
 "accessed": "2026-12-24",
 "note": "Revision 1330599190 of 2026-01-01."
+},
+{
+"id": "w:List of Rajya Sabha members from Madhya Pradesh",
+"kind": "encyclopedia",
+"title": "List of Rajya Sabha members from Madhya Pradesh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_Rajya_Sabha_members_from_Madhya_Pradesh&oldid=1349674943",
+"accessed": "2026-12-24",
+"note": "Revision 1349674943 of 2026-04-18."
 },
 {
 "id": "w:List of administrators of Chandigarh",
@@ -27649,6 +27789,15 @@
 "note": "Revision 1346579577 of 2026-04-01."
 },
 {
+"id": "w:Pt. Sambhunath University",
+"kind": "encyclopedia",
+"title": "Pt. Sambhunath University",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Pt._Sambhunath_University&oldid=1334594941",
+"accessed": "2026-12-24",
+"note": "Revision 1334594941 of 2026-01-24."
+},
+{
 "id": "w:Public Accounts Committee (India)",
 "kind": "encyclopedia",
 "title": "Public Accounts Committee (India)",
@@ -29312,6 +29461,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=S._Mallikarjunaiah&oldid=1353639763",
 "accessed": "2026-12-24",
 "note": "Revision 1353639763 of 2026-05-11."
+},
+{
+"id": "w:S. N. Shukla",
+"kind": "encyclopedia",
+"title": "S. N. Shukla",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=S._N._Shukla&oldid=1255796503",
+"accessed": "2026-12-24",
+"note": "Revision 1255796503 of 2024-11-06."
 },
 {
 "id": "w:S. Nijalingappa",
@@ -32005,6 +32163,15 @@
 "note": "Revision 1352472319 of 2026-05-04."
 },
 {
+"id": "w:Tamralipta Jatiya Sarkar",
+"kind": "encyclopedia",
+"title": "Tamralipta Jatiya Sarkar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Tamralipta_Jatiya_Sarkar&oldid=1353269128",
+"accessed": "2026-12-24",
+"note": "Revision 1353269128 of 2026-05-09."
+},
+{
 "id": "w:Tanguturi Prakasam",
 "kind": "encyclopedia",
 "title": "Tanguturi Prakasam",
@@ -33083,6 +33250,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=V._D._Satheesan&oldid=1353657238",
 "accessed": "2026-12-24",
 "note": "Revision 1353657238 of 2026-05-11."
+},
+{
+"id": "w:V. G. Deshpande",
+"kind": "encyclopedia",
+"title": "V. G. Deshpande",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=V._G._Deshpande&oldid=1348493876",
+"accessed": "2026-12-24",
+"note": "Revision 1348493876 of 2026-04-13."
 },
 {
 "id": "w:V. K. Krishna Menon",
