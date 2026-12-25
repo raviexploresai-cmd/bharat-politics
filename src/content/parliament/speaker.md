@@ -10,7 +10,7 @@ verified: "2026-12-24"
 
 ## The office
 
-Members elect the Speaker from among themselves at the start of each house. The Speaker keeps order, admits questions and motions, chooses committee chairs, and votes only to break a tie. A resolution backed by a majority of all members can remove the Speaker [@w:Speaker of the Lok Sabha; @constitution-text]. G. V. Mavalankar, the first Speaker, faced such a motion in December 1954 and survived it [@w:Ganesh Vasudev Mavalankar].
+Members elect the Speaker from among themselves at the start of each house. The Speaker keeps order, admits questions and motions, chooses committee chairs, and votes only to break a tie. A resolution backed by a majority of all members can remove the Speaker [@w:Speaker of the Lok Sabha; @constitution-text]. Such resolutions have been debated in 1954 against G. V. Mavalankar, in 1987 against Balram Jakhar, and in 2026 against Om Birla. Each was defeated by a voice vote [@siasat-speaker-1954; @w:Om Birla].
 
 In the Rajya Sabha the Vice-President of India presides, with a Deputy Chairman elected by the house [@w:Rajya Sabha; @w:Deputy Chairman of the Rajya Sabha].
 

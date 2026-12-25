@@ -146,6 +146,9 @@ PERSON.update({'Farooq Khan': ('Farooq Khan', ''), 'Dinesh Sharma': ('Dinesh Sha
 
 # Changes after the snapshot date (13 May 2026), each checked against the live article and a news report on 24 Dec 2026
 CM = 'chief-minister'; GV = 'governor'
+# Hukam Singh was still an Akali Dal member of the opposition when he was first chosen as Deputy Speaker
+FIX[('deputy-speaker', None, 'hukam-singh', '1956-03-20')] = {'party': ['sad']}
+
 FIX.update({
  (CM, 'karnataka', 'siddaramaiah', '2023-05-20'): dict(end='2026-06-03'), (CM, 'kerala', 'pinarayi-vijayan', '2016-05-25'): dict(end='2026-05-18'),
  (GV, 'karnataka', 'thawar-chand-gehlot', '2021-07-11'): dict(end='2026-10-16'), (GV, 'kerala', 'rajendra-arlekar', '2025-01-02'): dict(end='2026-10-23'),

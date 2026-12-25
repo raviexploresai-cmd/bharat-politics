@@ -42,7 +42,7 @@ The Congress won 135 of 224 seats in 2023, on the highest turnout the state had 
 
 - **Language.** The Gokak agitation of the early 1980s, joined by the film star Rajkumar, made Kannada the first language in schools [@w:Gokak agitation].
 - **Farmers.** The Karnataka Rajya Raitha Sangha, formed in 1980 around M. D. Nanjundaswamy, campaigned on prices, debt and later against patented seeds and global trade rules [@w:M. D. Nanjundaswamy; @w:Karnataka Rajya Raitha Sangha].
-- **Backward classes.** The *Ahinda* idea, an alliance of minorities, backward classes and Dalits, has been central to Siddaramaiah's politics [@w:Siddaramaiah].
+- **Backward classes.** The *Ahinda* idea, an alliance of minorities, backward classes and Dalits, has been central to Siddaramaiah’s politics [@tnm-ahinda-2021].
 
 ## Government and policy
 

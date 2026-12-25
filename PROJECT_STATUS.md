@@ -13,7 +13,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | State elections, 1951–52 to 2026 | 426, of which 415 seat by seat |
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,029, of which 609 of Chief Ministers and 1,009 of Governors |
-| People | 1,335 with offices and dates, of whom 80 have a written biography |
+| People | 1,335 with offices and dates, of whom 203 have a written biography |
 | Parties | 224 with a page: 115 written profiles and 109 short notes |
 | Timeline | 556 events, 283 of them in the states |
 | Constitution | 33 topics, all 107 amendments and 44 judgments |
@@ -21,7 +21,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 872, each with its maker and licence |
-| Sources | 3,697 |
+| Sources | 3,725 |
 <!-- counts:end -->
 
 [STATE_COVERAGE_MATRIX.md](STATE_COVERAGE_MATRIX.md) gives the same for each State.
@@ -78,7 +78,7 @@ By-elections, local elections, Rajya Sabha elections, lists of legislators, arti
 ## Next task
 
 1. Deploy: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md), about ten minutes for the owner.
-2. Then the first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md): review of contested pages, official sources for the main references, biographies of Chief Ministers.
+2. Then the first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md): review of contested pages, official sources for the main references, biographies of the remaining Chief Ministers.
 
 ## Taking up the work again
 

@@ -29,7 +29,7 @@ The next election is due early in 2027 [@w:Goa Legislative Assembly].
 ## Law and land
 
 - **A common civil code.** Goa kept the Portuguese family law of 1867, under which most couples hold property jointly and sons and daughters inherit equally. It is often cited in debates on a national code, though it contains some exceptions by religion [@w:Goa Civil Code].
-- **Land to tenants.** The Bandodkar government protected farm tenants and opened schools across the territory [@w:Dayanand Bandodkar].
+- **Land to tenants.** The Bandodkar government protected farm tenants and opened schools across the territory [@goanobserver-bandodkar-2022].
 - **Planning protests.** Campaigners stopped a regional plan in 2007 and the government dropped its special economic zones, on the ground that villages could not bear the building and the demand for water [@w:Goa].
 
 ## Mining, tourism and environment
