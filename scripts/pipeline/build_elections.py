@@ -6,7 +6,7 @@ and public/data/{ge,ae}/*.json (loaded by the explorers).
 """
 import difflib, csv, gzip, json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from partymap import eci, registry, ROOT
+from partymap import NAMES, eci, registry, ROOT
 SRC = sys.argv[1] if len(sys.argv) > 1 else '/home/user/sameerumralkar/india-lok-sabha-results/data'
 OUT_B = os.path.join(ROOT, 'src/data/elections'); OUT_P = os.path.join(ROOT, 'public/data')
 for d in (OUT_B, OUT_P + '/ge', OUT_P + '/ae'): os.makedirs(d, exist_ok=True)
@@ -58,19 +58,31 @@ def num(x, f=int):
     except Exception: return None
 
 reg = registry(); auto = {}
-code_names = collections.defaultdict(collections.Counter)
+code_names = collections.defaultdict(collections.Counter)   # id -> names printed for it
+printed = {}                                               # (state or '', year, code) -> name printed in that report
+def tidy(nm):
+    nm = re.sub(r"\bParty Of\b", 'Party of', nm).replace(" Of ", " of ").replace("'S", "'s").replace("’S", "’s").replace(' And ', ' and ')
+    nm = re.sub(r' Par$', ' Party', nm)   # the reports cut long names at fifty letters
+    return re.sub(r'\(([a-z])', lambda m: '(' + m[1].upper(), nm)
+def plain(n): return re.sub(r'[^a-z]', '', n.lower().replace('bhartiya', 'bharatiya').replace('party', '').replace('the ', ''))
+def alike(a, b): return difflib.SequenceMatcher(None, plain(a), plain(b)).ratio() >= .55
 for r in csv.DictReader(open(SRC + '/parties.csv', encoding='utf8')):
-    if r['name'] and r['name'].lower() != 'xxx': code_names[eci(r['party'], r['year'])][r['name']] += 1
+    if r['name'] and r['name'].lower() not in ('xxx', 'abc'): code_names[eci(r['party'], r['year'])][r['name']] += 1; printed['', r['year'], r['party']] = r['name']
 aedb = '/home/user/research/elections/ae.db'
 for st, y, p, nm in sqlite3.connect(aedb).execute('select state,year,party,name from ae_parties'):
-    if nm and nm.lower() not in ('xxx', 'abc'): code_names[eci(p, y, st)][nm] += 1
+    if nm and nm.lower() not in ('xxx', 'abc'): code_names[eci(p, y, st)][nm] += 1; printed[st, str(y), p] = nm
 def pid(code, year, state):
+    """Site id for a party code. The Commission reuses codes, so an unlisted code is split by the name printed beside it."""
     i = eci(code, year, state)
-    if i not in reg and i not in auto:
+    if i in reg: return i
+    if i in NAMES: nm = NAMES[i]
+    else:
         nm = code_names[i].most_common(1)
         nm = nm[0][0] if nm else code
-        nm = re.sub(r"\bParty Of\b", 'Party of', nm).replace(" Of ", " of ").replace("'S", "'s").replace("’S", "’s").replace(' And ', ' and ')
-        auto[i] = dict(id=i, abbr=code, name=nm, color='#a8a294', founded=None, ended=None, family='minor', auto=True)
+        own = printed.get((state, str(year), code)) or printed.get(('', str(year), code))
+        if own and not alike(own, nm):
+            i += '-' + '-'.join(w for w in re.sub(r'[^a-z0-9 ]', '', own.lower()).split() if w not in ('party', 'the', 'of'))[:24].strip('-'); nm = own
+    if i not in auto: auto[i] = dict(id=i, abbr=code, name=tidy(nm), color='#a8a294', founded=None, ended=None, family='minor', auto=True)
     return i
 
 def bare(n): return re.sub(r'\((sc|st|gen)\)|[^a-z]', '', n.lower())

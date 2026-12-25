@@ -122,7 +122,7 @@
 "name": "People's Democratic Front (Hyderabad)",
 "color": "#c0453c",
 "founded": "1951",
-"ended": "1956",
+"ended": "1957",
 "family": "left"
 },
 "mcc": {
@@ -319,7 +319,7 @@
 "abbr": "JD(U)",
 "name": "Janata Dal (United)",
 "color": "#3f7d3a",
-"founded": "2003",
+"founded": "1999",
 "ended": null,
 "family": "janata"
 },
@@ -427,7 +427,7 @@
 "abbr": "HVP",
 "name": "Haryana Vikas Party",
 "color": "#8b9a4d",
-"founded": "1996",
+"founded": "1991",
 "ended": "2004",
 "family": "congress"
 },
@@ -617,7 +617,7 @@
 "name": "Arunachal Congress",
 "color": "#7d9fbd",
 "founded": "1996",
-"ended": "2003",
+"ended": "2004",
 "family": "congress"
 },
 "mscp": {
@@ -671,7 +671,7 @@
 "name": "Akhil Bharatiya Ram Rajya Parishad",
 "color": "#d9a257",
 "founded": "1948",
-"ended": "1971",
+"ended": null,
 "family": "sangh"
 },
 "shs": {
@@ -716,7 +716,7 @@
 "name": "Scheduled Castes Federation",
 "color": "#3f5fa8",
 "founded": "1942",
-"ended": "1956",
+"ended": "1957",
 "family": "ambedkarite"
 },
 "rpi": {
@@ -733,7 +733,7 @@
 "abbr": "RPI(K)",
 "name": "Republican Party of India (Khobragade)",
 "color": "#5574b8",
-"founded": "1975",
+"founded": null,
 "ended": null,
 "family": "ambedkarite"
 },
@@ -1112,7 +1112,7 @@
 "name": "Shiromani Akali Dal (Simranjit Singh Mann)",
 "color": "#d6a35f",
 "founded": "1989",
-"ended": "1994",
+"ended": null,
 "family": "regional"
 },
 "aap": {
@@ -1363,7 +1363,7 @@
 "abbr": "NPC",
 "name": "Nagaland People's Council",
 "color": "#a39b5e",
-"founded": "1988",
+"founded": null,
 "ended": "2002",
 "family": "regional"
 },
@@ -1979,6 +1979,69 @@
 "ended": "1987",
 "family": "regional"
 },
+"vba": {
+"id": "vba",
+"abbr": "VBA",
+"name": "Vanchit Bahujan Aaghadi",
+"color": "#5f74b8",
+"founded": "2018",
+"ended": null,
+"family": "ambedkarite"
+},
+"ntk": {
+"id": "ntk",
+"abbr": "NTK",
+"name": "Naam Tamilar Katchi",
+"color": "#a8472f",
+"founded": "2010-05-18",
+"ended": null,
+"family": "regional"
+},
+"ajp": {
+"id": "ajp",
+"abbr": "AJP",
+"name": "Assam Jatiya Parishad",
+"color": "#7f9c4a",
+"founded": "2020",
+"ended": null,
+"family": "regional"
+},
+"jan-suraaj": {
+"id": "jan-suraaj",
+"abbr": "JSP",
+"name": "Jan Suraaj Party",
+"color": "#c4a23e",
+"founded": "2024-10-02",
+"ended": null,
+"family": "other"
+},
+"inl": {
+"id": "inl",
+"abbr": "INL",
+"name": "Indian National League",
+"color": "#2f8a62",
+"founded": "1994",
+"ended": null,
+"family": "muslim"
+},
+"jlkm": {
+"id": "jlkm",
+"abbr": "JLKM",
+"name": "Jharkhand Loktantrik Krantikari Morcha",
+"color": "#8b9d42",
+"founded": "2024",
+"ended": null,
+"family": "regional"
+},
+"lok-satta": {
+"id": "lok-satta",
+"abbr": "LSP",
+"name": "Lok Satta Party",
+"color": "#5f88b5",
+"founded": "2006-10-02",
+"ended": null,
+"family": "other"
+},
 "x-kjd": {
 "id": "x-kjd",
 "abbr": "KJD",
@@ -2009,10 +2072,10 @@
 "family": "minor",
 "auto": true
 },
-"x-app": {
-"id": "x-app",
+"x-app-all-peoples": {
+"id": "x-app-all-peoples",
 "abbr": "APP",
-"name": "Adarsh Political Party",
+"name": "All Peoples Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2049,10 +2112,10 @@
 "family": "minor",
 "auto": true
 },
-"x-skp": {
-"id": "x-skp",
-"abbr": "SKP",
-"name": "S.K. Paksha",
+"x-rep-1951": {
+"id": "x-rep-1951",
+"abbr": "REP",
+"name": "All India Republican Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2109,10 +2172,10 @@
 "family": "minor",
 "auto": true
 },
-"x-hspp": {
-"id": "x-hspp",
+"x-hspp-praja": {
+"id": "x-hspp-praja",
 "abbr": "HSPP",
-"name": "Hyderabad State Praja Party",
+"name": "Praja",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2149,10 +2212,10 @@
 "family": "minor",
 "auto": true
 },
-"x-rpp": {
-"id": "x-rpp",
+"x-rpp-all-india-republican": {
+"id": "x-rpp-all-india-republican",
 "abbr": "RPP",
-"name": "Rastreeya Praja Parishat",
+"name": "All India Republican Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2189,10 +2252,10 @@
 "family": "minor",
 "auto": true
 },
-"x-kmm": {
-"id": "x-kmm",
+"x-kmm-kisan-mazdoor-mandal": {
+"id": "x-kmm-kisan-mazdoor-mandal",
 "abbr": "KMM",
-"name": "Krantikari Manuwadi Morcha",
+"name": "Kisan Mazdoor Mandal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2239,10 +2302,10 @@
 "family": "minor",
 "auto": true
 },
-"x-rcp": {
-"id": "x-rcp",
+"x-rcp-revolutionary-socialist": {
+"id": "x-rcp-revolutionary-socialist",
 "abbr": "RCP",
-"name": "Rashtravadi Communist Party",
+"name": "Revolutionary Socialist Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2402,7 +2465,7 @@
 "x-isp": {
 "id": "x-isp",
 "abbr": "ISP",
-"name": "Insaniyat Party",
+"name": "Indian Socialist Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2419,20 +2482,10 @@
 "family": "minor",
 "auto": true
 },
-"x-brp": {
-"id": "x-brp",
+"x-brp-chota-nagpur-bhumi-raksh": {
+"id": "x-brp-chota-nagpur-bhumi-raksh",
 "abbr": "BRP",
-"name": "Bharatiya Republican Paksha",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-rpg": {
-"id": "x-rpg",
-"abbr": "RPG",
-"name": "Republican Party of India",
+"name": "Chota Nagpur Bhumi Rakshak Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2499,10 +2552,10 @@
 "family": "minor",
 "auto": true
 },
-"x-jharkhand-dal": {
-"id": "x-jharkhand-dal",
+"x-jkd": {
+"id": "x-jkd",
 "abbr": "JKD",
-"name": "Jharkhand Party",
+"name": "Jharkhand Party (Second list)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2539,40 +2592,10 @@
 "family": "minor",
 "auto": true
 },
-"x-jpp": {
-"id": "x-jpp",
-"abbr": "JPP",
-"name": "Jammu & Kashmir Panthers Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-jkp-jk": {
-"id": "x-jkp-jk",
-"abbr": "JKP",
-"name": "Jammu & Kashmir Peoples Conference",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-tnc": {
 "id": "x-tnc",
 "abbr": "TNC",
 "name": "Tamil Nadu Congress (K)",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-jp": {
-"id": "x-jp",
-"abbr": "(JP)",
-"name": "(JP)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2629,10 +2652,10 @@
 "family": "minor",
 "auto": true
 },
-"x-b": {
-"id": "x-b",
+"x-lkd-b": {
+"id": "x-lkd-b",
 "abbr": "(B)",
-"name": "(B)",
+"name": "Lok Dal (Bahuguna)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2749,20 +2772,20 @@
 "family": "minor",
 "auto": true
 },
-"x-krs": {
-"id": "x-krs",
+"x-krrs": {
+"id": "x-krrs",
 "abbr": "KRS",
-"name": "Karnataka Rajya Ryota Sangha",
+"name": "Karnataka Rajya Raitha Sangha",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
 "family": "minor",
 "auto": true
 },
-"x-svp": {
-"id": "x-svp",
+"x-svp-scientific-vedic-revolut": {
+"id": "x-svp-scientific-vedic-revolut",
 "abbr": "SVP",
-"name": "Sarvodaya Party",
+"name": "Scientific Vedic Revolutionary Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2809,6 +2832,16 @@
 "family": "minor",
 "auto": true
 },
+"x-brp": {
+"id": "x-brp",
+"abbr": "BRP",
+"name": "Bharatiya Republican Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-hpi": {
 "id": "x-hpi",
 "abbr": "HPI",
@@ -2849,10 +2882,20 @@
 "family": "minor",
 "auto": true
 },
+"x-rpp-republicon-presidium": {
+"id": "x-rpp-republicon-presidium",
+"abbr": "RPP",
+"name": "Republicon Presidium Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-mpc": {
 "id": "x-mpc",
 "abbr": "MPC",
-"name": "Mizoram People's Conference",
+"name": "Manipur Peoples Council",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2873,16 +2916,6 @@
 "id": "x-opf",
 "abbr": "OPF",
 "name": "West Orissa Peoples Front",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-sad-b": {
-"id": "x-sad-b",
-"abbr": "SAD(B)",
-"name": "Shiromani Akali Dal (Badal)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2949,10 +2982,10 @@
 "family": "minor",
 "auto": true
 },
-"x-srp": {
-"id": "x-srp",
+"x-srp-sadharam-rajya-parishad": {
+"id": "x-srp-sadharam-rajya-parishad",
 "abbr": "SRP",
-"name": "Socialist Republican Party",
+"name": "Sadharam Rajya Parishad",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -2983,6 +3016,16 @@
 "id": "x-sll",
 "abbr": "SLL",
 "name": "Socialist Labour League",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-dnc-deccan-congress": {
+"id": "x-dnc-deccan-congress",
+"abbr": "DNC",
+"name": "Deccan Congress",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -3043,6 +3086,16 @@
 "id": "x-uprp",
 "abbr": "UPRP",
 "name": "Uttar Pradesh Republican Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-ksp-akhil-bharatiya-hindusta": {
+"id": "x-ksp-akhil-bharatiya-hindusta",
+"abbr": "KSP",
+"name": "Akhil Bharatiya Hindustani Krantikari Samajwadi Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -3189,6 +3242,16 @@
 "family": "minor",
 "auto": true
 },
+"x-srp": {
+"id": "x-srp",
+"abbr": "SRP",
+"name": "Socialist Republican Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bdlp": {
 "id": "x-bdlp",
 "abbr": "BDLP",
@@ -3213,26 +3276,6 @@
 "id": "x-urc",
 "abbr": "URC",
 "name": "United Reservation Movement Council of Assam",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-umf": {
-"id": "x-umf",
-"abbr": "UMF",
-"name": "United Minorities Front Assam",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-ptca": {
-"id": "x-ptca",
-"abbr": "PTCA",
-"name": "Plains Tribals Council of Assam",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -3549,6 +3592,16 @@
 "family": "minor",
 "auto": true
 },
+"x-hjp-hul-jharkhand": {
+"id": "x-hjp-hul-jharkhand",
+"abbr": "HJP",
+"name": "Hul Jharkhand Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-srs": {
 "id": "x-srs",
 "abbr": "SRS",
@@ -3589,10 +3642,10 @@
 "family": "minor",
 "auto": true
 },
-"x-rsd": {
-"id": "x-rsd",
+"x-rsd-akhil-bharatiya-revoluti": {
+"id": "x-rsd-akhil-bharatiya-revoluti",
 "abbr": "RSD",
-"name": "Rashtriya Sawarn Dal",
+"name": "Akhil Bharatiya Revolutionary Samaj Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -3799,6 +3852,16 @@
 "family": "minor",
 "auto": true
 },
+"x-jpp": {
+"id": "x-jpp",
+"abbr": "JPP",
+"name": "Jammu & Kashmir Panthers Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-dbp": {
 "id": "x-dbp",
 "abbr": "DBP",
@@ -3859,6 +3922,16 @@
 "family": "minor",
 "auto": true
 },
+"x-hsd-akhil-bhartiya-hindu-sha": {
+"id": "x-hsd-akhil-bhartiya-hindu-sha",
+"abbr": "HSD",
+"name": "Akhil Bhartiya Hindu Shakti Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-rud": {
 "id": "x-rud",
 "abbr": "RUD",
@@ -3913,6 +3986,16 @@
 "id": "x-shsp",
 "abbr": "SHSP",
 "name": "Shoshit Samaj Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-hpp-hindu-praja": {
+"id": "x-hpp-hindu-praja",
+"abbr": "HPP",
+"name": "Hindu Praja Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -4229,10 +4312,10 @@
 "family": "minor",
 "auto": true
 },
-"x-jps": {
-"id": "x-jps",
+"x-jps-jan-parishad": {
+"id": "x-jps-jan-parishad",
 "abbr": "JPS",
-"name": "Janvadi Party(Socialist)",
+"name": "Jan Parishad",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -4353,16 +4436,6 @@
 "id": "x-pdp",
 "abbr": "PDP",
 "name": "Peoples Democratic Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-inl": {
-"id": "x-inl",
-"abbr": "INL",
-"name": "Indian National League",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -4869,10 +4942,10 @@
 "family": "minor",
 "auto": true
 },
-"x-pss": {
-"id": "x-pss",
+"x-pss-pratap-shiv-sena": {
+"id": "x-pss-pratap-shiv-sena",
 "abbr": "PSS",
-"name": "Proutist Sarva Samaj",
+"name": "Pratap Shiv Sena",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -5239,6 +5312,16 @@
 "family": "minor",
 "auto": true
 },
+"x-rpp": {
+"id": "x-rpp",
+"abbr": "RPP",
+"name": "Rastreeya Praja Parishat",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-ajbp": {
 "id": "x-ajbp",
 "abbr": "AJBP",
@@ -5293,6 +5376,16 @@
 "id": "x-bjc",
 "abbr": "BJC",
 "name": "Bihar Jana Congress",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-aiic-s": {
+"id": "x-aiic-s",
+"abbr": "AIIC(S)",
+"name": "All India Indira Congress (Secular)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -5419,16 +5512,6 @@
 "family": "minor",
 "auto": true
 },
-"x-krrs": {
-"id": "x-krrs",
-"abbr": "KRRS",
-"name": "Karnataka Rajya Ryota Sangha",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-thpi": {
 "id": "x-thpi",
 "abbr": "THPI",
@@ -5439,10 +5522,10 @@
 "family": "minor",
 "auto": true
 },
-"x-npp-kerala": {
-"id": "x-npp-kerala",
+"x-npp-kerala-national-peoples": {
+"id": "x-npp-kerala-national-peoples",
 "abbr": "NPP",
-"name": "NPP",
+"name": "National People's Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -5733,6 +5816,16 @@
 "id": "x-ras",
 "abbr": "RAS",
 "name": "Rashtriya Ali Sena",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-kmm": {
+"id": "x-kmm",
+"abbr": "KMM",
+"name": "Krantikari Manuwadi Morcha",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -6279,6 +6372,16 @@
 "family": "minor",
 "auto": true
 },
+"x-rsd": {
+"id": "x-rsd",
+"abbr": "RSD",
+"name": "Rashtriya Sawarn Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bnd": {
 "id": "x-bnd",
 "abbr": "BND",
@@ -6699,6 +6802,16 @@
 "family": "minor",
 "auto": true
 },
+"x-lrp-lok-rajya": {
+"id": "x-lrp-lok-rajya",
+"abbr": "LRP",
+"name": "Lok Rajya Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-nstp": {
 "id": "x-nstp",
 "abbr": "NSTP",
@@ -6989,6 +7102,16 @@
 "family": "minor",
 "auto": true
 },
+"x-rcp": {
+"id": "x-rcp",
+"abbr": "RCP",
+"name": "Rashtravadi Communist Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bkrp": {
 "id": "x-bkrp",
 "abbr": "BKRP",
@@ -7193,16 +7316,6 @@
 "id": "x-pmp",
 "abbr": "PMP",
 "name": "Parmarth Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-lsp": {
-"id": "x-lsp",
-"abbr": "LSP",
-"name": "Lok Satta Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -7849,6 +7962,16 @@
 "family": "minor",
 "auto": true
 },
+"x-skp-sk-paksha": {
+"id": "x-skp-sk-paksha",
+"abbr": "SKP",
+"name": "S.K. Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bhpp": {
 "id": "x-bhpp",
 "abbr": "BHPP",
@@ -8102,7 +8225,7 @@
 "x-ppis": {
 "id": "x-ppis",
 "abbr": "PPIS",
-"name": "People's Party of India(secular)",
+"name": "People's Party of India(Secular)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -8483,6 +8606,16 @@
 "id": "x-mkup",
 "abbr": "MKUP",
 "name": "Majdoor Kisan Union Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-jharkhand-dal": {
+"id": "x-jharkhand-dal",
+"abbr": "JKD",
+"name": "Jharkhand Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -9089,6 +9222,16 @@
 "family": "minor",
 "auto": true
 },
+"x-shp-shramajeevi": {
+"id": "x-shp-shramajeevi",
+"abbr": "SHP",
+"name": "Shramajeevi Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-jaspa": {
 "id": "x-jaspa",
 "abbr": "JaSPa",
@@ -9369,6 +9512,16 @@
 "family": "minor",
 "auto": true
 },
+"x-pss": {
+"id": "x-pss",
+"abbr": "PSS",
+"name": "Proutist Sarva Samaj",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bemp": {
 "id": "x-bemp",
 "abbr": "BEMP",
@@ -9422,7 +9575,7 @@
 "x-bbc": {
 "id": "x-bbc",
 "abbr": "BBC",
-"name": "Bharatiya Bahujan Congress",
+"name": "Biplobi Bangla Congress",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -10352,7 +10505,7 @@
 "x-nuzp": {
 "id": "x-nuzp",
 "abbr": "nuzp",
-"name": "nuzp",
+"name": "National Unionist Zamindara Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -11593,16 +11746,6 @@
 "id": "x-smfb",
 "abbr": "SMFB",
 "name": "Samajwadi Forward Bloc",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-suci-c": {
-"id": "x-suci-c",
-"abbr": "SUCI(C)",
-"name": "SOCIALIST UNITY CENTRE OF INDIA (COMMUNIST)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -13169,16 +13312,6 @@
 "family": "minor",
 "auto": true
 },
-"x-vba": {
-"id": "x-vba",
-"abbr": "VBA",
-"name": "Vanchit Bahujan Aaghadi",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-rjnpty": {
 "id": "x-rjnpty",
 "abbr": "RJnPty",
@@ -13723,16 +13856,6 @@
 "id": "x-mnm",
 "abbr": "MNM",
 "name": "Makkal Needhi Maiam",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-ntk": {
-"id": "x-ntk",
-"abbr": "NTK",
-"name": "Naam Tamilar Katchi",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -15102,7 +15225,7 @@
 "x-tjs": {
 "id": "x-tjs",
 "abbr": "TJS",
-"name": "Tripura Upjati Juba Samity",
+"name": "TJS",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -15549,16 +15672,6 @@
 "family": "minor",
 "auto": true
 },
-"x-asmjtyp": {
-"id": "x-asmjtyp",
-"abbr": "ASMJTYP",
-"name": "Assam Jatiya Parishad",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-vkvip": {
 "id": "x-vkvip",
 "abbr": "VKVIP",
@@ -15813,6 +15926,16 @@
 "id": "x-bgdrpp",
 "abbr": "BGDRPP",
 "name": "Bhagidari Party(P)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-ajd-adarsh-jankalyan-dal": {
+"id": "x-ajd-adarsh-jankalyan-dal",
+"abbr": "AJD",
+"name": "Adarsh Jankalyan Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -16293,6 +16416,16 @@
 "id": "x-rtsmjd",
 "abbr": "RTSMJD",
 "name": "Rashtriya Samaj Dal (R)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-krs": {
+"id": "x-krs",
+"abbr": "KRS",
+"name": "Karnataka Rashtra Samithi",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -17499,6 +17632,16 @@
 "family": "minor",
 "auto": true
 },
+"x-tmk-tamilar-makkal-katchi": {
+"id": "x-tmk-tamilar-makkal-katchi",
+"abbr": "TMK",
+"name": "Tamilar Makkal Katchi",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-aimk": {
 "id": "x-aimk",
 "abbr": "AIMK",
@@ -18379,6 +18522,16 @@
 "family": "minor",
 "auto": true
 },
+"x-ajp-azad-janata": {
+"id": "x-ajp-azad-janata",
+"abbr": "AJP",
+"name": "Azad Janata Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bhajasp": {
 "id": "x-bhajasp",
 "abbr": "BHAJASP",
@@ -18999,6 +19152,16 @@
 "family": "minor",
 "auto": true
 },
+"x-pp-pursharathi-panchayat": {
+"id": "x-pp-pursharathi-panchayat",
+"abbr": "PP",
+"name": "Pursharathi Panchayat",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-mil": {
 "id": "x-mil",
 "abbr": "MIL",
@@ -19013,16 +19176,6 @@
 "id": "x-sts",
 "abbr": "STS",
 "name": "Sampurna Telengana Praja Samithi",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-lkd-b": {
-"id": "x-lkd-b",
-"abbr": "LKD(B)",
-"name": "Lok Dal (B)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -19063,16 +19216,6 @@
 "id": "x-apnpp",
 "abbr": "APNPP",
 "name": "Andhra Pradesh Navodaya Praja Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-rpi-k": {
-"id": "x-rpi-k",
-"abbr": "RPI(K)",
-"name": "Republican Party of India (Khobragade)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -19449,16 +19592,6 @@
 "family": "minor",
 "auto": true
 },
-"x-cpi-ml": {
-"id": "x-cpi-ml",
-"abbr": "CPI(ML)(",
-"name": "CPI(ML)(",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-lks": {
 "id": "x-lks",
 "abbr": "LKS",
@@ -19549,10 +19682,40 @@
 "family": "minor",
 "auto": true
 },
+"x-bcp-backward-classes-india": {
+"id": "x-bcp-backward-classes-india",
+"abbr": "BCP",
+"name": "Backward Classes Party of India",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-bps-bihar-prantiya-sudharava": {
+"id": "x-bps-bihar-prantiya-sudharava",
+"abbr": "BPS",
+"name": "Bihar Prantiya Sudharavadi Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-hjs": {
 "id": "x-hjs",
 "abbr": "HJS",
 "name": "Progressive Hull Jharkhand Party (Shibu Group)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-brp-chhotanagpur-bhumi-raksh": {
+"id": "x-brp-chhotanagpur-bhumi-raksh",
+"abbr": "BRP",
+"name": "Chhotanagpur Bhumi Rakshak Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -19709,6 +19872,16 @@
 "family": "minor",
 "auto": true
 },
+"x-jpp-jharkhand-peoples": {
+"id": "x-jpp-jharkhand-peoples",
+"abbr": "JPP",
+"name": "Jharkhand People's Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bms": {
 "id": "x-bms",
 "abbr": "BMS",
@@ -19733,6 +19906,16 @@
 "id": "x-badp",
 "abbr": "BADP",
 "name": "Bharatiya Adarash Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-ksp-kosal": {
+"id": "x-ksp-kosal",
+"abbr": "KSP",
+"name": "Kosal Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -19783,6 +19966,16 @@
 "id": "x-ndp",
 "abbr": "NDP",
 "name": "National Democratic Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-jps": {
+"id": "x-jps",
+"abbr": "JPS",
+"name": "Janvadi Party(Socialist)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -19939,6 +20132,16 @@
 "family": "minor",
 "auto": true
 },
+"x-njp-national-jagaran": {
+"id": "x-njp-national-jagaran",
+"abbr": "NJP",
+"name": "National Jagaran Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-natp": {
 "id": "x-natp",
 "abbr": "NATP",
@@ -20059,6 +20262,16 @@
 "family": "minor",
 "auto": true
 },
+"x-pmp-public-mission": {
+"id": "x-pmp-public-mission",
+"abbr": "PMP",
+"name": "Public Mission Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-prrp": {
 "id": "x-prrp",
 "abbr": "PRRP",
@@ -20129,6 +20342,16 @@
 "family": "minor",
 "auto": true
 },
+"x-congress-secular": {
+"id": "x-congress-secular",
+"abbr": "C(S)",
+"name": "Congress (Secular)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-sakd": {
 "id": "x-sakd",
 "abbr": "SAKD",
@@ -20143,6 +20366,16 @@
 "id": "x-rspty",
 "abbr": "RSPTY",
 "name": "Rashtriya Sarvodya Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-dkp-deshi-kisan": {
+"id": "x-dkp-deshi-kisan",
+"abbr": "DKP",
+"name": "Deshi Kisan Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -20183,16 +20416,6 @@
 "id": "x-fjksp",
 "abbr": "FJKSP",
 "name": "Fauji Kisan Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-rlsp": {
-"id": "x-rlsp",
-"abbr": "RLSP",
-"name": "Rashtriya Lok Samta Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -20619,16 +20842,6 @@
 "family": "minor",
 "auto": true
 },
-"x-jnsrjp": {
-"id": "x-jnsrjp",
-"abbr": "JNSRJP",
-"name": "JNSRJP",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-sudrwdp": {
 "id": "x-sudrwdp",
 "abbr": "SUDRWDP",
@@ -20732,7 +20945,7 @@
 "x-iip": {
 "id": "x-iip",
 "abbr": "IIP",
-"name": "IIP",
+"name": "Indian Inclusive Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -21019,6 +21232,16 @@
 "family": "minor",
 "auto": true
 },
+"x-app": {
+"id": "x-app",
+"abbr": "APP",
+"name": "Adarsh Political Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-pbrp": {
 "id": "x-pbrp",
 "abbr": "PBRP",
@@ -21119,10 +21342,30 @@
 "family": "minor",
 "auto": true
 },
+"x-dpp-delhi-poorvanchal": {
+"id": "x-dpp-delhi-poorvanchal",
+"abbr": "DPP",
+"name": "Delhi Poorvanchal Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-idsp": {
 "id": "x-idsp",
 "abbr": "IDSP",
 "name": "Indian Democratic Socialist Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-bvd-bundelkhand-vikas-dal": {
+"id": "x-bvd-bundelkhand-vikas-dal",
+"abbr": "BVD",
+"name": "Bundelkhand Vikas Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -21143,6 +21386,16 @@
 "id": "x-bad",
 "abbr": "BAD",
 "name": "Bharatiya Ambedkar Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-bmd-bharat-mukti-dal": {
+"id": "x-bmd-bharat-mukti-dal",
+"abbr": "BMD",
+"name": "Bharat Mukti Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -21829,6 +22082,26 @@
 "family": "minor",
 "auto": true
 },
+"x-kimlop": {
+"id": "x-kimlop",
+"abbr": "KLP",
+"name": "Kisan Mazdoor Lok Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-rmp-gujarat": {
+"id": "x-rmp-gujarat",
+"abbr": "RMP",
+"name": "Rashtriya Majdoor Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-rpm": {
 "id": "x-rpm",
 "abbr": "RPM",
@@ -21999,6 +22272,16 @@
 "family": "minor",
 "auto": true
 },
+"x-vpp-vyavastha-parivartan": {
+"id": "x-vpp-vyavastha-parivartan",
+"abbr": "VPP",
+"name": "Vyavastha Parivartan Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-jnmnp": {
 "id": "x-jnmnp",
 "abbr": "JNMNP",
@@ -22123,6 +22406,16 @@
 "id": "x-lnp",
 "abbr": "LNP",
 "name": "Loknayak Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-hjd-haryana-janrakshak-dal": {
+"id": "x-hjd-haryana-janrakshak-dal",
+"abbr": "HJD",
+"name": "Haryana Janrakshak Dal",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -22579,16 +22872,6 @@
 "family": "minor",
 "auto": true
 },
-"x-shs-ubt": {
-"id": "x-shs-ubt",
-"abbr": "SHS (UBT)",
-"name": "Shiv Sena (uddhav Balasaheb Thackeray)",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-jknppi": {
 "id": "x-jknppi",
 "abbr": "JKNPPI",
@@ -22789,16 +23072,6 @@
 "family": "minor",
 "auto": true
 },
-"x-jlkm": {
-"id": "x-jlkm",
-"abbr": "JLKM",
-"name": "JLKM",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
 "x-apkvkp": {
 "id": "x-apkvkp",
 "abbr": "APKVKP",
@@ -22852,7 +23125,27 @@
 "x-mes": {
 "id": "x-mes",
 "abbr": "MES",
-"name": "MES",
+"name": "Maharashtra Ekikaran Samiti",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-jpp-janta-paksha": {
+"id": "x-jpp-janta-paksha",
+"abbr": "JPP",
+"name": "Janta Paksha Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-krs-kranti-sabha": {
+"id": "x-krs-kranti-sabha",
+"abbr": "KRS",
+"name": "Kranti Sabha",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -22899,6 +23192,36 @@
 "family": "minor",
 "auto": true
 },
+"x-skp": {
+"id": "x-skp",
+"abbr": "SKP",
+"name": "Sarvodaya Karnataka Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-sup-swarna-yuga": {
+"id": "x-sup-swarna-yuga",
+"abbr": "SUP",
+"name": "Swarna Yuga Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-svp": {
+"id": "x-svp",
+"abbr": "SVP",
+"name": "Sarvodaya Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-tsnrp": {
 "id": "x-tsnrp",
 "abbr": "TSNRP",
@@ -22923,6 +23246,16 @@
 "id": "x-kasp",
 "abbr": "KaSP",
 "name": "Karnataka Swarajya Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-kmp-karnataka-makkala-paksha": {
+"id": "x-kmp-karnataka-makkala-paksha",
+"abbr": "KMP",
+"name": "Karnataka Makkala Paksha",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -23119,6 +23452,16 @@
 "family": "minor",
 "auto": true
 },
+"x-kjsp-karnataka-janaseve": {
+"id": "x-kjsp-karnataka-janaseve",
+"abbr": "KJSP",
+"name": "Karnataka Janaseve Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-sjas": {
 "id": "x-sjas",
 "abbr": "SJAS",
@@ -23173,6 +23516,16 @@
 "id": "x-prsrbndhp",
 "abbr": "PRSRBNDHP",
 "name": "Parisara Bandhu Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-tp-tuluvere-paksha": {
+"id": "x-tp-tuluvere-paksha",
+"abbr": "TP",
+"name": "Tuluvere Paksha",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -23352,7 +23705,7 @@
 "x-kjps": {
 "id": "x-kjps",
 "abbr": "KJPS",
-"name": "Kerala Janapaksham (secular),",
+"name": "Kerala Janapaksham (Secular),",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -23463,6 +23816,16 @@
 "id": "x-sjsm",
 "abbr": "SJSM",
 "name": "Samajwadi Jan Shakati Morcha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-rpi-k": {
+"id": "x-rpi-k",
+"abbr": "RPI(K)",
+"name": "Republican Party of India (Kamble)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -23999,6 +24362,16 @@
 "family": "minor",
 "auto": true
 },
+"x-syp-bharatiya-surajya-paksha": {
+"id": "x-syp-bharatiya-surajya-paksha",
+"abbr": "SYP",
+"name": "Bharatiya Surajya Paksha",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-brss": {
 "id": "x-brss",
 "abbr": "BRSS",
@@ -24203,6 +24576,16 @@
 "id": "x-bhcp",
 "abbr": "BHCP",
 "name": "BHCP",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-jjp-jai-janseva": {
+"id": "x-jjp-jai-janseva",
+"abbr": "JJP",
+"name": "Jai Janseva Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24422,7 +24805,7 @@
 "x-rshyvswbhm": {
 "id": "x-rshyvswbhm",
 "abbr": "RSHYVSWBHM",
-"name": "RSHYVSWBHM",
+"name": "Rashtriya Yuva Swabhiman Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24612,7 +24995,7 @@
 "x-rsva": {
 "id": "x-rsva",
 "abbr": "RSVA",
-"name": "RSVA",
+"name": "Rajarshi Shahu Vikas Aghadi",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24689,10 +25072,10 @@
 "family": "minor",
 "auto": true
 },
-"x-ahl-a": {
-"id": "x-ahl-a",
+"x-ahlc-am": {
+"id": "x-ahlc-am",
 "abbr": "AHL(A)",
-"name": "All Party Hill Leaders Conference (Armison Marak Gro",
+"name": "All Party Hill Leaders Conference (Armison Marak)",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24709,10 +25092,10 @@
 "family": "minor",
 "auto": true
 },
-"x-ahlc-am": {
-"id": "x-ahlc-am",
-"abbr": "AHLC(AM)",
-"name": "All Party Hill Leader's Conference (Armison Marak Gr",
+"x-mpp-meghalaya": {
+"id": "x-mpp-meghalaya",
+"abbr": "MPP",
+"name": "Meghalaya Progressive People's Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24769,6 +25152,16 @@
 "family": "minor",
 "auto": true
 },
+"x-dlp-nagaland": {
+"id": "x-dlp-nagaland",
+"abbr": "DLP",
+"name": "Democratic Labour Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-ndm": {
 "id": "x-ndm",
 "abbr": "NDM",
@@ -24813,16 +25206,6 @@
 "id": "x-pip",
 "abbr": "PIP",
 "name": "Peoples Independent Party",
-"color": "#a8a294",
-"founded": null,
-"ended": null,
-"family": "minor",
-"auto": true
-},
-"x-jp62": {
-"id": "x-jp62",
-"abbr": "JP",
-"name": "Abc",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -24952,7 +25335,7 @@
 "x-pf": {
 "id": "x-pf",
 "abbr": "PF",
-"name": "PF",
+"name": "People's Front",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -25012,7 +25395,7 @@
 "x-nymk": {
 "id": "x-nymk",
 "abbr": "NYMK",
-"name": "NYMK",
+"name": "Neyam Makkal Kazhagam",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -25022,7 +25405,7 @@
 "x-ljk": {
 "id": "x-ljk",
 "abbr": "LJK",
-"name": "LJK",
+"name": "Latchiya Jananayaga Katchi",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -25433,6 +25816,16 @@
 "id": "x-jd-p",
 "abbr": "JD(P)",
 "name": "Janta Dal (Pragatisheel)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-svp-sajhavadi": {
+"id": "x-svp-sajhavadi",
+"abbr": "SVP",
+"name": "Sajhavadi Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -26013,6 +26406,16 @@
 "id": "x-sbd",
 "abbr": "SBD",
 "name": "Sakhthi Baratha Desam",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-mmka-makkal-manadu-katchi": {
+"id": "x-mmka-makkal-manadu-katchi",
+"abbr": "MMKA",
+"name": "Makkal Manadu Katchi",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -26999,6 +27402,16 @@
 "family": "minor",
 "auto": true
 },
+"x-bkp-bolshevik-india": {
+"id": "x-bkp-bolshevik-india",
+"abbr": "BKP",
+"name": "Bolshevik Party of India",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-ujc": {
 "id": "x-ujc",
 "abbr": "UJC",
@@ -27023,6 +27436,16 @@
 "id": "x-svc",
 "abbr": "SVC",
 "name": "Samajvade Congress",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-usp-up-sikh-pritinidh-board": {
+"id": "x-usp-up-sikh-pritinidh-board",
+"abbr": "USP",
+"name": "Up Sikh Pritinidh Board",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -27079,6 +27502,46 @@
 "family": "minor",
 "auto": true
 },
+"x-bkp-bharatiya-krantikari-swa": {
+"id": "x-bkp-bharatiya-krantikari-swa",
+"abbr": "BKP",
+"name": "Bharatiya Krantikari Swatantra Jan Parishad",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-hsd-akhil-bharatiya-hindy-sh": {
+"id": "x-hsd-akhil-bharatiya-hindy-sh",
+"abbr": "HSD",
+"name": "Akhil Bharatiya Hindy Shskti Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-hsd-akhil-bharatiya-hindu-sh": {
+"id": "x-hsd-akhil-bharatiya-hindu-sh",
+"abbr": "HSD",
+"name": "Akhil Bharatiya Hindu Shakti Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-jnd-akhil-bhartiya-jagrook-n": {
+"id": "x-jnd-akhil-bhartiya-jagrook-n",
+"abbr": "JND",
+"name": "Akhil Bhartiya Jagrook Nagrik Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-bmkd": {
 "id": "x-bmkd",
 "abbr": "BMKD",
@@ -27123,6 +27586,16 @@
 "id": "x-bsd-ml",
 "abbr": "BSD(ML)",
 "name": "Bharat Ka Samyawadi Dal (Marxwadi-Leninwadi)",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-radp-rashtriya-alpsankhyak-da": {
+"id": "x-radp-rashtriya-alpsankhyak-da",
+"abbr": "RADP",
+"name": "Rashtriya Alpsankhyak Dalit Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -27249,10 +27722,30 @@
 "family": "minor",
 "auto": true
 },
+"x-knp-kisan-naujawan": {
+"id": "x-knp-kisan-naujawan",
+"abbr": "KNP",
+"name": "Kisan Naujawan Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-njsp": {
 "id": "x-njsp",
 "abbr": "NJSP",
 "name": "Netaji Subhash Party",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-pvp-purvanchal-vikas": {
+"id": "x-pvp-purvanchal-vikas",
+"abbr": "PVP",
+"name": "Purvanchal Vikas Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,
@@ -29229,6 +29722,26 @@
 "family": "minor",
 "auto": true
 },
+"x-sanjukta-biplabi": {
+"id": "x-sanjukta-biplabi",
+"abbr": "SBP",
+"name": "Sanjukta Biplabi Parishad",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
+"x-lok-dal-1969": {
+"id": "x-lok-dal-1969",
+"abbr": "LKD",
+"name": "Lok Dal",
+"color": "#a8a294",
+"founded": null,
+"ended": null,
+"family": "minor",
+"auto": true
+},
 "x-ndf": {
 "id": "x-ndf",
 "abbr": "NDF",
@@ -29452,7 +29965,7 @@
 "x-ajup": {
 "id": "x-ajup",
 "abbr": "AJUP",
-"name": "AJUP",
+"name": "Aam Janata Unnayan Party",
 "color": "#a8a294",
 "founded": null,
 "ended": null,

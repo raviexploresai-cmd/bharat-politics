@@ -16,6 +16,7 @@ export const EVIDENCE = {
   allegation: ['Allegation', 'allegation'],
   court: ['Court finding', 'court'],
   scholarly: ['Scholarly interpretation', 'scholarly'],
+  described: ['Outside description', 'scholarly'],
   analysis: ['Editorial analysis', 'position'],
   position: ['Party position', 'position'],
   disputed: ['Unresolved controversy', 'disputed'],

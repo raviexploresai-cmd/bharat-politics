@@ -52,13 +52,12 @@ const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, vot
     <div class="wrap">
       <Crumbs items={[{ title: 'Parties', href: '/parties/' }, { title: p.name }]} />
       <div class="g"><div><p class="ab year" aria-hidden="true">{p.abbr}</p><h1 data-pagefind-meta="title">{p.name}</h1><p class="sum">{summary}</p></div>
-      <dl>{best && <div><dt>Best Lok Sabha result</dt><dd><b class="year">{best.won}</b> {best.won === 1 ? 'seat' : 'seats'}, <a href={`/elections/general/${best.year}/`}>{geLabel(best.year)}</a></dd></div>}{ls.length > 0 && !ended && <div><dt>Lok Sabha election of 2024</dt><dd><b class="year">{ls.find((x) => x.year === 2024)?.won ?? 0}</b> seats, {pct(ls.find((x) => x.year === 2024)?.share ?? 0)} of votes</dd></div>}{nowCM.length > 0 && <div><dt>Chief Ministers on {fmtDate(TODAY)}</dt><dd><b class="year">{nowCM.length}</b></dd></div>}</dl></div>
+      {(best || nowCM.length > 0) && <dl>{best && <div><dt>Best Lok Sabha result</dt><dd><b class="year">{best.won}</b> {best.won === 1 ? 'seat' : 'seats'}, <a href={`/elections/general/${best.year}/`}>{geLabel(best.year)}</a></dd></div>}{ls.length > 0 && !ended && <div><dt>Lok Sabha election of 2024</dt><dd><b class="year">{ls.find((x) => x.year === 2024)?.won ?? 0}</b> seats, {pct(ls.find((x) => x.year === 2024)?.share ?? 0)} of votes</dd></div>}{nowCM.length > 0 && <div><dt>Chief Ministers on {fmtDate(TODAY)}</dt><dd><b class="year">{nowCM.length}</b></dd></div>}</dl>}</div>
     </div>
   </header>
   <div class="wrap body">
     <div class="main">
       {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>What the record shows</h2>{nm(p.id)?.note ? <p>{nm(p.id)!.note}</p> : <p>{reach}</p>}<p class="label">This page is put together from election results, lists of office-holders and a register of splits and mergers. A written profile has not been added yet.</p></div>}
-      {d && <section class="ideas"><div><h2>How the party describes itself</h2><p>{d.selfDescribed}</p></div><div><h2>How scholars describe it</h2><p>{d.scholarly}</p></div></section>}
     </div>
     <aside>
       <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}{d && who(d.founders).length > 0 && <div><dt>Founders</dt><dd>{who(d.founders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}{d && who(d.leaders).length > 0 && <div><dt>Leading figures</dt><dd>{who(d.leaders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}<div><dt>Family of parties</dt><dd><a href={`/parties/#${p.family}`}>{FAMILY[p.family ?? 'other']}</a></dd></div></dl>
@@ -75,8 +74,8 @@ const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, vot
 
   {(pm.length > 0 || nowCM.length > 0) && <section class="wrap sec"><h2>{pm.length ? 'Prime Ministers' : 'Chief Ministers in office'}</h2><ul class="ppl">{[...new Map((pm.length ? pm : nowCM).map((t) => [t.person, t])).values()].map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{t.unit ? unit(t.unit).name : (pm.filter((x) => x.person === t.person).map((x) => `${yearOf(x.start)}–${x.end ? yearOf(x.end) : ''}`).join(', '))}</span></span></a></li>)}</ul>{pm.length > 0 && nowCM.length > 0 && <Fragment><h3>Chief Ministers in office</h3><ul class="ppl">{nowCM.map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{unit(t.unit!).name}</span></span></a></li>)}</ul></Fragment>}</section>}
 
-  {st.length > 0 && <section class="wrap sec" id="states"><h2>State assemblies</h2><p class="intro">Best and most recent results in each state where the party has polled at least half a per cent.</p>
-    <div class="tbl-scroll"><table class="data"><caption class="sr">Assembly record by state</caption><thead><tr><th scope="col">State</th><th scope="col" class="r">Elections</th><th scope="col" class="r">Majorities</th><th scope="col">Best result</th><th scope="col">Latest election</th></tr></thead><tbody>{st.map((r) => <tr><th scope="row"><a href={`/states/${r.u}/`}>{unit(r.u).name}</a></th><td class="r">{r.runs}</td><td class="r">{r.majorities || ''}</td><td>{r.best.p[2]} of {r.best.a.seats} seats, <a href={aeHref(r.best.a)}>{aeLabel(r.best.a)}</a></td><td>{r.last.p ? `${r.last.p[2]} of ${r.last.a.seats} seats${r.last.p[4] ? `, ${pct(r.last.p[4])}` : ''}, ` : 'no seats, '}<a href={aeHref(r.last.a)}>{aeLabel(r.last.a)}</a></td></tr>)}</tbody></table></div></section>}
+  {st.length > 0 && <section class="wrap sec" id="states"><h2>State assemblies</h2><p class="intro">{ended ? 'Best and last results in each state where the party polled at least half a per cent.' : 'Best and most recent results in each state where the party has polled at least half a per cent.'}</p>
+    <div class="tbl-scroll"><table class="data"><caption class="sr">Assembly record by state</caption><thead><tr><th scope="col">State</th><th scope="col" class="r">Elections</th><th scope="col" class="r">Majorities</th><th scope="col">Best result</th><th scope="col">{ended ? 'Last contested' : 'Latest election'}</th></tr></thead><tbody>{st.map((r) => { const l = ended ? r.final : r.last; return <tr><th scope="row"><a href={`/states/${r.u}/`}>{unit(r.u).name}</a></th><td class="r">{r.runs}</td><td class="r">{r.majorities || ''}</td><td>{r.best.p[2]} of {r.best.a.seats} seats, <a href={aeHref(r.best.a)}>{aeLabel(r.best.a)}</a></td><td>{l.p ? `${l.p[2]} of ${l.a.seats} seats${l.p[4] ? `, ${pct(l.p[4])}` : ''}, ` : 'no seats, '}<a href={aeHref(l.a)}>{aeLabel(l.a)}</a></td></tr>; })}</tbody></table></div></section>}
   <div class="wrap"><Sources cites={[...new Set(cites)]} further={d?.further} verified={d?.verified ?? VERIFIED} /><Related links={rel} /></div>
 </Base>
 <style>
@@ -94,8 +93,6 @@ const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, vot
   aside { padding-top: 2.2rem; }
   .facts { margin: 0; border-top: 3px double var(--gold); font-size: 1rem; }
   .facts div { padding: .55rem 0; border-bottom: 1px solid var(--rule); }
-  .ideas { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; margin-top: 2.8rem; padding: 1.4rem 0 .4rem; border-block: 1.5px solid var(--rule-strong); }
-  .ideas h2 { font-size: 1.4rem; margin-bottom: .6rem; }
   .sec { padding-top: var(--sec); }
   .intro { max-width: 44rem; margin: .7rem 0 1.3rem; }
   .lin { list-style: none; padding: 0; margin: 1.2rem 0 1.4rem; max-width: 52rem; border-top: 1.5px solid var(--rule-strong); }
@@ -108,5 +105,5 @@ const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, vot
   .ppl a { display: grid; grid-template-columns: 4.2rem 1fr; gap: .9rem; align-items: center; text-decoration: none; color: var(--ink); line-height: 1.25; }
   .ppl b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; display: block; }
   .ppl a:hover b { color: var(--terracotta); }
-  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } aside { padding-top: 0; } .ideas { grid-template-columns: 1fr; } }
+  @media (max-width: 62rem) { .g, .body { grid-template-columns: minmax(0, 1fr); } aside { padding-top: 0; } }
 </style>

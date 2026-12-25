@@ -25,7 +25,7 @@ export function stateRecord(id: string): StateRow[] {
     if (!mine.length) continue;
     const best = mine.reduce((m, x) => (x.p[2] / x.a.seats > m.p[2] / m.a.seats ? x : m));
     const last = line[line.length - 1];
-    out.push({ u: u.id, runs: mine.length, best, last: { a: last, p: last.parties.find((x) => x[0] === id) }, majorities: mine.filter((x) => x.p[2] > x.a.seats / 2).length });
+    out.push({ u: u.id, runs: mine.length, best, last: { a: last, p: last.parties.find((x) => x[0] === id) }, final: mine[mine.length - 1], majorities: mine.filter((x) => x.p[2] > x.a.seats / 2).length });
   }
   return out.sort((a, b) => b.best.p[2] / b.best.a.seats - a.best.p[2] / a.best.a.seats);
 }

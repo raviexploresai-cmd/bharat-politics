@@ -27,7 +27,7 @@ export const collections = {
   parties: defineCollection({
     loader: md('parties'),
     schema: z.object({
-      ...base, founded: day, ended: day.optional(), founders: ids, leaders: ids, headquarters: z.string().optional(), selfDescribed: z.string(), scholarly: z.string(), symbol: z.string().optional(), eci: z.string().optional(), alliances: z.string().optional(),
+      ...base, founded: day, ended: day.optional(), founders: ids, leaders: ids, headquarters: z.string().optional(), symbol: z.string().optional(), eci: z.string().optional(), alliances: z.string().optional(),
       status: z.enum(['national', 'state', 'registered', 'dissolved', 'merged']), family: z.string(),
     }),
   }),
