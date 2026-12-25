@@ -78,7 +78,7 @@ Tab-separated files with a header line. Lists inside a cell are separated by sem
 | File | Columns |
 |---|---|
 | `sources.tsv` | id, kind, title, author, publisher, date, url, accessed, note |
-| `events/*.tsv` | date, title, units, type, text, link, src. Files with "state" in the name hold state events |
+| `events/*.tsv` | date, title, units, type, text, link, src. Files with "state" in the name hold state events. If the place belonged to another State at the time, give both, as in `andhra-pradesh,madras-state`: the event then appears on both timelines and under the Chief Minister of that day |
 | `units.tsv` | id, name, native name, language, kind (`state`, `ut`, `former`), code, region, capital, formed, note, seats, districts, area, population of 2011, languages, high court, earlier units, other names |
 | `presidents-rule.tsv` | unit, start, end, kind, reason |
 | `coalitions.tsv` | unit, start, end, name, parties, note, src |

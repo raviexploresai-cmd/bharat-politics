@@ -110,6 +110,10 @@ export const RULE_KIND: Record<string, string> = {
 /** The assembly election that produced a house, given the year printed in a list of ministries. */
 export const electionFor = (u: string, y: number): AE | undefined => {
   const line = [u, ...unit(u).from];
-  for (const x of line) { const a = assembly.find((e) => e.u === x && (e.year === y || (y === 1952 && e.year === 1951))); if (a) return a; }
+  for (const x of line) {
+    const held = assembly.filter((e) => e.u === x && (e.year === y || (y === 1952 && e.year === 1951)));
+    // Bihar voted twice in 2005; the house of February never met, so a ministry of that year belongs to the second election
+    if (held.length) return held.find((e) => !e.key) ?? held[0];
+  }
   return undefined;
 };

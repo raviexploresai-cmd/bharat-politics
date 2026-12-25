@@ -10,7 +10,7 @@ What to write, collect or check next, most useful first. Each item says what is 
 
 ## 2. People
 
-* **Biographies.** 293 are written. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: 238 Chief Ministers, all of whom held the post for less than five and a half years; 52 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
+* **Biographies.** 531 are written, among them all 417 Chief Ministers. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: the 232 leaders of parties and movements who held none of the offices recorded here, such as Vinoba Bhave, Master Tara Singh, M. N. Roy and S. A. Dange; 51 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
 * **Portraits.** 806 of 1,335 people have a freely licensed photograph.
 * Comptrollers and Auditors General, Union ministers outside the four main ministries, and State ministers.
 * Rajpramukhs and Chief Commissioners of the units that ended by 1956.
@@ -21,7 +21,7 @@ What to write, collect or check next, most useful first. Each item says what is 
 * A page for each district, with when and from what it was formed.
 * Articles for the 18 former units, which have only their data.
 * Lists of the ministers of each State government, and of members of the Assemblies.
-* How the terms of about 115 Chief Ministers ended.
+* Why three terms of Chief Ministers ended: Gopikrishna Vijayvargiya (Madhya Bharat, 1949), Rajkumar Dorendra Singh (Manipur, January 1980) and S. C. Jamir (Nagaland, January 1989). The sources used give no reason.
 
 ## 4. Elections
 

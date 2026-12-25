@@ -37,7 +37,8 @@ One row is one unbroken period in one office. A Chief Minister who wins an elect
 * **Start** is the day of the oath, **end** the day of resignation, dismissal, death or handing over. A minister who carried on until a successor came is counted to that day.
 * **Acting** holders are included and marked.
 * **Party** is the party at the start. Changes during a term are in `data/curated/party-shifts.tsv`.
-* **How a term ended** is written by hand with a source for 168 terms of Chief Ministers. For others the page states only what the tables show, such as an election or a spell of President's Rule that followed.
+* **How a term ended** is written by hand with a source for 272 terms of Chief Ministers. For 130 more it is the recorded reason for the President's Rule that followed. For the rest the page states what the tables show: an election, a new leader of the same party, a death in office or the reorganisation of the State.
+* **Events during a term** are the written events of that State whose date lies inside the term. An event known only by its month or year counts if the whole of it does. Being listed there does not mean that the Chief Minister caused the event.
 * Heads of government of Jammu and Kashmir before 30 March 1965 were called Prime Ministers. They are listed with the Chief Ministers under that title.
 
 Offices covered: President, Vice President, Governor-General, Prime Minister, Deputy Prime Minister, the ministers of finance, home, defence and external affairs, Speaker and Deputy Speaker, Deputy Chairman of the Rajya Sabha, Leaders of the Opposition in both Houses, Chief Justice, Chief Election Commissioner, Attorney General, Governors and Chief Ministers.
@@ -63,7 +64,7 @@ The first check of the data (`npm run validate`) found these errors in the refer
 ## Known gaps
 
 * 42 elections have no polling day.
-* About 115 Chief Ministers' terms have no written reason for their end.
+* Three terms of Chief Ministers have no written reason for their end, because the sources give none: Madhya Bharat in 1949, Manipur in January 1980 and Nagaland in January 1989.
 * The Comptrollers and Auditors General and State ministers are not in the table.
 * The Rajpramukhs and Chief Commissioners of most former units before 1956 are missing.
 * The timelines of Goa, Puducherry, Mizoram, Meghalaya, Ladakh and the Andaman and Nicobar Islands have only four written events each.

@@ -40,10 +40,10 @@ The site covers a great deal, but not everything. It does not claim that every p
 
 | Part | What is there | What is missing |
 |---|---|---|
-| People | Offices, dates, party and sources for all | A written life for most. A free portrait for four in ten |
+| People | Offices, dates, party and sources for all 1,335. A written life for 531, among them every Prime Minister, President and Chief Minister | A written life for the other 804: 472 Governors, 232 leaders of parties and movements, and most Chief Justices, Chief Election Commissioners and Attorneys General. A free portrait for four in ten |
 | Parties | 224 pages | 109 of them have only a short sourced note. About 576 very small parties appear in tables by short name only |
 | State elections | 426 with party totals, 415 seat by seat | Stories of the campaigns. 42 have no polling day |
-| Chief Ministers' terms | Dates, parties and elections for all 609 | A written reason for the end of about 115 |
+| Chief Ministers' terms | Dates, parties, elections, coalitions and how it ended, for all 609 | The reason for the end of three. Events during the term for about two in three, because the timeline has none in those years |
 | States | A written history of each | Districts in detail, ministers, members of the Assemblies |
 | Contemporary pages | 19, checked in December 2026 | They need rereading every three months |
 
@@ -78,7 +78,7 @@ By-elections, local elections, Rajya Sabha elections, lists of legislators, arti
 ## Next task
 
 1. Deploy: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md), about ten minutes for the owner.
-2. Then the first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md): review of contested pages, official sources for the main references, biographies of the remaining Chief Ministers.
+2. Then the first items of [CONTENT_BACKLOG.md](CONTENT_BACKLOG.md): review of contested pages, official sources for the main references, biographies of 232 leaders of parties and movements.
 
 ## Taking up the work again
 

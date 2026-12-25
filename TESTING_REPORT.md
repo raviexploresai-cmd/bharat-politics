@@ -8,13 +8,13 @@ What was tested, how, and what came out. A test that was not run is listed as no
 
 | Check | Command | Result |
 |---|---|---|
-| Build | `npm run build` | Passed: 2,523 pages in about 15 seconds, 6,799 files, 167 MB, no file over 25 MiB |
-| Data and articles | `npm run validate` | Passed: about 7,52,000 checks, no errors, 61 notes on overlaps and gaps that are in the record itself |
-| Automatic tests | `npm test` | 32 of 32 passed |
+| Build | `npm run build` | Passed: 2,523 pages in about 15 seconds, 6,802 files, 169 MB, no file over 25 MiB |
+| Data and articles | `npm run validate` | Passed: about 7,58,000 checks, no errors, 61 notes on overlaps and gaps that are in the record itself |
+| Automatic tests | `npm test` | 33 of 33 passed. The last one, on the pages of Chief Ministers, was added after the full run and passed on its own |
 | In a real browser | `npm run test:browser` | 16 of 16 passed in one run |
-| Accessibility | `npm run a11y` | Passed: 108 page views, no problem found. An earlier run found two kinds of problem, which were corrected |
+| Accessibility | `npm run a11y` | Passed: 110 page views, no problem found. An earlier run found two kinds of problem, which were corrected |
 | Types | `npm run check` | Passed: no errors. Its first run found 13, which were corrected |
-| Links inside the site | `npm run links` | Passed: 1,73,519 links and anchors, none broken |
+| Links inside the site | `npm run links` | Passed: 1,75,354 links and anchors, none broken |
 | Speed and search engines | Lighthouse 13.9.1, phone, slow 4G | Speed 100 on the homepage, a biography, a general election and search; 99 on the atlas and a State. Accessibility and good practice 100 on all six. Search engines 100 on five; the search page scores 66 because it asks not to be listed |
 | Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed: a new copy from GitHub built the same 2,523 pages and 6,799 files in 28 seconds, installation included |
 | Links to other sites | `npm run links:external` | All 872 picture pages on Wikimedia Commons still answer. The addresses of the other sources were **not checked** as a set, because the network where the site was built blocks most of them. Run `npm run links:external` on an ordinary connection |
@@ -28,7 +28,7 @@ What was tested, how, and what came out. A test that was not run is listed as no
 
 **Maps** (`tests/maps.test.mjs`): names on constituency shapes against the positions of 5,693 towns.
 
-**Built pages** (`tests/site.test.mjs`): each page has one main heading, a title and description of its own, a language, a canonical address and structured data; the sitemap lists real pages; no page asks another website for a file.
+**Built pages** (`tests/site.test.mjs`): each page has one main heading, a title and description of its own, a language, a canonical address and structured data; the sitemap lists real pages; no page asks another website for a file; every Chief Minister has a biography, every ended term says how it ended, and events are listed under the term in which they happened.
 
 **Browser** (`tests/browser.spec.mjs`), at 1280 and 390 pixels: every kind of page opens without errors, missing files or sideways scrolling; menu with mouse, keyboard and on a phone; search; atlas; timeline filters; comparison pages; result maps and tables; picture gallery; addresses that keep the chosen filters; pages without JavaScript; the 404 page and redirects.
 

@@ -16,7 +16,7 @@ export const SAMPLE = [
   '/', '/timeline/', '/history/', '/history/emergency/', '/contemporary/', '/contemporary/delimitation/',
   '/elections/general/', '/elections/general/1977/', '/elections/general/2024/', '/elections/states/', '/elections/states/kerala/2026/', '/elections/constituencies/', '/elections/compare/',
   '/states/', '/states/tamil-nadu/', '/states/ladakh/', '/chief-ministers/', '/centre-state/', '/centre-state/presidents-rule/', '/centre-state/governors/',
-  '/prime-ministers/', '/presidents/', '/people/', '/people/indira-gandhi/', '/people/amit-shah/', '/parties/', '/parties/inc/', '/parties/family-tree/',
+  '/prime-ministers/', '/presidents/', '/people/', '/people/indira-gandhi/', '/people/nitish-kumar/', '/people/amit-shah/', '/parties/', '/parties/inc/', '/parties/family-tree/',
   '/constitution/', '/constitution/amendments/', '/constitution/fundamental-rights/', '/parliament/', '/parliament/officers/', '/judiciary/', '/judiciary/cases/kesavananda-bharati/',
   '/policies/', '/policies/gst/', '/movements/', '/movements/naxalism/', '/ideologies/', '/ideologies/socialism/', '/archive/', '/archive/documents/simla-agreement/',
   '/atlas/', '/data/', '/data/tenures/', '/data/compare/', '/data/parties/', '/data/governments/', '/about/', '/about/licences/', '/about/coverage/', '/search/?q=emergency', '/404.html',
