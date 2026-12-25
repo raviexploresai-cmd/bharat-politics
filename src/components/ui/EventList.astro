@@ -3,7 +3,7 @@
 import type { Ev } from '@/lib/events';
 import { TYPE_LABEL } from '@/lib/events';
 import { registry } from '@/lib/links';
-import { source } from '@/lib/sources';
+import SourceLinks from './SourceLinks.astro';
 import { fmtDate } from '@/lib/format';
 interface Props { events: Ev[]; toggle?: boolean }
 const { events, toggle = events.some((e) => e.auto) && events.some((e) => !e.auto) } = Astro.props;
@@ -22,7 +22,7 @@ const day = (d: string) => (d.length > 4 ? fmtDate(d).replace(/ \d{4}$/, '') : '
           {list.map((e) => { const h = href(e); return (
             <li class:list={[{ auto: e.auto }]} id={e.auto ? undefined : e.id}>
               <p class="d label">{day(e.date)}</p>
-              <div><p class="t">{h ? <a href={h}>{e.title}</a> : e.title}</p>{e.text && <p class="x">{e.text}{e.cites?.map((c, i, all) => <a class="s label" href={source(c).url} title={`Source: ${source(c).title}, ${source(c).publisher ?? ''}`}>Source{all.length > 1 ? ` ${i + 1}` : ''}</a>)}</p>}</div>
+              <div><p class="t">{h ? <a href={h}>{e.title}</a> : e.title}</p>{e.text && <p class="x">{e.text}<SourceLinks cites={e.cites} /></p>}</div>
               <span class="ty label">{TYPE_LABEL[e.type]}</span>
             </li>); })}
         </ul>
@@ -44,7 +44,6 @@ const day = (d: string) => (d.length > 4 ? fmtDate(d).replace(/ \d{4}$/, '') : '
   .t a { color: var(--ink); text-decoration-color: var(--rule-strong); }
   .t a:hover { color: var(--terracotta); }
   .x { color: var(--ink-2); max-width: 40rem; line-height: 1.5; }
-  .s { margin-left: .5rem; color: var(--ink-3); font-weight: 500; }
   .ty { text-align: right; padding-top: .32rem; }
   .auto .t { font-family: var(--sans); font-size: 1.0625rem; }
   .auto .x { font-size: 1rem; }

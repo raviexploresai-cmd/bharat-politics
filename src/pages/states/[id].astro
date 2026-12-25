@@ -12,6 +12,7 @@ import Income from '@/components/charts/Income.astro';
 import economy from '@/data/state-economy.json';
 import EventList from '@/components/ui/EventList.astro';
 import Sources from '@/components/ui/Sources.astro';
+import SourceLinks from '@/components/ui/SourceLinks.astro';
 import Related from '@/components/ui/Related.astro';
 import { units, terms, holder, person, party, rulesIn, electionsIn, VERIFIED, TODAY, officeName, ruleName, electionFor } from '@/lib/data';
 import { lineage, successors, rowsOf, lokSabhaIn, strip, chiefAfter, coalitionOf, departure, partiesIn } from '@/lib/states';
@@ -138,7 +139,7 @@ const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', '
               <p class="m">{r.t.party?.map((p, i) => <><PartyTag id={p} />{i > 0 && r.t.shift && <span class="sh">from {fmtDate(r.t.shift[i - 1][0])}</span>}</>)}<span>{span(r.t)}</span>{(r.t.asm?.length ?? 0) > 0 && <span>elected {r.t.asm!.map((y, i) => { const a = electionFor(u.id, y); return <Fragment>{i > 0 && ', '}{a ? <a href={aeHref(a)}>{y}</a> : y}</Fragment>; })}</span>}{r.t.acting && <span>caretaker or acting</span>}{officeName(r.t) !== 'Chief Minister' && <span>as {officeName(r.t)}</span>}</p>
               {r.t.note && <p class="n">{r.t.note}</p>}
               {coalitionOf(r.t).map((c) => c.parties.length > 1 && <p class="n">{c.name}: {c.parties.map((p) => party(p).abbr || party(p).name).join(', ')}.</p>)}
-              {r.t.exit ? <p class="n x">{r.t.exit}</p> : (() => { const d = departure(r.t); return d && <p class="n x">{d.how}{d.next && <> Followed by <a href={`#t-${d.next.start}`}>{person(d.next.person).name}</a>.</>}</p>; })()}
+              {(() => { const d = departure(r.t); return d && <p class="n x">{d.how}{d.next && <> Followed by <a href={`#t-${d.next.start}`}>{person(d.next.person).name}</a>.</>}<SourceLinks cites={d.cites} /></p>; })()}
             </div>
           </li>
         ))}

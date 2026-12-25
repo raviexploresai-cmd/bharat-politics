@@ -171,3 +171,9 @@ FIX.update({(GV, 'himachal-pradesh', 'surendra-nath', '1993-01-30'): dict(end='1
 ADD += [dict(office=GV, unit='himachal-pradesh', title=G, name='Surendra Nath', start='1993-11-27', end='1994-07-09', acting=True)]
 # The list of external affairs ministers repeats his next post, defence, as a row of its own.
 FIX.update({('external-affairs', None, 'shankarrao-chavan', '1984-07-19'): None})
+# Three Chief Ministers' tables run on to the day the Assembly was dissolved; central rule had begun earlier.
+# Pondicherry: orders of 12 January and 4 March 1991, listed among the papers laid before the Lok Sabha on 9 August 1991.
+FIX.update({
+ (CM, 'west-bengal', 'ajoy-mukherjee', '1969-02-25'): dict(end='1970-03-19'), (CM, 'punjab', 'surjit-singh-barnala', '1985-09-29'): dict(end='1987-05-11'),
+ (CM, 'puducherry', 'm-d-r-ramachandran', '1990-03-08'): dict(end='1991-01-12'),
+})

@@ -1,0 +1,10 @@
+---
+/** Small "Source" links placed after a sentence that is stated outside an article. */
+import { source } from '@/lib/sources';
+interface Props { cites?: string[] }
+const list = (Astro.props.cites ?? []).map(source);
+---
+{list.map((s, i) => <a class="srcl label" href={s.url} title={`Source: ${s.title}${s.publisher ? `, ${s.publisher}` : ''}`}>Source{list.length > 1 ? ` ${i + 1}` : ''}</a>)}
+<style>
+  .srcl { margin-left: .5rem; color: var(--ink-3); font-weight: 500; white-space: nowrap; }
+</style>

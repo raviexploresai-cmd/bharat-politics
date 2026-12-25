@@ -38,19 +38,20 @@ export const coalitionOf = (t: Term) => coalitionsIn(t.unit!).filter((c) => c.st
 
 const pollDays = aeDates as unknown as Record<string, [string]>;
 const gap = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
-export interface Departure { how: string; next?: Term }
-/** How a term ended, worked out from the terms, elections and spells of central rule around it. */
+export interface Departure { how: string; next?: Term; /** Sources of a written explanation. */ cites?: string[] }
+/** How a term ended: the written explanation if there is one, otherwise worked out from the terms, elections and spells of central rule around it. */
 export function departure(t: Term): Departure | undefined {
-  if (!t.end || t.end.length < 10) return undefined;
-  const u = unit(t.unit!), next = terms('chief-minister', u.id).filter((x) => x.start >= t.end! && x !== t).sort((a, b) => a.start.localeCompare(b.start))[0];
-  const rule = rulesIn(u.id).find((r) => Math.abs(gap(t.end!, r.start)) <= 12 && (!next || r.start <= next.start));
+  if (!t.end || t.end.length < 10) return t.exit ? { how: t.exit, cites: t.cites } : undefined;
+  const u = unit(t.unit!), after = terms('chief-minister', u.id).filter((x) => x.start >= t.end! && x !== t).sort((a, b) => a.start.localeCompare(b.start))[0];
+  const rule = rulesIn(u.id).find((r) => Math.abs(gap(t.end!, r.start)) <= 12 && (!after || r.start <= after.start));
+  const next = after && !rule && after.person !== t.person && gap(t.end, after.start) <= 45 ? after : undefined;
+  if (t.exit) return { how: rule ? `${t.exit} Central rule followed on ${fmtDate(rule.start)}.` : t.exit, next: next && !t.exit.includes(person(next.person).name) ? next : undefined, cites: t.cites };
   const died = person(t.person).died;
   const p = (x: Term) => (x.party ?? []).at(-1), mine = p(t), theirs = next && p({ ...next, party: next.party?.slice(0, 1) });
   if (died && died.length === 10 && Math.abs(gap(t.end, died)) <= 1) return { how: 'Died in office.', next };
   if (u.ended && Math.abs(gap(t.end, u.ended)) <= 3) return { how: 'The term ended when the state was reorganised.' };
   if (rule) return { how: `Central rule followed on ${fmtDate(rule.start)}.` };
-  if (!next || gap(t.end, next.start) > 45) return undefined;
-  if (next.person === t.person) return undefined;
+  if (!next) return undefined;
   // an election explains the change only if the new ministry followed the vote within ten weeks
   const poll = electionsIn(u.id).find((e) => { const d = pollDays[`${u.id}-${aeKey(e)}`]?.[0]; return d ? d > t.start && gap(d, next.start) >= 0 && gap(d, next.start) <= 70 : false; });
   const undated = electionsIn(u.id).some((e) => !pollDays[`${u.id}-${aeKey(e)}`] && e.year === Number(next.start.slice(0, 4)));

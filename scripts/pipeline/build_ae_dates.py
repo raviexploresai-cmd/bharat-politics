@@ -3,6 +3,10 @@
     build_ae_dates.py <wiki.duckdb>  ->  src/data/elections/assembly-dates.json   {"bihar-2020": ["2020-11-07", "28 October – 7 November 2020", "2020 Bihar Legislative Assembly election"]}
 
 The date kept is the last day of polling. Elections without a dated article are left out and shown by year only.
+Two corrections are applied. data/curated/assembly-dates-fix.tsv replaces dates that the articles give with day and month
+exchanged, and keeps the main polling day where a few seats voted later. The first state elections were held with the
+general election that ended on 21 February 1952; many articles give a day in March 1952, which cannot be a polling day,
+so those elections get the closing day of the general election.
 """
 import duckdb, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -56,5 +60,12 @@ for a in A:
         if got: break
     if got: out[k] = got
     else: none.append(k)
+    if a['year'] == 1951 and a['u'] != 'jammu-and-kashmir' and (not got or got[0] > '1952-02-10'):
+        out[k] = ['1952-02-21', 'with the first general election, 25 October 1951 – 21 February 1952', '1951–52 Indian general election']
+fixes = [r.rstrip('\n').split('\t') for r in open(ROOT + '/data/curated/assembly-dates-fix.tsv', encoding='utf8')][1:]
+for k, day, text, why in fixes:
+    assert k in {key(a) for a in A} and why, k
+    out[k] = [day, text, (out.get(k) or [0, 0, ''])[2]]
+none = [key(a) for a in A if key(a) not in out]
 json.dump(out, open(ROOT + '/src/data/elections/assembly-dates.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 print(len(out), 'dated;', len(none), 'without a date:', none); print('other years found:', odd[:12])

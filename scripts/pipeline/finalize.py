@@ -32,11 +32,12 @@ people.sort(key=lambda o: o['id'])
 json.dump(people, open(D + 'people.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 notes = load(C + 'term-notes.json', {}) or {}
+KNOWN = {l.split('\t')[0] for l in open(C + 'sources.tsv', encoding='utf-8')}
 for f in sorted(glob.glob(C + 'term-notes/*.tsv')):
     for line in open(f, encoding='utf-8'):
         if line.strip() and not line.startswith(('#', 'unit-or-office')):
-            u, per, st, ex, tx = (line.rstrip('\n').split('\t') + [''] * 5)[:5]
-            notes[f'{u}|{per}|{st}'] = dict(exit=ex, note=tx)
+            u, per, st, ex, tx, src = (line.rstrip('\n').split('\t') + [''] * 6)[:6]
+            notes[f'{u}|{per}|{st}'] = dict(exit=ex, note=tx, cites=[x if x in KNOWN else 'w:' + x for x in (y.strip() for y in src.split(';')) if x])
 shifts = {}
 for line in open(C + 'party-shifts.tsv', encoding='utf-8'):
     if line.strip() and not line.startswith(('#', 'unit\t')):

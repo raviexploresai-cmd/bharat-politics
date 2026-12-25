@@ -46,7 +46,7 @@ const rel = await resolve(['centre-state/governors', 'centre-state/sarkaria-comm
       <ListFilter target="#pr" label="Find a state, year or word" placeholder="Punjab, 1977, defections …" groups={Object.entries(RULE_KIND)} groupLabel="Reason" noun={['spell', 'spells']} />
       <div class="tbl-scroll"><table class="data" id="pr"><caption class="sr">All spells of central rule</caption><thead><tr><th scope="col">State</th><th scope="col">Began</th><th scope="col">Ended</th><th scope="col" class="r">Length</th><th scope="col">Reason</th></tr></thead>
         <tbody>{line.map((r) => <tr id={r.id} data-g={r.kind} data-f={`${unit(r.unit).name} ${nameOn(r.unit, r.start)} ${r.start} ${fmtDate(r.start)} ${ruleName(r)} ${RULE_KIND[r.kind]} ${r.reason}`}><th scope="row"><a href={`/states/${r.unit}/`}>{unit(r.unit).name}</a><span class="label">{ruleName(r)}</span></th><td class="nw">{fmtDate(r.start)}</td><td class="nw">{r.end ? fmtDate(r.end) : 'in force'}</td><td class="r nw">{ex(r)}</td><td class="why"><b>{RULE_KIND[r.kind]}.</b> {r.reason}</td></tr>)}</tbody></table></div></section>
-    <Sources cites={["w:President's rule", 'w:S. R. Bommai v. Union of India', 'w:Forty-fourth Amendment of the Constitution of India']} verified={VERIFIED} /><Related links={rel} />
+    <Sources cites={["w:President's rule", 'w:S. R. Bommai v. Union of India', 'w:Forty-fourth Amendment of the Constitution of India', 'ik-birinder-singh-1968', 'ls-pondicherry-1991']} verified={VERIFIED} extra="The dates for Haryana in 1967 and Puducherry in 1991 follow a court judgment and papers of Parliament. Sikkim's first spell is dated to 1979, when its ministry left office and a new Assembly was elected; some lists print 1978." /><Related links={rel} />
   </div>
 </Base>
 <style>

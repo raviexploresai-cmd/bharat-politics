@@ -21,6 +21,7 @@ export interface Person { id: string; name: string; born?: string; birthPlace?: 
   /** One line on why a person without a tabulated office is here. */ known?: string }
 export interface Term {
   office: string; unit?: string; person: string; title?: string; start: string; end?: string; party?: string[]; asm?: number[]; con?: string[]; home?: string; by?: string; acting?: boolean; exit?: string; note?: string;
+  /** Sources of `exit` and `note`. */ cites?: string[];
   /** Changes of party during the term: [date, party]. */ shift?: [string, string][];
 }
 export interface Rule { id: string; unit: string; start: string; end: string; days: number; kind: string; reason: string }

@@ -117,11 +117,11 @@
 "reason": "The Thambou Singh ministry fell within weeks and neither side held a clear majority. (Union Territory.)"
 },
 {
-"id": "pr-haryana-1967-11-02",
+"id": "pr-haryana-1967-11-21",
 "unit": "haryana",
-"start": "1967-11-02",
+"start": "1967-11-21",
 "end": "1968-05-21",
-"days": 201,
+"days": 182,
 "kind": "defections",
 "reason": "The Rao Birender Singh ministry was dismissed after repeated defections, the period that gave Indian politics the phrase \"Aaya Ram, Gaya Ram\"."
 },
@@ -513,15 +513,6 @@
 "reason": "The Devaraj Urs ministry was dismissed on the Governor's report that it had lost its majority after a split in Congress; Urs returned to office after the election."
 },
 {
-"id": "pr-sikkim-1978-08-18",
-"unit": "sikkim",
-"start": "1978-08-18",
-"end": "1979-10-17",
-"days": 425,
-"kind": "majority",
-"reason": "The Kazi Lhendup Dorjee ministry lost its majority."
-},
-{
 "id": "pr-mizoram-1978-11-11",
 "unit": "mizoram",
 "start": "1978-11-11",
@@ -547,6 +538,15 @@
 "days": 264,
 "kind": "majority",
 "reason": "The Shashikala Kakodkar ministry fell after a split in the ruling Maharashtrawadi Gomantak Party. (Union Territory.)"
+},
+{
+"id": "pr-sikkim-1979-08-18",
+"unit": "sikkim",
+"start": "1979-08-18",
+"end": "1979-10-17",
+"days": 60,
+"kind": "majority",
+"reason": "The Kazi Lhendup Dorjee ministry lost its majority."
 },
 {
 "id": "pr-arunachal-pradesh-1979-11-03",
@@ -834,7 +834,7 @@
 "end": "1991-07-04",
 "days": 173,
 "kind": "majority",
-"reason": "The DMK-led ministry lost its majority. (Union Territory.)"
+"reason": "The DMK-led ministry lost its majority. The Assembly was dissolved on 4 March 1991. (Union Territory.)"
 },
 {
 "id": "pr-tamil-nadu-1991-01-30",
