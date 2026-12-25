@@ -1,5 +1,8 @@
 ---
 import '@/styles/global.css';
+import condensed from '@fontsource-variable/anek-latin/files/anek-latin-latin-standard-normal.woff2?url';
+import serif from '@fontsource-variable/eczar/files/eczar-latin-wght-normal.woff2?url';
+import sans from '@fontsource/mukta/files/mukta-latin-400-normal.woff2?url';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
 import { kindOf } from '@/lib/kinds';
@@ -34,6 +37,7 @@ const ld = [
     <meta property="og:locale" content="en_IN" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0e1230" />
+    {[condensed, serif, sans].map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {ld.map((j) => <script is:inline type="application/ld+json" set:html={JSON.stringify(j).replace(/</g, '\\u003c')} />)}

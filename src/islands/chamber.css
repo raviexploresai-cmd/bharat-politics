@@ -1,7 +1,7 @@
 .chamber .stage svg { width: 100%; height: auto; display: block; overflow: visible; }
 .chamber circle { transition: fill .5s ease, transform .5s ease, opacity .2s; }
 .chamber .yr { font-family: var(--cond); font-stretch: 76%; font-weight: 700; font-size: 29px; fill: currentColor; letter-spacing: -.02em; }
-.chamber .sub { font-family: var(--cond); font-weight: 500; font-size: 6.6px; fill: currentColor; opacity: .8; }
+.chamber .sub { font-family: var(--cond); font-weight: 500; font-size: 6.1px; fill: currentColor; opacity: .8; }
 .chamber .ctl { display: flex; align-items: flex-start; gap: .9rem; margin-top: 1rem; }
 .chamber .ctl > button { flex: none; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 0; background: var(--gold-light); color: var(--midnight); cursor: pointer; display: grid; place-items: center; }
 .chamber .ctl > button svg { width: 1.1rem; fill: currentColor; }

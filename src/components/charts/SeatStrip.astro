@@ -1,17 +1,18 @@
 ---
 /** One horizontal bar split by seats, with labels for the parts wide enough to hold them. */
+import { inkOn } from '@/lib/format';
 interface Props { groups: { id: string; abbr: string; name: string; color: string; seats: number }[]; total: number; label?: boolean; height?: string }
 const { groups, total, label = true, height = '1.55rem' } = Astro.props;
-const lum = (h: string) => { const n = parseInt(h.slice(1), 16); const f = (v: number) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f((n >> 16) & 255) + 0.7152 * f((n >> 8) & 255) + 0.0722 * f(n & 255); };
 ---
 <div class="strip" role="img" aria-label={groups.map((g) => `${g.name} ${g.seats}`).join(', ')} style={`--h:${height}`}>
-  {groups.map((g) => <span style={`flex:${g.seats} 0 0;background:${g.color};color:${lum(g.color) > 0.36 ? '#1b1c2b' : '#fff'}`} title={`${g.name}: ${g.seats}`}>{label && g.seats / total > 0.075 && <b>{g.abbr} <i>{g.seats}</i></b>}</span>)}
+  {groups.map((g) => <span style={`flex:${g.seats} 0 0;background:${g.color};color:${inkOn(g.color)}`} title={`${g.name}: ${g.seats}`}>{label && g.seats / total > 0.075 && <b>{g.abbr} <i>{g.seats}</i></b>}</span>)}
 </div>
 <style>
   .strip { display: flex; gap: 2px; height: var(--h); position: relative; }
   .strip::after { content: ''; position: absolute; left: 50%; top: -4px; bottom: -4px; border-left: 1.5px dashed var(--ink); opacity: .55; }
-  span { display: flex; align-items: center; min-width: 0; overflow: hidden; }
+  span { display: flex; align-items: center; min-width: 0; overflow: hidden; container-type: inline-size; }
   span:first-child { border-radius: 3px 0 0 3px; } span:last-child { border-radius: 0 3px 3px 0; }
   b { font-family: var(--cond); font-stretch: 85%; font-weight: 600; font-size: .9rem; line-height: 1; white-space: nowrap; padding: .12rem .45rem 0; overflow: hidden; }
-  i { font-style: normal; font-variant-numeric: lining-nums; opacity: .92; margin-left: .15em; }
+  i { font-style: normal; font-variant-numeric: lining-nums; margin-left: .15em; }
+  @container (max-width: 3.6rem) { b { display: none; } }
 </style>

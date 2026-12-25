@@ -9,6 +9,16 @@ export function fmtDate(s?: string | null, short = false): string {
   return d ? `${d} ${mon} ${y}` : `${mon} ${y}`;
 }
 
+/** WCAG relative luminance of a #rrggbb colour, from 0 (black) to 1 (white). */
+export function luminance(hex: string): number {
+  const n = parseInt(hex.slice(1, 7), 16);
+  const f = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+  return 0.2126 * f((n >> 16) & 255) + 0.7152 * f((n >> 8) & 255) + 0.0722 * f(n & 255);
+}
+
+/** White or near-black text, whichever can be read on the colour: the contrast is never below 4.5 to 1. */
+export const inkOn = (hex: string) => (1.05 / (luminance(hex) + 0.05) >= 4.5 ? '#fff' : '#050508');
+
 export const yearOf = (s: string) => Number(s.slice(0, 4));
 
 /** Decimal year, for placing a date on an axis. */

@@ -20,7 +20,7 @@ const hungs = assembly.filter((a) => leader(a)[2] < majority(a.seats)).length;
     <section class="sec first">
       <h2>Every assembly election since 1951</h2>
       <p class="intro">Each block is one election, coloured by the party that won most seats. A block with a notch had no single-party majority. Choose a block to open its results.</p>
-      <div class="grid" tabindex="0" role="group" aria-label="Elections by state and year, scrolls sideways on small screens"><div class="in">
+      <div class="grid" data-chart tabindex="0" role="group" aria-label="Elections by state and year, scrolls sideways on small screens"><div class="in">
         <div class="ax" aria-hidden="true">{ticks.map((t) => <span style={`left:${x(t)}%`}>{t}</span>)}</div>
         {rows.map(({ u, list }, i) => (
           <>
@@ -31,6 +31,7 @@ const hungs = assembly.filter((a) => leader(a)[2] < majority(a.seats)).length;
         ))}
       </div></div>
       <ul class="leg">{top.map(([id]) => <li><i class="swatch" style={`--c:${party(id).color}`}></i>{party(id).name}</li>)}</ul>
+      <details class="lst"><summary>Show as a list</summary><dl>{rows.map(({ u, list }) => <div><dt>{u.name}</dt><dd>{list.map((a) => <a href={aeHref(a)}>{aeLabel(a)}</a>)}</dd></div>)}</dl></details>
     </section>
     <section class="two">
       <div><h2>Most recent</h2><ul class="rc">{recent.map((a) => { const l = leader(a); return <li><a href={aeHref(a)}>{units.find((u) => u.id === a.u)!.name}, {aeLabel(a)}</a><span><i class="swatch" style={`--c:${party(l[0]).color}`}></i>{party(l[0]).abbr || party(l[0]).name} {l[2]} of {a.seats}</span></li>; })}</ul></div>
@@ -45,6 +46,7 @@ const hungs = assembly.filter((a) => leader(a)[2] < majority(a.seats)).length;
   </div>
 </Base>
 <style>
+  .lst { margin-top: 1.4rem; } .lst summary { font-weight: 600; cursor: pointer; } .lst dl { margin: 1rem 0 0; columns: 22rem; column-gap: 3rem; } .lst div { break-inside: avoid; padding: .5rem 0 .6rem; border-top: 1px solid var(--rule); } .lst dt { font-weight: 600; } .lst dd { margin: 0; display: flex; flex-wrap: wrap; gap: 0 .9rem; } .lst dd a { padding-block: .22rem; font-variant-numeric: lining-nums; }
   .sec { padding-top: var(--sec); }
   .first { padding-top: 2.4rem; }
   .intro { max-width: 44rem; margin: .7rem 0 1.4rem; }

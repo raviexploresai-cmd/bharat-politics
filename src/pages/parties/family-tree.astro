@@ -31,7 +31,7 @@ const cls: Record<string, string> = { split: 's', merger: 'm', rename: 's', succ
   <div class="wrap">
     <p class="intro">Each bar runs from the year a party was founded to the year it ended. A solid line down or up from a bar is a split. A dashed line with a dot is a merger. Select a name to open the party’s page.</p>
     <div class="sc" tabindex="0" role="group" aria-label="Family tree, scrolls sideways">
-      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Chart of party splits and mergers. The same events are listed below.">
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Chart of party splits and mergers. The same events are listed below.">
         {[1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((d) => <g><line x1={x(d)} x2={x(d)} y1="20" y2={H} class="gr" /><text x={x(d)} y="13" class="ax">{d}</text></g>)}
         {links.map((l) => <g class={cls[l.type]}><title>{l.text}</title><line x1={l.x} x2={l.x} y1={y(l.a)} y2={y(l.b)} />{l.type === 'merger' && <circle cx={l.x} cy={y(l.b)} r="3.6" />}</g>)}
         {order.map((id) => { const p = by.get(id)!; const S = spans(p); return <g>{S.map(([a, b]) => <rect x={x(a)} width={Math.max(5, x(b ?? 2026.9) - x(a))} y={y(id) - 6} height="12" fill={p.color} rx="1.5"><title>{`${p.name}, ${a}${b ? ` to ${b}` : ' to the present'}`}</title></rect>)}{(() => { const [a, b] = S[S.length - 1]; const wide = x(b ?? 2027) - x(a); const lx = b ? x(b) + 6 : x(2027) + 6; return p.page ? <a href={`/parties/${id}/`}><text x={lx} y={y(id) + 4.6} class="nm">{p.abbr || p.name}<title>{p.name}</title></text></a> : <text x={lx} y={y(id) + 4.6} class="nm off">{p.name.replace(/ \(.*/, '')}</text>; })()}</g>; })}

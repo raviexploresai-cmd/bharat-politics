@@ -10,7 +10,7 @@ const rows = TURNING.map(([y, id]) => { const e = all.get(id); if (!e) throw new
   <p class="more"><a href="/history/">All {all.size} history pages</a></p>
 </section>
 <style>
-  .tp { padding-top: var(--sec); } ol { list-style: none; margin: 2rem 0 0; padding: 0; columns: 2; column-gap: 5rem; } li { break-inside: avoid; padding-bottom: 2.1rem; } a { display: block; color: var(--ink); text-decoration: none; } .year { display: block; font-size: clamp(4.2rem, 8.5vw, 7.6rem); line-height: .78; color: var(--parchment-deep); -webkit-text-stroke: 1.5px var(--maroon); paint-order: stroke fill; letter-spacing: .01em; }
+  .tp { padding-top: var(--sec); } ol { list-style: none; margin: 2rem 0 0; padding: 0; columns: 2; column-gap: 5rem; } li { break-inside: avoid; padding-bottom: 2.1rem; } a { display: block; color: var(--ink); text-decoration: none; } .year { display: block; font-size: clamp(4.2rem, 8.5vw, 7.6rem); line-height: .78; color: var(--bronze); -webkit-text-stroke: 1.5px var(--maroon); paint-order: stroke fill; letter-spacing: .01em; }
   b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.7rem; line-height: 1.15; margin-top: .9rem; } .s { display: block; color: var(--ink-2); max-width: 33rem; margin-top: .3rem; line-height: 1.5; } a:hover b { color: var(--terracotta); text-decoration: underline; text-decoration-thickness: 1px; } a:hover .year { color: var(--gold-light); } .more { margin: 0; font-weight: 600; } li:nth-child(6) { margin-top: 0; }
   @media (max-width: 48rem) { ol { columns: 1; } }
 </style>

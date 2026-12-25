@@ -1,9 +1,10 @@
 ---
 /**
  * Spans of time on a shared axis: who held an office, coloured by party, with President's Rule hatched.
- * Bars are links when they carry an href. Every page that uses this also prints the same facts as a table.
+ * Bars are links when they carry an href. Every page that uses this also prints the same facts as a table or list,
+ * so the bars are left out of the tab order: some are only a few days wide.
  */
-import { decYear, fmtDate } from '@/lib/format';
+import { decYear, fmtDate, inkOn } from '@/lib/format';
 import { TODAY } from '@/lib/data';
 export interface Bar { start: string; end?: string; color?: string; hatch?: boolean; title: string; text?: string; href?: string }
 interface Props { rows: { label?: string; href?: string; bars: Bar[] }[]; from?: number; to?: number; every?: number; height?: string; labels?: string; min?: number; ticks?: boolean; tall?: boolean }
@@ -11,10 +12,9 @@ const { rows, from = 1947, to = 2027, every = 10, height = '1.9rem', labels = '9
 const x = (d: string) => Math.min(100, Math.max(0, (100 * (decYear(d) - from)) / (to - from)));
 const marks: number[] = [];
 for (let y = Math.ceil(from / every) * every; y <= to; y += every) marks.push(y);
-const lum = (h: string) => { const n = parseInt(h.slice(1, 7), 16); return (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
 const hasLabels = rows.some((r) => r.label);
 ---
-<div class:list={['rb', { labelled: hasLabels, tall }]} style={`--h:${height};--lab:${hasLabels ? labels : '0px'}`}>
+<div data-chart class:list={['rb', { labelled: hasLabels, tall }]} style={`--h:${height};--lab:${hasLabels ? labels : '0px'}`}>
   <div class="scroll" tabindex="0" role="group" aria-label="Timeline, scrolls sideways on small screens">
     <div class="in">
       {ticks && <div class="ax" aria-hidden="true">{marks.map((m) => <span style={`left:${(100 * (m - from)) / (to - from)}%`}>{m}</span>)}</div>}
@@ -26,7 +26,7 @@ const hasLabels = rows.some((r) => r.label);
             {r.bars.map((b) => {
               const l = x(b.start), w = Math.max(0.12, x(b.end ?? TODAY) - l);
               const T = b.href ? 'a' : 'span';
-              return <T href={b.href} class:list={['bar', { hatch: b.hatch }]} style={`left:${l.toFixed(3)}%;width:${w.toFixed(3)}%;${b.hatch ? '' : `background:${b.color ?? '#7b7a86'};color:${lum(b.color ?? '#7b7a86') > 0.66 ? '#1b1c2b' : '#fff'}`}`} title={`${b.title}, ${fmtDate(b.start)} to ${b.end ? fmtDate(b.end) : 'present'}`} aria-label={`${b.title}, ${fmtDate(b.start)} to ${b.end ? fmtDate(b.end) : 'present'}`}>{b.text && w > min && <b>{b.text}</b>}</T>;
+              return <T href={b.href} tabindex={b.href ? -1 : undefined} role={b.href ? undefined : 'img'} class:list={['bar', { hatch: b.hatch }]} style={`left:${l.toFixed(3)}%;width:${w.toFixed(3)}%;${b.hatch ? '' : `background:${b.color ?? '#7b7a86'};color:${inkOn(b.color ?? '#7b7a86')}`}`} title={`${b.title}, ${fmtDate(b.start)} to ${b.end ? fmtDate(b.end) : 'present'}`} aria-label={`${b.title}, ${fmtDate(b.start)} to ${b.end ? fmtDate(b.end) : 'present'}`}>{b.text && w > min && <b>{b.text}</b>}</T>;
             })}
           </div>
         </div>

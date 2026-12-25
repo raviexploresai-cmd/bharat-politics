@@ -1,6 +1,6 @@
 ---
 import { general, party } from '@/lib/data';
-import { geLabel } from '@/lib/format';
+import { geLabel, inkOn } from '@/lib/format';
 const C = ['inc', 'inc-i'], S = ['bjp', 'bjs'];
 const sum = (g: (typeof general)[number], ids: string[]) => g.parties.filter((p) => ids.includes(p[0])).reduce((a, p) => a + p[2], 0);
 const rows = general.map((g) => { const c = sum(g, C), s = sum(g, S); return { y: g.year, n: g.seats, c, s, o: g.seats - c - s, k: g.parties.filter((p) => p[2] > 0 && p[0] !== 'ind').length }; });
@@ -11,19 +11,19 @@ const CARDS = [['inc', 'The party of the freedom movement governed alone for mos
   <div class="wrap">
     <div class="top"><h2>From one dominant party to many, and back towards one</h2><p>Share of Lok Sabha seats at each general election. The middle band is every other party and independents.</p></div>
     <div class="scroll" tabindex="0" role="group" aria-label="Chart of seat shares, scrolls sideways on small screens"><div class="ch">
-      {rows.map((r) => <a href={`/elections/general/${r.y}/`} aria-label={`${geLabel(r.y)}: Congress ${r.c}, BJP or Jana Sangh ${r.s}, others ${r.o} of ${r.n} seats`}>
-        <span class="bar"><i class="s" style={`height:${pc(r.s, r.n)}%`}>{pc(r.s, r.n) > 6 && r.s}</i><i class="o" style={`height:${pc(r.o, r.n)}%`}>{r.o}</i><i class="c" style={`height:${pc(r.c, r.n)}%`}>{pc(r.c, r.n) > 6 && r.c}</i></span>
-        <b>{geLabel(r.y)}</b></a>)}
+      {rows.map((r) => <a href={`/elections/general/${r.y}/`}>
+        <span class="bar" aria-hidden="true"><i class="s" style={`height:${pc(r.s, r.n)}%`}>{pc(r.s, r.n) > 6 && r.s}</i><i class="o" style={`height:${pc(r.o, r.n)}%`}>{r.o}</i><i class="c" style={`height:${pc(r.c, r.n)}%`}>{pc(r.c, r.n) > 6 && r.c}</i></span>
+        <b>{geLabel(r.y)}</b><span class="sr">: Congress {r.c}, BJP or Jana Sangh {r.s}, others {r.o} of {r.n} seats</span></a>)}
     </div></div>
     <ul class="leg"><li><i style={`background:${party('bjp').color}`}></i>BJP (Jana Sangh until 1971)</li><li><i class="o"></i>All others</li><li><i style={`background:${party('inc').color}`}></i>Congress</li><li class="nt">Numbers are seats won. The Jana Sangh was part of the Janata Party in 1977 and 1980.</li></ul>
     <ul class="cards">{CARDS.map(([id, t]) => <li><a href={`/parties/${id}/`}><i style={`background:${party(id).color}`}></i><b>{party(id).name}</b><span>{t}</span></a></li>)}</ul>
     <p class="more"><a class="btn" href="/parties/">All parties</a> <a class="btn ghost" href="/parties/family-tree/">Splits and mergers</a> <a class="btn ghost" href="/data/parties/">Compare their results</a></p>
   </div>
 </section>
-<style define:vars={{ inc: party('inc').color, bjp: party('bjp').color }}>
+<style define:vars={{ inc: party('inc').color, bjp: party('bjp').color, onInc: inkOn(party('inc').color), onBjp: inkOn(party('bjp').color) }}>
   .pa { background: var(--card); border-block: 1px solid var(--rule); margin-top: var(--sec); padding-block: var(--sec); } .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .7rem 3rem; } .top h2 { max-width: 45rem; } .top p { margin: 0; color: var(--ink-2); max-width: 24rem; }
-  .scroll { overflow-x: auto; } .ch { display: grid; grid-template-columns: repeat(18, minmax(2.9rem, 1fr)); gap: .45rem; margin-top: 2rem; min-width: 56rem; } .ch a { text-decoration: none; color: var(--ink); text-align: center; } .bar { display: flex; flex-direction: column; gap: 2px; height: 19rem; }
-  .bar i { display: grid; place-items: center; font: normal 600 .95rem/1 var(--cond); color: #fff; min-height: 0; overflow: hidden; } .s { background: var(--bjp); } .c { background: var(--inc); } .bar .o { background: var(--parchment-deep); color: var(--ink-2); } .ch b { display: block; margin-top: .4rem; font-family: var(--cond); font-stretch: 85%; font-weight: 600; font-size: .95rem; } .ch a:hover b { text-decoration: underline; } .ch a:hover .bar { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .scroll { overflow-x: auto; } .ch { display: grid; grid-template-columns: repeat(18, minmax(2.9rem, 1fr)); gap: .45rem; margin-top: 2rem; min-width: 56rem; } .ch a { position: relative; text-decoration: none; color: var(--ink); text-align: center; } .bar { display: flex; flex-direction: column; gap: 2px; height: 19rem; }
+  .bar i { display: grid; place-items: center; font: normal 600 .95rem/1 var(--cond); min-height: 0; overflow: hidden; } .s { background: var(--bjp); color: var(--onBjp); } .c { background: var(--inc); color: var(--onInc); } .bar .o { background: var(--parchment-deep); color: var(--ink-2); } .ch b { display: block; margin-top: .4rem; font-family: var(--cond); font-stretch: 85%; font-weight: 600; font-size: .95rem; } .ch a:hover b { text-decoration: underline; } .ch a:hover .bar { outline: 2px solid var(--ink); outline-offset: 2px; }
   .leg { list-style: none; padding: 0; margin: 1.1rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; } .leg i { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; margin-right: .45rem; } .leg i.o { background: var(--parchment-deep); } .nt { color: var(--ink-3); font-family: var(--cond); font-size: .98rem; }
   .cards { list-style: none; margin: 2.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.6rem; border-top: 3px double var(--gold); } .cards a { display: grid; grid-template-columns: .9rem 1fr; gap: 0 .8rem; padding: 1.1rem 0 1rem; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; height: 100%; align-content: start; } .cards i { width: .9rem; height: .9rem; border-radius: 2px; margin-top: .35rem; } .cards b { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; line-height: 1.25; } .cards span { grid-column: 2; color: var(--ink-2); line-height: 1.5; } .cards a:hover b { color: var(--terracotta); text-decoration: underline; text-decoration-thickness: 1px; }
   .more { margin: 1.8rem 0 0; display: flex; flex-wrap: wrap; gap: .8rem; } @media (max-width: 60rem) { .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); } }

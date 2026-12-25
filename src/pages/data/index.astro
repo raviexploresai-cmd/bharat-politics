@@ -9,13 +9,12 @@ import { lsRecord } from '@/lib/party';
 import { national } from '@/lib/events';
 import { registry } from '@/lib/links';
 import { party, general, VERIFIED, TODAY, assembly, people, tenures } from '@/lib/data';
-import { crore, fmtDate, num, pct, yearOf } from '@/lib/format';
+import { crore, fmtDate, num, pct, yearOf, inkOn } from '@/lib/format';
 
 const years = Array.from({ length: 8 }, (_, i) => 1950 + 10 * i);
 const inside = (b: { w: number; text: string }) => b.w * 10.8 > b.text.length * 7.8 + 10;
 const out = (bs: typeof primeMinisters) => { const bare = bs.filter((b) => !inside(b)); return stack(bare.map((b) => ({ ...b, l: b.l + b.w / 2 }))); };
 const pmOut = out(primeMinisters), prOut = out(presidents);
-const lum = (h: string) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.66 ? '#1b1c2b' : '#fff'; };
 const topN = Math.max(...ministries.map((m) => m.n));
 const maxE = 100;
 const line = (id: string) => houses.map((h, i) => `${i ? 'L' : 'M'}${(h.mid * 10).toFixed(1)} ${(100 - h.votes[id] * 2).toFixed(2)}`).join('');
@@ -50,7 +49,7 @@ const files: [string, string, string][] = [['/data/results.json', 'Election tota
         <div class="grid" aria-hidden="true">{years.map((y) => <i style={`left:${x(`${y}-01-01`)}%`}></i>)}<i class="cur"></i></div>
 
         <Lane id="prime-ministers" title="Prime Ministers" def="Each bar is a term, in the colour of the Prime Minister’s party. Hatched bars are acting Prime Ministers." source="Source: tables of office holders, checked against Wikipedia." href="/prime-ministers/" more="All Prime Ministers" height={`${3 + 1.35 * h(pmOut)}rem`}>
-          {primeMinisters.map((b) => <a class:list={['bar', { act: b.acting }]} href={b.href} style={`left:${b.l}%;width:${b.w}%;background-color:${b.color};color:${lum(b.color)}`} title={b.title} aria-label={b.title}>{inside(b) && <span>{b.text}</span>}</a>)}
+          {primeMinisters.map((b) => <a class:list={['bar', { act: b.acting }]} href={b.href} style={`left:${b.l}%;width:${b.w}%;background-color:${b.color};color:${inkOn(b.color)}`} title={b.title} aria-label={b.title}>{inside(b) && <span>{b.text}</span>}</a>)}
           {pmOut.map((b) => <span class:list={['lbl', { rt: b.right }]} style={`left:${b.l}%;top:${2.75 + 1.35 * b.row}rem`}>{b.text}</span>)}
         </Lane>
 
@@ -80,7 +79,7 @@ const files: [string, string, string][] = [['/data/results.json', 'Election tota
         </Lane>
 
         <Lane id="turnout" title="Voters and turnout" def="Column height is the number of registered voters. The dark part is those who voted, with the turnout printed above. No turnout can be worked out for the first two elections, when some seats had two or three members." source="Source: Election Commission statistical reports." href="/elections/general/" more="All general elections" height="14rem">
-          {houses.map((q, i) => <a class="vot" href={`/elections/general/${q.year}/`} style={`left:${q.mid}%;height:${(80 * q.electors) / 1e7 / maxE}%`} title={`${q.label}: ${crore(q.electors)} registered${q.turnout ? `, ${pct(q.turnout)} voted` : ''}`} aria-label={`${q.label}: ${crore(q.electors)} registered${q.turnout ? `, ${pct(q.turnout)} voted` : ''}`}><i style={`height:${q.turnout ?? 0}%`} /><b>{q.turnout && !(i && q.mid - houses[i - 1].mid < 2.6) ? Math.round(q.turnout) + '%' : ''}</b></a>)}
+          {houses.map((q, i) => <a class="vot" href={`/elections/general/${q.year}/`} style={`left:${q.mid}%;height:${(80 * q.electors) / 1e7 / maxE}%`} title={`${q.label}: ${crore(q.electors)} registered${q.turnout ? `, ${pct(q.turnout)} voted` : ''}`}><i style={`height:${q.turnout ?? 0}%`} /><span class="sr">{q.label}: {crore(q.electors)} registered{q.turnout ? `, ${pct(q.turnout)} voted` : ''}</span><b aria-hidden="true">{q.turnout && !(i && q.mid - houses[i - 1].mid < 2.6) ? Math.round(q.turnout) + '%' : ''}</b></a>)}
           <details slot="table" class="tv"><summary>Show as a table</summary><div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">Election</th><th scope="col" class="r">Registered voters</th><th scope="col" class="r">Turnout</th><th scope="col" class="r">Seats</th></tr></thead><tbody>{houses.map((q) => <tr><th scope="row"><a href={`/elections/general/${q.year}/`}>{q.label}</a></th><td class="r">{num(q.electors)}</td><td class="r">{q.turnout ? pct(q.turnout) : 'Not available'}</td><td class="r">{q.total}</td></tr>)}</tbody></table></div></details>
         </Lane>
 

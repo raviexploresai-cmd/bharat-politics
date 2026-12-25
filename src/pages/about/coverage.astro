@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import { getCollection } from 'astro:content';
 import About from '@/layouts/About.astro';
+import aeDates from '@/data/elections/assembly-dates.json';
 import { assembly, current, general, people, parties, rulesIn, terms, unit } from '@/lib/data';
 import { aeKey } from '@/lib/ae';
 import { seatsUrl, seatUnits } from '@/lib/seats';
@@ -19,7 +20,8 @@ const sum = (k: 'ae' | 'seats' | 'maps' | 'cm' | 'pr') => rows.reduce((a, r) => 
 const c = async (x: string) => (await getCollection(x as 'history')).length;
 const [hist, pol, mov, cases, amend, contemp, docs] = await Promise.all([c('history'), c('policies'), c('movements'), c('cases'), 107, c('contemporary'), c('documents')]);
 const bios = await c('people');
-const main = parties.filter((p) => !p.auto).length;
+const undated = assembly.filter((a) => !(aeDates as Record<string, unknown>)[`${a.u}-${aeKey(a)}`]).length;
+const main = parties.filter((p) => !p.auto && !['ind', 'oth'].includes(p.id)).length;
 const withArt = await c('parties');
 ---
 <About wide title="Coverage and gaps" lead="What is complete, what is partial and what is missing, so that nobody mistakes a gap here for a gap in history." description="A table of what Bharat Politics covers for each state and Union Territory, and a list of its known gaps.">
@@ -46,7 +48,7 @@ const withArt = await c('parties');
     <li><strong>Early elections:</strong> the source has no results for Puducherry before 1964 or Sikkim before 1979. It lacks 5 of the 315 seats of Bombay in 1951–52 and 6 of the 60 of Manipur in 1990. Voting was not held in 17 seats of Assam in 1983.</li>
     <li><strong>Maps before 1977:</strong> no open file has the constituency boundaries, so elections up to 1972 have tables but no map. The same is true of Assam in 2026, Goa, Arunachal Pradesh and Delhi around 1980, and Jammu and Kashmir from 1977 to 2014.</li>
     <li><strong>Old state borders</strong> are drawn from whole districts of 2011, so they are close but not exact.</li>
-    <li><strong>Polling dates</strong> are missing for 72 state elections.</li>
+    <li><strong>Polling dates</strong> are missing for {undated} state elections.</li>
     <li><strong>Assembly totals:</strong> 363 match the figures in a second source, 47 differ from it by a few seats, and 16 could not be compared. The Election Commission's figure is the one shown.</li>
     <li><strong>State ministers:</strong> only Chief Ministers and Governors are recorded for the states. Other ministers and legislators are not in the database.</li>
     <li><strong>District history, panchayat and municipal elections</strong> are described in articles but have no tables.</li>

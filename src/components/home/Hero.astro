@@ -4,7 +4,7 @@ import { photos } from '@/lib/archive';
 import { HERO } from '@/lib/home';
 import { terms, person, TODAY } from '@/lib/data';
 import { segments, segColor } from '@/lib/people';
-import { decYear, fmtDate, yearOf } from '@/lib/format';
+import { decYear, fmtDate, inkOn, yearOf } from '@/lib/format';
 const shots = HERO.map((id) => photos.find((p) => p.id === id)!);
 const A = 1947, B = 2027;
 const x = (d: string) => (100 * (Math.min(B, Math.max(A, decYear(d))) - A)) / (B - A);
@@ -36,7 +36,7 @@ const CAP: Record<string, string> = {
         </ul>
         <svg class="lead" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">{placed.map(({ c, at }) => <path d={`M${c.toFixed(2)} 0V2.4L${at.toFixed(2)} 7.6V10`} />)}</svg>
         <div class="axis" aria-hidden="true">
-          <div class="pm">{bars.map((b) => <i style={`left:${b.l.toFixed(3)}%;width:${b.w.toFixed(3)}%;background:${b.c}`} title={b.t}>{b.s && b.w > 5.5 && (b.w < 7 ? b.s.split(' ')[0] : b.s)}</i>)}</div>
+          <div class="pm">{bars.map((b) => <i style={`left:${b.l.toFixed(3)}%;width:${b.w.toFixed(3)}%;background:${b.c};color:${inkOn(b.c)}`} title={b.t}>{b.s && b.w > 5.5 && (b.w < 7 ? b.s.split(' ')[0] : b.s)}</i>)}</div>
           {[1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((y) => <span style={`left:${(100 * (y - A)) / (B - A)}%`}>{y}</span>)}
         </div>
       </div>
@@ -57,7 +57,7 @@ const CAP: Record<string, string> = {
   li a:hover span { color: #fff; text-decoration: underline; text-underline-offset: .2em; } li a:hover b { text-decoration: none; }
   .lead { display: block; width: 100%; height: 3.4rem; } .lead path { fill: none; stroke: var(--gold); stroke-width: 1; vector-effect: non-scaling-stroke; }
   .axis { position: relative; height: 3.1rem; } .pm { position: relative; height: 1.45rem; }
-  .pm i { position: absolute; top: 0; bottom: 0; border-right: 1.5px solid var(--midnight); font: normal 600 .84rem/1.55rem var(--cond); color: #fff; text-align: center; overflow: hidden; white-space: nowrap; }
+  .pm i { position: absolute; top: 0; bottom: 0; border-right: 1.5px solid var(--midnight); font: normal 600 .84rem/1.55rem var(--cond); text-align: center; overflow: hidden; white-space: nowrap; }
   .axis span { position: absolute; top: 1.75rem; transform: translateX(-50%); font-family: var(--cond); font-size: .92rem; font-weight: 600; color: var(--on-dark-2); }
   .note { margin: .5rem 0 0; font-family: var(--cond); font-size: .9rem; color: var(--on-dark-3); }
   @media (max-width: 60rem) { .strip { overflow-x: auto; margin-inline: calc(-1 * var(--gut)); padding-inline: var(--gut); } .in { width: 62rem; } .go { margin-bottom: 1.6rem; } }

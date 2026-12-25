@@ -5,6 +5,17 @@
 @import '@fontsource/tiro-devanagari-hindi/400.css';
 @import '@fontsource/tiro-devanagari-hindi/400-italic.css';
 
+/* System fonts scaled to the width of the web fonts, so that text keeps its lines when those arrive. */
+@font-face { font-family: 'Serif stand-in'; src: local('Times New Roman'), local('Liberation Serif'), local('Noto Serif'); size-adjust: 109%; font-weight: 400 800; }
+@font-face { font-family: 'Sans stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 93%; font-weight: 100 500; }
+@font-face { font-family: 'Sans stand-in'; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Roboto Bold'), local('Arial'); size-adjust: 90%; font-weight: 600 900; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 66%; font-weight: 100 500; font-stretch: 78%; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Roboto Bold'), local('Arial'); size-adjust: 65%; font-weight: 600 900; font-stretch: 78%; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 78%; font-weight: 100 500; font-stretch: 88%; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Roboto Bold'), local('Arial'); size-adjust: 77%; font-weight: 600 900; font-stretch: 88%; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 93%; font-weight: 100 500; font-stretch: 100%; }
+@font-face { font-family: 'Condensed stand-in'; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Roboto Bold'), local('Arial'); size-adjust: 90%; font-weight: 600 900; font-stretch: 100%; }
+
 /* ------------------------------------------------------------------ tokens */
 :root {
   --ivory: #f7f2e7;
@@ -16,7 +27,7 @@
 
   --ink: #1b1c2b;
   --ink-2: #46475a;
-  --ink-3: #666573;
+  --ink-3: #605f6d;
 
   --indigo: #262c68;
   --indigo-soft: #dfe0ee;
@@ -29,15 +40,16 @@
 
   --gold: #a47c2b;
   --gold-text: #7d5c17;
+  --bronze: #99742a;
   --gold-light: #dcbd74;
   --terracotta: #ab4a28;
   --saffron: #cf7f22;
   --maroon: #6d1d2f;
   --forest: #2c5a40;
 
-  --serif: 'Eczar Variable', 'Eczar', 'Tiro Devanagari Hindi', Georgia, serif;
-  --sans: 'Mukta', 'Anek Devanagari Variable', system-ui, sans-serif;
-  --cond: 'Anek Latin Variable', 'Anek Devanagari Variable', 'Arial Narrow', sans-serif;
+  --serif: 'Eczar Variable', 'Serif stand-in', 'Tiro Devanagari Hindi', Georgia, serif;
+  --sans: 'Mukta', 'Sans stand-in', 'Anek Devanagari Variable', system-ui, sans-serif;
+  --cond: 'Anek Latin Variable', 'Condensed stand-in', 'Anek Devanagari Variable', 'Arial Narrow', sans-serif;
   --quote: 'Tiro Devanagari Hindi', Georgia, serif;
 
   --step--1: 0.875rem;

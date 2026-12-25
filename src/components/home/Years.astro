@@ -51,7 +51,7 @@ const first = ev.filter((e) => e.y === START);
   .pick { margin-top: 1.8rem; position: relative; }
   .cols { display: flex; align-items: flex-end; height: 8.5rem; border-bottom: 1.5px solid var(--ink); margin-inline: .55rem; }
   .cols a { flex: 1; height: 100%; display: flex; align-items: flex-end; position: relative; text-decoration: none; cursor: pointer; } .cols i { width: calc(100% - 2px); min-height: 2px; background: var(--rule-strong); }
-  .cols u { display: block; text-decoration: none; text-align: center; font: 600 .8rem/1.5 var(--cond); color: #fff; } .cols a:hover i { background: var(--indigo); } .cols a.on i { background: var(--maroon); }
+  .cols u { display: block; text-decoration: none; text-align: center; font: 600 .8rem/1.5 var(--cond); color: var(--ink); } .cols a.on u, .cols a:hover u { color: #fff; } .cols a:hover i { background: var(--indigo); } .cols a.on i { background: var(--maroon); }
   .cols span { position: absolute; top: calc(100% + 2rem); left: 50%; transform: translateX(-50%); font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-2); }
   input { display: block; width: 100%; margin: .35rem 0 2.3rem; accent-color: var(--maroon); height: 1.5rem; cursor: pointer; }
   .out { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem 3rem; min-height: 19rem; align-items: start; }

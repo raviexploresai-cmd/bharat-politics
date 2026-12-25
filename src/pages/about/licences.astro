@@ -24,8 +24,10 @@ const rows: [string, string, string, string][] = [
 ---
 <About wide title="Data and image licences" lead="Who made the maps, the data and the photographs, and what you may do with them." description="Licences for the text, code, election data, maps, fonts and photographs on Bharat Politics, with the maker of every picture.">
   <h2>In short</h2>
-  <div class="tbl-scroll"><table class="data"><thead><tr><th scope="col">What</th><th scope="col">Licence</th><th scope="col">Notes</th></tr></thead>
-    <tbody>{rows.map(([a, b, u, c]) => <tr><th scope="row">{a}</th><td class="nb"><a href={u}>{b}</a></td><td>{c}</td></tr>)}<tr><th scope="row">Photographs and stamps</th><td>By picture</td><td>Each keeps the licence its maker gave it. All {num(all.length)} are listed below.</td></tr></tbody></table></div>
+  <dl class="lic">
+    {rows.map(([a, b, u, c]) => <div><dt>{a}</dt><dd class="by"><a href={u}>{b}</a></dd><dd>{c}</dd></div>)}
+    <div><dt>Photographs and stamps</dt><dd class="by">By picture</dd><dd>Each keeps the licence its maker gave it. All {num(all.length)} are listed below.</dd></div>
+  </dl>
 
   <h2>Photographs</h2>
   <p>Every picture comes from Wikimedia Commons, where its licence was read from the file's own page on 24 December 2026. Pictures of the Government of India are used under the Government Open Data Licence, only where Commons records that the release covers them. A photograph being on a government website was not taken as permission.</p>
@@ -39,6 +41,8 @@ const rows: [string, string, string, string][] = [
   {REPO && <p class="label end">The same list is kept as <a href={`${REPO}/blob/main/IMAGE_ATTRIBUTION.md`}>IMAGE_ATTRIBUTION.md</a> in the project's repository.</p>}
 </About>
 <style>
+  .lic { margin: 1rem 0 0; max-width: none; } .lic div { display: grid; grid-template-columns: 13rem 13rem minmax(0, 1fr); gap: .1rem 1.5rem; padding: .7rem 0; border-top: 1px solid var(--rule); } .lic dt { font-weight: 600; } .lic dd { margin: 0; }
+  @media (max-width: 52rem) { .lic div { grid-template-columns: minmax(0, 1fr); } }
   .nb { white-space: nowrap; } .file { overflow-wrap: anywhere; font-size: .92rem; }
   .kinds { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; max-width: none !important; } .kinds li { margin: 0 !important; }
   .end { margin-top: 1.4rem; } td { min-width: 8rem; }

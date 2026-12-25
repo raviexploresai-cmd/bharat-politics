@@ -205,10 +205,10 @@ function Ready({ A, P, q }: { A: Model; P: PartyMap; q: URLSearchParams }) {
           <p className="dt">{fmtDay(date)}</p>
           {here ? <UnitCard A={A} P={P} id={here} date={date} close={() => choose('')} go={setDate} /> : (
             <>
-              <dl className="top">
+              <div className="top">
                 {pm && <Person A={A} id={pm[2]} role={pm[4] ? 'Acting Prime Minister' : 'Prime Minister'} sub={pm[3] ? pname(P, pm[3]) : ''} />}
                 {pres && <Person A={A} id={pres[2]} role={date < '1950-01-26' ? 'Governor-General' : pres[4] ? 'Acting President' : 'President'} />}
-              </dl>
+              </div>
               <Legend />
             </>
           )}
@@ -222,7 +222,7 @@ function Ready({ A, P, q }: { A: Model; P: PartyMap; q: URLSearchParams }) {
         {layer === 'map' || changed.length > 0 && year === Number(era.date.slice(0, 4)) ? <section><h2>The map since {fmtDay(era.date)}</h2><p>{era.what}</p>{A.data.renames.filter((r) => r[0].slice(0, 4) === String(year)).map((r) => <p key={r[1]}><b>{fmtDay(r[0])}.</b> {r[2]}</p>)}{changed.length > 0 && <p className="ch">Drawn differently from before: {changed.map((c, i) => <span key={c}>{i > 0 && ', '}<button type="button" onClick={() => setUnit(c)}>{A.name(c, date)}</button></span>)}.</p>}</section> : null}
         {layer === 'control' && <section><h2>{here ? `Changes in ${A.name(here, date)}, ${year}` : `Changes of ruling party in ${year}`}</h2>{yearFlips.length ? <ul className="fl">{yearFlips.map((f) => <li key={f.date + f.unit}><button type="button" onClick={() => { setDate(f.date); setUnit(f.unit); }}><span>{fmtDay(f.date, true).replace(` ${year}`, '')}</span><b>{A.name(f.unit, f.date)}</b> {f.from ? `${abbr(P, f.from)} to ${abbr(P, f.to)}` : abbr(P, f.to)}</button></li>)}</ul> : <p>The ruling party did not change {here ? 'here' : 'in any state'} that year.</p>}</section>}
         {(layer === 'ls' || layer === 'as') && <section><h2>{layer === 'ls' ? `General election of ${ls?.[2] ?? '1951–52'}` : here && asm ? `${A.name(here, date)}, ${asm[1]}` : 'Assembly elections'}</h2><p>{layer === 'ls' ? (ls ? <>The map shows the last general election before the date. {ls[4] ? 'Tick “Constituencies” to see every seat.' : 'No open file of constituency boundaries exists for elections before 1977, so results are shown by state.'} <a href={`/elections/general/${ls[0]}/`}>All results of {ls[2]}</a></> : 'No general election had been held yet.') : here && asm ? <><a href={`/elections/states/${here}/${asm[2]}/`}>Every seat in this election</a></> : 'Each state shows its own most recent election before the date, so neighbouring states may be several years apart. Choose a state to see its constituencies.'}</p></section>}
-        <section><h2>Events of {year}</h2>{near.length ? <ul className="evs">{near.slice(0, 9).map((e) => <li key={e[0] + e[1]}><button type="button" onClick={() => setDate(clamp(e[0].length === 10 ? e[0] : okDate(e[0])))} aria-label={`Move the map to ${fmtDay(e[0])}`}>{fmtDay(e[0], true).replace(` ${year}`, '')}</button>{e[3] ? <a href={e[3]}>{e[1]}</a> : <span>{e[1]}</span>}</li>)}</ul> : <p>No national event is listed for this year.</p>}<p><a href={`/timeline/#y${year}`}>Timeline for {year}</a></p></section>
+        <section><h2>Events of {year}</h2>{near.length ? <ul className="evs">{near.slice(0, 9).map((e) => <li key={e[0] + e[1]}><button type="button" onClick={() => setDate(clamp(e[0].length === 10 ? e[0] : okDate(e[0])))} title={`Move the map to ${fmtDay(e[0])}`}>{fmtDay(e[0], true).replace(` ${year}`, '')}</button>{e[3] ? <a href={e[3]}>{e[1]}</a> : <span>{e[1]}</span>}</li>)}</ul> : <p>No national event is listed for this year.</p>}<p><a href={`/timeline/#y${year}`}>Timeline for {year}</a></p></section>
       </div>
 
       <details className="at-tab" onToggle={(e) => (e.currentTarget as HTMLDetailsElement).open && setHot(undefined)}>
@@ -251,7 +251,7 @@ function Ready({ A, P, q }: { A: Model; P: PartyMap; q: URLSearchParams }) {
 
 function Person({ A, id, role, sub }: { A: Model; id: string; role: string; sub?: string }) {
   const [n, img] = A.data.people[id];
-  return <div className="pp">{img ? <img src={`/img/people/${id}.webp`} alt="" width="56" height="70" loading="lazy" /> : <span className="mg" aria-hidden="true">{n.split(/[\s.]+/).map((w) => w[0]).slice(0, 2).join('')}</span>}<div><dt>{role}</dt><dd><a href={`/people/${id}/`}>{n}</a>{sub && <span>{sub}</span>}</dd></div></div>;
+  return <div className="pp">{img ? <img src={`/img/people/${id}.webp`} alt="" width="56" height="70" loading="lazy" /> : <span className="mg" aria-hidden="true">{n.split(/[\s.]+/).map((w) => w[0]).slice(0, 2).join('')}</span>}<div><p className="rl">{role}</p><p className="nm"><a href={`/people/${id}/`}>{n}</a>{sub && <span>{sub}</span>}</p></div></div>;
 }
 
 function UnitCard({ A, P, id, date, close, go }: { A: Model; P: PartyMap; id: string; date: string; close: () => void; go: (d: string) => void }) {
@@ -266,7 +266,7 @@ function UnitCard({ A, P, id, date, close, go }: { A: Model; P: PartyMap; id: st
     <div className="uc">
       {top}
       <p className="st">{STAND[A.standing(id, date)][0]}{cap.length > 0 && <>. Capital: {cap.map((c) => c[1]).join(' and ')}</>}</p>
-      {r.kind === 'cm' && <dl className="top"><Person A={A} id={r.s[2]} role={`${r.s[5] ? 'Acting ' : ''}${r.s[6] || 'Chief Minister'}`} sub={pname(P, r.s[3])} /></dl>}
+      {r.kind === 'cm' && <div className="top"><Person A={A} id={r.s[2]} role={`${r.s[5] ? 'Acting ' : ''}${r.s[6] || 'Chief Minister'}`} sub={pname(P, r.s[3])} /></div>}
       {r.kind === 'cm' && <p className="sp"><i style={{ background: colour(P, r.s[3]) }} />In office from {fmtDay(r.s[4])}{(() => { const x = A.data.cm[id].filter((s) => s[4] === r.s[4]).at(-1)![1]; return x ? ` to ${fmtDay(x)}` : ''; })()}.</p>}
       {co && r.kind === 'cm' && <p className="cn"><b>{co[2]}.</b> {co[3].some((x) => x !== r.s[3]) && <>With {co[3].filter((x) => x !== r.s[3]).map((x) => abbr(P, x)).join(', ')}. </>}{co[4]}</p>}
       {r.kind === 'pr' && <p className="sp"><i className="h" /><b>President’s Rule</b> from {fmtDay(r.from)}{r.to ? ` to ${fmtDay(r.to)}` : ''}. The Governor ran the state for the Union government. <a href={`/centre-state/presidents-rule/#pr-${id}-${r.from}`}>Reason</a></p>}

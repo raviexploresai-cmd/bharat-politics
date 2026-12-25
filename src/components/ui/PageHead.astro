@@ -23,14 +23,15 @@ const { title, lead, crumbs, mark, markLang, tone = 'light', meta } = Astro.prop
   .ph { padding-block: 1.1rem clamp(2rem, 4vw, 3.25rem); background: var(--parchment); border-bottom: 1px solid var(--rule); overflow: clip; }
   .ph.dark { background: var(--midnight-2); border-bottom: 0; }
   .t { position: relative; padding-top: clamp(1.5rem, 4vw, 2.75rem); min-width: 0; }
+  .s { min-width: 0; }
   .grid { display: grid; gap: 2rem 3.5rem; }
   .side .grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; }
   h1 { font-size: clamp(2.15rem, 1.4rem + 3vw, 3.9rem); max-width: 20ch; }
-  .mark { font-family: var(--cond); font-stretch: 75%; font-weight: 700; font-size: clamp(3.4rem, 9vw, 7rem); line-height: .78; letter-spacing: -.035em; color: color-mix(in srgb, var(--gold) 42%, var(--parchment)); margin: 0 0 1.1rem -.03em; font-variant-numeric: lining-nums; }
+  .mark { font-family: var(--cond); font-stretch: 75%; font-weight: 700; font-size: clamp(3.4rem, 9vw, 7rem); line-height: .78; letter-spacing: -.035em; color: var(--bronze); margin: 0 0 1.1rem -.03em; font-variant-numeric: lining-nums; }
   .mark.script { font-family: 'Anek Devanagari Variable', 'Noto Sans', system-ui, sans-serif; font-size: clamp(1.9rem, 4.2vw, 3.1rem); line-height: 1.25; letter-spacing: 0; margin-bottom: .35rem; }
   .dark .mark { color: color-mix(in srgb, var(--gold-light) 60%, var(--midnight-2)); }
   .lead { font-size: 1.3rem; line-height: 1.5; max-width: 40rem; margin: 1.1rem 0 0; color: var(--ink-2); }
   .dark .lead { color: var(--on-dark-2); }
   .t > .label { margin: 1rem 0 0; font-size: 1rem; }
-  @media (max-width: 56rem) { .side .grid { grid-template-columns: 1fr; align-items: start; } }
+  @media (max-width: 56rem) { .side .grid { grid-template-columns: minmax(0, 1fr); align-items: start; } }
 </style>

@@ -3,7 +3,7 @@
 interface Props { id: string; title: string; def: string; source: string; href: string; more: string; height?: string }
 const { id, title, def, source, href, more, height = '3rem' } = Astro.props;
 ---
-<section class="lane" id={id} aria-labelledby={`${id}-h`}>
+<section class="lane" data-chart id={id} aria-labelledby={`${id}-h`}>
   <div class="hd"><h2 id={`${id}-h`}>{title}</h2><p>{def}</p></div>
   <div class="plot" style={`min-height:${height}`}><slot /></div>
   <div class="ft"><slot name="key" /><p class="src">{source} <a href={href}>{more}</a></p><slot name="table" /></div>

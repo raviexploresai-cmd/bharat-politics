@@ -24,7 +24,7 @@ const best = groups.flatMap((g) => g.items.map((i) => ({ g: g.id, href: i.href }
       ))}
       <a class="plain" href={about[0].href} aria-current={path.startsWith('/about/') ? 'page' : undefined}>About</a>
     </nav>
-    <a class="search" href="/search/" data-search aria-keyshortcuts="/"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg><span>Search</span></a>
+    <a class="search" href="/search/" aria-label="Search" data-search aria-keyshortcuts="/"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg><span>Search</span></a>
   </div>
 </header>
 <noscript><style>#site-nav { display: flex !important; }.menu-btn { display: none !important; }</style></noscript>
