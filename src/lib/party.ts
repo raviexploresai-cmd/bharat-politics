@@ -15,7 +15,7 @@ export const FAMILY: Record<string, string> = {
 /** Lok Sabha record at every general election the party contested. */
 export const lsRecord = (id: string) => general.flatMap((g) => { const p = g.parties.find((x) => x[0] === id); return p ? [{ year: g.year, contested: p[1], won: p[2], votes: p[3], share: p[4], seats: g.seats }] : []; });
 
-export interface StateRow { u: string; runs: number; best: { a: AE; p: PartyRow }; last: { a: AE; p?: PartyRow }; majorities: number }
+export interface StateRow { u: string; runs: number; best: { a: AE; p: PartyRow }; last: { a: AE; p?: PartyRow }; final: { a: AE; p: PartyRow }; majorities: number }
 /** Assembly record by state: best and most recent results. */
 export function stateRecord(id: string): StateRow[] {
   const out: StateRow[] = [];

@@ -1,6 +1,6 @@
 # Bharat Politics
 
-**The Complete Political History of India.** An encyclopaedia of Indian politics from Independence in 1947 to December 2026: governments, elections, states, parties, leaders, laws, courts and movements, with a numbered source for every paragraph.
+**The Complete Political History of India.** An encyclopaedia of Indian politics from Independence in 1947 to December 2026: governments, elections, states, parties, leaders, laws, courts and movements, with numbered sources in every article.
 
 It is a static website. It needs no server, no database, no account and no paid service, and it can be hosted free on Cloudflare Pages.
 
@@ -38,7 +38,7 @@ Things a reader can do with it:
 
 ## Run it on your own computer
 
-You need [Node.js](https://nodejs.org/) 22 or later.
+You need [Node.js](https://nodejs.org/) 22.23.4 or later.
 
 ```sh
 git clone https://github.com/raviexploresai-cmd/bharat-politics.git
@@ -57,6 +57,7 @@ npm run serve      # serves dist/ the way Cloudflare Pages does
 | `npm run validate` | Checks all data: dates, successions, totals, sources, links |
 | `npm run check` | Checks types |
 | `npm run links` | Checks every internal link of the built site |
+| `npm run links:external` | Checks that sources and picture pages still answer (needs an open connection) |
 | `npm run a11y` | Runs accessibility rules on sample pages |
 | `npm run docs` | Rewrites the registers and counts in the documents below from the data |
 

@@ -25,7 +25,7 @@ const means: Record<string, string> = {
 
   <h2>What the labels mean</h2>
   <p>On subjects that are contested, a sentence or paragraph may open with one of these labels.</p>
-  <dl class="labels">{Object.entries(EVIDENCE as Record<string, [string, string]>).map(([k, [t, c]]) => <div><dt><span class={`ev ev-${c}`}>{t}</span></dt><dd>{means[k]}</dd></div>)}</dl>
+  <dl class="labels">{Object.entries(EVIDENCE as unknown as Record<string, [string, string]>).map(([k, [t, c]]) => <div><dt><span class={`ev ev-${c}`}>{t}</span></dt><dd>{means[k]}</dd></div>)}</dl>
 
   <h2>Party positions</h2>
   <p>A party page keeps two things apart: how the party describes itself, and how others describe it. Scholars are named where the page relies on them. Terms such as “secular”, “communal”, “Hindutva”, “left” and “right” are used where a source uses them, and the page says whose word it is.</p>

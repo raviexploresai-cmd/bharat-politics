@@ -44,10 +44,11 @@ export const borders = path(mesh(topo, obj, (a: any, b: any) => { const t = unit
 let nowUnits: string[] | undefined;
 function unitsNow() { return (nowUnits ??= unitsOn(TODAY)); }
 
-export function districts(id: string, date = drawDate(id)) {
+export interface District { name: string; c: [number, number]; d: string; box: number[] }
+export function districts(id: string, date = drawDate(id)): District[] {
   const t = unitsOn(date);
-  return obj.geometries.filter((g: any) => t[g.properties.i] === id).map((g: any) => ({ name: g.properties.n as string, c: path.centroid(feature(topo, g) as any), ...shape(feature(topo, g)) }));
+  return obj.geometries.filter((g: any) => t[g.properties.i] === id).map((g: any) => ({ name: g.properties.n as string, c: path.centroid(feature(topo, g) as any), ...shape(feature(topo, g)) }) as District);
 }
-export const administered = (feature(adm, adm.objects.adm) as any).features.map((f: any) => ({ k: f.properties.k as 'pakistan' | 'china', ...shape(f) }));
+export const administered: { k: 'pakistan' | 'china'; d: string; box: number[] }[] = (feature(adm, adm.objects.adm) as any).features.map((f: any) => ({ k: f.properties.k as 'pakistan' | 'china', ...shape(f) }));
 export const capitalsOf = (id: string, date = drawDate(id)) => eras.capitals.filter((c) => c[0] === id && c[4] <= date && (!c[5] || c[5] > date)).map((c) => ({ name: c[1], x: c[2], y: c[3] }));
 export const labelOf = (id: string, date = drawDate(id)) => { const s = outlines(date).get(id); return s; };

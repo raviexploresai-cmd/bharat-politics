@@ -309,7 +309,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ==============================================================================
 @fontsource-variable/anek-latin 5.3.1 (OFL-1.1)
-@fontsource-variable/anek-devanagari 5.3.1 (OFL-1.1)
 
 Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)
 

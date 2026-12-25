@@ -9,6 +9,7 @@
     "validate": "node scripts/validate.mjs",
     "docs": "node scripts/docs.mjs",
     "links": "node scripts/check-links.mjs dist --anchors",
+    "links:external": "node scripts/check-external.mjs",
     "a11y": "node scripts/a11y.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
     "test:browser": "node --test --test-concurrency=1 tests/browser.spec.mjs",
@@ -16,12 +17,13 @@
     "preview": "astro preview"
   },
   "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/mdx": "^8.2.1",
     "@astrojs/react": "^7.1.11",
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/anek-devanagari": "^5.3.1",
     "@fontsource-variable/anek-latin": "^5.3.1",
     "@fontsource-variable/eczar": "^5.3.1",
     "@fontsource/mukta": "^5.3.1",
@@ -31,7 +33,6 @@
     "d3-geo": "^3.1.2",
     "d3-scale": "^4.0.3",
     "d3-shape": "^3.2.1",
-    "mdast-util-to-string": "^4.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "topojson-client": "^3.1.0",

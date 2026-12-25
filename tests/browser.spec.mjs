@@ -18,8 +18,9 @@ const text = (p, sel) => p.locator(sel).first().innerText();
 /** Waits until a function run in the page returns something true. */
 const until = (p, fn, arg) => p.waitForFunction(fn, arg, { timeout: 15000 });
 
-before(async () => { site = await serve(); chrome = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' }); });
-after(async () => { await chrome?.close(); site?.close(); });
+// BASE_URL=https://… tests a site that is already online instead of dist/.
+before(async () => { site = process.env.BASE_URL ? { url: process.env.BASE_URL.replace(/\/$/, '') } : await serve(); chrome = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' }); });
+after(async () => { await chrome?.close(); site?.close?.(); });
 
 const PAGES = ['/', '/timeline/', '/history/', '/history/nehru-era/', '/contemporary/', '/contemporary/manipur/', '/archive/', '/archive/documents/simla-agreement/', '/elections/general/', '/elections/general/1951/', '/elections/general/2024/', '/elections/states/', '/elections/states/uttar-pradesh/1951/', '/elections/states/kerala/2026/', '/elections/constituencies/', '/elections/constituencies/bihar/', '/elections/compare/', '/states/', '/states/telangana/', '/states/hyderabad-state/', '/chief-ministers/', '/centre-state/', '/centre-state/governors/', '/centre-state/presidents-rule/', '/prime-ministers/', '/presidents/', '/people/', '/people/jawaharlal-nehru/', '/people/b-d-jatti/', '/parties/', '/parties/inc/', '/parties/tujs/', '/parties/family-tree/', '/constitution/', '/constitution/amendments/', '/constitution/preamble/', '/constitution/election-commission/', '/parliament/', '/parliament/officers/', '/parliament/lok-sabha/', '/judiciary/', '/judiciary/cases/s-r-bommai/', '/policies/', '/policies/five-year-plans/', '/movements/', '/movements/jp-movement/', '/ideologies/', '/ideologies/marxism/', '/atlas/', '/data/', '/data/parties/', '/data/tenures/', '/data/compare/', '/data/governments/', '/about/', '/about/sources/', '/about/neutrality/', '/about/licences/', '/about/coverage/', '/search/'];
 test('every kind of page opens on a computer and a phone: no errors, no missing files, nothing wider than the screen', async () => {

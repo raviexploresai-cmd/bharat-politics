@@ -39,8 +39,11 @@ def ge(path):
     d = json.load(open(path)); y = d['year']
     if y < 1977: return
     layer = 'pc-pre2008' if y < 2009 else 'pc-post2008' if y < 2024 else 'pc-2024'
-    F = feats(layer); tot = 0
     for _, s in d['pcs']: s.pop('g', None)
+    d.pop('map', None)
+    if not os.path.exists(GEO + layer + '.json'):
+        json.dump(d, open(path, 'w'), ensure_ascii=False, separators=(',', ':')); return f'{y}: no map, {layer} is missing'
+    F = feats(layer); tot = 0
     for u in {p[0] for p in d['pcs']}:
         us = [u, *SPLIT.get(u, [])]
         S = [(i, s['n'], norm(s['name'])) for i, (x, s) in enumerate(d['pcs']) if x == u]

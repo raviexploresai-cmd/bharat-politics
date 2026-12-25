@@ -48,8 +48,8 @@
   --forest: #2c5a40;
 
   --serif: 'Eczar Variable', 'Serif stand-in', 'Tiro Devanagari Hindi', Georgia, serif;
-  --sans: 'Mukta', 'Sans stand-in', 'Anek Devanagari Variable', system-ui, sans-serif;
-  --cond: 'Anek Latin Variable', 'Condensed stand-in', 'Anek Devanagari Variable', 'Arial Narrow', sans-serif;
+  --sans: 'Mukta', 'Sans stand-in', system-ui, sans-serif;
+  --cond: 'Anek Latin Variable', 'Condensed stand-in', 'Arial Narrow', sans-serif;
   --quote: 'Tiro Devanagari Hindi', Georgia, serif;
 
   --step--1: 0.875rem;

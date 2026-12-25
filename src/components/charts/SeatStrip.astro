@@ -1,7 +1,7 @@
 ---
 /** One horizontal bar split by seats, with labels for the parts wide enough to hold them. */
 import { inkOn } from '@/lib/format';
-interface Props { groups: { id: string; abbr: string; name: string; color: string; seats: number }[]; total: number; label?: boolean; height?: string }
+interface Props { groups: { id?: string; abbr: string; name: string; color: string; seats: number }[]; total: number; label?: boolean; height?: string }
 const { groups, total, label = true, height = '1.55rem' } = Astro.props;
 ---
 <div class="strip" role="img" aria-label={groups.map((g) => `${g.name} ${g.seats}`).join(', ')} style={`--h:${height}`}>

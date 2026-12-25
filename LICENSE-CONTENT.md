@@ -7,5 +7,8 @@
   `sameerumralkar/india-lok-sabha-results` (MIT licence).
 - **Photographs and other images** (`public/img`): each file keeps the licence of its original. The author,
   source page and licence of every image are in `IMAGE_ATTRIBUTION.md` and on the page of the image.
-- **Map data**: see `MAP_DATA_METHODOLOGY.md`.
+- **Map data** (`public/geo`): districts and assembly seats since 2008 are from the DataMeet community maps (CC BY 2.5
+  India), Lok Sabha seats since 2008 from the same community (CC BY-SA 2.5 India, offered here under CC BY-SA 4.0).
+  Seats before 2008 come from older public files whose makers stated no clear terms. Read `MAP_DATA_METHODOLOGY.md`
+  before using those elsewhere.
 - **Fonts**: Eczar, Mukta, Anek and Tiro Devanagari Hindi are under the SIL Open Font License 1.1.
