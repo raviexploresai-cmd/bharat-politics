@@ -38,7 +38,7 @@ export const coalitionOf = (t: Term) => coalitionsIn(t.unit!).filter((c) => c.st
 
 const pollDays = aeDates as unknown as Record<string, [string]>;
 const gap = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
-export interface Departure { how: string; next?: Term; /** Sources of a written explanation. */ cites?: string[] }
+export interface Departure { how: string; next?: Term; /** Sources of a written explanation. */ cites?: string[]; /** The central rule that followed, when nothing else has been written about the end of the term. */ rule?: Rule }
 /** How a term ended: the written explanation if there is one, otherwise worked out from the terms, elections and spells of central rule around it. */
 export function departure(t: Term): Departure | undefined {
   if (!t.end || t.end.length < 10) return t.exit ? { how: t.exit, cites: t.cites } : undefined;
@@ -50,7 +50,7 @@ export function departure(t: Term): Departure | undefined {
   const p = (x: Term) => (x.party ?? []).at(-1), mine = p(t), theirs = next && p({ ...next, party: next.party?.slice(0, 1) });
   if (died && died.length === 10 && Math.abs(gap(t.end, died)) <= 1) return { how: 'Died in office.', next };
   if (u.ended && Math.abs(gap(t.end, u.ended)) <= 3) return { how: 'The term ended when the state was reorganised.' };
-  if (rule) return { how: `Central rule followed on ${fmtDate(rule.start)}.` };
+  if (rule) return { how: `Central rule followed on ${fmtDate(rule.start)}.`, rule };
   if (!next) return undefined;
   // an election explains the change only if the new ministry followed the vote within ten weeks
   const poll = electionsIn(u.id).find((e) => { const d = pollDays[`${u.id}-${aeKey(e)}`]?.[0]; return d ? d > t.start && gap(d, next.start) >= 0 && gap(d, next.start) <= 70 : false; });

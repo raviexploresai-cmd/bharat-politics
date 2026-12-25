@@ -77,7 +77,7 @@ if (!kinds.length) kinds.push('leader');
                   <h3>{u ? <a href={u}>{officeOf(t)}</a> : officeOf(t)}{t.acting && ' (acting)'}</h3>
                   <p class="m">{t.party?.map((x, i) => <><PartyTag id={x} />{i > 0 && t.shift && <span>from {fmtDate(t.shift[i - 1][0])}</span>}</>)}<span>{span(t)}</span>{t.asm?.length && !t.unit && (['president', 'vice-president', 'deputy-chairman-rajya-sabha'].includes(t.office) ? <span>Elected in {t.asm.join(', ').replace(/, (\d+)$/, ' and $1')}</span> : <span>Elected with the Lok Sabha of {t.asm.map((y, i) => <>{i > 0 && ', '}<a href={`/elections/general/${y}/`}>{geLabel(y)}</a></>)}</span>)}</p>
                   {t.note && <p class="n">{t.note}</p>}
-                  {(() => { const d = t.unit && t.office === 'chief-minister' ? departure(t) : t.exit ? { how: t.exit, cites: t.cites } : undefined; return d && <p class="n"><b>End of term:</b> {d.how}<SourceLinks cites={d.cites} /></p>; })()}
+                  {(() => { const d = t.unit && t.office === 'chief-minister' ? departure(t) : t.exit ? { how: t.exit, cites: t.cites } : undefined; return d && <p class="n"><b>End of term:</b> {'rule' in d && d.rule ? <><a href={`/centre-state/presidents-rule/#${d.rule.id}`}>{d.how}</a> {d.rule.reason.replace(/ \(Union Territory[^)]*\)$/, '')}</> : d.how}<SourceLinks cites={d.cites} /></p>; })()}
                   <p class="nb label">{n.prev && <>After <a href={`/people/${n.prev.person}/`}>{person(n.prev.person).name}</a></>}{n.prev && n.next && ' · '}{n.next && <>Followed by <a href={`/people/${n.next.person}/`}>{person(n.next.person).name}</a></>}</p>
                 </div>
               </li>); })}

@@ -11,4 +11,4 @@ Vyas was a founder of the Marwar Hitkarni Sabha, which opposed the maharaja's of
 
 He was Chief Minister of [Rajasthan](/states/rajasthan/) from April 1951. He lost his own contest in the first general election, and a colleague, Tika Ram Paliwal, took over in March 1952. Vyas won a by-election and was back in office on 1 November [@w:Jai Narayan Vyas; @w:Tika Ram Paliwal].
 
-In November 1954 [Mohan Lal Sukhadia](/people/mohan-lal-sukhadia/) replaced him as leader. He died on 14 March 1963 [@w:Jai Narayan Vyas; @w:Mohan Lal Sukhadia].
+In November 1954 he lost the leadership of the party’s legislators to [Mohan Lal Sukhadia](/people/mohan-lal-sukhadia/) by eight votes [@rajras-phases]. He died on 14 March 1963 [@w:Jai Narayan Vyas].

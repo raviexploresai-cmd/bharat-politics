@@ -193,3 +193,6 @@ FIX[('chief-minister', 'pepsu', 'raghbir-singh', '1954-03-08')] = {'end': '1955-
 FIX[('chief-minister', 'west-bengal', 'prafulla-chandra-sen', '1962-07-02')] = {'acting': None}
 # Vice Presidents and a Chief Justice who discharged the functions of the President.
 for _p, _d in (('v-v-giri', '1969-05-03'), ('mohammad-hidayatullah', '1969-07-20'), ('b-d-jatti', '1977-02-11')): FIX[('president', None, _p, _d)] = {'acting': True}
+# The list of heads of government gives Mahajan three days, to 30 October 1947, when Sheikh Abdullah took charge of an emergency administration. Mahajan stayed Prime Minister until 5 March 1948.
+FIX[('chief-minister', 'jammu-and-kashmir', 'mehr-chand-mahajan', '1947-10-27')] = {'end': '1948-03-05'}
+FIX[('chief-minister', 'jammu-and-kashmir', 'sheikh-abdullah', '1947-10-30')] = {'start': '1948-03-05'}

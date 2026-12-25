@@ -260,6 +260,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bs-janakiraman-2000",
+"kind": "news",
+"title": "Pondicherry CM quits, new govt likely today",
+"publisher": "Business Standard",
+"date": "2000-03-19",
+"url": "https://www.business-standard.com/article/specials/pondicherry-cm-quits-new-govt-likely-today-100031901006_1.html",
+"accessed": "2026-12-25"
+},
+{
 "id": "bs-ladakh-2025",
 "kind": "news",
 "title": "Ladakh in 2025: unrest, governance concerns and economic setbacks",
@@ -324,6 +333,15 @@
 "date": "2017-03-18",
 "url": "https://www.business-standard.com/amp/article/companies/posco-closes-last-chapter-in-odisha-project-117031700810_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-siddaramaiah-2026",
+"kind": "news",
+"title": "Siddaramaiah makes way for Shivakumar in Karnataka",
+"publisher": "Business Standard",
+"date": "2026-05-28",
+"url": "https://www.business-standard.com/politics/siddaramaiah-makes-way-for-shivakumar-in-karnataka-126052801486_1.html",
+"accessed": "2026-12-25"
 },
 {
 "id": "bs-sir-states",
@@ -452,6 +470,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "dc-janardhan-reddy-2014",
+"kind": "news",
+"title": "Remembering N. Janardhan Reddy",
+"publisher": "Deccan Chronicle",
+"date": "2014-05-10",
+"url": "https://www.deccanchronicle.com/140510/nation-current-affairs/article/remembering-n-janardhan-reddy",
+"accessed": "2026-12-25"
+},
+{
 "id": "dc-odisha-2026",
 "kind": "news",
 "title": "Two years of Mohan Majhi govt: gains, gaps and the road ahead in Odisha",
@@ -487,6 +514,16 @@
 "date": "2026-04-06",
 "url": "https://www.deccanherald.com/india/arunachal-pradesh/supreme-court-orders-cbi-probe-into-allegations-against-arunachal-cm-pema-khandu-over-allotment-of-public-contracts-to-his-kin-3957536",
 "accessed": "2026-12-24"
+},
+{
+"id": "dh-maharashtra-cms-2010",
+"kind": "news",
+"title": "Maharashtra CMs have rarely lasted full term",
+"author": "Press Trust of India",
+"publisher": "Deccan Herald",
+"date": "2010-11-10",
+"url": "https://www.deccanherald.com/national/maharashtra-cms-have-rarely-lasted-full-term-107436.html",
+"accessed": "2026-12-25"
 },
 {
 "id": "dh-naga-kuki-2026",
@@ -5195,6 +5232,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "gktoday-kamaraj-plan",
+"kind": "analysis",
+"title": "Kamaraj and Congress Organisation",
+"publisher": "GKToday",
+"url": "https://www.gktoday.in/kamaraj-and-congress-organisation/",
+"accessed": "2026-12-25",
+"note": "Study notes. Used for the list of Chief Ministers who resigned under the Kamaraj Plan of 1963."
+},
+{
 "id": "goan-st-2025",
 "kind": "news",
 "title": "Delimitation freeze puts ST assembly quota in limbo",
@@ -6190,6 +6236,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newslaundry-delhi-2016",
+"kind": "news",
+"title": "Arvind Kejriwal isn’t the first CM to lock horns with Delhi LG",
+"author": "Amit Bhardwaj",
+"publisher": "Newslaundry",
+"date": "2016-08-29",
+"url": "https://www.newslaundry.com/2016/08/29/arvind-kejriwal-isnt-the-first-cm-to-lock-horns-with-delhi-lg",
+"accessed": "2026-12-25"
+},
+{
 "id": "newslaundry-zpm-2023",
 "kind": "news",
 "title": "“The AAP of Mizoram”: How a new party won a landslide majority in Mizoram",
@@ -6445,6 +6501,17 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "open-low-command-2021",
+"kind": "magazine",
+"title": "The Low Command",
+"author": "Amita Shah",
+"publisher": "Open",
+"date": "2021-09",
+"url": "https://openthemagazine.com/feature/the-low-command",
+"accessed": "2026-12-25",
+"note": "How the central leaders of the Congress changed Chief Ministers."
+},
+{
 "id": "outlook-130-ext",
 "kind": "news",
 "title": "Joint panel examining Bill to remove PM, CMs gets extension of deadline to submit report",
@@ -6471,6 +6538,16 @@
 "url": "https://www.outlookindia.com/national/sc-dismisses-ed-chhattisgarh-government-pleas-against-chaitanya-baghels-bail",
 "accessed": "2026-12-25",
 "note": "Says that the High Court had granted bail on 2 January."
+},
+{
+"id": "outlook-bihar-2025",
+"kind": "magazine",
+"title": "Bihar’s Political Odyssey: Five Decades, Fifteen Leaders",
+"author": "Pritha Vashisth",
+"publisher": "Outlook",
+"date": "2025-10-27",
+"url": "https://www.outlookindia.com/national/bihars-political-odyssey-five-decades-fifteen-leaders",
+"accessed": "2026-12-25"
 },
 {
 "id": "outlook-bitra-2025",
@@ -6789,6 +6866,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "rajras-phases",
+"kind": "analysis",
+"title": "Political Evolution and Phases of Rajasthan",
+"publisher": "RajRAS",
+"url": "https://rajras.in/ras/pre/rajasthan/polity/political-evolution-and-phases/",
+"accessed": "2026-12-25",
+"note": "Study notes on the politics of the State."
+},
+{
 "id": "scc-hp-2024",
 "kind": "analysis",
 "title": "Six Congress MLAs who cross voted in BJP's favour disqualified from Himachal Pradesh Legislative Assembly by Speaker",
@@ -6983,6 +7069,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "sunday-guardian-rajasthan-2020",
+"kind": "news",
+"title": "Congress tiffs in Rajasthan: A peek into history",
+"publisher": "The Sunday Guardian",
+"date": "2020-07-19",
+"url": "https://www.pressreader.com/india/the-sunday-guardian/20200719/281814286173840",
+"accessed": "2026-12-25"
+},
+{
 "id": "tdg-assam-ucc-2026",
 "kind": "news",
 "title": "BJP scores major ideological win as Assam passes UCC",
@@ -7139,6 +7234,15 @@
 "url": "https://www.theweek.in/theweek/statescan/2026/11/06/bjp-should-not-betray-nishad-community-sanjay-nishad.html",
 "accessed": "2026-12-25",
 "note": "Interview"
+},
+{
+"id": "theweek-puducherry-2021",
+"kind": "magazine",
+"title": "Explained: Puducherry, the territory of coalitions and President's Rule",
+"publisher": "The Week",
+"date": "2021-03-26",
+"url": "https://www.theweek.in/news/india/2021/03/26/explained-puducherry-the-territory-of-coalitions-and-presidents-rule.html",
+"accessed": "2026-12-25"
 },
 {
 "id": "thewire-ljp-2021",
@@ -8292,6 +8396,15 @@
 "note": "Revision 1342062350 of 2026-03-06."
 },
 {
+"id": "w:1983 Karnataka Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1983 Karnataka Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1983_Karnataka_Legislative_Assembly_election&oldid=1352972556",
+"accessed": "2026-12-24",
+"note": "Revision 1352972556 of 2026-05-07."
+},
+{
 "id": "w:1984 Indian general election",
 "kind": "encyclopedia",
 "title": "1984 Indian general election",
@@ -8472,6 +8585,15 @@
 "note": "Revision 1325579714 of 2025-12-03."
 },
 {
+"id": "w:1990 Hyderabad riots",
+"kind": "encyclopedia",
+"title": "1990 Hyderabad riots",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1990_Hyderabad_riots&oldid=1350228571",
+"accessed": "2026-12-24",
+"note": "Revision 1350228571 of 2026-04-20."
+},
+{
 "id": "w:1990 Madhya Pradesh Legislative Assembly election",
 "kind": "encyclopedia",
 "title": "1990 Madhya Pradesh Legislative Assembly election",
@@ -8589,6 +8711,15 @@
 "note": "Revision 1344074879 of 2026-03-18."
 },
 {
+"id": "w:1995 Gujarat Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1995 Gujarat Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1995_Gujarat_Legislative_Assembly_election&oldid=1288383946",
+"accessed": "2026-12-24",
+"note": "Revision 1288383946 of 2025-05-02."
+},
+{
 "id": "w:1995–1997 Gujarat political crisis",
 "kind": "encyclopedia",
 "title": "1995–1997 Gujarat political crisis",
@@ -8605,6 +8736,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1996_Bathani_Tola_massacre&oldid=1349845685",
 "accessed": "2026-12-24",
 "note": "Revision 1349845685 of 2026-04-19."
+},
+{
+"id": "w:1996 Haryana Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1996 Haryana Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1996_Haryana_Legislative_Assembly_election&oldid=1352124228",
+"accessed": "2026-12-24",
+"note": "Revision 1352124228 of 2026-05-02."
 },
 {
 "id": "w:1996 Indian general election",
@@ -8758,6 +8898,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2001_Manipur_Uprising&oldid=1347597551",
 "accessed": "2026-12-24",
 "note": "Revision 1347597551 of 2026-04-07."
+},
+{
+"id": "w:2001 Pondicherry Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "2001 Pondicherry Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2001_Pondicherry_Legislative_Assembly_election&oldid=1352612386",
+"accessed": "2026-12-24",
+"note": "Revision 1352612386 of 2026-05-05."
 },
 {
 "id": "w:2001 Tamil Nadu Legislative Assembly election",
@@ -12990,6 +13139,15 @@
 "note": "Revision 1349788301 of 2026-04-18."
 },
 {
+"id": "w:Bangarappa ministry",
+"kind": "encyclopedia",
+"title": "Bangarappa ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bangarappa_ministry&oldid=1332537168",
+"accessed": "2026-12-24",
+"note": "Revision 1332537168 of 2026-01-12."
+},
+{
 "id": "w:Bangla Congress",
 "kind": "encyclopedia",
 "title": "Bangla Congress",
@@ -16554,6 +16712,15 @@
 "note": "Revision 1337045756 of 2026-02-07."
 },
 {
+"id": "w:Elections in Uttarakhand",
+"kind": "encyclopedia",
+"title": "Elections in Uttarakhand",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Elections_in_Uttarakhand&oldid=1350337689",
+"accessed": "2026-12-24",
+"note": "Revision 1350337689 of 2026-04-21."
+},
+{
 "id": "w:Electoral bonds",
 "kind": "encyclopedia",
 "title": "Electoral bonds",
@@ -16869,6 +17036,15 @@
 "note": "Revision 1338545366 of 2026-02-15."
 },
 {
+"id": "w:First Shankarrao Chavan ministry",
+"kind": "encyclopedia",
+"title": "First Shankarrao Chavan ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=First_Shankarrao_Chavan_ministry&oldid=1307517730",
+"accessed": "2026-12-24",
+"note": "Revision 1307517730 of 2025-08-24."
+},
+{
 "id": "w:First Vajpayee ministry",
 "kind": "encyclopedia",
 "title": "First Vajpayee ministry",
@@ -17029,6 +17205,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Fourth_Lapang_ministry&oldid=1307225474",
 "accessed": "2026-12-24",
 "note": "Revision 1307225474 of 2025-08-22."
+},
+{
+"id": "w:Fourth Vasantdada Patil ministry",
+"kind": "encyclopedia",
+"title": "Fourth Vasantdada Patil ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Fourth_Vasantdada_Patil_ministry&oldid=1307517176",
+"accessed": "2026-12-24",
+"note": "Revision 1307517176 of 2025-08-24."
 },
 {
 "id": "w:Francisco Sardinha",
@@ -18696,6 +18881,15 @@
 "note": "Revision 1310129946 of 2025-09-07."
 },
 {
+"id": "w:History of Gujarat",
+"kind": "encyclopedia",
+"title": "History of Gujarat",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=History_of_Gujarat&oldid=1350325014",
+"accessed": "2026-12-24",
+"note": "Revision 1350325014 of 2026-04-21."
+},
+{
 "id": "w:History of Jharkhand",
 "kind": "encyclopedia",
 "title": "History of Jharkhand",
@@ -20332,6 +20526,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Jat_reservation_agitation&oldid=1343964373",
 "accessed": "2026-12-24",
 "note": "Revision 1343964373 of 2026-03-17."
+},
+{
+"id": "w:Jatti ministry",
+"kind": "encyclopedia",
+"title": "Jatti ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jatti_ministry&oldid=1330139249",
+"accessed": "2026-12-24",
+"note": "Revision 1330139249 of 2025-12-29."
 },
 {
 "id": "w:Jawaharlal Nehru",
@@ -24096,6 +24299,15 @@
 "note": "Revision 1351237937 of 2026-04-26."
 },
 {
+"id": "w:Manjappa ministry",
+"kind": "encyclopedia",
+"title": "Manjappa ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Manjappa_ministry&oldid=1326669076",
+"accessed": "2026-12-24",
+"note": "Revision 1326669076 of 2025-12-10."
+},
+{
 "id": "w:Manmohan Singh",
 "kind": "encyclopedia",
 "title": "Manmohan Singh",
@@ -27453,6 +27665,15 @@
 "note": "Revision 1304234932 of 2025-08-04."
 },
 {
+"id": "w:Politics of Himachal Pradesh",
+"kind": "encyclopedia",
+"title": "Politics of Himachal Pradesh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Politics_of_Himachal_Pradesh&oldid=1237335409",
+"accessed": "2026-12-24",
+"note": "Revision 1237335409 of 2024-07-29."
+},
+{
 "id": "w:Politics of Kerala",
 "kind": "encyclopedia",
 "title": "Politics of Kerala",
@@ -30459,6 +30680,15 @@
 "note": "Revision 1347304490 of 2026-04-05."
 },
 {
+"id": "w:Second Pawar ministry",
+"kind": "encyclopedia",
+"title": "Second Pawar ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Second_Pawar_ministry&oldid=1307516950",
+"accessed": "2026-12-24",
+"note": "Revision 1307516950 of 2025-08-24."
+},
+{
 "id": "w:Second Rajiv Gandhi ministry",
 "kind": "encyclopedia",
 "title": "Second Rajiv Gandhi ministry",
@@ -32844,6 +33074,15 @@
 "note": "Revision 1352433430 of 2026-05-04."
 },
 {
+"id": "w:Third Nijalingappa ministry",
+"kind": "encyclopedia",
+"title": "Third Nijalingappa ministry",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Third_Nijalingappa_ministry&oldid=1326669083",
+"accessed": "2026-12-24",
+"note": "Revision 1326669083 of 2025-12-10."
+},
+{
 "id": "w:Third Vajpayee ministry",
 "kind": "encyclopedia",
 "title": "Third Vajpayee ministry",
@@ -34833,6 +35072,15 @@
 "date": "2026-12",
 "url": "https://en.wikipedia.org/wiki/2027_census_of_India",
 "accessed": "2026-12-24"
+},
+{
+"id": "wiki-first-ghosh",
+"kind": "encyclopedia",
+"title": "First Ghosh ministry (version read in December 2026)",
+"publisher": "Wikipedia",
+"date": "2026",
+"url": "https://en.wikipedia.org/wiki/First_Ghosh_ministry",
+"accessed": "2026-12-25"
 },
 {
 "id": "wiki-iuml-2026",

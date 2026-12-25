@@ -799,7 +799,12 @@
 "con": [
 "MLC"
 ],
-"unit": "andhra-pradesh"
+"unit": "andhra-pradesh",
+"exit": "The Congress replaced him with Kotla Vijaya Bhaskara Reddy, less than four months before an election.",
+"cites": [
+"w:Bhavanam Venkatarami Reddy",
+"w:Kotla Vijaya Bhaskara Reddy"
+]
 },
 {
 "office": "chief-minister",
@@ -889,7 +894,12 @@
 "con": [
 "Sanathnagar"
 ],
-"unit": "andhra-pradesh"
+"unit": "andhra-pradesh",
+"exit": "Left office days after deadly communal riots in Hyderabad. He said that rivals in his own party had set them off to remove him.",
+"cites": [
+"w:1990 Hyderabad riots",
+"w:Marri Chenna Reddy"
+]
 },
 {
 "office": "chief-minister",
@@ -905,7 +915,11 @@
 "con": [
 "Venkatagiri"
 ],
-"unit": "andhra-pradesh"
+"unit": "andhra-pradesh",
+"exit": "Stepped down after the High Court criticised how his government had licensed private medical and engineering colleges.",
+"cites": [
+"dc-janardhan-reddy-2014"
+]
 },
 {
 "office": "chief-minister",
@@ -1101,7 +1115,12 @@
 "con": [
 "Dirang Kalaktang"
 ],
-"unit": "arunachal-pradesh"
+"unit": "arunachal-pradesh",
+"exit": "Tomo Riba, who had left his government for the People’s Party of Arunachal, formed a new one.",
+"cites": [
+"w:People's Party of Arunachal",
+"w:Tomo Riba"
+]
 },
 {
 "office": "chief-minister",
@@ -1375,7 +1394,11 @@
 "con": [
 "Badarpur"
 ],
-"unit": "assam"
+"unit": "assam",
+"exit": "Left office after nearly 13 years. He died three months later.",
+"cites": [
+"w:Bimala Prasad Chaliha"
+]
 },
 {
 "office": "chief-minister",
@@ -1391,7 +1414,12 @@
 "con": [
 "Gauhati East"
 ],
-"unit": "assam"
+"unit": "assam",
+"exit": "Indira Gandhi chose Sarat Chandra Sinha as interim Chief Minister before the election of 1972.",
+"cites": [
+"w:Sarat Chandra Sinha",
+"w:Mahendra Mohan Choudhry"
+]
 },
 {
 "office": "chief-minister",
@@ -1649,7 +1677,12 @@
 "Hajipur"
 ],
 "unit": "bihar",
-"by": "Zakir Husain"
+"by": "Zakir Husain",
+"exit": "Held the post for 17 days after the death of Shri Krishna Sinha, until Binodanand Jha took over.",
+"cites": [
+"w:Deep Narayan Singh",
+"w:Binodanand Jha"
+]
 },
 {
 "office": "chief-minister",
@@ -1667,7 +1700,12 @@
 "Rajmahal"
 ],
 "unit": "bihar",
-"by": "Zakir Husain"
+"by": "Zakir Husain",
+"exit": "Resigned under the Kamaraj Plan, by which leaders left office to work for the party.",
+"cites": [
+"w:Politics of Bihar",
+"gktoday-kamaraj-plan"
+]
 },
 {
 "office": "chief-minister",
@@ -1701,7 +1739,12 @@
 "Patna West"
 ],
 "unit": "bihar",
-"by": "M. A. Ayyangar"
+"by": "M. A. Ayyangar",
+"exit": "Lost his majority when legislators led by Jagdeo Prasad left the coalition.",
+"cites": [
+"w:Jagdeo Prasad",
+"w:Mahamaya Prasad Sinha"
+]
 },
 {
 "office": "chief-minister",
@@ -1718,7 +1761,12 @@
 "Parbatta"
 ],
 "unit": "bihar",
-"by": "Nityanand Kanungo"
+"by": "Nityanand Kanungo",
+"exit": "Held the post for four days, until B. P. Mandal had become a member of the Legislative Council and could take over.",
+"cites": [
+"w:B. P. Mandal",
+"w:Satish Prasad Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -1735,7 +1783,11 @@
 "MLC"
 ],
 "unit": "bihar",
-"by": "Nityanand Kanungo"
+"by": "Nityanand Kanungo",
+"exit": "Brought down when Congress members led by Binodanand Jha turned against their party’s support for him.",
+"cites": [
+"w:1967 Bihar Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -1769,7 +1821,12 @@
 "Nayagram"
 ],
 "unit": "bihar",
-"by": "Nityanand Kanungo"
+"by": "Nityanand Kanungo",
+"exit": "Lost his majority when the six members of the Shoshit Dal left the coalition during the budget session.",
+"cites": [
+"w:Harihar Singh",
+"w:Kamakhya Narain Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -1821,7 +1878,12 @@
 "Tajpur"
 ],
 "unit": "bihar",
-"by": "Nityanand Kanungo"
+"by": "Nityanand Kanungo",
+"exit": "His coalition of socialists, the Jana Sangh, the Congress (O) and others broke up after less than six months.",
+"cites": [
+"w:1969 Bihar Legislative Assembly election",
+"outlook-bihar-2025"
+]
 },
 {
 "office": "chief-minister",
@@ -1855,7 +1917,12 @@
 "Nautan"
 ],
 "unit": "bihar",
-"by": "D. K. Barooah"
+"by": "D. K. Barooah",
+"exit": "The Congress, divided by factions, replaced him with Abdul Ghafoor.",
+"cites": [
+"w:Kedar Pandey",
+"outlook-bihar-2025"
+]
 },
 {
 "office": "chief-minister",
@@ -1872,7 +1939,12 @@
 "MLC"
 ],
 "unit": "bihar",
-"by": "R. D. Bhandare"
+"by": "R. D. Bhandare",
+"exit": "The Congress replaced him with Jagannath Mishra, after a year of protests led by Jayaprakash Narayan.",
+"cites": [
+"w:Bihar Movement",
+"w:Jagannath Mishra"
+]
 },
 {
 "office": "chief-minister",
@@ -1982,7 +2054,12 @@
 "Shahpur"
 ],
 "unit": "bihar",
-"by": "A. R. Kidwai"
+"by": "A. R. Kidwai",
+"exit": "The Congress replaced him with Bhagwat Jha Azad, and he became a Union minister.",
+"cites": [
+"w:Bindeshwari Dubey",
+"w:Bhagwat Jha Azad"
+]
 },
 {
 "office": "chief-minister",
@@ -1999,7 +2076,12 @@
 "MLC"
 ],
 "unit": "bihar",
-"by": "P. Venkatasubbaiah"
+"by": "P. Venkatasubbaiah",
+"exit": "Removed by the Congress in favour of Satyendra Narayan Sinha.",
+"cites": [
+"w:Timeline of Bihar",
+"w:Bhagwat Jha Azad"
+]
 },
 {
 "office": "chief-minister",
@@ -2016,7 +2098,12 @@
 "MLC"
 ],
 "unit": "bihar",
-"by": "Jagannath Pahadia"
+"by": "Jagannath Pahadia",
+"exit": "Stepped down after the violence in Bhagalpur. He accused colleagues in his own party of having stirred it up.",
+"cites": [
+"w:1989 Bhagalpur violence",
+"w:Satyendra Narayan Sinha"
+]
 },
 {
 "office": "chief-minister",
@@ -2389,7 +2476,11 @@
 "con": [
 "Nangloi Jat"
 ],
-"unit": "delhi"
+"unit": "delhi",
+"exit": "Made to resign after quarrels with the Chief Commissioner, Anand Pandit, and over an alleged scandal about jaggery.",
+"cites": [
+"newslaundry-delhi-2016"
+]
 },
 {
 "office": "chief-minister",
@@ -2569,7 +2660,11 @@
 "con": [
 "Poriem"
 ],
-"unit": "goa"
+"unit": "goa",
+"exit": "Brought down when seven members led by the Speaker, Luis Proto Barbosa, left the Congress.",
+"cites": [
+"w:Shashikala Kakodkar"
+]
 },
 {
 "office": "chief-minister",
@@ -2718,7 +2813,12 @@
 "con": [
 "Saligao"
 ],
-"unit": "goa"
+"unit": "goa",
+"exit": "His coalition with the BJP and the Maharashtrawadi Gomantak Party fell after four months.",
+"cites": [
+"w:Wilfred de Souza",
+"w:Goa Rajiv Congress Party"
+]
 },
 {
 "office": "chief-minister",
@@ -3002,7 +3102,11 @@
 "con": [
 "Amreli"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"exit": "Left office in September 1963 and became High Commissioner in London.",
+"cites": [
+"w:Jivraj Narayan Mehta"
+]
 },
 {
 "office": "chief-minister",
@@ -3111,7 +3215,12 @@
 "con": [
 "Bhadran"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"exit": "Resigned soon after the Congress lost the general election of 1977. Babubhai J. Patel came back at the head of the Janata Party.",
+"cites": [
+"w:History of Gujarat",
+"w:Madhav Singh Solanki"
+]
 },
 {
 "office": "chief-minister",
@@ -3164,7 +3273,13 @@
 "con": [
 "Vyara"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"exit": "Gave way to Madhav Singh Solanki soon after the Congress lost the general election of 1989.",
+"cites": [
+"w:Amarsinh Chaudhary",
+"w:Madhav Singh Solanki",
+"w:Politics of Gujarat"
+]
 },
 {
 "office": "chief-minister",
@@ -3219,7 +3334,11 @@
 "con": [
 "Mahuva"
 ],
-"unit": "gujarat"
+"unit": "gujarat",
+"exit": "Left office after the election of 1995, in which the BJP won 121 of the 182 seats.",
+"cites": [
+"w:1995 Gujarat Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -3540,7 +3659,11 @@
 "con": [
 "Tosham"
 ],
-"unit": "haryana"
+"unit": "haryana",
+"exit": "Left office after the election of 1987, in which the Lok Dal won 60 of the 90 seats.",
+"cites": [
+"w:1987 Haryana Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -3596,7 +3719,12 @@
 "con": [
 "Bhiwani"
 ],
-"unit": "haryana"
+"unit": "haryana",
+"exit": "Gave way after seven weeks to Om Prakash Chautala, in whose place he had been chosen.",
+"cites": [
+"w:Om Prakash Chautala",
+"w:Banarsi Das Gupta"
+]
 },
 {
 "office": "chief-minister",
@@ -3632,7 +3760,11 @@
 "con": [
 "Dadri"
 ],
-"unit": "haryana"
+"unit": "haryana",
+"exit": "Gave the post back to Om Prakash Chautala.",
+"cites": [
+"w:Om Prakash Chautala"
+]
 },
 {
 "office": "chief-minister",
@@ -3664,7 +3796,11 @@
 "con": [
 "Adampur"
 ],
-"unit": "haryana"
+"unit": "haryana",
+"exit": "Left office after the election of 1996, which the Haryana Vikas Party of Bansi Lal won with the BJP.",
+"cites": [
+"w:1996 Haryana Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -3831,7 +3967,11 @@
 "con": [
 "Sullah"
 ],
-"unit": "himachal-pradesh"
+"unit": "himachal-pradesh",
+"exit": "Fell when members of the Janata Party changed sides and the Congress regained a majority.",
+"cites": [
+"w:Politics of Himachal Pradesh"
+]
 },
 {
 "office": "chief-minister",
@@ -3848,7 +3988,11 @@
 "con": [
 "Jubbal-Kotkhai"
 ],
-"unit": "himachal-pradesh"
+"unit": "himachal-pradesh",
+"exit": "Made to resign after scandals and turmoil in the party. The Congress chose Virbhadra Singh.",
+"cites": [
+"w:Politics of Himachal Pradesh"
+]
 },
 {
 "office": "chief-minister",
@@ -4026,17 +4170,23 @@
 "office": "chief-minister",
 "person": "mehr-chand-mahajan",
 "start": "1947-10-27",
-"end": "1947-10-30",
+"end": "1948-03-05",
 "party": [
 "ind"
 ],
 "unit": "jammu-and-kashmir",
-"by": "Hari Singh"
+"by": "Hari Singh",
+"exit": "Gave way to Sheikh Abdullah, who had headed an emergency administration since the end of October 1947.",
+"cites": [
+"w:Mehr Chand Mahajan",
+"w:Sheikh Abdullah",
+"w:1951 Jammu and Kashmir Constituent Assembly election"
+]
 },
 {
 "office": "chief-minister",
 "person": "sheikh-abdullah",
-"start": "1947-10-30",
+"start": "1948-03-05",
 "end": "1953-08-09",
 "party": [
 "jkn"
@@ -4047,9 +4197,11 @@
 "unit": "jammu-and-kashmir",
 "by": "Hari Singh",
 "exit": "Dismissed by the Sadr-i-Riyasat, Karan Singh, on the ground that he had lost the confidence of his cabinet, and arrested.",
+"note": "Head of the emergency administration from 30 October 1947, while Mehr Chand Mahajan was still Prime Minister.",
 "cites": [
 "w:Kashmir conflict",
-"w:Jammu & Kashmir National Conference"
+"w:Jammu & Kashmir National Conference",
+"w:1951 Jammu and Kashmir Constituent Assembly election"
 ]
 },
 {
@@ -4090,7 +4242,12 @@
 "Anantnag"
 ],
 "unit": "jammu-and-kashmir",
-"by": "Karan Singh"
+"by": "Karan Singh",
+"exit": "Replaced by Ghulam Mohammed Sadiq, weeks after the unrest over the theft of a relic from the Hazratbal shrine.",
+"cites": [
+"w:Khwaja Shams-ud-Din",
+"w:Hazratbal Shrine"
+]
 },
 {
 "office": "chief-minister",
@@ -4572,7 +4729,12 @@
 "con": [
 "Molakalmuru"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"exit": "Resigned. The Congress elected B. D. Jatti, after a contest with T. Subramanya.",
+"cites": [
+"w:B. D. Jatti",
+"w:Jatti ministry"
+]
 },
 {
 "office": "chief-minister",
@@ -4608,7 +4770,12 @@
 "con": [
 "Hungund"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"exit": "Resigned after 14 weeks, and S. Nijalingappa took over.",
+"cites": [
+"w:Third Nijalingappa ministry",
+"w:S. R. Kanthi"
+]
 },
 {
 "office": "chief-minister",
@@ -4705,7 +4872,12 @@
 "con": [
 "Somwarpet"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"exit": "Left office after the Congress lost the election of January 1983.",
+"cites": [
+"w:R. Gundu Rao",
+"w:1983 Karnataka Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -4775,7 +4947,12 @@
 "con": [
 "Sorab"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"exit": "Resigned after a term marked by allegations of corruption. He was cleared in the case of Classik Computers.",
+"cites": [
+"w:Bangarappa ministry",
+"w:Sarekoppa Bangarappa"
+]
 },
 {
 "office": "chief-minister",
@@ -5060,7 +5237,12 @@
 "con": [
 "Varuna"
 ],
-"unit": "karnataka"
+"unit": "karnataka",
+"exit": "Resigned, saying that the party’s central leaders had told him to step down. His deputy, D. K. Shivakumar, took over.",
+"cites": [
+"bs-siddaramaiah-2026",
+"newsonair-dks-2026"
+]
 },
 {
 "office": "chief-minister",
@@ -5483,7 +5665,11 @@
 "inc"
 ],
 "unit": "madhya-bharat",
-"by": "Jivaji Rao Scindia"
+"by": "Jivaji Rao Scindia",
+"exit": "Gopikrishna Vijayvargiya took over in May 1949.",
+"cites": [
+"w:Madhya Bharat"
+]
 },
 {
 "office": "chief-minister",
@@ -5519,7 +5705,12 @@
 1952
 ],
 "unit": "madhya-bharat",
-"by": "Jivaji Rao Scindia"
+"by": "Jivaji Rao Scindia",
+"exit": "Resigned in April 1955, and Takhatmal Jain came back.",
+"cites": [
+"w:Mishrilal Gangwal",
+"w:Chief Minister of Madhya Pradesh"
+]
 },
 {
 "office": "chief-minister",
@@ -5565,7 +5756,12 @@
 "con": [
 "Khandwa"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "Held the post for three weeks after the death of Ravishankar Shukla, until Kailash Nath Katju took over.",
+"cites": [
+"w:Chief Minister of Madhya Pradesh",
+"w:Kailash Nath Katju"
+]
 },
 {
 "office": "chief-minister",
@@ -5598,7 +5794,12 @@
 "con": [
 "Khandwa"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "Resigned under the Kamaraj Plan, by which leaders left office to work for the party.",
+"cites": [
+"gktoday-kamaraj-plan",
+"w:Dwarka Prasad Mishra"
+]
 },
 {
 "office": "chief-minister",
@@ -5636,7 +5837,12 @@
 "con": [
 "Rampur-Baghelan"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "Resigned as his coalition was breaking up, and later went back to the Congress.",
+"cites": [
+"w:Govind Narayan Singh",
+"w:Nareshchandra Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -5652,7 +5858,11 @@
 "con": [
 "Pussore"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "Resigned within two weeks, gave up his seat and left politics.",
+"cites": [
+"w:Nareshchandra Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -5668,7 +5878,12 @@
 "con": [
 "Rajim"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "The Congress replaced him with Prakash Chandra Sethi, weeks before the election of 1972.",
+"cites": [
+"w:Shyama Charan Shukla",
+"w:Prakash Chandra Sethi"
+]
 },
 {
 "office": "chief-minister",
@@ -5685,7 +5900,11 @@
 "con": [
 "Ujjain North"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "Left to become a Union minister, and Shyama Charan Shukla returned.",
+"cites": [
+"w:Prakash Chandra Sethi"
+]
 },
 {
 "office": "chief-minister",
@@ -5717,7 +5936,11 @@
 "con": [
 "Bagli"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "The Janata Party replaced him with Virendra Kumar Sakhlecha, who had been second in his government.",
+"cites": [
+"w:Virendra Kumar Sakhlecha"
+]
 },
 {
 "office": "chief-minister",
@@ -5826,7 +6049,12 @@
 "con": [
 "Durg"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "The Congress replaced him with Shyama Charan Shukla, soon after it lost the general election of 1989.",
+"cites": [
+"w:Motilal Vora",
+"w:Shyama Charan Shukla"
+]
 },
 {
 "office": "chief-minister",
@@ -5912,7 +6140,12 @@
 "con": [
 "Govindpura"
 ],
-"unit": "madhya-pradesh"
+"unit": "madhya-pradesh",
+"exit": "The BJP replaced him with Shivraj Singh Chouhan.",
+"cites": [
+"w:Babulal Gaur",
+"w:Shivraj Singh Chouhan"
+]
 },
 {
 "office": "chief-minister",
@@ -6034,7 +6267,11 @@
 "con": [
 "Chiplun"
 ],
-"unit": "maharashtra"
+"unit": "maharashtra",
+"exit": "Interim Chief Minister for nine days, until the Congress chose Vasantrao Naik.",
+"cites": [
+"w:P. K. Sawant ministry"
+]
 },
 {
 "office": "chief-minister",
@@ -6052,7 +6289,12 @@
 "con": [
 "Pusad"
 ],
-"unit": "maharashtra"
+"unit": "maharashtra",
+"exit": "Resigned after eleven years, and the Congress made Shankarrao Chavan Chief Minister.",
+"cites": [
+"w:First Shankarrao Chavan ministry",
+"w:Vasantrao Naik"
+]
 },
 {
 "office": "chief-minister",
@@ -6174,7 +6416,12 @@
 "con": [
 "Sangli"
 ],
-"unit": "maharashtra"
+"unit": "maharashtra",
+"exit": "Resigned three months after the election of 1985, in a State party divided by the rivalry of its leaders.",
+"cites": [
+"w:Fourth Vasantdada Patil ministry",
+"dh-maharashtra-cms-2010"
+]
 },
 {
 "office": "chief-minister",
@@ -6210,7 +6457,12 @@
 "con": [
 "MLC"
 ],
-"unit": "maharashtra"
+"unit": "maharashtra",
+"exit": "Moved to the Union cabinet as Finance Minister, and Sharad Pawar took over.",
+"cites": [
+"w:Second Pawar ministry",
+"w:Shankarrao Chavan"
+]
 },
 {
 "office": "chief-minister",
@@ -6587,7 +6839,11 @@
 "con": [
 "Lilong"
 ],
-"unit": "manipur"
+"unit": "manipur",
+"exit": "Gave way to Yangmaso Shaiza, whose Manipur Hills Union had formed a coalition with the Manipur Peoples Party.",
+"cites": [
+"w:Yangmaso Shaiza"
+]
 },
 {
 "office": "chief-minister",
@@ -6603,7 +6859,12 @@
 "con": [
 "Ukhrul"
 ],
-"unit": "manipur"
+"unit": "manipur",
+"exit": "Replaced by a government of the Congress under Rajkumar Dorendra Singh.",
+"cites": [
+"w:Yangmaso Shaiza",
+"w:Rajkumar Dorendra Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -6680,7 +6941,12 @@
 "con": [
 "Phungyar"
 ],
-"unit": "manipur"
+"unit": "manipur",
+"exit": "Rajkumar Jaichandra Singh, until then a Union minister, took over at the end of a full term, the first that anyone had completed in the State.",
+"cites": [
+"w:Rishang Keishing",
+"w:Rajkumar Jaichandra Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -6759,7 +7025,12 @@
 "con": [
 "Wangoi"
 ],
-"unit": "manipur"
+"unit": "manipur",
+"exit": "Radhabinod Koijam of the Samata Party formed a new coalition in his place.",
+"cites": [
+"w:Radhabinod Koijam",
+"w:Chief Minister of Manipur"
+]
 },
 {
 "office": "chief-minister",
@@ -6864,7 +7135,11 @@
 "con": [
 "Mawkhar"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"exit": "B. B. Lyngdoh was chosen to lead a new coalition.",
+"cites": [
+"w:B. B. Lyngdoh"
+]
 },
 {
 "office": "chief-minister",
@@ -6880,7 +7155,11 @@
 "con": [
 "Lyngkyrdem"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"exit": "Handed over to Williamson A. Sangma, as the parties of the coalition had agreed on two years each.",
+"cites": [
+"w:B. B. Lyngdoh"
+]
 },
 {
 "office": "chief-minister",
@@ -6948,7 +7227,12 @@
 "con": [
 "Tura"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"exit": "B. B. Lyngdoh formed a new coalition after two years.",
+"cites": [
+"w:B. B. Lyngdoh",
+"w:E. K. Mawlong"
+]
 },
 {
 "office": "chief-minister",
@@ -7007,7 +7291,12 @@
 "con": [
 "Lyngkyrdem"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"exit": "Gave way to E. K. Mawlong, the president of his own party.",
+"cites": [
+"w:United Democratic Party (Meghalaya)",
+"w:E. K. Mawlong"
+]
 },
 {
 "office": "chief-minister",
@@ -7129,7 +7418,12 @@
 "con": [
 "Nongpoh"
 ],
-"unit": "meghalaya"
+"unit": "meghalaya",
+"exit": "Resigned, and his deputy, Mukul Sangma, took over.",
+"cites": [
+"w:D. D. Lapang",
+"w:Mukul Sangma"
+]
 },
 {
 "office": "chief-minister",
@@ -7354,7 +7648,12 @@
 "con": [
 "Ramanagara"
 ],
-"unit": "mysore-state"
+"unit": "mysore-state",
+"exit": "Resigned a few weeks before the Kannada-speaking districts were joined in one State.",
+"cites": [
+"w:Kengal Hanumanthaiah",
+"w:Manjappa ministry"
+]
 },
 {
 "office": "chief-minister",
@@ -7474,7 +7773,11 @@
 "con": [
 "Southern Angami II"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "His government collapsed in April 1980, and S. C. Jamir formed another.",
+"cites": [
+"w:Vizol Angami"
+]
 },
 {
 "office": "chief-minister",
@@ -7490,7 +7793,11 @@
 "con": [
 "Aonglenden"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "John Bosco Jasokie formed a new government after seven weeks.",
+"cites": [
+"morung-cms-2018"
+]
 },
 {
 "office": "chief-minister",
@@ -7522,7 +7829,11 @@
 "con": [
 "Aonglenden"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "Hokishe Sema, back from a term as Governor of Himachal Pradesh, took over.",
+"cites": [
+"w:Hokishe Sema"
+]
 },
 {
 "office": "chief-minister",
@@ -7571,7 +7882,11 @@
 "con": [
 "Atoizü"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "Resigned after about a month.",
+"cites": [
+"w:K. L. Chishi"
+]
 },
 {
 "office": "chief-minister",
@@ -7637,7 +7952,12 @@
 "con": [
 "Northern Angami II"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "Left on being elected to the Lok Sabha, and T. R. Zeliang took over.",
+"cites": [
+"w:Neiphiu Rio",
+"w:T. R. Zeliang"
+]
 },
 {
 "office": "chief-minister",
@@ -7673,7 +7993,11 @@
 "con": [
 "Northern Angami I"
 ],
-"unit": "nagaland"
+"unit": "nagaland",
+"exit": "Did not come to the Assembly on the day on which he was to prove his majority. T. R. Zeliang, whom most of the party’s legislators supported, was sworn in.",
+"cites": [
+"pti-zeliang-2017"
+]
 },
 {
 "office": "chief-minister",
@@ -7871,7 +8195,12 @@
 "Rourkela"
 ],
 "unit": "odisha",
-"by": "Shaukatullah Shah Ansari"
+"by": "Shaukatullah Shah Ansari",
+"exit": "His coalition of three parties ended when Nandini Satpathy formed a Congress government.",
+"cites": [
+"w:Bishwanath Das",
+"w:Nandini Satpathy"
+]
 },
 {
 "office": "chief-minister",
@@ -8103,7 +8432,11 @@
 ],
 "unit": "pepsu",
 "acting": true,
-"by": "Yadavindra Singh"
+"by": "Yadavindra Singh",
+"exit": "Resigned, and Raghbir Singh of the Congress was appointed.",
+"cites": [
+"w:Raghbir Singh (politician)"
+]
 },
 {
 "office": "chief-minister",
@@ -8197,7 +8530,11 @@
 "Nettapakkam"
 ],
 "unit": "puducherry",
-"by": "S. L. Silam"
+"by": "S. L. Silam",
+"exit": "Stepped down for M. O. H. Farook.",
+"cites": [
+"theweek-puducherry-2021"
+]
 },
 {
 "office": "chief-minister",
@@ -8214,7 +8551,11 @@
 "Karaikal North"
 ],
 "unit": "puducherry",
-"by": "S. L. Silam"
+"by": "S. L. Silam",
+"exit": "Gave way to V. Venkatasubba Reddiar, who came back for six months.",
+"cites": [
+"theweek-puducherry-2021"
+]
 },
 {
 "office": "chief-minister",
@@ -8367,7 +8708,12 @@
 "Nellithope"
 ],
 "unit": "puducherry",
-"by": "Rajendra Kumari Bajpai"
+"by": "Rajendra Kumari Bajpai",
+"exit": "Resigned when the Tamil Maanila Congress left the coalition and he lost his majority.",
+"cites": [
+"bs-janakiraman-2000",
+"theweek-puducherry-2021"
+]
 },
 {
 "office": "chief-minister",
@@ -8385,7 +8731,12 @@
 "Yanam"
 ],
 "unit": "puducherry",
-"by": "Rajani Rai"
+"by": "Rajani Rai",
+"exit": "Replaced by N. Rangaswamy within six months of the election of 2001, which the Congress had won.",
+"cites": [
+"theweek-puducherry-2021",
+"w:2001 Pondicherry Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -8509,7 +8860,11 @@
 1946
 ],
 "unit": "punjab",
-"by": "Chandulal Madhavlal Trivedi"
+"by": "Chandulal Madhavlal Trivedi",
+"exit": "Resigned on the direction of the party’s central leaders, after 34 legislators of Gopi Chand Bhargava’s group had complained against him.",
+"cites": [
+"w:Interim East Punjab Assembly"
+]
 },
 {
 "office": "chief-minister",
@@ -8579,7 +8934,12 @@
 ],
 "unit": "punjab",
 "acting": true,
-"by": "Pattom A. Thanu Pillai"
+"by": "Pattom A. Thanu Pillai",
+"exit": "Acted as Chief Minister for two weeks after Partap Singh Kairon resigned, until Ram Kishan took over.",
+"cites": [
+"w:Gopi Chand Bhargava",
+"w:Chief Minister of Punjab, India"
+]
 },
 {
 "office": "chief-minister",
@@ -8610,7 +8970,12 @@
 "MLC"
 ],
 "unit": "punjab",
-"by": "Dharma Vira"
+"by": "Dharma Vira",
+"exit": "Left office after the election of 1967, in which he lost his own seat. Gurnam Singh formed a coalition without the Congress.",
+"cites": [
+"w:Gurmukh Singh Musafir",
+"w:Gurnam Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -8759,7 +9124,12 @@
 1992
 ],
 "unit": "punjab",
-"by": "B. K. N. Chhibber"
+"by": "B. K. N. Chhibber",
+"exit": "The Congress replaced him with Rajinder Kaur Bhattal, three months before an election.",
+"cites": [
+"w:Harcharan Singh Brar",
+"w:Rajinder Kaur Bhattal"
+]
 },
 {
 "office": "chief-minister",
@@ -8872,7 +9242,11 @@
 "inc"
 ],
 "unit": "rajasthan",
-"by": "Bhim Singh II"
+"by": "Bhim Singh II",
+"exit": "Gave way to Manikya Lal Verma when Udaipur joined the union.",
+"cites": [
+"w:Chief Minister of Rajasthan"
+]
 },
 {
 "office": "chief-minister",
@@ -8883,7 +9257,11 @@
 "inc"
 ],
 "unit": "rajasthan",
-"by": "Bhupal Singh"
+"by": "Bhupal Singh",
+"exit": "Gave way to Hiralal Shastri when Jaipur, Jodhpur, Bikaner and Jaisalmer joined the union.",
+"cites": [
+"w:Chief Minister of Rajasthan"
+]
 },
 {
 "office": "chief-minister",
@@ -8894,7 +9272,12 @@
 "inc"
 ],
 "unit": "rajasthan",
-"by": "Man Singh II"
+"by": "Man Singh II",
+"exit": "Resigned when other leaders of his party, Jai Narayan Vyas and Manikya Lal Verma, opposed him.",
+"cites": [
+"rajras-phases",
+"w:Hiralal Shastri"
+]
 },
 {
 "office": "chief-minister",
@@ -8904,7 +9287,12 @@
 "party": [
 "inc"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "An official put in charge for 16 weeks. He handed over when Jai Narayan Vyas formed a ministry of the Congress.",
+"cites": [
+"w:C. S. Venkatachar",
+"w:Jai Narayan Vyas"
+]
 },
 {
 "office": "chief-minister",
@@ -8950,7 +9338,11 @@
 "con": [
 "Kishangarh"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "Lost the leadership of the party’s legislators to Mohan Lal Sukhadia by eight votes.",
+"cites": [
+"rajras-phases"
+]
 },
 {
 "office": "chief-minister",
@@ -8984,7 +9376,12 @@
 "con": [
 "Udaipur"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "Resigned at the wish of Indira Gandhi, whose candidate he had not supported in the presidential election of 1969.",
+"cites": [
+"rajras-phases",
+"open-low-command-2021"
+]
 },
 {
 "office": "chief-minister",
@@ -9049,7 +9446,12 @@
 "con": [
 "Weir"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "Resigned because of dissent in the party, and the Congress chose Shiv Charan Mathur.",
+"cites": [
+"rajras-phases",
+"w:Shiv Charan Mathur"
+]
 },
 {
 "office": "chief-minister",
@@ -9101,7 +9503,12 @@
 "con": [
 "Banswara"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "Resigned on the direction of the party’s central leaders. Rivals had campaigned against him over money for drought relief that was not spent.",
+"cites": [
+"rajras-phases",
+"sunday-guardian-rajasthan-2020"
+]
 },
 {
 "office": "chief-minister",
@@ -9117,7 +9524,11 @@
 "con": [
 "Mandalgarh"
 ],
-"unit": "rajasthan"
+"unit": "rajasthan",
+"exit": "Resigned after the heavy defeat of the Congress in the general election of 1989.",
+"cites": [
+"rajras-phases"
+]
 },
 {
 "office": "chief-minister",
@@ -9439,7 +9850,11 @@
 "Member of the Legislative Council"
 ],
 "unit": "tamil-nadu",
-"by": "Archibald Nye"
+"by": "Archibald Nye",
+"exit": "Lost the leadership of the party’s legislators. K. Kamaraj had supported P. S. Kumaraswamy Raja against him.",
+"cites": [
+"w:O. P. Ramaswamy Reddiyar"
+]
 },
 {
 "office": "chief-minister",
@@ -9456,7 +9871,12 @@
 "Member of the Legislative Council"
 ],
 "unit": "tamil-nadu",
-"by": "Krishna Kumarsinhji Bhavsinhji"
+"by": "Krishna Kumarsinhji Bhavsinhji",
+"exit": "Left office after the first general election, in which the Congress lost its majority in Madras. C. Rajagopalachari took over.",
+"cites": [
+"w:P. S. Kumaraswamy Raja",
+"w:C. Rajagopalachari"
+]
 },
 {
 "office": "chief-minister",
@@ -10001,7 +10421,12 @@
 1954
 ],
 "unit": "travancore-cochin",
-"by": "Chithira Thirunal Balarama Varma"
+"by": "Chithira Thirunal Balarama Varma",
+"exit": "Resigned. The Congress, on whose support his government had rested, formed the next one.",
+"cites": [
+"w:Pattom A. Thanu Pillai",
+"w:Panampilly Govinda Menon"
+]
 },
 {
 "office": "chief-minister",
@@ -10048,7 +10473,12 @@
 "con": [
 "Agartala Town III"
 ],
-"unit": "tripura"
+"unit": "tripura",
+"exit": "Lost power soon after the Congress lost the general election of 1977. Prafulla Kumar Das formed a coalition with the Left.",
+"cites": [
+"w:Nripen Chakraborty",
+"w:1972 Tripura Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -10064,7 +10494,12 @@
 "con": [
 "Bamutia"
 ],
-"unit": "tripura"
+"unit": "tripura",
+"exit": "The Left joined the Janata Party in another coalition, under Radhika Ranjan Gupta.",
+"cites": [
+"w:Nripen Chakraborty",
+"w:1972 Tripura Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -10113,7 +10548,11 @@
 "con": [
 "Town Bordowali"
 ],
-"unit": "tripura"
+"unit": "tripura",
+"exit": "Resigned two days after the members of the Tripura Upajati Juba Samiti had left his government.",
+"cites": [
+"w:1988 Tripura Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -10261,7 +10700,12 @@
 "con": [
 "Ranikhet South"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Resigned under the Kamaraj Plan, by which leaders left office to work for the party.",
+"cites": [
+"gktoday-kamaraj-plan",
+"w:Chandra Bhanu Gupta"
+]
 },
 {
 "office": "chief-minister",
@@ -10277,7 +10721,12 @@
 "con": [
 "Menhdawal"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Gave way to Chandra Bhanu Gupta after the election of 1967.",
+"cites": [
+"w:Chandra Bhanu Gupta",
+"w:1967 Uttar Pradesh Legislative Assembly election"
+]
 },
 {
 "office": "chief-minister",
@@ -10442,7 +10891,12 @@
 "con": [
 "Nidhauli Kalan"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Lost a vote of confidence, and the Janata Party chose Banarasi Das.",
+"cites": [
+"w:Ram Naresh Yadav",
+"w:Banarasi Das"
+]
 },
 {
 "office": "chief-minister",
@@ -10474,7 +10928,11 @@
 "con": [
 "Tindwari"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Resigned after he failed to end the violence of armed gangs, in which his own brother was killed.",
+"cites": [
+"w:V. P. Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -10490,7 +10948,12 @@
 "con": [
 "Isauli"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Removed by the Congress, which brought back N. D. Tiwari.",
+"cites": [
+"open-low-command-2021",
+"w:Sripati Mishra"
+]
 },
 {
 "office": "chief-minister",
@@ -10507,7 +10970,12 @@
 "con": [
 "Kashipur"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Became Union Minister of Industries, and Vir Bahadur Singh took over.",
+"cites": [
+"w:N. D. Tiwari",
+"w:Vir Bahadur Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -10627,7 +11095,11 @@
 "con": [
 "Harora"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "Handed over to Kalyan Singh after six months, as the Bahujan Samaj Party and the BJP had agreed.",
+"cites": [
+"w:Kalyan Singh"
+]
 },
 {
 "office": "chief-minister",
@@ -10663,7 +11135,12 @@
 "con": [
 "MLC"
 ],
-"unit": "uttar-pradesh"
+"unit": "uttar-pradesh",
+"exit": "The BJP replaced him with Rajnath Singh.",
+"cites": [
+"w:Rajnath Singh",
+"w:Ram Prakash Gupta"
+]
 },
 {
 "office": "chief-minister",
@@ -10827,7 +11304,13 @@
 "con": [
 "Dhumakot"
 ],
-"unit": "uttarakhand"
+"unit": "uttarakhand",
+"exit": "Resigned after the BJP lost all five seats of the State in the general election of 2009.",
+"cites": [
+"w:Elections in Uttarakhand",
+"w:B. C. Khanduri",
+"w:2009 Indian general election in Uttarakhand"
+]
 },
 {
 "office": "chief-minister",
@@ -11015,7 +11498,11 @@
 1946
 ],
 "unit": "west-bengal",
-"by": "C. Rajagopalachari"
+"by": "C. Rajagopalachari",
+"exit": "Resigned when legislators declared that they had no confidence in him and asked for Bidhan Chandra Roy.",
+"cites": [
+"wiki-first-ghosh"
+]
 },
 {
 "office": "chief-minister",

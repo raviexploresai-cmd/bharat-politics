@@ -9,6 +9,6 @@ verified: "2026-12-25"
 
 Janardhana Reddy followed [Marri Chenna Reddy](/people/marri-chenna-reddy/) as Chief Minister of [Andhra Pradesh](/states/andhra-pradesh/) in December 1990 [@w:N. Janardhana Reddy].
 
-His government banned the People's War Group, the strongest of the [Naxalite](/movements/naxalism/) armies, before any other State did. It also allowed many private medical and engineering colleges to open. He was replaced in October 1992 [@w:N. Janardhana Reddy].
+His government banned the People's War Group, the strongest of the [Naxalite](/movements/naxalism/) armies, before any other State did. It also allowed many private medical and engineering colleges to open. He stepped down in October 1992, after the High Court had criticised the way these colleges were licensed [@w:N. Janardhana Reddy; @dc-janardhan-reddy-2014].
 
 He was elected to the Lok Sabha three times between 1998 and 2004. In September 2007 Naxalites tried to kill him and his wife, a minister in the State's government, but both escaped. He died on 9 May 2014 [@w:N. Janardhana Reddy].

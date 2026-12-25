@@ -19,4 +19,4 @@ He governed from 2013 to 2018, the second Chief Minister after D. Devaraj Urs to
 
 [[allegation]] In 2024 he was accused of using his position to have 14 housing plots in Mysuru given to his wife. A court ordered an inquiry [@w:Siddaramaiah].
 
-His deputy, [D. K. Shivakumar](/people/d-k-shivakumar/), succeeded him on 3 June 2026 [@newsonair-dks-2026].
+He resigned in May 2026, saying that the party’s central leaders had told him to step down. His deputy, [D. K. Shivakumar](/people/d-k-shivakumar/), succeeded him on 3 June [@bs-siddaramaiah-2026; @newsonair-dks-2026].

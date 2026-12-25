@@ -23,7 +23,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 872, each with its maker and licence |
-| Sources | 3,819 |
+| Sources | 3,846 |
 <!-- counts:end -->
 
 Things a reader can do with it:

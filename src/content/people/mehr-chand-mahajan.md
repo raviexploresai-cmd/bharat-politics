@@ -7,7 +7,7 @@ related: [states/jammu-and-kashmir, history/partition-and-integration, constitut
 verified: "2026-12-25"
 ---
 
-Mahajan, a judge in Lahore, was the Congress nominee on the commission that drew the border through Punjab in 1947. On 15 October that year Maharaja Hari Singh made him Prime Minister of [Jammu and Kashmir](/states/jammu-and-kashmir/). He took part in the talks that led to its accession to India on 26 October, and gave way to Sheikh Abdullah within months [@w:Mehr Chand Mahajan; @w:Instrument of Accession (Jammu and Kashmir)].
+Mahajan, a judge in Lahore, was the Congress nominee on the commission that drew the border through Punjab in 1947. On 15 October that year Maharaja Hari Singh made him Prime Minister of [Jammu and Kashmir](/states/jammu-and-kashmir/). He took part in the talks that led to its accession to India on 26 October, and gave way to Sheikh Abdullah in March 1948 [@w:Mehr Chand Mahajan; @w:Instrument of Accession (Jammu and Kashmir); @w:1951 Jammu and Kashmir Constituent Assembly election].
 
 He was a judge of the highest court from October 1948, and Chief Justice of India in 1954 [@w:Mehr Chand Mahajan].
 
