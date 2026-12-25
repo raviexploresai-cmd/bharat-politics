@@ -10321,7 +10321,8 @@
 "start": "1969-02-26",
 "end": "1970-02-18",
 "party": [
-"inc"
+"inc",
+"nco"
 ],
 "asm": [
 1969
@@ -10330,9 +10331,16 @@
 "Ranikhet"
 ],
 "unit": "uttar-pradesh",
-"exit": "Resigned after the split in the Congress.",
+"exit": "Resigned on 10 February 1970, three months after the split in the Congress, in which he was with the Congress (O).",
 "cites": [
-"w:Charan Singh"
+"w:Charan Singh",
+"w:Syndicate Congress"
+],
+"shift": [
+[
+"1969-11",
+"nco"
+]
 ]
 },
 {

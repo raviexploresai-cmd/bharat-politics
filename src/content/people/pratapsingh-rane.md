@@ -7,7 +7,7 @@ related: [states/goa, parties/inc, movements/statehood-movements]
 verified: "2026-12-25"
 ---
 
-Rane belongs to a clan that dominated politics in Sattari and that had many times fought the Portuguese and made peace with them. He became Chief Minister of Goa, Daman and Diu in January 1980, when the Congress won there for the first time. Two leading men of the party had fought over the post, and he was chosen as a candidate whom both sides could accept [@w:Pratapsingh Rane].
+Rane belongs to a clan that dominated politics in Sattari and that had many times fought the Portuguese and made peace with them. He became Chief Minister of Goa, Daman and Diu in January 1980, when the Congress (Urs) won there. Its government soon joined Indira Gandhi’s Congress. Two leading men of the party had fought over the post, and he was chosen as a candidate whom both sides could accept [@w:Pratapsingh Rane; @w:1980 Goa, Daman and Diu Legislative Assembly election].
 
 He held the post until 1990. On 30 May 1987 [Goa](/states/goa/) became a State, and Daman and Diu stayed a Union Territory [@w:Pratapsingh Rane; @w:Goa].
 

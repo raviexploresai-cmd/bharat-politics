@@ -21,6 +21,7 @@ First public release.
 
 These were wrong in the open data or in the reference articles, or had been misread. They are listed because other sites may still show the older figures.
 
+* Uttar Pradesh from November 1969 to February 1970 is now shown under the Congress (O), like Gujarat and Mysore: its Chief Minister, C. B. Gupta, was with that side after the split.
 * **Terms of office.** 27 were linked to another person of the same or a similar name.
 * **Seats with two members, 1951–57.** The second member was corrected in 182 seats. The open data had taken the candidate in second place, who often did not hold the reserved seat.
 * **Polling days.** 21 corrected and 26 added. Examples: Tripura voted on 3 April 1993, not 15 February; West Bengal on 23 March 1987, not 10 April; Mizoram on 21 January 1989, not 22 November; Haryana on 3 February 2005, not 27 February.
