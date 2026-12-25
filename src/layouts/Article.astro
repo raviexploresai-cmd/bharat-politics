@@ -12,8 +12,10 @@ import type { MarkdownHeading } from 'astro';
 interface Props {
   data: { title: string; summary: string; verified: string; image?: string; aliases: string[]; people: string[]; parties: string[]; units: string[]; related: string[]; further: string[] };
   crumbs: { title: string; href?: string }[]; mark?: string; markLang?: string; kind: string; headings: MarkdownHeading[]; cites: string[]; facts?: [string, string][]; meta?: string; jsonld?: Record<string, unknown>; tone?: 'light' | 'dark';
+  /** Title of the browser tab, where the heading alone would be the same as another page's. */
+  tab?: string;
 }
-const { data, crumbs, mark, markLang, kind, headings, cites, facts = [], meta, jsonld, tone } = Astro.props;
+const { data, crumbs, mark, markLang, kind, headings, cites, facts = [], meta, jsonld, tone, tab = data.title } = Astro.props;
 const shots = await photosFor(Astro.url.pathname);
 const lead = data.image && hasImage(data.image) ? data.image : shots[0]?.id;
 const more = shots.filter((s) => s.id !== lead);
@@ -25,7 +27,7 @@ const uni = await resolve(data.units.map((i) => 'states/' + i));
 const ld = jsonld ?? { '@context': 'https://schema.org', '@type': 'Article', headline: data.title, description: data.summary, dateModified: data.verified, inLanguage: 'en-IN', author: { '@type': 'Organization', name: 'Bharat Politics' }, publisher: { '@type': 'Organization', name: 'Bharat Politics' }, mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
 const plain = data.summary.replace(/<[^>]+>/g, '');
 ---
-<Base title={data.title} description={plain} kind={kind} aliases={data.aliases} jsonld={ld}>
+<Base title={tab} description={plain} kind={kind} aliases={data.aliases} jsonld={ld}>
   <PageHead title={data.title} lead={data.summary} crumbs={crumbs} mark={mark} markLang={markLang} meta={meta} tone={tone}><slot name="head-extra" /></PageHead>
   <div class="wrap art">
     <div class="main">

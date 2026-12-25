@@ -75,3 +75,9 @@ export function ordinal(n: number): string {
 
 export const slug = (s: string) =>
   s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** Shortens a text to at most `max` characters: after a full sentence if that keeps more than half of it, otherwise after a word. */
+export function clip(s: string, max: number): string {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('.” '));
+  return end > max / 2 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:–]$/, '')}…`;
+}

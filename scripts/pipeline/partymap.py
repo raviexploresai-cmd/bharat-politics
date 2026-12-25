@@ -7,7 +7,7 @@ import csv, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 SIMPLE = {
- 'BJP':'bjp','BJS':'bjs','JS':'bjs','CPI':'cpi','CPM':'cpim','CPI(ML)(L)':'cpiml','AIFB':'aifb','FBL':'aifb','FBL(MG)':'fbm','FBM':'fbm','FBL(RG)':'fbr',
+ 'BJP':'bjp','BJS':'bjs','JS':'bjs','CPI':'cpi','CPM':'cpim','CPI(ML)(L)':'cpiml','AIFB':'aifb','FBL':'aifb','FBL(MG)':'aifb','FBM':'aifb','FBL(RG)':'fbr',
  'RSP':'rsp','SUC':'suci','SUCI':'suci','RCI':'rcpi','PWP':'pwp','PWPI':'pwp','MCOR':'mcc','MCO':'mcc','M-COR':'mcc',
  'KMPP':'kmpp','PSP':'psp','SOC':'socialist-lohia','SOP':'socialist-1971','SWA':'swatantra','GP':'gp','BKD':'bkd','BLD':'bld','JNP':'janata','JNP(JP)':'janata',
  'JNP(S)':'janata-secular','JNP(SC)':'janata-secular','LKD':'lok-dal','JD':'janata-dal','SJP(R)':'sjp-r','SAP':'samata','RJD':'rjd','BJD':'bjd','JD(S)':'jds','JD(U)':'jdu',
@@ -102,4 +102,9 @@ def registry():
         f=l.rstrip('\n').split('\t')
         if len(f)<7: continue
         out[f[0]]=dict(id=f[0],abbr=f[1],name=f[2],color=f[3],founded=f[4] or None,ended=f[5] or None,family=f[6])
+    # short notes, with their sources, for the parties without a written profile; "?" = ended, but no source says when
+    for l in list(open(os.path.join(ROOT,'data','curated','party-notes.tsv'),encoding='utf8'))[1:]:
+        i,founded,ended,note,src=l.rstrip('\n').split('\t')
+        out[i].update(founded=founded or None,ended=None if ended=='?' else ended or None,note=note,cites=[s.strip() for s in src.split(';')])
+        if ended=='?': out[i]['gone']=True
     return out

@@ -187,6 +187,10 @@ for (const u of units.filter((x) => x.assembly && !x.ended)) if (!rules.some((r)
 /* ------------------------------------------------------------ 8 parties */
 begin('Parties');
 const runs = new Map(); for (const g of [...general, ...assembly]) for (const p of g.parties) { const r = runs.get(p[0]) ?? [9999, 0]; runs.set(p[0], [Math.min(r[0], g.year), Math.max(r[1], g.year)]); }
+for (const p of curated.filter((x) => !['ind', 'oth'].includes(x.id))) {
+  for (const k of ['founded', 'ended']) ok(!p[k] || /^\d{4}(-\d\d){0,2}$/.test(p[k]), `${p.id}: ${k} "${p[k]}" is not a date`);
+  ok(articleIds.has(`parties/${p.id}`) || (p.note && p.cites?.length), `${p.id}: neither a profile nor a note with a source`);
+}
 for (const p of curated) { if (['ind', 'oth'].includes(p.id)) continue; const r = runs.get(p.id); if (r && p.founded) ok(r[0] >= Number(p.founded.slice(0, 4)), `${p.id}: contested in ${r[0]}, founded ${p.founded}`); if (r && p.ended) ok(r[1] <= Number(p.ended.slice(0, 4)) + 1, `${p.id}: contested in ${r[1]}, ended ${p.ended}`); if (p.founded && p.ended) ok(p.founded.slice(0, 4) <= p.ended.slice(0, 4), `${p.id}: ended before it was founded`); }
 for (const a of articles.filter((x) => x.collection === 'parties')) { ok(/^## How the party describe[sd] itself|^## How (it|they) describe/m.test(a.body), `${a.id}: does not say how the party describes itself`); ok(/^## How others describe/m.test(a.body), `${a.id}: does not say how others describe it`); }
 

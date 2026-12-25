@@ -82,7 +82,7 @@ const facts = ([
 ] as [string, string | undefined][]).filter((x) => x[1]);
 const times = ['', 'once', 'twice', 'three times', 'four times', 'five times', 'six times', 'seven times', 'eight times', 'nine times', 'ten times', 'eleven times'];
 ---
-<Base title={past ? `${u.name}: politics and governments` : `${u.name}: political history`} description={summary.slice(0, 300)} kind="State" aliases={[u.name, u.native ?? '', ...u.alias, ...(entry?.data.aliases ?? [])].filter(Boolean)} weight={4}
+<Base title={past ? `${u.name}: politics and governments` : `${u.name}: political history`} description={summary} kind="State" aliases={[u.name, u.native ?? '', ...u.alias, ...(entry?.data.aliases ?? [])].filter(Boolean)} weight={4}
   jsonld={{ '@context': 'https://schema.org', '@type': 'AdministrativeArea', name: u.name, alternateName: u.alias, description: summary, containedInPlace: { '@type': 'Country', name: 'India' }, url: new URL(Astro.url.pathname, Astro.site).href }}>
   <header class="hd">
     <div class="wrap">

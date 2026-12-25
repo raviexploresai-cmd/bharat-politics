@@ -26,6 +26,8 @@ const parties = [...new Set(ts.flatMap((t) => t.party ?? []))].filter((x) => x !
 const main = [...ts].sort((a, b) => rank(a) - rank(b))[0];
 const head = headline(p.id, 4);
 const life = lifespan(p.id);
+const years = [p.born && yearOf(p.born), p.died && yearOf(p.died)].filter(Boolean).join('–');
+const twin = people.some((x) => x.id !== p.id && x.name === p.name);
 const summary = entry?.data.summary ?? record(p.id)[0] ?? p.desc ?? p.name;
 const y0 = Math.min(...ts.map((t) => yearOf(t.start))), y1 = Math.max(...ts.map((t) => yearOf(t.end ?? '2026')));
 const from = Math.max(1945, y0 - 2), to = Math.min(2028, y1 + 2);
@@ -43,7 +45,7 @@ const held = (o: string) => ts.some((t) => t.office === o);
 const kinds = [held('prime-minister') && 'pm', held('president') && 'president', held('chief-minister') && 'cm'].filter(Boolean) as string[];
 if (!kinds.length) kinds.push('leader');
 ---
-<Base title={p.name} description={summary.slice(0, 300)} kind={kinds} aliases={entry?.data.aliases ?? []} image={im?.src} weight={main && rank(main) < 4 ? 3 : 1} jsonld={ld}>
+<Base title={twin && years ? `${p.name} (${years})` : p.name} description={summary.length > 60 ? summary : `${p.name}${life ? ` (${life})` : ''}. ${summary.replace(/([^.])$/, '$1.')} Life, offices, parties and sources.`} kind={kinds} aliases={entry?.data.aliases ?? []} image={im?.src} weight={main && rank(main) < 4 ? 3 : 1} jsonld={ld}>
   <header class="hd">
     <div class="wrap">
       <Crumbs items={[...crumbs, { title: p.name }]} />

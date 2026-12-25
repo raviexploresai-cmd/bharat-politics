@@ -27,7 +27,7 @@ export function headline(id: string, max = 3): string {
     by.set(k, [...(by.get(k) ?? []), t]);
   }
   // A state is given the name it had when the last of the terms ended: Madras State for Kamaraj, Kerala for Namboodiripad.
-  return [...by.values()].slice(0, max).map((ts) => { const t = ts.at(-1)!; return `${OFFICE[t.office]}${t.unit ? ` of ${nameOn(t.unit, t.end ? dayBefore(t.end) : TODAY)}` : ''} (${years(ts)})`; }).join('; ');
+  return [...by.values()].slice(0, max).map((ts) => { const t = ts.at(-1)!; return `${ts.every((x) => x.acting) && t.office !== 'governor' ? 'Acting ' : ''}${OFFICE[t.office]}${t.unit ? ` of ${nameOn(t.unit, t.end ? dayBefore(t.end) : TODAY)}` : ''} (${years(ts)})`; }).join('; ');
 }
 const dayBefore = (d: string) => { const x = new Date(`${d.padEnd(10, '-01')}T00:00:00Z`); x.setUTCDate(x.getUTCDate() - 1); return x.toISOString().slice(0, 10); };
 function years(ts: Term[]): string {

@@ -1,18 +1,20 @@
 // Runs axe-core (WCAG 2.2 A and AA rules plus best practices) on a sample of built pages.
-// Usage: node scripts/a11y.mjs [baseUrl] [--rule=<axe rule id>] [path …]    Needs a running preview server and Chrome.
+// Usage: node scripts/a11y.mjs [baseUrl] [--rule=<axe rule id>] [path …]    Needs a build and Chrome. Without a base URL it serves dist itself.
 // With --rule only that rule runs, and every different element is listed.
 // Chrome is found at CHROME_PATH, or as the "chrome" channel.
 import { chromium } from 'playwright-core';
+import { serve } from './serve.mjs';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const args = process.argv.slice(2);
-const base = args.find((a) => a.startsWith('http')) ?? 'http://localhost:4321';
+const site = args.some((a) => a.startsWith('http')) ? null : await serve();
+const base = site?.url ?? args.find((a) => a.startsWith('http'));
 const own = args.filter((a) => a.startsWith('/'));
 const rule = args.find((a) => a.startsWith('--rule='))?.slice(7);
 export const SAMPLE = [
   '/', '/timeline/', '/history/', '/history/emergency/', '/contemporary/', '/contemporary/delimitation/',
-  '/elections/', '/elections/general/', '/elections/general/1977/', '/elections/general/2024/', '/elections/states/', '/elections/states/keralam/2026/', '/elections/constituencies/', '/elections/compare/',
+  '/elections/general/', '/elections/general/1977/', '/elections/general/2024/', '/elections/states/', '/elections/states/kerala/2026/', '/elections/constituencies/', '/elections/compare/',
   '/states/', '/states/tamil-nadu/', '/states/ladakh/', '/chief-ministers/', '/centre-state/', '/centre-state/presidents-rule/', '/centre-state/governors/',
   '/prime-ministers/', '/presidents/', '/people/', '/people/indira-gandhi/', '/people/amit-shah/', '/parties/', '/parties/inc/', '/parties/family-tree/',
   '/constitution/', '/constitution/amendments/', '/constitution/fundamental-rights/', '/parliament/', '/parliament/officers/', '/judiciary/', '/judiciary/cases/kesavananda-bharati/',
@@ -50,7 +52,7 @@ for (const [w, h] of [[1280, 900], [390, 844]]) {
   }));
   await ctx.close();
 }
-await browser.close();
+await browser.close(); site?.close();
 for (const [k, l] of [...found].sort((a, b) => b[1].length - a[1].length)) {
   console.log(`\n${k}\n  ${l.length} page views, ${l.reduce((n, x) => n + x.n, 0)} elements`);
   for (const x of l.slice(0, 4)) console.log(`  - ${x.at} (${x.n}) ${x.ex.slice(0, 300)}`);

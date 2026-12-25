@@ -186,3 +186,7 @@ FIX.update({
 })
 # Raghbir Singh died in office on 7 January 1955; the list runs his term on to the day his successor was sworn in.
 FIX[('chief-minister', 'pepsu', 'raghbir-singh', '1954-03-08')] = {'end': '1955-01-07'}
+# The list marks P. C. Sen's whole term as acting; only its first week was (2-8 July 1962), before the party elected him.
+FIX[('chief-minister', 'west-bengal', 'prafulla-chandra-sen', '1962-07-02')] = {'acting': None}
+# Vice Presidents and a Chief Justice who discharged the functions of the President.
+for _p, _d in (('v-v-giri', '1969-05-03'), ('mohammad-hidayatullah', '1969-07-20'), ('b-d-jatti', '1977-02-11')): FIX[('president', None, _p, _d)] = {'acting': True}

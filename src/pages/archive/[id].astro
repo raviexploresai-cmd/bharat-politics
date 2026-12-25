@@ -18,7 +18,7 @@ const rows: [string, string][] = [
 ];
 const ld = { '@context': 'https://schema.org', '@type': 'ImageObject', name: p.subject, contentUrl: new URL(p.src, Astro.site).href, description: `${p.subject}. ${p.context}`, license: p.licenceUrl || p.page, acquireLicensePage: p.page, creditText: creditLine(p), creator: { '@type': who ? 'Person' : 'Organization', name: who || 'Not recorded' }, copyrightNotice: p.licence };
 ---
-<Base title={p.subject} description={`${p.subject}. ${p.context}`.slice(0, 300)} kind="Photograph" aliases={[p.place ?? '', p.theme]} image={p.src} jsonld={ld}>
+<Base title={p.subject} description={`${p.subject}. ${p.context}`} kind="Photograph" aliases={[p.place ?? '', p.theme]} image={p.src} jsonld={ld}>
   <div class="stage">
     <div class="wrap">
       <Crumbs items={[{ title: 'Archive', href: '/archive/' }, { title: 'Photographs', href: '/archive/#photographs' }, { title: p.subject }]} />

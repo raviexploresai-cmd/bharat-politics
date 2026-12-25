@@ -26,38 +26,39 @@ const ls = lsRecord(p.id), st = stateRecord(p.id), cs = chiefStates(p.id), pm = 
 const nowCM = chiefs(p.id).filter((t) => !t.end);
 const best = ls.length ? ls.reduce((m, x) => (x.won > m.won ? x : m)) : null;
 const founded = d?.founded ?? p.founded, ended = d?.ended ?? p.ended;
-const summary = d?.summary ?? [
-  `The ${p.name} ${ended ? `was a political party that existed from ${founded ? yearOf(String(founded)) : 'an unrecorded date'} to ${yearOf(String(ended))}` : `is a political party${founded ? ` founded in ${yearOf(String(founded))}` : ''}`}.`,
+const over = Boolean(ended || (!d && p.gone));
+const record = [
   best && best.won ? `Its best Lok Sabha result was ${best.won} ${best.won === 1 ? 'seat' : 'seats'} in ${geLabel(best.year)}.` : '',
   cs.length ? `Its members have been Chief Minister in ${cs.length > 5 ? `${cs.length} states and territories` : cs.map((c) => c.u.name).join(', ').replace(/, ([^,]*)$/, ' and $1')}.` : '',
 ].filter(Boolean).join(' ');
+const summary = d?.summary ?? p.note!;
 const won = st.filter((r) => r.best.p[2] > 0);
-const reach = won.length ? `Candidates of the party have won assembly seats in ${won.length === 1 ? unit(won[0].u).name : `${won.length} states and territories, most often in ${won.slice(0, 3).map((r) => unit(r.u).name).join(', ')}`}. The tables below give its results at each election.` : 'The tables below give its results at each election.';
+const reach = won.length ? `Candidates of the party have won assembly seats in ${won.length === 1 ? unit(won[0].u).name : `${won.length} states and territories, most often in ${won.slice(0, 3).map((r) => unit(r.u).name).join(', ')}`}. The tables below give its results at each election.` : ls.length || st.length ? 'The tables below give its results at each election.' : '';
 const STATUS: Record<string, string> = { national: 'National party', state: 'State party', registered: 'Registered party', dissolved: 'No longer exists', merged: 'Merged into another party' };
 const nm = (id: string) => lineage.parties.find((x) => x.id === id);
 const y0 = Math.min(1950, ...cs.flatMap((c) => c.ts.map((t) => yearOf(t.start))));
 const facts = ([
-  ['Short name', p.abbr], ['Status', d ? STATUS[d.status] : ended ? 'No longer exists' : undefined], ['Recognition', d?.eci], ['Founded', founded && fmtDate(String(founded))], [ended ? 'Ended' : '', ended && fmtDate(String(ended))], ['Symbol', d?.symbol], ['Headquarters', d?.headquarters], ['Alliances', d?.alliances],
+  ['Short name', p.abbr], ['Status', d ? STATUS[d.status] : over ? 'No longer exists' : undefined], ['Recognition', d?.eci], ['Founded', founded && fmtDate(String(founded))], [ended ? 'Ended' : '', ended && fmtDate(String(ended))], ['Symbol', d?.symbol], ['Headquarters', d?.headquarters], ['Alliances', d?.alliances],
 ] as [string, string | undefined][]).filter((x) => x[0] && x[1]);
-const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? [])];
+const cites: string[] = [...(R?.remarkPluginFrontmatter.cites ?? []), ...(d ? [] : p.cites ?? [])];
 if (ls.length || st.length) cites.push('india-election-data');
 const seen = await mentions('parties', p.id);
 const rel = [...(d ? await resolve(d.related) : []), ...seen].filter((l, i, a) => a.findIndex((x) => x.id === l.id) === i).slice(0, 9);
 const who = (ids: string[]) => ids.filter(hasPerson);
 const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, votes: x.share ?? 0, won: x.won }));
 ---
-<Base title={`${p.name}${p.abbr && p.abbr !== p.name ? ` (${p.abbr})` : ''}`} description={summary.slice(0, 300)} kind="Party" aliases={[p.abbr, ...(d?.aliases ?? [])].filter(Boolean)} weight={entry ? 4 : 1}
+<Base title={`${p.name}${p.abbr && p.abbr !== p.name ? ` (${p.abbr})` : ''}`} description={summary} kind="Party" aliases={[p.abbr, ...(d?.aliases ?? [])].filter(Boolean)} weight={entry ? 4 : 1}
   jsonld={{ '@context': 'https://schema.org', '@type': 'PoliticalParty', name: p.name, alternateName: p.abbr, foundingDate: founded, dissolutionDate: ended, description: summary, url: new URL(Astro.url.pathname, Astro.site).href }}>
   <header class="hd" style={`--c:${p.color}`}>
     <div class="wrap">
       <Crumbs items={[{ title: 'Parties', href: '/parties/' }, { title: p.name }]} />
       <div class="g"><div><p class="ab year" aria-hidden="true">{p.abbr}</p><h1 data-pagefind-meta="title">{p.name}</h1><p class="sum">{summary}</p></div>
-      {(best || nowCM.length > 0) && <dl>{best && <div><dt>Best Lok Sabha result</dt><dd><b class="year">{best.won}</b> {best.won === 1 ? 'seat' : 'seats'}, <a href={`/elections/general/${best.year}/`}>{geLabel(best.year)}</a></dd></div>}{ls.length > 0 && !ended && <div><dt>Lok Sabha election of 2024</dt><dd><b class="year">{ls.find((x) => x.year === 2024)?.won ?? 0}</b> seats, {pct(ls.find((x) => x.year === 2024)?.share ?? 0)} of votes</dd></div>}{nowCM.length > 0 && <div><dt>Chief Ministers on {fmtDate(TODAY)}</dt><dd><b class="year">{nowCM.length}</b></dd></div>}</dl>}</div>
+      {(best || nowCM.length > 0) && <dl>{best && <div><dt>Best Lok Sabha result</dt><dd><b class="year">{best.won}</b> {best.won === 1 ? 'seat' : 'seats'}, <a href={`/elections/general/${best.year}/`}>{geLabel(best.year)}</a></dd></div>}{ls.length > 0 && !over && <div><dt>Lok Sabha election of 2024</dt><dd><b class="year">{ls.find((x) => x.year === 2024)?.won ?? 0}</b> seats, {pct(ls.find((x) => x.year === 2024)?.share ?? 0)} of votes</dd></div>}{nowCM.length > 0 && <div><dt>Chief Ministers on {fmtDate(TODAY)}</dt><dd><b class="year">{nowCM.length}</b></dd></div>}</dl>}</div>
     </div>
   </header>
   <div class="wrap body">
     <div class="main">
-      {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>What the record shows</h2>{nm(p.id)?.note ? <p>{nm(p.id)!.note}</p> : <p>{reach}</p>}<p class="label">This page is put together from election results, lists of office-holders and a register of splits and mergers. A written profile has not been added yet.</p></div>}
+      {R ? <div class="prose"><R.Content /></div> : <div class="prose"><h2>What the record shows</h2><p>{[record, reach].filter(Boolean).join(' ')}</p><p class="label">This is a short entry: a note from the sources below, election results, lists of office-holders and a register of splits and mergers. A full profile has not been written yet.</p></div>}
     </div>
     <aside>
       <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}{d && who(d.founders).length > 0 && <div><dt>Founders</dt><dd>{who(d.founders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}{d && who(d.leaders).length > 0 && <div><dt>Leading figures</dt><dd>{who(d.leaders).map((x, i) => <Fragment>{i > 0 && ', '}<a href={`/people/${x}/`}>{person(x).name}</a></Fragment>)}</dd></div>}<div><dt>Family of parties</dt><dd><a href={`/parties/#${p.family}`}>{FAMILY[p.family ?? 'other']}</a></dd></div></dl>
@@ -74,8 +75,8 @@ const chart = ls.map((x) => ({ year: x.year, seats: (100 * x.won) / x.seats, vot
 
   {(pm.length > 0 || nowCM.length > 0) && <section class="wrap sec"><h2>{pm.length ? 'Prime Ministers' : 'Chief Ministers in office'}</h2><ul class="ppl">{[...new Map((pm.length ? pm : nowCM).map((t) => [t.person, t])).values()].map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{t.unit ? unit(t.unit).name : (pm.filter((x) => x.person === t.person).map((x) => `${yearOf(x.start)}–${x.end ? yearOf(x.end) : ''}`).join(', '))}</span></span></a></li>)}</ul>{pm.length > 0 && nowCM.length > 0 && <Fragment><h3>Chief Ministers in office</h3><ul class="ppl">{nowCM.map((t) => <li><a href={`/people/${t.person}/`}><Portrait id={t.person} size="s" /><span><b>{person(t.person).name}</b><span class="label">{unit(t.unit!).name}</span></span></a></li>)}</ul></Fragment>}</section>}
 
-  {st.length > 0 && <section class="wrap sec" id="states"><h2>State assemblies</h2><p class="intro">{ended ? 'Best and last results in each state where the party polled at least half a per cent.' : 'Best and most recent results in each state where the party has polled at least half a per cent.'}</p>
-    <div class="tbl-scroll"><table class="data"><caption class="sr">Assembly record by state</caption><thead><tr><th scope="col">State</th><th scope="col" class="r">Elections</th><th scope="col" class="r">Majorities</th><th scope="col">Best result</th><th scope="col">{ended ? 'Last contested' : 'Latest election'}</th></tr></thead><tbody>{st.map((r) => { const l = ended ? r.final : r.last; return <tr><th scope="row"><a href={`/states/${r.u}/`}>{unit(r.u).name}</a></th><td class="r">{r.runs}</td><td class="r">{r.majorities || ''}</td><td>{r.best.p[2]} of {r.best.a.seats} seats, <a href={aeHref(r.best.a)}>{aeLabel(r.best.a)}</a></td><td>{l.p ? `${l.p[2]} of ${l.a.seats} seats${l.p[4] ? `, ${pct(l.p[4])}` : ''}, ` : 'no seats, '}<a href={aeHref(l.a)}>{aeLabel(l.a)}</a></td></tr>; })}</tbody></table></div></section>}
+  {st.length > 0 && <section class="wrap sec" id="states"><h2>State assemblies</h2><p class="intro">{over ? 'Best and last results in each state where the party polled at least half a per cent.' : 'Best and most recent results in each state where the party has polled at least half a per cent.'}</p>
+    <div class="tbl-scroll"><table class="data"><caption class="sr">Assembly record by state</caption><thead><tr><th scope="col">State</th><th scope="col" class="r">Elections</th><th scope="col" class="r">Majorities</th><th scope="col">Best result</th><th scope="col">{over ? 'Last contested' : 'Latest election'}</th></tr></thead><tbody>{st.map((r) => { const l = over ? r.final : r.last; return <tr><th scope="row"><a href={`/states/${r.u}/`}>{unit(r.u).name}</a></th><td class="r">{r.runs}</td><td class="r">{r.majorities || ''}</td><td>{r.best.p[2]} of {r.best.a.seats} seats, <a href={aeHref(r.best.a)}>{aeLabel(r.best.a)}</a></td><td>{l.p ? `${l.p[2]} of ${l.a.seats} seats${l.p[4] ? `, ${pct(l.p[4])}` : ''}, ` : 'no seats, '}<a href={aeHref(l.a)}>{aeLabel(l.a)}</a></td></tr>; })}</tbody></table></div></section>}
   <div class="wrap"><Sources cites={[...new Set(cites)]} further={d?.further} verified={d?.verified ?? VERIFIED} /><Related links={rel} /></div>
 </Base>
 <style>

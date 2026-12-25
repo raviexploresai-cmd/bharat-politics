@@ -10655,7 +10655,7 @@
 "Arambagh East"
 ],
 "unit": "west-bengal",
-"acting": true
+"acting": null
 },
 {
 "office": "chief-minister",
@@ -26997,7 +26997,8 @@
 "end": "1969-07-20",
 "party": [],
 "asm": [],
-"con": []
+"con": [],
+"acting": true
 },
 {
 "office": "president",
@@ -27006,7 +27007,8 @@
 "end": "1969-08-24",
 "party": [],
 "asm": [],
-"con": []
+"con": [],
+"acting": true
 },
 {
 "office": "president",
@@ -27041,7 +27043,8 @@
 "end": "1977-07-25",
 "party": [],
 "asm": [],
-"con": []
+"con": [],
+"acting": true
 },
 {
 "office": "president",

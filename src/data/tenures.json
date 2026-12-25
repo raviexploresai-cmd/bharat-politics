@@ -11043,8 +11043,7 @@
 "con": [
 "Arambagh East"
 ],
-"unit": "west-bengal",
-"acting": true
+"unit": "west-bengal"
 },
 {
 "office": "chief-minister",
@@ -24091,13 +24090,15 @@
 "office": "president",
 "person": "v-v-giri",
 "start": "1969-05-03",
-"end": "1969-07-20"
+"end": "1969-07-20",
+"acting": true
 },
 {
 "office": "president",
 "person": "mohammad-hidayatullah",
 "start": "1969-07-20",
-"end": "1969-08-24"
+"end": "1969-08-24",
+"acting": true
 },
 {
 "office": "president",
@@ -24127,7 +24128,8 @@
 "office": "president",
 "person": "b-d-jatti",
 "start": "1977-02-11",
-"end": "1977-07-25"
+"end": "1977-07-25",
+"acting": true
 },
 {
 "office": "president",

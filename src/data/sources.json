@@ -6780,6 +6780,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "sentinel-tujs-2017",
+"kind": "news",
+"title": "TUJS-turned-INPT to celebrate golden jubilee",
+"publisher": "The Sentinel (Assam)",
+"date": "2017-06-07",
+"url": "https://www.sentinelassam.com/news/tujs-turned-inpt-to-celebrate-golden-jubilee",
+"accessed": "2026-12-25"
+},
+{
 "id": "siasat-bteam",
 "kind": "news",
 "title": "Asaduddin Owaisi blames Congress for Partition, rejects “B team” charge",
@@ -7633,6 +7642,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1967_Madras_State_Legislative_Assembly_election&oldid=1352972361",
 "accessed": "2026-12-24",
 "note": "Revision 1352972361 of 2026-05-07."
+},
+{
+"id": "w:1969 Bihar Legislative Assembly election",
+"kind": "encyclopedia",
+"title": "1969 Bihar Legislative Assembly election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1969_Bihar_Legislative_Assembly_election&oldid=1332167188",
+"accessed": "2026-12-24",
+"note": "Revision 1332167188 of 2026-01-10."
 },
 {
 "id": "w:1969 Gujarat riots",
@@ -10101,6 +10119,15 @@
 "note": "Revision 1353284602 of 2026-05-09."
 },
 {
+"id": "w:Abbas Siddiqui",
+"kind": "encyclopedia",
+"title": "Abbas Siddiqui",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Abbas_Siddiqui&oldid=1352618024",
+"accessed": "2026-12-24",
+"note": "Revision 1352618024 of 2026-05-05."
+},
+{
 "id": "w:Abdul Ghafoor (politician, born 1918)",
 "kind": "encyclopedia",
 "title": "Abdul Ghafoor (politician, born 1918)",
@@ -10108,6 +10135,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Abdul_Ghafoor_%28politician%2C_born_1918%29&oldid=1347334768",
 "accessed": "2026-12-24",
 "note": "Revision 1347334768 of 2026-04-06."
+},
+{
+"id": "w:Abdul Ghani Lone",
+"kind": "encyclopedia",
+"title": "Abdul Ghani Lone",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Abdul_Ghani_Lone&oldid=1350824670",
+"accessed": "2026-12-24",
+"note": "Revision 1350824670 of 2026-04-24."
 },
 {
 "id": "w:Abdul Nazir Sab",
@@ -10425,6 +10461,24 @@
 "note": "Revision 1349584691 of 2026-04-18."
 },
 {
+"id": "w:Akali Dal – Master Tara Singh Group",
+"kind": "encyclopedia",
+"title": "Akali Dal – Master Tara Singh Group",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Akali_Dal_%E2%80%93_Master_Tara_Singh_Group&oldid=1324036941",
+"accessed": "2026-12-24",
+"note": "Revision 1324036941 of 2025-11-25."
+},
+{
+"id": "w:Akali Dal – Sant Fateh Singh Group",
+"kind": "encyclopedia",
+"title": "Akali Dal – Sant Fateh Singh Group",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Akali_Dal_%E2%80%93_Sant_Fateh_Singh_Group&oldid=1324036948",
+"accessed": "2026-12-24",
+"note": "Revision 1324036948 of 2025-11-25."
+},
+{
 "id": "w:Akbar Ali Khan (politician)",
 "kind": "encyclopedia",
 "title": "Akbar Ali Khan (politician)",
@@ -10441,6 +10495,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Akbaruddin_Owaisi&oldid=1350767066",
 "accessed": "2026-12-24",
 "note": "Revision 1350767066 of 2026-04-23."
+},
+{
+"id": "w:Akhil Bharatiya Gorkha League",
+"kind": "encyclopedia",
+"title": "Akhil Bharatiya Gorkha League",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Akhil_Bharatiya_Gorkha_League&oldid=1347093640",
+"accessed": "2026-12-24",
+"note": "Revision 1347093640 of 2026-04-04."
+},
+{
+"id": "w:Akhil Bharatiya Loktantrik Congress",
+"kind": "encyclopedia",
+"title": "Akhil Bharatiya Loktantrik Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Akhil_Bharatiya_Loktantrik_Congress&oldid=1340221421",
+"accessed": "2026-12-24",
+"note": "Revision 1340221421 of 2026-02-24."
 },
 {
 "id": "w:Akhil Bharatiya Vidyarthi Parishad",
@@ -10531,6 +10603,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=All_India_Forward_Bloc&oldid=1353453829",
 "accessed": "2026-12-24",
 "note": "Revision 1353453829 of 2026-05-10."
+},
+{
+"id": "w:All India Forward Bloc (Ruikar)",
+"kind": "encyclopedia",
+"title": "All India Forward Bloc (Ruikar)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=All_India_Forward_Bloc_%28Ruikar%29&oldid=1340684951",
+"accessed": "2026-12-24",
+"note": "Revision 1340684951 of 2026-02-27."
 },
 {
 "id": "w:All India Ganatantra Parishad",
@@ -10783,6 +10864,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Amit_Shah&oldid=1350865913",
 "accessed": "2026-12-24",
 "note": "Revision 1350865913 of 2026-04-24."
+},
+{
+"id": "w:Amma Makkal Munnetra Kazhagam",
+"kind": "encyclopedia",
+"title": "Amma Makkal Munnetra Kazhagam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Amma_Makkal_Munnetra_Kazhagam&oldid=1353782208",
+"accessed": "2026-12-24",
+"note": "Revision 1353782208 of 2026-05-12."
 },
 {
 "id": "w:Amolak Rattan Kohli",
@@ -11262,6 +11352,15 @@
 "note": "Revision 1347280281 of 2026-04-05."
 },
 {
+"id": "w:Arunachal Congress",
+"kind": "encyclopedia",
+"title": "Arunachal Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Arunachal_Congress&oldid=1342019178",
+"accessed": "2026-12-24",
+"note": "Revision 1342019178 of 2026-03-06."
+},
+{
 "id": "w:Arunachal Pradesh",
 "kind": "encyclopedia",
 "title": "Arunachal Pradesh",
@@ -11593,6 +11692,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Attorney_General_of_India&oldid=1353011984",
 "accessed": "2026-12-24",
 "note": "Revision 1353011984 of 2026-05-07."
+},
+{
+"id": "w:Autonomous State Demand Committee",
+"kind": "encyclopedia",
+"title": "Autonomous State Demand Committee",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Autonomous_State_Demand_Committee&oldid=1298596395",
+"accessed": "2026-12-24",
+"note": "Revision 1298596395 of 2025-07-03."
 },
 {
 "id": "w:Autonomous administrative divisions of India",
@@ -11944,6 +12052,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Bahujan_Samaj_Party&oldid=1351768753",
 "accessed": "2026-12-24",
 "note": "Revision 1351768753 of 2026-04-30."
+},
+{
+"id": "w:Bahujan Vikas Aaghadi",
+"kind": "encyclopedia",
+"title": "Bahujan Vikas Aaghadi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bahujan_Vikas_Aaghadi&oldid=1352180412",
+"accessed": "2026-12-24",
+"note": "Revision 1352180412 of 2026-05-02."
 },
 {
 "id": "w:Bairabi–Sairang line",
@@ -12441,6 +12558,15 @@
 "note": "Revision 1348811654 of 2026-04-14."
 },
 {
+"id": "w:Bharatiya Janshakti Party",
+"kind": "encyclopedia",
+"title": "Bharatiya Janshakti Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bharatiya_Janshakti_Party&oldid=1343595864",
+"accessed": "2026-12-24",
+"note": "Revision 1343595864 of 2026-03-15."
+},
+{
 "id": "w:Bharatiya Kisan Union",
 "kind": "encyclopedia",
 "title": "Bharatiya Kisan Union",
@@ -12493,6 +12619,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Bharatiya_Nyaya_Sanhita%2C_2023&oldid=1353641816",
 "accessed": "2026-12-24",
 "note": "Revision 1353641816 of 2026-05-11."
+},
+{
+"id": "w:Bharatiya Tribal Party",
+"kind": "encyclopedia",
+"title": "Bharatiya Tribal Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bharatiya_Tribal_Party&oldid=1333852074",
+"accessed": "2026-12-24",
+"note": "Revision 1333852074 of 2026-01-20."
 },
 {
 "id": "w:Bharatmala",
@@ -14142,6 +14277,15 @@
 "note": "Revision 1348504427 of 2026-04-13."
 },
 {
+"id": "w:Chota Nagpur Santhal Parganas Janata Party",
+"kind": "encyclopedia",
+"title": "Chota Nagpur Santhal Parganas Janata Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Chota_Nagpur_Santhal_Parganas_Janata_Party&oldid=1272746662",
+"accessed": "2026-12-24",
+"note": "Revision 1272746662 of 2025-01-30."
+},
+{
 "id": "w:Christophe Jaffrelot",
 "kind": "encyclopedia",
 "title": "Christophe Jaffrelot",
@@ -14230,6 +14374,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Common_minimum_programme&oldid=1311424702",
 "accessed": "2026-12-24",
 "note": "Revision 1311424702 of 2025-09-15."
+},
+{
+"id": "w:Commonweal Party",
+"kind": "encyclopedia",
+"title": "Commonweal Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Commonweal_Party&oldid=1306722225",
+"accessed": "2026-12-24",
+"note": "Revision 1306722225 of 2025-08-19."
 },
 {
 "id": "w:Communist Party of India",
@@ -15762,6 +15915,15 @@
 "note": "Revision 1352261851 of 2026-05-03."
 },
 {
+"id": "w:Federal Party of Manipur",
+"kind": "encyclopedia",
+"title": "Federal Party of Manipur",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Federal_Party_of_Manipur&oldid=1315042169",
+"accessed": "2026-12-24",
+"note": "Revision 1315042169 of 2025-10-04."
+},
+{
 "id": "w:Federalism in India",
 "kind": "encyclopedia",
 "title": "Federalism in India",
@@ -16500,6 +16662,15 @@
 "note": "Revision 1352793869 of 2026-05-06."
 },
 {
+"id": "w:Goa People's Congress",
+"kind": "encyclopedia",
+"title": "Goa People's Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Goa_People%27s_Congress&oldid=1315042039",
+"accessed": "2026-12-24",
+"note": "Revision 1315042039 of 2025-10-04."
+},
+{
 "id": "w:Goa liberation movement",
 "kind": "encyclopedia",
 "title": "Goa liberation movement",
@@ -16689,6 +16860,24 @@
 "note": "Revision 1349891755 of 2026-04-19."
 },
 {
+"id": "w:Gorkha Janmukti Morcha",
+"kind": "encyclopedia",
+"title": "Gorkha Janmukti Morcha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Gorkha_Janmukti_Morcha&oldid=1351785331",
+"accessed": "2026-12-24",
+"note": "Revision 1351785331 of 2026-04-30."
+},
+{
+"id": "w:Gorkha National Liberation Front",
+"kind": "encyclopedia",
+"title": "Gorkha National Liberation Front",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Gorkha_National_Liberation_Front&oldid=1347871521",
+"accessed": "2026-12-24",
+"note": "Revision 1347871521 of 2026-04-09."
+},
+{
 "id": "w:Gorkhaland Territorial Administration",
 "kind": "encyclopedia",
 "title": "Gorkhaland Territorial Administration",
@@ -16822,6 +17011,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Gujarat_Legislative_Assembly&oldid=1352696877",
 "accessed": "2026-12-24",
 "note": "Revision 1352696877 of 2026-05-05."
+},
+{
+"id": "w:Gujarat Parivartan Party",
+"kind": "encyclopedia",
+"title": "Gujarat Parivartan Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Gujarat_Parivartan_Party&oldid=1352288454",
+"accessed": "2026-12-24",
+"note": "Revision 1352288454 of 2026-05-03."
 },
 {
 "id": "w:Gujral ministry",
@@ -17220,6 +17418,15 @@
 "note": "Revision 1349897551 of 2026-04-19."
 },
 {
+"id": "w:Harinath Debbarma",
+"kind": "encyclopedia",
+"title": "Harinath Debbarma",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Harinath_Debbarma&oldid=1347867915",
+"accessed": "2026-12-24",
+"note": "Revision 1347867915 of 2026-04-09."
+},
+{
 "id": "w:Harish Rawat",
 "kind": "encyclopedia",
 "title": "Harish Rawat",
@@ -17290,6 +17497,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Haryana&oldid=1353818548",
 "accessed": "2026-12-24",
 "note": "Revision 1353818548 of 2026-05-12."
+},
+{
+"id": "w:Haryana Janhit Congress (BL)",
+"kind": "encyclopedia",
+"title": "Haryana Janhit Congress (BL)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Haryana_Janhit_Congress_%28BL%29&oldid=1298275504",
+"accessed": "2026-12-24",
+"note": "Revision 1298275504 of 2025-07-01."
 },
 {
 "id": "w:Haryana Legislative Assembly",
@@ -17427,6 +17643,15 @@
 "note": "Revision 1314932461 of 2025-10-04."
 },
 {
+"id": "w:Hill People's Union",
+"kind": "encyclopedia",
+"title": "Hill People's Union",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Hill_People%27s_Union&oldid=1239371719",
+"accessed": "2026-12-24",
+"note": "Revision 1239371719 of 2024-08-08."
+},
+{
 "id": "w:Hill State People's Democratic Party",
 "kind": "encyclopedia",
 "title": "Hill State People's Democratic Party",
@@ -17452,6 +17677,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Himachal_Pradesh_Legislative_Assembly&oldid=1352698968",
 "accessed": "2026-12-24",
 "note": "Revision 1352698968 of 2026-05-05."
+},
+{
+"id": "w:Himachal Vikas Congress",
+"kind": "encyclopedia",
+"title": "Himachal Vikas Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Himachal_Vikas_Congress&oldid=1298270302",
+"accessed": "2026-12-24",
+"note": "Revision 1298270302 of 2025-07-01."
 },
 {
 "id": "w:Himanta Biswa Sarma",
@@ -17976,6 +18210,15 @@
 "note": "Revision 1339028251 of 2026-02-18."
 },
 {
+"id": "w:Indian Congress (Socialist) – Sarat Chandra Sinha",
+"kind": "encyclopedia",
+"title": "Indian Congress (Socialist) – Sarat Chandra Sinha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Indian_Congress_%28Socialist%29_%E2%80%93_Sarat_Chandra_Sinha&oldid=1327453933",
+"accessed": "2026-12-24",
+"note": "Revision 1327453933 of 2025-12-14."
+},
+{
 "id": "w:Indian Independence Act 1947",
 "kind": "encyclopedia",
 "title": "Indian Independence Act 1947",
@@ -17992,6 +18235,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Indian_National_Congress&oldid=1353859978",
 "accessed": "2026-12-24",
 "note": "Revision 1353859978 of 2026-05-12."
+},
+{
+"id": "w:Indian National Congress (Jagjivan)",
+"kind": "encyclopedia",
+"title": "Indian National Congress (Jagjivan)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Indian_National_Congress_%28Jagjivan%29&oldid=1306559942",
+"accessed": "2026-12-24",
+"note": "Revision 1306559942 of 2025-08-18."
+},
+{
+"id": "w:Indian National Congress (U)",
+"kind": "encyclopedia",
+"title": "Indian National Congress (U)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Indian_National_Congress_%28U%29&oldid=1353270416",
+"accessed": "2026-12-24",
+"note": "Revision 1353270416 of 2026-05-09."
 },
 {
 "id": "w:Indian National Developmental Inclusive Alliance",
@@ -18244,6 +18505,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=India%E2%80%93United_States_Civil_Nuclear_Agreement&oldid=1353081712",
 "accessed": "2026-12-24",
 "note": "Revision 1353081712 of 2026-05-08."
+},
+{
+"id": "w:Indigenous Nationalist Party of Twipra",
+"kind": "encyclopedia",
+"title": "Indigenous Nationalist Party of Twipra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Indigenous_Nationalist_Party_of_Twipra&oldid=1341126250",
+"accessed": "2026-12-24",
+"note": "Revision 1341126250 of 2026-03-01."
 },
 {
 "id": "w:Indigenous People's Front of Tripura",
@@ -18885,6 +19155,15 @@
 "note": "Revision 1349556840 of 2026-04-17."
 },
 {
+"id": "w:Jamaat-e-Islami Kashmir",
+"kind": "encyclopedia",
+"title": "Jamaat-e-Islami Kashmir",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jamaat-e-Islami_Kashmir&oldid=1352791854",
+"accessed": "2026-12-24",
+"note": "Revision 1352791854 of 2026-05-06."
+},
+{
 "id": "w:James Joy Mohan Nichols Roy",
 "kind": "encyclopedia",
 "title": "James Joy Mohan Nichols Roy",
@@ -18964,6 +19243,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Jammu_and_Kashmir_Legislative_Assembly&oldid=1353762325",
 "accessed": "2026-12-24",
 "note": "Revision 1353762325 of 2026-05-12."
+},
+{
+"id": "w:Jammu and Kashmir National Panthers Party",
+"kind": "encyclopedia",
+"title": "Jammu and Kashmir National Panthers Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jammu_and_Kashmir_National_Panthers_Party&oldid=1348288675",
+"accessed": "2026-12-24",
+"note": "Revision 1348288675 of 2026-04-11."
+},
+{
+"id": "w:Jammu and Kashmir People's Conference",
+"kind": "encyclopedia",
+"title": "Jammu and Kashmir People's Conference",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jammu_and_Kashmir_People%27s_Conference&oldid=1336727945",
+"accessed": "2026-12-24",
+"note": "Revision 1336727945 of 2026-02-05."
 },
 {
 "id": "w:Jammu and Kashmir Peoples Democratic Party",
@@ -19056,6 +19353,24 @@
 "note": "Revision 1340684894 of 2026-02-27."
 },
 {
+"id": "w:Janata Party (Secular)",
+"kind": "encyclopedia",
+"title": "Janata Party (Secular)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Janata_Party_%28Secular%29&oldid=1306562700",
+"accessed": "2026-12-24",
+"note": "Revision 1306562700 of 2025-08-18."
+},
+{
+"id": "w:Janathipathiya Samrakshana Samithy",
+"kind": "encyclopedia",
+"title": "Janathipathiya Samrakshana Samithy",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Janathipathiya_Samrakshana_Samithy&oldid=1349087096",
+"accessed": "2026-12-24",
+"note": "Revision 1349087096 of 2026-04-15."
+},
+{
 "id": "w:Janhit Abhiyan v. Union of India",
 "kind": "encyclopedia",
 "title": "Janhit Abhiyan v. Union of India",
@@ -19072,6 +19387,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Jannayak_Janta_Party&oldid=1351648785",
 "accessed": "2026-12-24",
 "note": "Revision 1351648785 of 2026-04-29."
+},
+{
+"id": "w:Janta Congress Chhattisgarh",
+"kind": "encyclopedia",
+"title": "Janta Congress Chhattisgarh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Janta_Congress_Chhattisgarh&oldid=1324044147",
+"accessed": "2026-12-24",
+"note": "Revision 1324044147 of 2025-11-25."
 },
 {
 "id": "w:Jarawas (Andaman Islands)",
@@ -19164,6 +19488,15 @@
 "note": "Revision 1350853157 of 2026-04-24."
 },
 {
+"id": "w:Jayanta Rongpi",
+"kind": "encyclopedia",
+"title": "Jayanta Rongpi",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jayanta_Rongpi&oldid=1351212932",
+"accessed": "2026-12-24",
+"note": "Revision 1351212932 of 2026-04-26."
+},
+{
 "id": "w:Jayantilal Chhotalal Shah",
 "kind": "encyclopedia",
 "title": "Jayantilal Chhotalal Shah",
@@ -19234,6 +19567,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Jharkhand_Party&oldid=1347529203",
 "accessed": "2026-12-24",
 "note": "Revision 1347529203 of 2026-04-07."
+},
+{
+"id": "w:Jharkhand Vikas Morcha (Prajatantrik)",
+"kind": "encyclopedia",
+"title": "Jharkhand Vikas Morcha (Prajatantrik)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jharkhand_Vikas_Morcha_%28Prajatantrik%29&oldid=1335049111",
+"accessed": "2026-12-24",
+"note": "Revision 1335049111 of 2026-01-27."
 },
 {
 "id": "w:Jharkhand movement",
@@ -19713,6 +20055,15 @@
 "note": "Revision 1324045119 of 2025-11-25."
 },
 {
+"id": "w:Kadannappalli Ramachandran",
+"kind": "encyclopedia",
+"title": "Kadannappalli Ramachandran",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kadannappalli_Ramachandran&oldid=1350013977",
+"accessed": "2026-12-24",
+"note": "Revision 1350013977 of 2026-04-19."
+},
+{
 "id": "w:Kadidal Manjappa",
 "kind": "encyclopedia",
 "title": "Kadidal Manjappa",
@@ -19846,6 +20197,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Kalyana-Karnataka&oldid=1352656410",
 "accessed": "2026-12-24",
 "note": "Revision 1352656410 of 2026-05-05."
+},
+{
+"id": "w:Kamakhya Narain Singh",
+"kind": "encyclopedia",
+"title": "Kamakhya Narain Singh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kamakhya_Narain_Singh&oldid=1340413404",
+"accessed": "2026-12-24",
+"note": "Revision 1340413404 of 2026-02-25."
 },
 {
 "id": "w:Kamal Narain Singh",
@@ -20064,6 +20424,15 @@
 "note": "Revision 1353341959 of 2026-05-09."
 },
 {
+"id": "w:Karnataka Janata Paksha",
+"kind": "encyclopedia",
+"title": "Karnataka Janata Paksha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Karnataka_Janata_Paksha&oldid=1262345017",
+"accessed": "2026-12-24",
+"note": "Revision 1262345017 of 2024-12-10."
+},
+{
 "id": "w:Karnataka Legislative Assembly",
 "kind": "encyclopedia",
 "title": "Karnataka Legislative Assembly",
@@ -20188,6 +20557,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Kerala_Congress&oldid=1353514696",
 "accessed": "2026-12-24",
 "note": "Revision 1353514696 of 2026-05-10."
+},
+{
+"id": "w:Kerala Congress (B)",
+"kind": "encyclopedia",
+"title": "Kerala Congress (B)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kerala_Congress_%28B%29&oldid=1353108486",
+"accessed": "2026-12-24",
+"note": "Revision 1353108486 of 2026-05-08."
+},
+{
+"id": "w:Kerala Congress (Joseph)",
+"kind": "encyclopedia",
+"title": "Kerala Congress (Joseph)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kerala_Congress_%28Joseph%29&oldid=1346719015",
+"accessed": "2026-12-24",
+"note": "Revision 1346719015 of 2026-04-02."
 },
 {
 "id": "w:Kerala Congress (M)",
@@ -20395,6 +20782,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Khubchand_Baghel&oldid=1348015231",
 "accessed": "2026-12-24",
 "note": "Revision 1348015231 of 2026-04-10."
+},
+{
+"id": "w:Khun Hynniewtrep National Awakening Movement",
+"kind": "encyclopedia",
+"title": "Khun Hynniewtrep National Awakening Movement",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Khun_Hynniewtrep_National_Awakening_Movement&oldid=1312415812",
+"accessed": "2026-12-24",
+"note": "Revision 1312415812 of 2025-09-20."
 },
 {
 "id": "w:Khurshed Alam Khan",
@@ -20676,6 +21072,15 @@
 "note": "Revision 1331322609 of 2026-01-05."
 },
 {
+"id": "w:Krishikar Lok Party",
+"kind": "encyclopedia",
+"title": "Krishikar Lok Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Krishikar_Lok_Party&oldid=1351105830",
+"accessed": "2026-12-24",
+"note": "Revision 1351105830 of 2026-04-25."
+},
+{
 "id": "w:Krishna Ballabh Sahay",
 "kind": "encyclopedia",
 "title": "Krishna Ballabh Sahay",
@@ -20757,6 +21162,24 @@
 "note": "Revision 1349184661 of 2026-04-16."
 },
 {
+"id": "w:Kuki National Assembly",
+"kind": "encyclopedia",
+"title": "Kuki National Assembly",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kuki_National_Assembly&oldid=1353148620",
+"accessed": "2026-12-24",
+"note": "Revision 1353148620 of 2026-05-08."
+},
+{
+"id": "w:Kuki People's Alliance",
+"kind": "encyclopedia",
+"title": "Kuki People's Alliance",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kuki_People%27s_Alliance&oldid=1353139805",
+"accessed": "2026-12-24",
+"note": "Revision 1353139805 of 2026-05-08."
+},
+{
 "id": "w:Kuki–Naga conflict in Manipur",
 "kind": "encyclopedia",
 "title": "Kuki–Naga conflict in Manipur",
@@ -20764,6 +21187,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Kuki%E2%80%93Naga_conflict_in_Manipur&oldid=1351280476",
 "accessed": "2026-12-24",
 "note": "Revision 1351280476 of 2026-04-27."
+},
+{
+"id": "w:Kumari Ananthan",
+"kind": "encyclopedia",
+"title": "Kumari Ananthan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kumari_Ananthan&oldid=1353360217",
+"accessed": "2026-12-24",
+"note": "Revision 1353360217 of 2026-05-09."
 },
 {
 "id": "w:Kummanam Rajasekharan",
@@ -20971,6 +21403,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Lal_Bahadur_Shastri&oldid=1348273564",
 "accessed": "2026-12-24",
 "note": "Revision 1348273564 of 2026-04-11."
+},
+{
+"id": "w:Lal Communist Party Hind Union",
+"kind": "encyclopedia",
+"title": "Lal Communist Party Hind Union",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lal_Communist_Party_Hind_Union&oldid=1310818125",
+"accessed": "2026-12-24",
+"note": "Revision 1310818125 of 2025-09-11."
 },
 {
 "id": "w:Lal Thanhawla",
@@ -21765,6 +22206,24 @@
 "note": "Revision 1317165433 of 2025-10-16."
 },
 {
+"id": "w:Lok Sewak Sangh",
+"kind": "encyclopedia",
+"title": "Lok Sewak Sangh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lok_Sewak_Sangh&oldid=1353271173",
+"accessed": "2026-12-24",
+"note": "Revision 1353271173 of 2026-05-09."
+},
+{
+"id": "w:Lok Shakti",
+"kind": "encyclopedia",
+"title": "Lok Shakti",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lok_Shakti&oldid=1353269964",
+"accessed": "2026-12-24",
+"note": "Revision 1353269964 of 2026-05-09."
+},
+{
 "id": "w:Lokanath Misra",
 "kind": "encyclopedia",
 "title": "Lokanath Misra",
@@ -21871,6 +22330,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=M._A._Baby&oldid=1350048633",
 "accessed": "2026-12-24",
 "note": "Revision 1350048633 of 2026-04-20."
+},
+{
+"id": "w:M. A. Manickavelu Naicker",
+"kind": "encyclopedia",
+"title": "M. A. Manickavelu Naicker",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=M._A._Manickavelu_Naicker&oldid=1349693116",
+"accessed": "2026-12-24",
+"note": "Revision 1349693116 of 2026-04-18."
 },
 {
 "id": "w:M. Bhaktavatsalam",
@@ -22665,6 +23133,15 @@
 "note": "Revision 1353267842 of 2026-05-09."
 },
 {
+"id": "w:Manipur State Congress Party",
+"kind": "encyclopedia",
+"title": "Manipur State Congress Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Manipur_State_Congress_Party&oldid=1337268915",
+"accessed": "2026-12-24",
+"note": "Revision 1337268915 of 2026-02-08."
+},
+{
 "id": "w:Manish Sisodia",
 "kind": "encyclopedia",
 "title": "Manish Sisodia",
@@ -22870,6 +23347,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Maruti_Suzuki&oldid=1351601294",
 "accessed": "2026-12-24",
 "note": "Revision 1351601294 of 2026-04-29."
+},
+{
+"id": "w:Marxist Co-ordination Committee",
+"kind": "encyclopedia",
+"title": "Marxist Co-ordination Committee",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Marxist_Co-ordination_Committee&oldid=1343746418",
+"accessed": "2026-12-24",
+"note": "Revision 1343746418 of 2026-03-16."
+},
+{
+"id": "w:Marxist Forward Bloc",
+"kind": "encyclopedia",
+"title": "Marxist Forward Bloc",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Marxist_Forward_Bloc&oldid=1348363619",
+"accessed": "2026-12-24",
+"note": "Revision 1348363619 of 2026-04-12."
 },
 {
 "id": "w:Matanhy Saldanha",
@@ -23239,6 +23734,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Mizoram_Peace_Accord&oldid=1340543193",
 "accessed": "2026-12-24",
 "note": "Revision 1340543193 of 2026-02-26."
+},
+{
+"id": "w:Mizoram People's Conference",
+"kind": "encyclopedia",
+"title": "Mizoram People's Conference",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mizoram_People%27s_Conference&oldid=1327890117",
+"accessed": "2026-12-24",
+"note": "Revision 1327890117 of 2025-12-16."
 },
 {
 "id": "w:Modified Scheme of Elementary Education 1953",
@@ -23628,6 +24132,15 @@
 "note": "Revision 1347673848 of 2026-04-08."
 },
 {
+"id": "w:Muslim United Front",
+"kind": "encyclopedia",
+"title": "Muslim United Front",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Muslim_United_Front&oldid=1336377695",
+"accessed": "2026-12-24",
+"note": "Revision 1336377695 of 2026-02-03."
+},
+{
 "id": "w:Muthanga incident",
 "kind": "encyclopedia",
 "title": "Muthanga incident",
@@ -23853,6 +24366,15 @@
 "note": "Revision 1318143158 of 2025-10-22."
 },
 {
+"id": "w:Naga National Democratic Party",
+"kind": "encyclopedia",
+"title": "Naga National Democratic Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Naga_National_Democratic_Party&oldid=1290034902",
+"accessed": "2026-12-24",
+"note": "Revision 1290034902 of 2025-05-12."
+},
+{
 "id": "w:Naga People's Front",
 "kind": "encyclopedia",
 "title": "Naga People's Front",
@@ -23887,6 +24409,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Nagaland_Legislative_Assembly&oldid=1352699517",
 "accessed": "2026-12-24",
 "note": "Revision 1352699517 of 2026-05-05."
+},
+{
+"id": "w:Nagaland Nationalist Organisation",
+"kind": "encyclopedia",
+"title": "Nagaland Nationalist Organisation",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Nagaland_Nationalist_Organisation&oldid=1305864457",
+"accessed": "2026-12-24",
+"note": "Revision 1305864457 of 2025-08-14."
 },
 {
 "id": "w:Nagendra Singh",
@@ -25176,6 +25707,15 @@
 "note": "Revision 1338298825 of 2026-02-14."
 },
 {
+"id": "w:Orissa Jana Congress",
+"kind": "encyclopedia",
+"title": "Orissa Jana Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Orissa_Jana_Congress&oldid=1303306414",
+"accessed": "2026-12-24",
+"note": "Revision 1303306414 of 2025-07-30."
+},
+{
 "id": "w:Other Backward Class",
 "kind": "encyclopedia",
 "title": "Other Backward Class",
@@ -25255,6 +25795,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=P._Chidambaram&oldid=1353766358",
 "accessed": "2026-12-24",
 "note": "Revision 1353766358 of 2026-05-12."
+},
+{
+"id": "w:P. J. Joseph",
+"kind": "encyclopedia",
+"title": "P. J. Joseph",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=P._J._Joseph&oldid=1353185157",
+"accessed": "2026-12-24",
+"note": "Revision 1353185157 of 2026-05-08."
 },
 {
 "id": "w:P. J. Kurien",
@@ -25635,6 +26184,15 @@
 "note": "Revision 1350924567 of 2026-04-24."
 },
 {
+"id": "w:Paul Lyngdoh",
+"kind": "encyclopedia",
+"title": "Paul Lyngdoh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Paul_Lyngdoh&oldid=1348247889",
+"accessed": "2026-12-24",
+"note": "Revision 1348247889 of 2026-04-11."
+},
+{
 "id": "w:Pawan Kalyan",
 "kind": "encyclopedia",
 "title": "Pawan Kalyan",
@@ -25687,6 +26245,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Pendekanti_Venkatasubbaiah&oldid=1350367191",
 "accessed": "2026-12-24",
 "note": "Revision 1350367191 of 2026-04-21."
+},
+{
+"id": "w:People's Democratic Front (Hyderabad)",
+"kind": "encyclopedia",
+"title": "People's Democratic Front (Hyderabad)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Front_%28Hyderabad%29&oldid=1348418449",
+"accessed": "2026-12-24",
+"note": "Revision 1348418449 of 2026-04-12."
+},
+{
+"id": "w:People's Democratic Front (Meghalaya)",
+"kind": "encyclopedia",
+"title": "People's Democratic Front (Meghalaya)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=People%27s_Democratic_Front_%28Meghalaya%29&oldid=1346795888",
+"accessed": "2026-12-24",
+"note": "Revision 1346795888 of 2026-04-02."
 },
 {
 "id": "w:People's Party of Arunachal",
@@ -25795,6 +26371,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Plachimada_Coca-Cola_struggle&oldid=1341645766",
 "accessed": "2026-12-24",
 "note": "Revision 1341645766 of 2026-03-04."
+},
+{
+"id": "w:Plain Tribals Council of Assam",
+"kind": "encyclopedia",
+"title": "Plain Tribals Council of Assam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Plain_Tribals_Council_of_Assam&oldid=1331028076",
+"accessed": "2026-12-24",
+"note": "Revision 1331028076 of 2026-01-04."
 },
 {
 "id": "w:Planning Commission (India)",
@@ -26128,6 +26713,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Prafulla_Kumar_Mahanta&oldid=1352315060",
 "accessed": "2026-12-24",
 "note": "Revision 1352315060 of 2026-05-03."
+},
+{
+"id": "w:Prahar Janshakti Party",
+"kind": "encyclopedia",
+"title": "Prahar Janshakti Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prahar_Janshakti_Party&oldid=1352002717",
+"accessed": "2026-12-24",
+"note": "Revision 1352002717 of 2026-05-01."
 },
 {
 "id": "w:Praja Rajyam Party",
@@ -26614,6 +27208,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Punjab&oldid=1352871685",
 "accessed": "2026-12-24",
 "note": "Revision 1352871685 of 2026-05-06."
+},
+{
+"id": "w:Punjab Janata Party",
+"kind": "encyclopedia",
+"title": "Punjab Janata Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Punjab_Janata_Party&oldid=1274724600",
+"accessed": "2026-12-24",
+"note": "Revision 1274724600 of 2025-02-08."
 },
 {
 "id": "w:Punjab Legislative Assembly",
@@ -27192,6 +27795,15 @@
 "note": "Revision 1349959469 of 2026-04-19."
 },
 {
+"id": "w:Raju Shetti",
+"kind": "encyclopedia",
+"title": "Raju Shetti",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raju_Shetti&oldid=1350125096",
+"accessed": "2026-12-24",
+"note": "Revision 1350125096 of 2026-04-20."
+},
+{
 "id": "w:Rajya Sabha",
 "kind": "encyclopedia",
 "title": "Rajya Sabha",
@@ -27651,6 +28263,15 @@
 "note": "Revision 1338272355 of 2026-02-14."
 },
 {
+"id": "w:Rashtriya Lok Janshakti Party",
+"kind": "encyclopedia",
+"title": "Rashtriya Lok Janshakti Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Lok_Janshakti_Party&oldid=1351182786",
+"accessed": "2026-12-24",
+"note": "Revision 1351182786 of 2026-04-26."
+},
+{
 "id": "w:Rashtriya Lok Morcha",
 "kind": "encyclopedia",
 "title": "Rashtriya Lok Morcha",
@@ -27676,6 +28297,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Loktantrik_Party&oldid=1351935238",
 "accessed": "2026-12-24",
 "note": "Revision 1351935238 of 2026-05-01."
+},
+{
+"id": "w:Rashtriya Samaj Paksha",
+"kind": "encyclopedia",
+"title": "Rashtriya Samaj Paksha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Rashtriya_Samaj_Paksha&oldid=1348224260",
+"accessed": "2026-12-24",
+"note": "Revision 1348224260 of 2026-04-11."
 },
 {
 "id": "w:Rashtriya Swasthya Bima Yojana",
@@ -27865,6 +28495,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Revocation_of_the_special_status_of_Jammu_and_Kashmir&oldid=1351164166",
 "accessed": "2026-12-24",
 "note": "Revision 1351164166 of 2026-04-26."
+},
+{
+"id": "w:Revolutionary Communist Party of India",
+"kind": "encyclopedia",
+"title": "Revolutionary Communist Party of India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Revolutionary_Communist_Party_of_India&oldid=1352183635",
+"accessed": "2026-12-24",
+"note": "Revision 1352183635 of 2026-05-02."
+},
+{
+"id": "w:Revolutionary Goans Party",
+"kind": "encyclopedia",
+"title": "Revolutionary Goans Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Revolutionary_Goans_Party&oldid=1352132071",
+"accessed": "2026-12-24",
+"note": "Revision 1352132071 of 2026-05-02."
 },
 {
 "id": "w:Revolutionary Socialist Party (India)",
@@ -28351,6 +28999,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Samacheer_Kalvi&oldid=1353311005",
 "accessed": "2026-12-24",
 "note": "Revision 1353311005 of 2026-05-09."
+},
+{
+"id": "w:Samajwadi Janata Party (Rashtriya)",
+"kind": "encyclopedia",
+"title": "Samajwadi Janata Party (Rashtriya)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Samajwadi_Janata_Party_%28Rashtriya%29&oldid=1348243865",
+"accessed": "2026-12-24",
+"note": "Revision 1348243865 of 2026-04-11."
 },
 {
 "id": "w:Samajwadi Party",
@@ -29118,6 +29775,15 @@
 "note": "Revision 1353773924 of 2026-05-12."
 },
 {
+"id": "w:Shiromani Akali Dal (Amritsar)",
+"kind": "encyclopedia",
+"title": "Shiromani Akali Dal (Amritsar)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Shiromani_Akali_Dal_%28Amritsar%29&oldid=1353265969",
+"accessed": "2026-12-24",
+"note": "Revision 1353265969 of 2026-05-09."
+},
+{
 "id": "w:Shiromani Gurdwara Parbandhak Committee",
 "kind": "encyclopedia",
 "title": "Shiromani Gurdwara Parbandhak Committee",
@@ -29379,6 +30045,15 @@
 "note": "Revision 1353844988 of 2026-05-12."
 },
 {
+"id": "w:Sikkim Congress (Revolutionary)",
+"kind": "encyclopedia",
+"title": "Sikkim Congress (Revolutionary)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Congress_%28Revolutionary%29&oldid=1315698046",
+"accessed": "2026-12-24",
+"note": "Revision 1315698046 of 2025-10-08."
+},
+{
 "id": "w:Sikkim Democratic Front",
 "kind": "encyclopedia",
 "title": "Sikkim Democratic Front",
@@ -29386,6 +30061,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Democratic_Front&oldid=1351759783",
 "accessed": "2026-12-24",
 "note": "Revision 1351759783 of 2026-04-30."
+},
+{
+"id": "w:Sikkim Janata Parishad",
+"kind": "encyclopedia",
+"title": "Sikkim Janata Parishad",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Janata_Parishad&oldid=1315704378",
+"accessed": "2026-12-24",
+"note": "Revision 1315704378 of 2025-10-08."
 },
 {
 "id": "w:Sikkim Krantikari Morcha",
@@ -29404,6 +30088,33 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Legislative_Assembly&oldid=1353265791",
 "accessed": "2026-12-24",
 "note": "Revision 1353265791 of 2026-05-09."
+},
+{
+"id": "w:Sikkim National Congress",
+"kind": "encyclopedia",
+"title": "Sikkim National Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sikkim_National_Congress&oldid=1315694121",
+"accessed": "2026-12-24",
+"note": "Revision 1315694121 of 2025-10-08."
+},
+{
+"id": "w:Sikkim Prajatantra Congress",
+"kind": "encyclopedia",
+"title": "Sikkim Prajatantra Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Prajatantra_Congress&oldid=1315700742",
+"accessed": "2026-12-24",
+"note": "Revision 1315700742 of 2025-10-08."
+},
+{
+"id": "w:Sikkim Sangram Parishad",
+"kind": "encyclopedia",
+"title": "Sikkim Sangram Parishad",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sikkim_Sangram_Parishad&oldid=1333732903",
+"accessed": "2026-12-24",
+"note": "Revision 1333732903 of 2026-01-19."
 },
 {
 "id": "w:Silent Valley National Park",
@@ -29557,6 +30268,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28India%2C_1948%29&oldid=1340821263",
 "accessed": "2026-12-24",
 "note": "Revision 1340821263 of 2026-02-27."
+},
+{
+"id": "w:Socialist Party (India, 1971)",
+"kind": "encyclopedia",
+"title": "Socialist Party (India, 1971)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Socialist_Party_%28India%2C_1971%29&oldid=1348659185",
+"accessed": "2026-12-24",
+"note": "Revision 1348659185 of 2026-04-13."
+},
+{
+"id": "w:Socialist Unity Centre of India (Communist)",
+"kind": "encyclopedia",
+"title": "Socialist Unity Centre of India (Communist)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Socialist_Unity_Centre_of_India_%28Communist%29&oldid=1353164414",
+"accessed": "2026-12-24",
+"note": "Revision 1353164414 of 2026-05-08."
 },
 {
 "id": "w:Soli Sorabjee",
@@ -29874,6 +30603,15 @@
 "note": "Revision 1353092144 of 2026-05-08."
 },
 {
+"id": "w:Su. Thirunavukkarasar",
+"kind": "encyclopedia",
+"title": "Su. Thirunavukkarasar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Su._Thirunavukkarasar&oldid=1349727643",
+"accessed": "2026-12-24",
+"note": "Revision 1349727643 of 2026-04-18."
+},
+{
 "id": "w:Subhadra Yojana",
 "kind": "encyclopedia",
 "title": "Subhadra Yojana",
@@ -30025,6 +30763,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Suket_State&oldid=1346679358",
 "accessed": "2026-12-24",
 "note": "Revision 1346679358 of 2026-04-02."
+},
+{
+"id": "w:Sukh Ram",
+"kind": "encyclopedia",
+"title": "Sukh Ram",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sukh_Ram&oldid=1352271786",
+"accessed": "2026-12-24",
+"note": "Revision 1352271786 of 2026-05-03."
 },
 {
 "id": "w:Sukhamoy Sen Gupta",
@@ -30333,6 +31080,15 @@
 "note": "Revision 1353832656 of 2026-05-12."
 },
 {
+"id": "w:Swabhimani Paksha",
+"kind": "encyclopedia",
+"title": "Swabhimani Paksha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Swabhimani_Paksha&oldid=1314999350",
+"accessed": "2026-12-24",
+"note": "Revision 1314999350 of 2025-10-04."
+},
+{
 "id": "w:Swachh Bharat Mission",
 "kind": "encyclopedia",
 "title": "Swachh Bharat Mission",
@@ -30628,6 +31384,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Tamil_Nadu_Legislative_Assembly&oldid=1353821506",
 "accessed": "2026-12-24",
 "note": "Revision 1353821506 of 2026-05-12."
+},
+{
+"id": "w:Tamil Nadu Toilers' Party",
+"kind": "encyclopedia",
+"title": "Tamil Nadu Toilers' Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Tamil_Nadu_Toilers%27_Party&oldid=1211854743",
+"accessed": "2026-12-24",
+"note": "Revision 1211854743 of 2024-03-04."
 },
 {
 "id": "w:Tamilaga Vettri Kazhagam",
@@ -31152,6 +31917,15 @@
 "note": "Revision 1353099675 of 2026-05-08."
 },
 {
+"id": "w:Travancore Tamil Nadu Congress",
+"kind": "encyclopedia",
+"title": "Travancore Tamil Nadu Congress",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Travancore_Tamil_Nadu_Congress&oldid=1353271239",
+"accessed": "2026-12-24",
+"note": "Revision 1353271239 of 2026-05-09."
+},
+{
 "id": "w:Travancore–Cochin",
 "kind": "encyclopedia",
 "title": "Travancore–Cochin",
@@ -31539,6 +32313,15 @@
 "note": "Revision 1302088291 of 2025-07-23."
 },
 {
+"id": "w:United Goans Democratic Party",
+"kind": "encyclopedia",
+"title": "United Goans Democratic Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=United_Goans_Democratic_Party&oldid=1296360348",
+"accessed": "2026-12-24",
+"note": "Revision 1296360348 of 2025-06-19."
+},
+{
 "id": "w:United Goans Party",
 "kind": "encyclopedia",
 "title": "United Goans Party",
@@ -31555,6 +32338,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=United_Liberation_Front_of_Asom&oldid=1348368611",
 "accessed": "2026-12-24",
 "note": "Revision 1348368611 of 2026-04-12."
+},
+{
+"id": "w:United Minorities Front, Assam",
+"kind": "encyclopedia",
+"title": "United Minorities Front, Assam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=United_Minorities_Front%2C_Assam&oldid=1303736497",
+"accessed": "2026-12-24",
+"note": "Revision 1303736497 of 2025-08-01."
 },
 {
 "id": "w:United National Liberation Front",
@@ -32304,6 +33096,15 @@
 "note": "Revision 1352055729 of 2026-05-01."
 },
 {
+"id": "w:Vinay Kore",
+"kind": "encyclopedia",
+"title": "Vinay Kore",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Vinay_Kore&oldid=1349735496",
+"accessed": "2026-12-24",
+"note": "Revision 1349735496 of 2026-04-18."
+},
+{
 "id": "w:Vinayak Damodar Savarkar",
 "kind": "encyclopedia",
 "title": "Vinayak Damodar Savarkar",
@@ -32601,6 +33402,15 @@
 "note": "Revision 1353832736 of 2026-05-12."
 },
 {
+"id": "w:West Bengal Socialist Party",
+"kind": "encyclopedia",
+"title": "West Bengal Socialist Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=West_Bengal_Socialist_Party&oldid=1351704093",
+"accessed": "2026-12-24",
+"note": "Revision 1351704093 of 2026-04-29."
+},
+{
 "id": "w:White revolution (India)",
 "kind": "encyclopedia",
 "title": "White revolution (India)",
@@ -32653,6 +33463,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Women%27s_Reservation_Bill%2C_2010&oldid=1349667918",
 "accessed": "2026-12-24",
 "note": "Revision 1349667918 of 2026-04-18."
+},
+{
+"id": "w:Workers Party of India",
+"kind": "encyclopedia",
+"title": "Workers Party of India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Workers_Party_of_India&oldid=1350252969",
+"accessed": "2026-12-24",
+"note": "Revision 1350252969 of 2026-04-20."
 },
 {
 "id": "w:Y. S. Jagan Mohan Reddy",
@@ -32824,6 +33643,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Zapu_Phizo&oldid=1353839267",
 "accessed": "2026-12-24",
 "note": "Revision 1353839267 of 2026-05-12."
+},
+{
+"id": "w:Zoram Nationalist Party",
+"kind": "encyclopedia",
+"title": "Zoram Nationalist Party",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Zoram_Nationalist_Party&oldid=1311184611",
+"accessed": "2026-12-24",
+"note": "Revision 1311184611 of 2025-09-13."
 },
 {
 "id": "w:Zoram People's Movement",

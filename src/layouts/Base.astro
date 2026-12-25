@@ -6,9 +6,12 @@ import sans from '@fontsource/mukta/files/mukta-latin-400-normal.woff2?url';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
 import { kindOf } from '@/lib/kinds';
+import { clip } from '@/lib/format';
 
 interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; jsonld?: Record<string, unknown> | Record<string, unknown>[]; noindex?: boolean; kind?: string | string[]; aliases?: string[]; weight?: number }
-const { title, description, image = '/img/og.png', type = 'article', jsonld, noindex, kind, aliases = [], weight } = Astro.props;
+const { title, image = '/img/og.png', type = 'article', jsonld, noindex, kind, aliases = [], weight } = Astro.props;
+/** Search engines show about 160 characters; longer texts end at a sentence or a word. */
+const description = clip(Astro.props.description, 300);
 const kinds = [kind ?? []].flat().map(kindOf);
 const home = Astro.url.pathname === '/';
 const full = home ? 'Bharat Politics: The Complete Political History of India' : `${title} | Bharat Politics`;

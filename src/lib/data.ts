@@ -16,7 +16,8 @@ export interface Unit {
   id: string; name: string; native?: string; lang?: string; kind: 'state' | 'ut' | 'former'; code: string; region: string; capital: string; formed: string; formedNote: string;
   ls?: number; rs?: number; assembly?: number; council?: number; districts?: number; area?: number; pop?: number; languages?: string; highCourt?: string; from: string[]; into?: string[]; ended?: string; alias: string[]; cites: string[];
 }
-export interface Party { id: string; abbr: string; name: string; color: string; founded?: string; ended?: string; family?: string; auto?: boolean }
+/** `gone`: the party no longer exists, but no source used here says when it ended. `note` and `cites`: a short sourced text for parties without a written profile. */
+export interface Party { id: string; abbr: string; name: string; color: string; founded?: string; ended?: string; gone?: boolean; note?: string; cites?: string[]; family?: string; auto?: boolean }
 export interface Person { id: string; name: string; born?: string; birthPlace?: string; died?: string; deathPlace?: string; edu?: string; awards?: string; desc?: string; article?: string; rev?: number; asof?: string; partyText?: string[]; img?: string; note?: string;
   /** One line on why a person without a tabulated office is here. */ known?: string }
 export interface Term {

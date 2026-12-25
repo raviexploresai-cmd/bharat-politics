@@ -107,7 +107,7 @@ function partiesKind() {
   const best = (id: string) => lsRecord(id).filter((r) => r.won > 0).sort((a, b) => b.won - a.won)[0];
   return { start: ['inc', 'bjp'] as [string, string], ...build<P>([
     ['Founded', 't', (p) => (p.founded ? fmtDate(p.founded) : null)],
-    ['Ended or merged', 't', (p) => (p.ended ? fmtDate(p.ended) : null)],
+    ['Ended or merged', 't', (p) => (p.ended ? fmtDate(p.ended) : p.gone ? 'No longer exists' : null)],
     ['Political family', 't', (p) => (p.family ? FAMILY[p.family] ?? null : null), 'A broad grouping by origin, used on the family tree. It is not a judgement about policy.'],
     ['General elections contested', 'n', (p) => lsRecord(p.id).length],
     ['Best Lok Sabha result', 't', (p) => { const b = best(p.id); return b ? [[`${b.won} of ${b.seats} seats in ${geLabel(b.year)}`, `/elections/general/${b.year}/`]] : 'No seat won'; }],

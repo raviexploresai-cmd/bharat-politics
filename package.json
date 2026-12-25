@@ -7,8 +7,11 @@
     "build": "astro build && pagefind --site dist --silent",
     "check": "astro check",
     "validate": "node scripts/validate.mjs",
-    "links": "node scripts/check-links.mjs dist",
-    "test": "node --test tests/",
+    "links": "node scripts/check-links.mjs dist --anchors",
+    "a11y": "node scripts/a11y.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "test:browser": "node --test --test-concurrency=1 tests/browser.spec.mjs",
+    "serve": "node scripts/serve.mjs",
     "preview": "astro preview"
   },
   "license": "MIT",

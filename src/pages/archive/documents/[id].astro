@@ -9,7 +9,7 @@ const d = e.data;
 const host = new URL(d.url).hostname.replace(/^www\./, '');
 const facts: [string, string][] = [['Date', fmtDate(d.date)], ['Kind of document', d.type], ['Held by', d.holder], ['Last verified', fmtDate(d.verified)]];
 ---
-<Article data={d} kind="Document" headings={headings} cites={fm.cites ?? []} facts={facts} mark={String(yearOf(d.date))} crumbs={[{ title: 'Archive', href: '/archive/' }, { title: 'Documents', href: '/archive/#documents' }, { title: d.title }]}
+<Article data={d} tab={`${d.title}: the document`} kind="Document" headings={headings} cites={fm.cites ?? []} facts={facts} mark={String(yearOf(d.date))} crumbs={[{ title: 'Archive', href: '/archive/' }, { title: 'Documents', href: '/archive/#documents' }, { title: d.title }]}
   jsonld={{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: d.title, description: d.summary, dateCreated: d.date, url: d.url, inLanguage: 'en' }}>
   <p slot="head-extra" class="op"><a href={d.url}>Open the document</a><span class="label">at {host}</span></p>
   <Content />

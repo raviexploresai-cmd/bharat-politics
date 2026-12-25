@@ -53,7 +53,7 @@ const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'S
     <div><dt>Turnout</dt><dd>{a.turnout ? pct(a.turnout) : 'not in the data'}</dd></div>
     {a.candidates ? <div><dt>Candidates</dt><dd>{num(a.candidates)}</dd></div> : null}
     <div><dt>Result</dt><dd>{hung ? 'No party had a majority' : `${lp.abbr || lp.name} majority`}</dd></div>
-    {cm && <div class="cm"><a href={`/people/${cm.person}/`}><Portrait id={cm.person} size="s" /><span><dt>Chief Minister after the election</dt><dd>{person(cm.person).name}<span class="label blk"><i class="swatch" style={`--c:${partyColor(cm)}`}></i>{cm.party?.map((p) => party(p).abbr).join(', ')}, {fmtDate(cm.start)} to {cm.end ? fmtDate(cm.end) : 'present'} ({span(cm)})</span></dd></span></a></div>}
+    {cm && <div class="cm"><dt>Chief Minister after the election</dt><dd><a href={`/people/${cm.person}/`}><span class="im"><Portrait id={cm.person} size="s" /></span>{person(cm.person).name}</a><span class="label blk"><i class="swatch" style={`--c:${partyColor(cm)}`}></i>{cm.party?.map((p) => party(p).abbr).join(', ')}, {fmtDate(cm.start)} to {cm.end ? fmtDate(cm.end) : 'present'} ({span(cm)})</span></dd></div>}
   </dl>
   {(a.note || a.year <= 1957 || a.notes) && <p class="wrap note"><span>{a.note} {Array.isArray(a.notes) && <Fragment>Note on the source: {a.notes.map((n: string) => n.replace(/\bAC no\./g, 'constituency no.')).join('; ')}. </Fragment>}{a.year <= 1957 && !a.extra && 'Some constituencies elected two or three members in this election, so voters had more than one vote and party vote shares are not exact.'}</span></p>}
 
@@ -91,8 +91,9 @@ const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'S
   .key { position: relative; display: flex; flex-wrap: wrap; gap: 1rem 3rem; padding-block: 1.6rem; margin-block: 0; border-bottom: 1px solid var(--rule); align-items: center; }
   dt { font-family: var(--cond); font-weight: 600; font-size: .95rem; color: var(--ink-3); display: block; }
   dd { margin: .1rem 0 0; font-size: 1.125rem; line-height: 1.35; display: block; }
-  .cm a { display: grid; grid-template-columns: 3.8rem 1fr; gap: 1rem; align-items: center; text-decoration: none; color: inherit; }
-  .cm a:hover dd { color: var(--terracotta); }
+  .cm { position: relative; min-height: 4.75rem; padding-left: 4.8rem; display: flex; flex-direction: column; justify-content: center; }
+  .cm a { text-decoration: none; color: inherit; } .cm a:hover { color: var(--terracotta); }
+  .cm .im { position: absolute; left: 0; top: 0; width: 3.8rem; }
   .blk { display: block; }
   .note { padding-top: 1.2rem; }
   .note span { display: block; max-width: 44rem; }

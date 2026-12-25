@@ -28,6 +28,7 @@ def person(n, year):
     if ',' in n and int(year) <= 1962:
         a, b = n.split(',', 1); n = b.strip() + ' ' + a.strip()
     n = re.sub(r'\((?:[^)]*(?:WINNER|ELECTED)[^)]*)\)', '', n)
+    n = re.sub(r'\s*\(\s*(?:S\.?\s*[CT]\.?|GEN)\s*\)?\s*$', '', n, flags=re.I)   # the 1957 reports print the category after the name
     n = re.sub(r'^(?:SHRI|SMT|SH|KUM|KUMARI|SRI|MR|MRS|MS|THIRU|TMT|ADV|ADVOCATE)[\. :]+(?=\w)', '', n, flags=re.I).replace('Prof:', 'Prof.')
     def w(t):
         if not t: return t
