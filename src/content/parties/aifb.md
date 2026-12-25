@@ -1,7 +1,7 @@
 ---
 title: "All India Forward Bloc"
 summary: "Subhas Chandra Bose formed it inside Congress in 1939. After him it became a socialist party and a partner in West Bengal’s Left Front for 34 years."
-aliases: ["AIFB", "Forward Bloc"]
+aliases: ["AIFB", "Forward Bloc", "Netaji", "Subhas Chandra Bose"]
 people: [jyoti-basu]
 related: [states/west-bengal, ideologies/socialism, ideologies/marxism]
 founded: "1939-05-03"
