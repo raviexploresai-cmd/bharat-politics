@@ -108,7 +108,7 @@ None is needed. Three are read if set:
 
 | Variable | Use | If not set |
 |---|---|---|
-| `SITE_URL` | Address in canonical links, sitemap and sharing pictures | `https://bharat-politics.pages.dev` |
+| `SITE_URL` | Address in canonical links, sitemap and sharing pictures | `https://bharat-politics.bharat-equity-intelligence.workers.dev` |
 | `PUBLIC_REPO_URL` | Link for reporting mistakes. Set it to an empty value to remove the link | The GitHub repository |
 | `CHROME_PATH` | Chrome for `npm run test:browser` and `npm run a11y` | Common places are tried |
 

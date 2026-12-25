@@ -4,9 +4,9 @@ import sitemap from '@astrojs/sitemap';
 import { unified } from '@astrojs/markdown-remark';
 import { remarkEvidence } from './src/lib/remark-evidence.mjs';
 
-// The public address. Cloudflare Pages gives <project>.pages.dev free of charge; set SITE_URL in the
-// Pages build settings if the project is created under another name.
-const site = process.env.SITE_URL || 'https://bharat-politics.pages.dev';
+// The public address, used in canonical links, the sitemap and link previews. If the site moves to another
+// address, change it here or set SITE_URL in the build settings of the host.
+const site = process.env.SITE_URL || 'https://bharat-politics.bharat-equity-intelligence.workers.dev';
 
 export default defineConfig({
   site,
