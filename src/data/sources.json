@@ -477,6 +477,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bs-governors-2004",
+"kind": "news",
+"title": "NDA governors' firing challenged",
+"publisher": "Business Standard",
+"date": "2004-07-06",
+"url": "https://www.business-standard.com/article/economy-policy/nda-governors-firing-challenged-104070601050_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-janakiraman-2000",
 "kind": "news",
 "title": "Pondicherry CM quits, new govt likely today",
@@ -8059,6 +8068,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "sc-bp-singhal",
+"kind": "judgment",
+"title": "B. P. Singhal v. Union of India, judgment of 7 May 2010 (official text)",
+"author": "Supreme Court of India",
+"publisher": "Supreme Court of India",
+"date": "2010-05-07",
+"url": "https://api.sci.gov.in/jonew/judis/36321.pdf",
+"accessed": "2026-12-26"
+},
+{
 "id": "sc-special-courts-1978",
 "kind": "judgment",
 "title": "In re the Special Courts Bill, 1978",
@@ -15213,6 +15232,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Basic_structure_doctrine&oldid=1306177640",
 "accessed": "2026-12-24",
 "note": "Revision 1306177640 of 2025-08-16."
+},
+{
+"id": "w:Beant Singh",
+"kind": "encyclopedia",
+"title": "Beant Singh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Beant_Singh&oldid=1349016821",
+"accessed": "2026-12-24",
+"note": "Revision 1349016821 of 2026-04-15."
 },
 {
 "id": "w:Beant Singh (politician)",
