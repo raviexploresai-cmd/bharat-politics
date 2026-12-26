@@ -14,6 +14,7 @@ step build_elections         # results of general and state elections, from the 
 step join_maps               # links each result to a shape on the constituency maps
 step build_ae_dates          # polling dates of state elections
 step build_offices           # terms of office
+step build_ministers         # heads of the major Union ministries
 step build_people            # life dates and pictures of the people named in them
 step build_units             # states and Union Territories, present and past
 step build_presidents_rule

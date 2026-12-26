@@ -59,7 +59,8 @@ tests/                  automatic tests
 | `/elections/compare/?a=1984&b=1989` | Two general elections side by side |
 | `/states/<id>/`, `/chief-ministers/`, `/centre-state/…` | `units.json`, `tenures.json`, `presidents-rule.json`, `coalitions.json` |
 | `/parties/<id>/`, `/parties/family-tree/`, `/ideologies/<id>/` | `parties.json`, `party-lineage.json` |
-| `/people/<id>/`, `/prime-ministers/`, `/presidents/` | `people.json`, `tenures.json` |
+| `/people/<id>/`, `/prime-ministers/`, `/presidents/` | `people.json`, `tenures.json`, `ministers.json` |
+| `/parliament/ministers/…` | `ministers.json`; the day chooser reads `/data/ministers.json` |
 | `/constitution/…`, `/parliament/…`, `/judiciary/cases/<id>/`, `/policies/…`, `/movements/…` | content, `amendments.json` |
 | `/atlas/?date=1956-11-01&layer=control` | `/data/atlas.json`, `public/geo` |
 | `/data/…` | Dashboard and explorers: compare, governments, parties, tenures, events |

@@ -6,6 +6,7 @@
 |---|--:|---|---|
 | Events | 556 | `src/data/events.json` | `data/curated/events/*.tsv` |
 | Terms of office | 2,032 | `src/data/tenures.json` | Lists of office holders, with corrections in `data/curated/office_overrides.py` |
+| Heads of Union ministries | 1,271 | `src/data/ministers.json` | Lists in the articles on each ministry. Every term was compared with the article on the government of the time (`check_ministers.py`); corrections and reasons are in `data/curated/minister_overrides.py` |
 | Spells of central rule | 135 | `src/data/presidents-rule.json` | `data/curated/presidents-rule.tsv` |
 | States and territories, present and former | 54 | `src/data/units.json` | `data/curated/units.tsv` |
 | Governments of the Union | 18 | `src/data/governments.json` | `data/curated/governments.txt` |

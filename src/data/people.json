@@ -80,6 +80,20 @@
 "img": "/img/people/a-k-gopalan.webp"
 },
 {
+"id": "a-k-patel",
+"name": "A. K. Patel",
+"born": "1931-07-01",
+"birthPlace": "Vadu, Mehsana district, Gujarat, India",
+"desc": "Indian politician",
+"article": "A. K. Patel",
+"rev": 1353646706,
+"asof": "2026-05-11",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of health in 1999"
+},
+{
 "id": "a-k-roy",
 "name": "A. K. Roy",
 "born": "1935-06-15",
@@ -361,6 +375,21 @@
 ]
 },
 {
+"id": "ajay-maken",
+"name": "Ajay Maken",
+"born": "1964-01-12",
+"birthPlace": "New Delhi, India",
+"edu": "University of Delhi",
+"desc": "Indian politician",
+"article": "Ajay Maken",
+"rev": 1349870863,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of sports, 2011–2012"
+},
+{
 "id": "ajit-jogi",
 "name": "Ajit Jogi",
 "born": "1946-04-29",
@@ -377,6 +406,23 @@
 "Indian National Congress (till 2016)"
 ],
 "img": "/img/people/ajit-jogi.webp"
+},
+{
+"id": "ajit-kumar-panja",
+"name": "Ajit Kumar Panja",
+"born": "1936-09-13",
+"birthPlace": "Kolkata, Bengal Presidency, British India",
+"died": "2008-11-14",
+"deathPlace": "Kolkata",
+"desc": "Indian politician",
+"article": "Ajit Kumar Panja",
+"rev": 1349755125,
+"asof": "2026-04-18",
+"partyText": [
+"All India Trinamool Congress (1998–2008)",
+"Indian National Congress (1962–1998)"
+],
+"known": "Union minister of information and broadcasting and coal between 1986 and 1995"
 },
 {
 "id": "ajit-pawar",
@@ -552,6 +598,23 @@
 "img": "/img/people/alladi-krishnaswamy-ayyar.webp"
 },
 {
+"id": "alphons-kannanthanam",
+"name": "Alphons Kannanthanam",
+"born": "1953-08-08",
+"birthPlace": "Manimala, Travancore-Cochin, India",
+"edu": "North-Eastern Hill University, Shillong",
+"desc": "Indian politician",
+"article": "Alphons Kannanthanam",
+"rev": 1352463507,
+"asof": "2026-05-04",
+"partyText": [
+"Bharatiya Janata Party (2011-present)",
+"Independent (2006-2011)",
+"Left Democratic Front (2006-2011)"
+],
+"known": "Union minister of tourism, 2017–2019"
+},
+{
 "id": "altamas-kabir",
 "name": "Altamas Kabir",
 "born": "1948-07-19",
@@ -647,6 +710,21 @@
 "img": "/img/people/amarsinh-chaudhary.webp"
 },
 {
+"id": "ambika-soni",
+"name": "Ambika Soni",
+"born": "1942-11-13",
+"birthPlace": "Lahore, Punjab, British India (now in Pakistan)",
+"edu": "Indraprastha College, University of Delhi University of Havana Alliance Francaise Convent Of Jesus & Mary",
+"desc": "Indian politician (born 1942)",
+"article": "Ambika Soni",
+"rev": 1353359617,
+"asof": "2026-05-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of tourism, culture and information and broadcasting between 2006 and 2012"
+},
+{
 "id": "amin-ud-din-ahmad-khan",
 "name": "Amin ud-din Ahmad Khan",
 "article": "Amin ud-din Ahmad Khan",
@@ -711,6 +789,21 @@
 "img": "/img/people/amritpal-singh.webp"
 },
 {
+"id": "anand-sharma",
+"name": "Anand Sharma",
+"born": "1953-01-05",
+"birthPlace": "Shimla, Punjab, India (now Himachal Pradesh, India)",
+"edu": "Faculty of Law, Himachal Pradesh University",
+"desc": "Indian politician (born 1953)",
+"article": "Anand Sharma",
+"rev": 1347085993,
+"asof": "2026-04-04",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of commerce and textiles between 2009 and 2014"
+},
+{
 "id": "anandiben-patel",
 "name": "Anandiben Patel",
 "born": "1941-11-21",
@@ -725,6 +818,20 @@
 "img": "/img/people/anandiben-patel.webp"
 },
 {
+"id": "anant-geete",
+"name": "Anant Geete",
+"born": "1951-06-02",
+"birthPlace": "Tisangi, Bombay State, India",
+"desc": "Indian politician",
+"article": "Anant Geete",
+"rev": 1349588434,
+"asof": "2026-04-18",
+"partyText": [
+"Shiv Sena (Uddhav Balasaheb Thackeray)"
+],
+"known": "Union minister of power and heavy industries between 2002 and 2019"
+},
+{
 "id": "anant-sharma",
 "name": "Anant Sharma",
 "born": "1919-12-25",
@@ -733,6 +840,23 @@
 "article": "Anant Sharma",
 "rev": 1351557470,
 "asof": "2026-04-28"
+},
+{
+"id": "ananth-kumar",
+"name": "Ananth Kumar",
+"born": "1959-07-22",
+"birthPlace": "Bangalore, Mysore State, India",
+"died": "2018-11-12",
+"deathPlace": "Bengaluru, Karnataka, India",
+"edu": "Karnatak University",
+"desc": "Indian politician (1959–2018)",
+"article": "Ananth Kumar",
+"rev": 1348784387,
+"asof": "2026-04-14",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of civil aviation, tourism and six other ministries between 1998 and 2018"
 },
 {
 "id": "anbumani-ramadoss",
@@ -776,6 +900,23 @@
 "img": "/img/people/anil-baijal.webp"
 },
 {
+"id": "anil-madhav-dave",
+"name": "Anil Madhav Dave",
+"born": "1956-07-06",
+"birthPlace": "Badnagar, Madhya Pradesh, India",
+"died": "2017-05-18",
+"deathPlace": "New Delhi, India",
+"edu": "Gujarati College, Indore",
+"desc": "Indian environmentalist and politician",
+"article": "Anil Madhav Dave",
+"rev": 1347489092,
+"asof": "2026-04-07",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of environment, 2016–2017"
+},
+{
 "id": "anisetti-raghuvir",
 "name": "Anisetti Raghuvir",
 "article": "Anisetti Raghuvir",
@@ -794,6 +935,22 @@
 "asof": "2026-05-09",
 "known": "Social activist who led the 2011 campaign for a Lokpal",
 "img": "/img/people/anna-hazare.webp"
+},
+{
+"id": "annpurna-devi",
+"name": "Annpurna Devi",
+"born": "1970-02-02",
+"birthPlace": "Ajmeri, Bihar, India (now Jharkhand)",
+"edu": "Ranchi University (PG)",
+"desc": "Indian politician (born 1970)",
+"article": "Annpurna Devi",
+"rev": 1349775881,
+"asof": "2026-04-18",
+"partyText": [
+"Bharatiya Janata Party",
+"Rashtriya Janata Dal"
+],
+"known": "Union minister of women and child development since 2024"
 },
 {
 "id": "anshuman-singh",
@@ -860,6 +1017,21 @@
 "img": "/img/people/anupriya-patel.webp"
 },
 {
+"id": "anurag-thakur",
+"name": "Anurag Thakur",
+"born": "1974-10-24",
+"birthPlace": "Hamirpur, Himachal Pradesh, India",
+"edu": "Doaba College (B.A)",
+"desc": "Indian politician (born 1974)",
+"article": "Anurag Thakur",
+"rev": 1352157374,
+"asof": "2026-05-02",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of information and broadcasting and sports between 2021 and 2024"
+},
+{
 "id": "anusuiya-uikey",
 "name": "Anusuiya Uikey",
 "born": "1957-04-10",
@@ -910,6 +1082,23 @@
 "img": "/img/people/arabinda-rajkhowa.webp"
 },
 {
+"id": "aravinda-bala-pajanor",
+"name": "Aravinda Bala Pajanor",
+"born": "1935-12-05",
+"birthPlace": "Pondicherry, India",
+"died": "2013-03-20",
+"deathPlace": "United States",
+"edu": "Dr. Ambedkar Government Law College, Chennai",
+"desc": "Indian politician (1935-2013)",
+"article": "Aravinda Bala Pajanor",
+"rev": 1353529665,
+"asof": "2026-05-10",
+"partyText": [
+"All India Anna Dravida Munnetra Kazhagam"
+],
+"known": "Union minister of petroleum and chemicals and fertilisers in 1979"
+},
+{
 "id": "archibald-nye",
 "name": "Archibald Nye",
 "born": "1895-04-23",
@@ -948,6 +1137,22 @@
 "rev": 1347336130,
 "asof": "2026-04-06",
 "img": "/img/people/arjan-singh.webp"
+},
+{
+"id": "arjun-charan-sethi",
+"name": "Arjun Charan Sethi",
+"born": "1941-09-18",
+"birthPlace": "Odang, Bhadrak, Odisha",
+"died": "2020-06-08",
+"deathPlace": "Bhubaneswar, Odisha",
+"desc": "Indian politician (1941–2020)",
+"article": "Arjun Charan Sethi",
+"rev": 1349779732,
+"asof": "2026-04-18",
+"partyText": [
+"BJP"
+],
+"known": "Union minister of water resources, 2000–2004"
 },
 {
 "id": "arjun-munda",
@@ -1016,6 +1221,22 @@
 "name": "Arun Mathur"
 },
 {
+"id": "arun-nehru",
+"name": "Arun Nehru",
+"born": "1944-04-24",
+"birthPlace": "Lucknow, United Provinces, British India",
+"died": "2013-07-25",
+"deathPlace": "Gurgaon, Haryana, India",
+"desc": "Indian politician and columnist (1944–2013)",
+"article": "Arun Nehru",
+"rev": 1347240723,
+"asof": "2026-04-05",
+"partyText": [
+"Indian National Congress (until 1989) Janata Dal (from 1989)"
+],
+"known": "Union minister of commerce and tourism between 1989 and 1990"
+},
+{
 "id": "arun-prasad-mukherjee",
 "name": "Arun Prasad Mukherjee",
 "desc": "Indian administrator",
@@ -1079,6 +1300,21 @@
 "Aam Aadmi Party"
 ],
 "img": "/img/people/arvind-kejriwal.webp"
+},
+{
+"id": "arvind-sawant",
+"name": "Arvind Sawant",
+"born": "1951-12-31",
+"birthPlace": "Sindhudurg, Bombay State, India",
+"desc": "Indian politician",
+"article": "Arvind Sawant",
+"rev": 1349782774,
+"asof": "2026-04-18",
+"partyText": [
+"Shiv Sena (UBT) (since 2022)",
+"Shiv Sena (until 2022)"
+],
+"known": "Union minister of heavy industries in 2019"
 },
 {
 "id": "asaduddin-owaisi",
@@ -1199,6 +1435,23 @@
 "known": "President of the Vishva Hindu Parishad during the Ayodhya campaign"
 },
 {
+"id": "ashoke-kumar-sen",
+"name": "Ashoke Kumar Sen",
+"born": "1913-10-10",
+"birthPlace": "Faridpur, Bengal Presidency, British Raj",
+"died": "1996-08-31",
+"deathPlace": "New Delhi, India",
+"edu": "Presidency College, Kolkata London School of Economics",
+"desc": "Indian politician and lawyer",
+"article": "Ashoke Kumar Sen",
+"rev": 1353429520,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress Janata Dal, Independent"
+],
+"known": "Union minister of law, communications and three other ministries between 1957 and 1991"
+},
+{
 "id": "ashoknath-banerji",
 "name": "Ashoknath Banerji",
 "born": "1929-10-07",
@@ -1207,6 +1460,21 @@
 "article": "Ashoknath Banerji",
 "rev": 1349263958,
 "asof": "2026-04-16"
+},
+{
+"id": "ashwani-kumar",
+"name": "Ashwani Kumar",
+"born": "1952-10-26",
+"birthPlace": "Delhi, India",
+"edu": "St. Stephen's College, Delhi, Faculty of Law, Jawaharlal Nehru University",
+"desc": "Indian politician",
+"article": "Ashwani Kumar (politician)",
+"rev": 1349571037,
+"asof": "2026-04-17",
+"partyText": [
+"Indian National Congress (till February 2022)"
+],
+"known": "Union minister of law, 2012–2013"
 },
 {
 "id": "ashwani-kumar-police-officer",
@@ -1629,6 +1897,36 @@
 "img": "/img/people/b-satya-narayan-reddy.webp"
 },
 {
+"id": "b-shankaranand",
+"name": "B. Shankaranand",
+"born": "1925-10-19",
+"birthPlace": "Kanagali, Chikodi, Belgaum, Karnataka State, British India",
+"died": "2009-11-20",
+"deathPlace": "Belgaum",
+"desc": "Indian politician (1925–2009)",
+"article": "B. Shankaranand",
+"rev": 1353647515,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of education, health and three other ministries between 1980 and 1994"
+},
+{
+"id": "b-v-keskar",
+"name": "B. V. Keskar",
+"born": "1903",
+"died": "1984-08-28",
+"desc": "Indian politician (1903–1984)",
+"article": "B. V. Keskar",
+"rev": 1349312772,
+"asof": "2026-04-16",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of information and broadcasting, 1952–1962"
+},
+{
 "id": "b-v-selvaraj",
 "name": "B. V. Selvaraj"
 },
@@ -1642,6 +1940,22 @@
 "rev": 1349786981,
 "asof": "2026-04-18",
 "img": "/img/people/b-v-wanchoo.webp"
+},
+{
+"id": "babagouda-patil",
+"name": "Babagouda Patil",
+"born": "1945-01-06",
+"birthPlace": "Chikka Bagewadi, Belgavi, Karnataka",
+"died": "2021-05-21",
+"deathPlace": "Belgavi, Karnataka",
+"desc": "Indian minister (1945–2021)",
+"article": "Babagouda Patil",
+"rev": 1349312816,
+"asof": "2026-04-16",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of rural development, 1998–1999"
 },
 {
 "id": "babasaheb-bhosale",
@@ -1792,6 +2106,24 @@
 "img": "/img/people/bal-thackeray.webp"
 },
 {
+"id": "balasaheb-vikhe-patil",
+"name": "Balasaheb Vikhe Patil",
+"born": "1932-04-10",
+"birthPlace": "Ahmednagar, Maharashtra",
+"died": "2016-12-30",
+"deathPlace": "Loni, Pravaranagar (District Ahmednagar), Maharashtra",
+"awards": "Padma Bhushan (2010)",
+"desc": "Indian politician",
+"article": "Balasaheb Vikhe Patil",
+"rev": 1352761508,
+"asof": "2026-05-06",
+"partyText": [
+"Indian National Congress",
+"Shivsena"
+],
+"known": "Union minister of heavy industries, 2002–2003"
+},
+{
 "id": "baldev-singh",
 "name": "Baldev Singh",
 "born": "1902-07-11",
@@ -1863,6 +2195,38 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "balram-singh-yadav",
+"name": "Balram Singh Yadav",
+"born": "1939-04-22",
+"birthPlace": "Kharagpur Saraiya, United Provinces, British India",
+"died": "2005-07-04",
+"deathPlace": "Agra, Uttar Pradesh, India",
+"edu": "B. A., LL.B.",
+"desc": "Indian politician",
+"article": "Balram Singh Yadav",
+"rev": 1353111027,
+"asof": "2026-05-08",
+"partyText": [
+"INC (1969-97) (2004-2005)",
+"SP (1997-2001) BJP (2001-04)"
+],
+"known": "Union minister of mines and planning between 1991 and 1996"
+},
+{
+"id": "balwant-singh-ramoowalia",
+"name": "Balwant Singh Ramoowalia",
+"born": "1942-03-15",
+"desc": "Indian politician (born 1942)",
+"article": "Balwant Singh Ramoowalia",
+"rev": 1353363225,
+"asof": "2026-05-09",
+"partyText": [
+"Samajwadi Party (2015-Present)",
+"Lok Bhalai Party (1999-2011) Shiromani Akali Dal (2011-2015)"
+],
+"known": "Union minister of labour, social justice and food between 1996 and 1998"
 },
 {
 "id": "balwantrai-mehta",
@@ -2030,6 +2394,22 @@
 "asof": "2026-04-07",
 "known": "The only Muslim woman in the Constituent Assembly",
 "img": "/img/people/begum-aizaz-rasul.webp"
+},
+{
+"id": "beni-prasad-verma",
+"name": "Beni Prasad Verma",
+"born": "1941-02-11",
+"birthPlace": "Barabanki, United Provinces, British India",
+"died": "2020-03-27",
+"deathPlace": "Lucknow, Uttar Pradesh, India",
+"desc": "Founding member of Samajwadi Party",
+"article": "Beni Prasad Verma",
+"rev": 1350822916,
+"asof": "2026-04-24",
+"partyText": [
+"Samajwadi Party"
+],
+"known": "Union minister of communications and steel between 1996 and 2014"
 },
 {
 "id": "bezawada-gopala-reddy",
@@ -2200,6 +2580,20 @@
 "name": "Bhanu Pratap Singh"
 },
 {
+"id": "bhanwar-jitendra-singh",
+"name": "Bhanwar Jitendra Singh",
+"born": "1971-06-12",
+"birthPlace": "New Delhi, India",
+"desc": "Indian politician (born 1971)",
+"article": "Bhanwar Jitendra Singh",
+"rev": 1349793955,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of sports, 2012–2014"
+},
+{
 "id": "bhavanam-venkatarami-reddy",
 "name": "Bhavanam Venkatarami Reddy",
 "born": "1931-07-18",
@@ -2348,6 +2742,21 @@
 "img": "/img/people/bhupal-singh.webp"
 },
 {
+"id": "bhupender-yadav",
+"name": "Bhupender Yadav",
+"born": "1969-06-30",
+"birthPlace": "Jamalpur, Gurugram, Rajasthan, India",
+"edu": "B.A., LL. B.",
+"desc": "Indian politician (born 1969)",
+"article": "Bhupender Yadav",
+"rev": 1352787770,
+"asof": "2026-05-06",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of labour and environment since 2021"
+},
+{
 "id": "bhupendrabhai-patel",
 "name": "Bhupendrabhai Patel",
 "born": "1962-07-15",
@@ -2459,6 +2868,21 @@
 "rev": 1352963592,
 "asof": "2026-05-07",
 "img": "/img/people/bijan-kumar-mukherjea.webp"
+},
+{
+"id": "bijoy-krishna-handique",
+"name": "Bijoy Krishna Handique",
+"born": "1934-12-01",
+"died": "2015-07-26",
+"deathPlace": "Jorhat, Assam, India",
+"desc": "Indian politician (1934–2015)",
+"article": "Bijoy Krishna Handique",
+"rev": 1347926491,
+"asof": "2026-04-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of mines, 2009–2011"
 },
 {
 "id": "bijoy-kumar-hrangkhawl",
@@ -2662,6 +3086,20 @@
 "img": "/img/people/birendra-narayan-chakraborty.webp"
 },
 {
+"id": "birendra-prasad-baishya",
+"name": "Birendra Prasad Baishya",
+"born": "1956-01-29",
+"edu": "Darrang College Guwahati University",
+"desc": "Indian Politician",
+"article": "Birendra Prasad Baishya",
+"rev": 1347542580,
+"asof": "2026-04-07",
+"partyText": [
+"Asom Gana Parishad"
+],
+"known": "Union minister of steel and mines between 1996 and 1998"
+},
+{
 "id": "birsa-munda",
 "name": "Birsa Munda",
 "born": "1875-11-15",
@@ -2761,6 +3199,31 @@
 "img": "/img/people/bodhchandra-singh.webp"
 },
 {
+"id": "bolla-bulli-ramaiah",
+"name": "Bolla Bulli Ramaiah",
+"born": "1926-07-09",
+"birthPlace": "Tatipaka, Madras Presidency, British India (now in East Godavari district, Andhra Pradesh), India",
+"died": "2018-02-14",
+"deathPlace": "Tanuku, Andhra Pradesh, India",
+"desc": "Indian politician (1926–2018)",
+"article": "Bolla Bulli Ramaiah",
+"rev": 1352267467,
+"asof": "2026-05-03",
+"partyText": [
+"Telugu Desam Party"
+],
+"known": "Union minister of commerce and textiles between 1996 and 1998"
+},
+{
+"id": "brahm-dutt",
+"name": "Brahm Dutt",
+"desc": "Indian politician",
+"article": "Brahm Dutt",
+"rev": 1332644044,
+"asof": "2026-01-13",
+"known": "Union minister of petroleum, 1986–1989"
+},
+{
 "id": "brahm-prakash",
 "name": "Brahm Prakash",
 "born": "1918-06-16",
@@ -2800,6 +3263,20 @@
 "asof": "2025-07-11"
 },
 {
+"id": "braja-kishore-tripathy",
+"name": "Braja Kishore Tripathy",
+"born": "1947-09-25",
+"birthPlace": "Puri, Orissa, India",
+"desc": "Indian politician",
+"article": "Braja Kishore Tripathy",
+"rev": 1349802379,
+"asof": "2026-04-19",
+"partyText": [
+"Samata Kranti Dal"
+],
+"known": "Union minister of steel, 2000–2004"
+},
+{
 "id": "brajesh-mishra",
 "name": "Brajesh Mishra",
 "born": "1928-09-29",
@@ -2815,6 +3292,23 @@
 ],
 "known": "India’s first National Security Adviser",
 "img": "/img/people/brajesh-mishra.webp"
+},
+{
+"id": "brij-lal-varma",
+"name": "Brij Lal Varma",
+"born": "1916",
+"birthPlace": "Raipur district, Central Provinces, British Raj (now in Chhattisgarh, India)",
+"died": "1987-07-19",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "University of Nagpur",
+"desc": "Indian politician (1916–1967)",
+"article": "Brij Lal Varma",
+"rev": 1349314010,
+"asof": "2026-04-16",
+"partyText": [
+"Bharatiya Jan Sangh"
+],
+"known": "Union minister of industry and communications between 1977 and 1979"
 },
 {
 "id": "brij-mohan-lal",
@@ -2914,6 +3408,19 @@
 "img": "/img/people/c-d-deshmukh.webp"
 },
 {
+"id": "c-h-bhabha",
+"name": "C. H. Bhabha",
+"born": "1910-07-22",
+"birthPlace": "Bombay, Bombay Presidency, British India (now India)",
+"died": "1986-06-29",
+"deathPlace": "London, United Kingdom",
+"desc": "Member of first cabinet of independent India",
+"article": "C. H. Bhabha",
+"rev": 1349320419,
+"asof": "2026-04-16",
+"known": "Union minister of commerce, 1947–1948"
+},
+{
 "id": "c-h-mohammed-koya",
 "name": "C. H. Mohammed Koya",
 "born": "1927-07-15",
@@ -2979,6 +3486,21 @@
 "asof": "2026-04-18"
 },
 {
+"id": "c-k-jaffer-sharief",
+"name": "C. K. Jaffer Sharief",
+"born": "1933-11-03",
+"birthPlace": "Challakere, Chitradurga, Kingdom of Mysore (now Karnataka, India)",
+"died": "2018-11-25",
+"desc": "Indian politician",
+"article": "C. K. Jaffer Sharief",
+"rev": 1350591259,
+"asof": "2026-04-22",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of water resources and railways between 1984 and 1995"
+},
+{
 "id": "c-k-janu",
 "name": "C. K. Janu",
 "born": "1970",
@@ -3019,6 +3541,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/c-kesavan.webp"
+},
+{
+"id": "c-m-ibrahim",
+"name": "C. M. Ibrahim",
+"born": "1948-08-14",
+"birthPlace": "Airani, Karnataka, India",
+"desc": "Indian politician (born 1948)",
+"article": "C. M. Ibrahim",
+"rev": 1347500206,
+"asof": "2026-04-07",
+"partyText": [
+"Janata Dal (Secular)",
+"Indian National Congress All India Progressive Janata Dal Janata Party"
+],
+"known": "Union minister of information and broadcasting, civil aviation and tourism between 1996 and 1998"
 },
 {
 "id": "c-m-poonacha",
@@ -3070,6 +3607,20 @@
 "img": "/img/people/c-n-annadurai.webp"
 },
 {
+"id": "c-p-joshi",
+"name": "C. P. Joshi",
+"born": "1950-07-29",
+"birthPlace": "Nathdwara, Rajasthan, India",
+"desc": "Indian politician",
+"article": "C. P. Joshi",
+"rev": 1349808249,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of rural development, transport and railways between 2009 and 2013"
+},
+{
 "id": "c-p-radhakrishnan",
 "name": "C. P. Radhakrishnan",
 "born": "1957-05-04",
@@ -3083,6 +3634,35 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/c-p-radhakrishnan.webp"
+},
+{
+"id": "c-p-thakur",
+"name": "C. P. Thakur",
+"born": "1931-12-21",
+"birthPlace": "Dubaha, Bihar and Orissa Province, British India",
+"desc": "Indian politician",
+"article": "C. P. Thakur",
+"rev": 1349551557,
+"asof": "2026-04-17",
+"partyText": [
+"BJP"
+],
+"known": "Union minister of water resources and health between 1999 and 2002"
+},
+{
+"id": "c-r-patil",
+"name": "C. R. Patil",
+"born": "1955-03-16",
+"birthPlace": "Jalgaon, Bombay State, India (now Maharashtra)",
+"edu": "Industrial Training Institute, Surat",
+"desc": "Member of Parliament, Lok Sabha (born 1955",
+"article": "C. R. Patil",
+"rev": 1350381721,
+"asof": "2026-04-21",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of water resources since 2024"
 },
 {
 "id": "c-rajagopalachari",
@@ -3189,6 +3769,23 @@
 "img": "/img/people/champai-soren.webp"
 },
 {
+"id": "chand-ram",
+"name": "Chand Ram",
+"born": "1923-06-23",
+"birthPlace": "Rohtak district, Punjab, British India",
+"died": "2015-06-15",
+"deathPlace": "Rohtak, India",
+"awards": "Parmanand National Award",
+"desc": "Indian politician",
+"article": "Chand Ram (politician)",
+"rev": 1349816396,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of transport, 1977–1979"
+},
+{
 "id": "chandeshwar-prasad-narayan-singh",
 "name": "Chandeshwar Prasad Narayan Singh",
 "born": "1901-04-18",
@@ -3253,6 +3850,22 @@
 "img": "/img/people/chandra-shekhar.webp"
 },
 {
+"id": "chandrajit-yadav",
+"name": "Chandrajit Yadav",
+"born": "1930-01-01",
+"birthPlace": "Sarupaha, Azamgarh, United Provinces, British India",
+"died": "2007-05-25",
+"desc": "Indian politician",
+"article": "Chandrajit Yadav",
+"rev": 1349816904,
+"asof": "2026-04-19",
+"partyText": [
+"Janata Dal",
+"Indian National Congress, Janata Party"
+],
+"known": "Union minister of steel and mines between 1974 and 1977"
+},
+{
 "id": "chandrashekhar-azad",
 "name": "Chandrashekhar Azad",
 "born": "1987-12-05",
@@ -3298,6 +3911,21 @@
 "Indian National Congress",
 "Janata Party, Lok Dal, Vishal Haryana Party"
 ]
+},
+{
+"id": "chandresh-kumari-katoch",
+"name": "Chandresh Kumari Katoch",
+"born": "1944-02-01",
+"birthPlace": "Jodhpur, Jodhpur State, British India",
+"edu": "University of Jodhpur (now Jai Narain Vyas University)",
+"desc": "Indian politician (born 1944)",
+"article": "Chandresh Kumari Katoch",
+"rev": 1349817081,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of culture, 2012–2014"
 },
 {
 "id": "chandreswar-prasad-sinha",
@@ -3369,6 +3997,21 @@
 "img": "/img/people/charanjit-singh-channi.webp"
 },
 {
+"id": "charu-chandra-biswas",
+"name": "Charu Chandra Biswas",
+"born": "1888-04-21",
+"birthPlace": "Calcutta, British India",
+"died": "1960-12-12",
+"desc": "Indian judge and politician",
+"article": "Charu Chandra Biswas",
+"rev": 1353429612,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of law, 1952–1957"
+},
+{
 "id": "charu-majumdar",
 "name": "Charu Majumdar",
 "born": "1918-05-15",
@@ -3385,6 +4028,35 @@
 ],
 "known": "Founder of the CPI (Marxist–Leninist)",
 "img": "/img/people/charu-majumdar.webp"
+},
+{
+"id": "chaturanan-mishra",
+"name": "Chaturanan Mishra",
+"born": "1925-04-07",
+"birthPlace": "Nahar, Madhubani District, Bihar",
+"died": "2011-07-02",
+"desc": "Indian politician",
+"article": "Chaturanan Mishra",
+"rev": 1351038455,
+"asof": "2026-04-25",
+"partyText": [
+"Communist Party of India"
+],
+"known": "Union minister of agriculture and food between 1996 and 1998"
+},
+{
+"id": "chaudhary-birender-singh",
+"name": "Birender Singh",
+"born": "1946-03-25",
+"birthPlace": "Rohtak, Punjab, British India",
+"desc": "Indian politician",
+"article": "Birender Singh (politician, born 1946)",
+"rev": 1352266622,
+"asof": "2026-05-03",
+"partyText": [
+"INC (1972–2014)(2024-present) BJP (2014–2024)"
+],
+"known": "Union minister of rural development and steel between 2014 and 2019"
 },
 {
 "id": "chaudhary-randhir-singh",
@@ -3479,6 +4151,22 @@
 ],
 "known": "Leader of the Lok Janshakti Party (Ram Vilas) and Union minister",
 "img": "/img/people/chirag-paswan.webp"
+},
+{
+"id": "chiranjeevi",
+"name": "Chiranjeevi",
+"born": "1955-08-22",
+"birthPlace": "Mogalthur, Andhra State, India (now Andhra Pradesh, India)",
+"edu": "Sri Y N College",
+"awards": "Padma Vibhushan (2024)",
+"desc": "Indian actor and philanthropist (born 1955)",
+"article": "Chiranjeevi",
+"rev": 1353077949,
+"asof": "2026-05-08",
+"partyText": [
+"Indian National Congress Praja Rajyam Party"
+],
+"known": "Union minister of tourism, 2012–2014"
 },
 {
 "id": "chittatosh-mookerjee",
@@ -3610,6 +4298,22 @@
 "name": "D. P. Gupta"
 },
 {
+"id": "d-p-karmarkar",
+"name": "D. P. Karmarkar",
+"born": "1902-07-20",
+"birthPlace": "Mantur, Dharwad District, Bombay Presidency, British India (now in Karnataka, India)",
+"died": "1991-06-20",
+"edu": "ILS Law College",
+"desc": "Indian politician",
+"article": "D. P. Karmarkar",
+"rev": 1349839401,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of health, 1957–1962"
+},
+{
 "id": "d-r-gadgil",
 "name": "D. R. Gadgil",
 "born": "1901-04-10",
@@ -3675,6 +4379,21 @@
 "img": "/img/people/d-y-patil.webp"
 },
 {
+"id": "dajisaheb-chavan",
+"name": "Dajisaheb Chavan",
+"born": "1916-08-22",
+"birthPlace": "Kumbhargaon, Satara, Maharashtra",
+"died": "1973-07-08",
+"desc": "Indian politician",
+"article": "Dajisaheb Chavan",
+"rev": 1347922950,
+"asof": "2026-04-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of petroleum in 1971"
+},
+{
 "id": "dakshayani-velayudhan",
 "name": "Dakshayani Velayudhan",
 "born": "1912-07-04",
@@ -3686,6 +4405,24 @@
 "rev": 1350938913,
 "asof": "2026-04-24",
 "known": "The only Dalit woman in the Constituent Assembly"
+},
+{
+"id": "dalit-ezhilmalai",
+"name": "Dalit Ezhilmalai",
+"born": "1945-06-24",
+"birthPlace": "Chengalpattu, Tamil Nadu, India",
+"died": "2020-05-06",
+"deathPlace": "Chennai, India",
+"desc": "Indian politician (1945–2020)",
+"article": "Dalit Ezhilmalai",
+"rev": 1350669910,
+"asof": "2026-04-23",
+"partyText": [
+"All India Anna Dravida Munnetra Kazhagam",
+"Pattali Makkal Katchi",
+"PMK AIADMK"
+],
+"known": "Union minister of health, 1998–1999"
 },
 {
 "id": "damodar-das",
@@ -3818,6 +4555,23 @@
 "img": "/img/people/dattopant-thengadi.webp"
 },
 {
+"id": "daulat-ram-saran",
+"name": "Daulat Ram Saran",
+"born": "1924-01-13",
+"birthPlace": "Dhani Panchera, Churu district, Rajasthan",
+"died": "2011-07-02",
+"deathPlace": "Jaipur, Rajasthan, India",
+"desc": "Indian politician (1924–2011)",
+"article": "Daulat Ram Saran",
+"rev": 1350939251,
+"asof": "2026-04-24",
+"partyText": [
+"Samajwadi Janata Party (Rashtriya)",
+"Congress (1948–1967) Swatantra Party (1967–1972) Janata Party (1977–1984) Lokdal (1985–1988) Janata Dal (1988–1990)"
+],
+"known": "Union minister of urban development, 1990–1991"
+},
+{
 "id": "dayanand-bandodkar",
 "name": "Dayanand Bandodkar",
 "born": "1911-03-12",
@@ -3831,6 +4585,21 @@
 "partyText": [
 "Maharashtrawadi Gomantak Party (1963–1973)"
 ]
+},
+{
+"id": "dayanidhi-maran",
+"name": "Dayanidhi Maran",
+"born": "1966-12-05",
+"birthPlace": "Kumbakonam, Madras State, India (now in Tamil Nadu, India)",
+"edu": "Loyola College, Chennai",
+"desc": "Indian politician (born 1966)",
+"article": "Dayanidhi Maran",
+"rev": 1347339414,
+"asof": "2026-04-06",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "Union minister of communications and textiles between 2004 and 2011"
 },
 {
 "id": "daying-ering",
@@ -3931,6 +4700,22 @@
 "Independent"
 ],
 "img": "/img/people/devendra-kumar-joshi.webp"
+},
+{
+"id": "devendra-prasad-yadav",
+"name": "Devendra Prasad Yadav",
+"born": "1953-11-26",
+"birthPlace": "Madhubani, Bihar, India",
+"edu": "R.K. College, Madhubani (Bihar), B.Sc.(Biology)",
+"desc": "Indian politician",
+"article": "Devendra Prasad Yadav",
+"rev": 1349853348,
+"asof": "2026-04-19",
+"partyText": [
+"Rashtriya Janata Dal",
+"Samajwadi Janata Dal Democratic"
+],
+"known": "Union minister of commerce and food between 1996 and 1997"
 },
 {
 "id": "devi-das-thakur",
@@ -4099,6 +4884,32 @@
 ]
 },
 {
+"id": "dilip-ray",
+"name": "Dilip Ray",
+"born": "1954-01-09",
+"birthPlace": "Rourkela, Orissa, India",
+"desc": "Indian Politician",
+"article": "Dilip Ray",
+"rev": 1349573969,
+"asof": "2026-04-17",
+"known": "Union minister of coal and steel between 1998 and 2000"
+},
+{
+"id": "dinesh-goswami",
+"name": "Dinesh Goswami",
+"born": "1935-05-27",
+"birthPlace": "Pakasatra, Kamrup District, Assam, British India",
+"died": "1991-06-03",
+"desc": "Indian politician",
+"article": "Dinesh Goswami",
+"rev": 1347549532,
+"asof": "2026-04-07",
+"partyText": [
+"Asom Gana Parishad"
+],
+"known": "Union minister of law, steel and mines between 1989 and 1990"
+},
+{
 "id": "dinesh-nandan-sahay",
 "name": "Dinesh Nandan Sahay",
 "born": "1936-02-02",
@@ -4146,6 +4957,22 @@
 "img": "/img/people/dinesh-singh.webp"
 },
 {
+"id": "dinesh-trivedi",
+"name": "Dinesh Trivedi",
+"born": "1950-06-04",
+"birthPlace": "New Delhi, India",
+"edu": "St. Xavier's College, Kolkata (BCom) University of Texas, Austin (MBA)",
+"desc": "Indian politician (born 1950)",
+"article": "Dinesh Trivedi",
+"rev": 1352210338,
+"asof": "2026-05-02",
+"partyText": [
+"Bharatiya Janata Party (2021–present)",
+"Indian National Congress (1980–1990) Janata Dal (1990–1998) Trinamool Congress (1998–2021)"
+],
+"known": "Union minister of railways, 2011–2012"
+},
+{
 "id": "dineshwar-sharma",
 "name": "Dineshwar Sharma",
 "born": "1954-03-23",
@@ -4156,6 +4983,20 @@
 "rev": 1352405901,
 "asof": "2026-05-04",
 "img": "/img/people/dineshwar-sharma.webp"
+},
+{
+"id": "dinsha-patel",
+"name": "Dinsha Patel",
+"born": "1937-05-25",
+"birthPlace": "Baroda, Gujarat",
+"desc": "Indian politician",
+"article": "Dinsha Patel",
+"rev": 1353262931,
+"asof": "2026-05-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of mines, 2011–2014"
 },
 {
 "id": "dipak-kumar-sen",
@@ -4223,6 +5064,19 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/droupadi-murmu.webp"
+},
+{
+"id": "durga-prasad-dhar",
+"name": "Durga Prasad Dhar",
+"born": "1918-05-10",
+"birthPlace": "Srinagar, Jammu and Kashmir, British India",
+"died": "1975-06-12",
+"edu": "Tyndale Biscoe School",
+"desc": "Indian politician and diplomat (1918-1975)",
+"article": "Durga Prasad Dhar",
+"rev": 1351313596,
+"asof": "2026-04-27",
+"known": "Union minister of planning, 1972–1974"
 },
 {
 "id": "durgabai-deshmukh",
@@ -4497,6 +5351,11 @@
 "asof": "2026-04-23"
 },
 {
+"id": "fazlur-rahman",
+"name": "Fazlur Rahman",
+"known": "Union minister of labour, 1979–1980"
+},
+{
 "id": "feroze-gandhi",
 "name": "Feroze Gandhi",
 "born": "1912-09-12",
@@ -4572,6 +5431,38 @@
 "img": "/img/people/g-c-murmu.webp"
 },
 {
+"id": "g-k-vasan",
+"name": "G. K. Vasan",
+"born": "1964-12-28",
+"birthPlace": "Sundara Perumalkoil, Tamil Nadu, India",
+"edu": "The New College, Madras University",
+"desc": "Indian politician",
+"article": "G. K. Vasan",
+"rev": 1347248858,
+"asof": "2026-04-05",
+"partyText": [
+"Tamil Maanila Congress (M) (From 2001-2002; From 2014-Till date)",
+"Indian National Congress (From 2002 - 2014)"
+],
+"known": "Union minister of labour and shipping between 2009 and 2014"
+},
+{
+"id": "g-kishan-reddy",
+"name": "G. Kishan Reddy",
+"born": "1960-06-15",
+"birthPlace": "Kandukur, Andhra Pradesh, India (now Telangana)",
+"edu": "Diploma, CITD",
+"desc": "Indian politician (born 1960)",
+"article": "G. Kishan Reddy",
+"rev": 1349881328,
+"asof": "2026-04-19",
+"partyText": [
+"Bharatiya Janata Party (since 1980)",
+"Janata Party (1977-1980)"
+],
+"known": "Union minister of tourism, culture and two other ministries since 2021"
+},
+{
 "id": "g-lakshmanan",
 "name": "G. Lakshmanan",
 "born": "1924",
@@ -4622,6 +5513,52 @@
 {
 "id": "g-s-chima",
 "name": "G. S. Chima"
+},
+{
+"id": "g-venkatraman",
+"name": "G. Venkatraman",
+"born": "1931-02-02",
+"birthPlace": "Tindivanam, Villupuram district, Tamil Nadu",
+"died": "2013-02-21",
+"desc": "Indian politician",
+"article": "G. Venkatraman",
+"rev": 1350668456,
+"asof": "2026-04-23",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "Union minister of transport and urban development between 1996 and 1998"
+},
+{
+"id": "gaddam-venkatswamy",
+"name": "Gaddam Venkatswamy",
+"born": "1929-10-05",
+"birthPlace": "Hyderabad, Telangana, India",
+"died": "2014-12-22",
+"deathPlace": "Hyderabad, Telangana, India",
+"desc": "Indian politician",
+"article": "Gaddam Venkatswamy",
+"rev": 1352267103,
+"asof": "2026-05-03",
+"partyText": [
+"INC"
+],
+"known": "Union minister of textiles and labour between 1993 and 1996"
+},
+{
+"id": "gajendra-singh-shekhawat",
+"name": "Gajendra Singh Shekhawat",
+"born": "1967-10-03",
+"birthPlace": "Jaisalmer, Rajasthan, India",
+"edu": "Jai Narain Vyas University (M.A & M.Phil)",
+"desc": "Indian politician (born 1967)",
+"article": "Gajendra Singh Shekhawat",
+"rev": 1351120463,
+"asof": "2026-04-26",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of water resources, tourism and culture since 2019"
 },
 {
 "id": "ganesh-vasudev-mavalankar",
@@ -4914,6 +5851,21 @@
 "article": "Girija Shankar Bajpai",
 "rev": 1347570145,
 "asof": "2026-04-07"
+},
+{
+"id": "giriraj-singh",
+"name": "Giriraj Singh",
+"born": "1952-09-08",
+"birthPlace": "Barahiya, Bihar, India",
+"edu": "Magadh University",
+"desc": "Indian politician (born 1952)",
+"article": "Giriraj Singh",
+"rev": 1349890445,
+"asof": "2026-04-19",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of rural development and textiles since 2021"
 },
 {
 "id": "girish-chandra-saxena",
@@ -5326,6 +6278,21 @@
 "img": "/img/people/gyanesh-kumar.webp"
 },
 {
+"id": "h-c-dasappa",
+"name": "H. C. Dasappa",
+"born": "1894-12-05",
+"birthPlace": "Coorg, British India (now Karnataka, India)",
+"died": "1964-10-29",
+"desc": "Indian politician",
+"article": "H. C. Dasappa",
+"rev": 1353607532,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of railways, power and two other ministries between 1963 and 1964"
+},
+{
 "id": "h-d-deve-gowda",
 "name": "H. D. Deve Gowda",
 "born": "1933-05-18",
@@ -5461,6 +6428,20 @@
 "img": "/img/people/h-r-bhardwaj.webp"
 },
 {
+"id": "h-r-gokhale",
+"name": "H. R. Gokhale",
+"born": "1915-10-05",
+"died": "1978-02-15",
+"desc": "Indian politician",
+"article": "H. R. Gokhale",
+"rev": 1349329011,
+"asof": "2026-04-16",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of law and petroleum between 1971 and 1977"
+},
+{
 "id": "h-r-khanna",
 "name": "H. R. Khanna",
 "born": "1912-07-03",
@@ -5548,6 +6529,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/harcharan-singh-brar.webp"
+},
+{
+"id": "hardeep-singh-puri",
+"name": "Hardeep Singh Puri",
+"born": "1952-02-15",
+"birthPlace": "Delhi, India",
+"edu": "Delhi University (BA, MA)",
+"desc": "Indian politician and diplomat (born 1952)",
+"article": "Hardeep Singh Puri",
+"rev": 1353450434,
+"asof": "2026-05-10",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of urban development, civil aviation and petroleum since 2017"
 },
 {
 "id": "hardik-patel",
@@ -5732,6 +6728,11 @@
 "img": "/img/people/harihar-singh.webp"
 },
 {
+"id": "harinath-mishra",
+"name": "Harinath Mishra",
+"known": "Union minister of rural development, 1983–1984"
+},
+{
 "id": "harish-rawat",
 "name": "Harish Rawat",
 "born": "1948-04-27",
@@ -5790,6 +6791,19 @@
 ],
 "known": "General secretary of the CPI(M), 1992–2005",
 "img": "/img/people/harkishan-singh-surjeet.webp"
+},
+{
+"id": "harmohan-dhawan",
+"name": "Harmohan Dhawan",
+"born": "1940-07-14",
+"birthPlace": "Fatehjung, Punjab Province, British India",
+"died": "2024-01-27",
+"deathPlace": "Mohali, Punjab, India",
+"desc": "Indian politician (1940–2024)",
+"article": "Harmohan Dhawan",
+"rev": 1349897887,
+"asof": "2026-04-19",
+"known": "Union minister of civil aviation, 1990–1991"
 },
 {
 "id": "harsh-vardhan",
@@ -6116,6 +7130,37 @@
 ]
 },
 {
+"id": "hukmdev-narayan-yadav",
+"name": "Hukmdev Narayan Yadav",
+"born": "1939-11-17",
+"birthPlace": "Bijuli, Darbhanga",
+"edu": "Graduate",
+"awards": "Padma Bhushan",
+"desc": "Indian politician",
+"article": "Hukmdev Narayan Yadav",
+"rev": 1347586099,
+"asof": "2026-04-07",
+"partyText": [
+"Bharatiya Janata Party",
+"Samyukta Socialist Party Bharatiya Lok Dal Janata Party Janata Dal Samajwadi Janata Party (Rashtriya)"
+],
+"known": "Union minister of textiles, 1990–1991"
+},
+{
+"id": "humayun-kabir",
+"name": "Humayun Kabir",
+"born": "1906-02-22",
+"birthPlace": "Komarpur, Bengal, British India",
+"died": "1969-08-18",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "Presidency University, Kolkata University of Calcutta Exeter College, Oxford",
+"desc": "Indian politician",
+"article": "Humayun Kabir (Indian National Congress politician)",
+"rev": 1351987691,
+"asof": "2026-05-01",
+"known": "Union minister of education and petroleum between 1963 and 1966"
+},
+{
 "id": "idris-hasan-latif",
 "name": "Idris Hasan Latif",
 "born": "1923-06-09",
@@ -6374,6 +7419,21 @@
 "name": "J. K. Dadoo"
 },
 {
+"id": "j-p-nadda",
+"name": "J. P. Nadda",
+"born": "1960-12-02",
+"birthPlace": "Patna, Bihar, India",
+"edu": "Patna College (B.A)",
+"desc": "Indian lawyer and politician (born 1960)",
+"article": "J. P. Nadda",
+"rev": 1353485477,
+"asof": "2026-05-10",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of health and chemicals and fertilisers since 2014"
+},
+{
 "id": "j-s-verma",
 "name": "J. S. Verma",
 "born": "1933-01-18",
@@ -6474,6 +7534,22 @@
 "img": "/img/people/jagannath-pahadia.webp"
 },
 {
+"id": "jagannath-rao",
+"name": "Jagannath Rao",
+"born": "1909-12-10",
+"birthPlace": "Visakhapatnam, Madras Presidency, British India (now in Andhra Pradesh, India)",
+"died": "1991-01-30",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "Jagannath Rao",
+"rev": 1349955493,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of urban development in 1967"
+},
+{
 "id": "jagat-narain",
 "name": "Jagat Narain"
 },
@@ -6540,6 +7616,20 @@
 "img": "/img/people/jagdish-singh-khehar.webp"
 },
 {
+"id": "jagdish-tytler",
+"name": "Jagdish Tytler",
+"born": "1944-08-17",
+"birthPlace": "Gujranwala, Punjab, British India (now in Punjab, Pakistan)",
+"desc": "Indian politician (born 17 August 1944)",
+"article": "Jagdish Tytler",
+"rev": 1349955774,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of civil aviation, tourism and three other ministries between 1986 and 1996"
+},
+{
 "id": "jagjivan-ram",
 "name": "Jagjivan Ram",
 "born": "1908-04-05",
@@ -6570,6 +7660,22 @@
 "rev": 1346088996,
 "asof": "2026-03-29",
 "img": "/img/people/jagmohan.webp"
+},
+{
+"id": "jai-narain-prasad-nishad",
+"name": "Jai Narain Prasad Nishad",
+"born": "1930-11-18",
+"died": "2018-12-24",
+"desc": "Indian politician",
+"article": "Jai Narain Prasad Nishad",
+"rev": 1353672664,
+"asof": "2026-05-11",
+"partyText": [
+"Janata Dal (United)",
+"Bharatiya Janata Party",
+"Janata Dal"
+],
+"known": "Union minister of environment, 1996–1997"
 },
 {
 "id": "jai-narayan-vyas",
@@ -6705,6 +7811,19 @@
 "asof": "2026-05-02"
 },
 {
+"id": "jana-krishnamurthi",
+"name": "Jana Krishnamurthi",
+"born": "1928-05-24",
+"birthPlace": "Madurai, Madras Presidency, British Raj",
+"died": "2007-09-25",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"desc": "Indian political leader (1928–2007)",
+"article": "Jana Krishnamurthi",
+"rev": 1347305621,
+"asof": "2026-04-05",
+"known": "Union minister of law, 2002–2003"
+},
+{
 "id": "janaki-ballabh-patnaik",
 "name": "Janaki Ballabh Patnaik",
 "born": "1927-01-03",
@@ -6720,6 +7839,22 @@
 "Indian National Congress"
 ],
 "img": "/img/people/janaki-ballabh-patnaik.webp"
+},
+{
+"id": "janeshwar-mishra",
+"name": "Janeshwar Mishra",
+"born": "1933-08-05",
+"birthPlace": "Ballia, United Provinces, British India",
+"died": "2010-01-22",
+"deathPlace": "Allahabad, Uttar Pradesh, India",
+"desc": "Indian politician",
+"article": "Janeshwar Mishra",
+"rev": 1350904247,
+"asof": "2026-04-24",
+"partyText": [
+"Samajwadi Party"
+],
+"known": "Union minister of transport, communications and three other ministries between 1979 and 1998"
 },
 {
 "id": "jarbom-gamlin",
@@ -6816,6 +7951,22 @@
 "National Democratic Alliance (2024–present)"
 ],
 "known": "President of the Rashtriya Lok Dal since 2021 and a Union minister since 2024"
+},
+{
+"id": "jayanthi-natarajan",
+"name": "Jayanthi Natarajan",
+"born": "1954-06-07",
+"birthPlace": "Madras, Madras State (now Chennai, Tamil Nadu), India",
+"edu": "Ethiraj College for Women",
+"desc": "Indian lawyer and politician",
+"article": "Jayanthi Natarajan",
+"rev": 1349967471,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress (1982–1997, 2002–2015)",
+"Tamil Maanila Congress (1997–2002)"
+],
+"known": "Union minister of environment, 2011–2013"
 },
 {
 "id": "jayantibhai-desai",
@@ -6916,7 +8067,15 @@
 "id": "jitendra-singh",
 "name": "Jitendra Singh",
 "born": "1956-11-06",
+"birthPlace": "Jammu, Jammu and Kashmir, India",
+"edu": "Stanley Medical College, Chennai (MBBS)",
+"desc": "Indian politician (born 1956)",
 "article": "Jitendra Singh Rana",
+"rev": 1347601727,
+"asof": "2026-04-07",
+"partyText": [
+"Bharatiya Janata Party"
+],
 "known": "Minister of state in the Prime Minister’s Office"
 },
 {
@@ -7027,6 +8186,20 @@
 "rev": 1353360727,
 "asof": "2026-05-09",
 "img": "/img/people/jothi-venkatachalam.webp"
+},
+{
+"id": "jual-oram",
+"name": "Jual Oram",
+"born": "1961-03-22",
+"birthPlace": "Sundargarh, Odisha, India",
+"desc": "Indian politician (born 1961)",
+"article": "Jual Oram",
+"rev": 1351300561,
+"asof": "2026-04-27",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of tribal affairs since 1999"
 },
 {
 "id": "jyoti-basu",
@@ -7179,6 +8352,15 @@
 "known": "Civil liberties lawyer"
 },
 {
+"id": "k-gopal",
+"name": "K. Gopal",
+"desc": "Indian politician",
+"article": "K. Gopal (INC politician)",
+"rev": 1216710396,
+"asof": "2024-04-01",
+"known": "Union minister of parliamentary affairs, 1979–1980"
+},
+{
 "id": "k-k-shailaja",
 "name": "K. K. Shailaja",
 "born": "1956-11-20",
@@ -7284,6 +8466,20 @@
 ]
 },
 {
+"id": "k-l-shrimali",
+"name": "K. L. Shrimali",
+"born": "1909-12",
+"birthPlace": "Udaipur, Rajasthan, British India",
+"died": "2000-01-05",
+"deathPlace": "Udaipur, Rajasthan, India",
+"awards": "Padma Vibhushan (1976)",
+"desc": "Indian politician (1909–2000)",
+"article": "K. L. Shrimali",
+"rev": 1350665780,
+"asof": "2026-04-23",
+"known": "Union minister of education, 1958–1963"
+},
+{
 "id": "k-m-chandy",
 "name": "K. M. Chandy",
 "born": "1921-08-06",
@@ -7347,6 +8543,23 @@
 "asof": "2026-04-30",
 "known": "Head of the Punjab Police during the insurgency",
 "img": "/img/people/k-p-s-gill.webp"
+},
+{
+"id": "k-p-unnikrishnan",
+"name": "K. P. Unnikrishnan",
+"born": "1936-09-20",
+"birthPlace": "Coimbatore, Madras Presidency, British India (now Tamil Nadu, India)",
+"died": "2026-03-03",
+"deathPlace": "Kozhikode, Kerala, India",
+"edu": "Madras Christian College, Chennai",
+"desc": "Indian politician (1936–2026)",
+"article": "K. P. Unnikrishnan",
+"rev": 1352271539,
+"asof": "2026-05-03",
+"partyText": [
+"Indian National Congress (I)"
+],
+"known": "Union minister of communications and transport between 1989 and 1990"
 },
 {
 "id": "k-parasaran",
@@ -7538,6 +8751,21 @@
 "img": "/img/people/k-v-ranga-reddy.webp"
 },
 {
+"id": "k-v-thomas",
+"name": "K. V. Thomas",
+"born": "1946-05-10",
+"birthPlace": "Kumbalangi, Kingdom of Cochin, British India (now Ernakulam, Kerala, India)",
+"edu": "Sacred Heart College, Thevara",
+"desc": "Indian politician",
+"article": "K. V. Thomas",
+"rev": 1353601849,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress (1978–2022) Independent Since 2022"
+],
+"known": "Union minister of food, 2011–2014"
+},
+{
 "id": "kadidal-manjappa",
 "name": "Kadidal Manjappa",
 "born": "1908-07-10",
@@ -7646,6 +8874,19 @@
 ]
 },
 {
+"id": "kalpnath-rai",
+"name": "Kalpnath Rai",
+"born": "1941-01-04",
+"birthPlace": "Mau, United Provinces, British India",
+"died": "1999-08-06",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1941–1999)",
+"article": "Kalpnath Rai",
+"rev": 1351838771,
+"asof": "2026-04-30",
+"known": "Union minister of power and food between 1991 and 1994"
+},
+{
 "id": "kalraj-mishra",
 "name": "Kalraj Mishra",
 "born": "1941-07-01",
@@ -7677,6 +8918,20 @@
 "img": "/img/people/kalyan-singh.webp"
 },
 {
+"id": "kalyan-singh-kalvi",
+"name": "Kalyan Singh Kalvi",
+"born": "1933-12-04",
+"birthPlace": "Kalvi, Nagaur, Rajasthan",
+"desc": "Indian politician",
+"article": "Kalyan Singh Kalvi",
+"rev": 1349505818,
+"asof": "2026-04-17",
+"partyText": [
+"Janata Dal"
+],
+"known": "Union minister of power, 1990–1991"
+},
+{
 "id": "kalyan-sundaram",
 "name": "Kalyan Sundaram",
 "born": "1904-05-11",
@@ -7688,6 +8943,21 @@
 "article": "Kalyan Sundaram",
 "rev": 1351156958,
 "asof": "2026-04-26"
+},
+{
+"id": "kamakhya-prasad-singh-deo",
+"name": "Kamakhya Prasad Singh Deo",
+"born": "1941-08-06",
+"birthPlace": "Calcutta, Bengal Presidency, British India (now Kolkata, India)",
+"awards": "Ati Vishisht Seva Medal",
+"desc": "Indian politician",
+"article": "Kamakhya Prasad Singh Deo",
+"rev": 1353796920,
+"asof": "2026-05-12",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of food and information and broadcasting between 1985 and 1995"
 },
 {
 "id": "kamal-narain-singh",
@@ -7840,6 +9110,35 @@
 "img": "/img/people/kanshi-ram.webp"
 },
 {
+"id": "kanti-singh",
+"name": "Kanti Singh",
+"born": "1957-03-08",
+"birthPlace": "Rohtas, Bihar, India",
+"desc": "Indian politician",
+"article": "Kanti Singh",
+"rev": 1351298131,
+"asof": "2026-04-27",
+"partyText": [
+"RJD"
+],
+"known": "Union minister of coal, 1996–1998"
+},
+{
+"id": "kantilal-bhuria",
+"name": "Kantilal Bhuria",
+"born": "1950-06-01",
+"birthPlace": "Jhabua, Madhya Bharat, India",
+"edu": "M.A., LLB",
+"desc": "Indian politician",
+"article": "Kantilal Bhuria",
+"rev": 1347856676,
+"asof": "2026-04-09",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of tribal affairs, 2009–2011"
+},
+{
 "id": "kanu-sanyal",
 "name": "Kanu Sanyal",
 "born": "1932",
@@ -7852,6 +9151,22 @@
 "Class Struggle Group Communist Party of India (Marxist-Leninist) (1969–1972)"
 ],
 "known": "A leader of the Naxalbari uprising"
+},
+{
+"id": "kanuri-lakshmana-rao",
+"name": "Kanuri Lakshmana Rao",
+"born": "1902-07-15",
+"birthPlace": "Kankipadu, Vijayawada, British India (now in Andhra Pradesh, India)",
+"died": "1986-05-18",
+"deathPlace": "Hyderabad, Andhra Pradesh (now in Telangana)",
+"desc": "Indian civil engineer",
+"article": "Kanuri Lakshmana Rao",
+"rev": 1350015741,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of power and water resources between 1963 and 1973"
 },
 {
 "id": "kapil-sibal",
@@ -7935,6 +9250,20 @@
 "img": "/img/people/karpoori-thakur.webp"
 },
 {
+"id": "kashiram-rana",
+"name": "Kashiram Rana",
+"born": "1938-04-07",
+"birthPlace": "Surat, Bombay Presidency, British India",
+"died": "2012-08-31",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "South Gujarat University, Surat",
+"desc": "Indian politician",
+"article": "Kashiram Rana",
+"rev": 1352268059,
+"asof": "2026-05-03",
+"known": "Union minister of textiles and rural development between 1998 and 2004"
+},
+{
 "id": "kasu-brahmananda-reddy",
 "name": "Kasu Brahmananda Reddy",
 "born": "1909-07-28",
@@ -7962,6 +9291,24 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/kavinder-gupta.webp"
+},
+{
+"id": "kavuri-samba-siva-rao",
+"name": "Kavuri Samba Siva Rao",
+"born": "1943-10-01",
+"birthPlace": "Eluru, Madras Province, British India",
+"died": "2026-03-11",
+"deathPlace": "Hyderabad, India",
+"edu": "NIT Warangal",
+"desc": "Indian politician, engineer and industrialist (1943–2026)",
+"article": "Kavuri Samba Siva Rao",
+"rev": 1352269175,
+"asof": "2026-05-03",
+"partyText": [
+"Bharatiya Janata Party (2014–2026)",
+"Indian National Congress (1984–2014)"
+],
+"known": "Union minister of textiles, 2013–2014"
 },
 {
 "id": "kazi-lhendup-dorjee",
@@ -8066,6 +9413,21 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/keshari-nath-tripathi.webp"
+},
+{
+"id": "keshav-dev-malviya",
+"name": "Keshav Dev Malviya",
+"born": "1904-08-11",
+"died": "1981-05-27",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1904–1981)",
+"article": "Keshav Dev Malviya",
+"rev": 1349867824,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of petroleum, mines and two other ministries between 1962 and 1977"
 },
 {
 "id": "keshav-prasad-maurya",
@@ -8179,6 +9541,37 @@
 "asof": "2026-03-30"
 },
 {
+"id": "kinjarapu-ram-mohan-naidu",
+"name": "Kinjarapu Ram Mohan Naidu",
+"born": "1987-12-18",
+"birthPlace": "Nimmada, Andhra Pradesh, India",
+"edu": "Purdue University (B.Sc) Long Island University (M.BA)",
+"desc": "Indian politician (born 1987)",
+"article": "Kinjarapu Ram Mohan Naidu",
+"rev": 1350024987,
+"asof": "2026-04-19",
+"partyText": [
+"Telugu Desam Party"
+],
+"known": "Union minister of civil aviation since 2024"
+},
+{
+"id": "kinjarapu-yerran-naidu",
+"name": "Kinjarapu Yerran Naidu",
+"born": "1957-02-23",
+"birthPlace": "Nimmada, Andhra Pradesh",
+"died": "2012-11-02",
+"deathPlace": "Ranasthalam, Andhra Pradesh",
+"desc": "Indian politician (1957–2012)",
+"article": "Kinjarapu Yerran Naidu",
+"rev": 1349543135,
+"asof": "2026-04-17",
+"partyText": [
+"Telugu Desam Party"
+],
+"known": "Union minister of rural development, 1996–1998"
+},
+{
 "id": "kiran-bedi",
 "name": "Kiran Bedi",
 "born": "1949-06-09",
@@ -8281,6 +9674,22 @@
 "name": "Kishinchand Gobindram Badlani"
 },
 {
+"id": "kishore-chandra-deo",
+"name": "Kishore Chandra Deo",
+"born": "1947-02-15",
+"birthPlace": "Kurupam, Vizianagaram district, Madras Presidency, British India (Now Andhra Pradesh, India)",
+"edu": "Madras Christian College",
+"desc": "Indian politician (born 1947)",
+"article": "Kishore Chandra Deo",
+"rev": 1350025366,
+"asof": "2026-04-19",
+"partyText": [
+"Telugu Desam Party (From Feb 2019 Till Feb 2024)",
+"Indian National Congress (Till 2019)"
+],
+"known": "Union minister of tribal affairs, 2011–2014"
+},
+{
 "id": "kodardas-kalidas-shah",
 "name": "Kodardas Kalidas Shah",
 "desc": "Indian politician",
@@ -8370,6 +9779,22 @@
 "Indian National Congress (until 2011)"
 ],
 "img": "/img/people/konijeti-rosaiah.webp"
+},
+{
+"id": "kotha-raghuramaiah",
+"name": "Kotha Raghuramaiah",
+"born": "1912-08-06",
+"birthPlace": "Sangamjagarlamudi, Guntur district, Madras Presidency, British India (now Andhra Pradesh)",
+"died": "1979-06-06",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1912–1979)",
+"article": "Kotha Raghuramaiah",
+"rev": 1349580211,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of social justice, petroleum and five other ministries between 1966 and 1977"
 },
 {
 "id": "kotla-vijaya-bhaskara-reddy",
@@ -8476,6 +9901,21 @@
 "Indian National Congress"
 ],
 "img": "/img/people/krishna-pal-singh.webp"
+},
+{
+"id": "krishna-tirath",
+"name": "Krishna Tirath",
+"born": "1955-03-03",
+"birthPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "Krishna Tirath",
+"rev": 1350026839,
+"asof": "2026-04-19",
+"partyText": [
+"Indian National Congress (2019-present) (before 2015)",
+"Bharatiya Janata Party (2015–2019)"
+],
+"known": "Union minister of women and child development, 2009–2014"
 },
 {
 "id": "kshitish-chandra-neogy",
@@ -8980,6 +10420,22 @@
 "img": "/img/people/m-a-baby.webp"
 },
 {
+"id": "m-arunachalam",
+"name": "M. Arunachalam",
+"born": "1944-03-04",
+"birthPlace": "Vellanaikottai, Tinnevely District Madras Presidency, British Raj (now Tamil Nadu, India)",
+"died": "2004-01-21",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"desc": "Indian politician",
+"article": "M. Arunachalam (politician)",
+"rev": 1350844586,
+"asof": "2026-04-24",
+"partyText": [
+"Indian National Congress (1966-1996) and (2002-2004) Tamil Maanila Congress (1996-2002)"
+],
+"known": "Union minister of urban development, labour and chemicals and fertilisers between 1996 and 1998"
+},
+{
 "id": "m-bhaktavatsalam",
 "name": "M. Bhaktavatsalam",
 "born": "1897-10-09",
@@ -9084,6 +10540,20 @@
 "asof": "2026-05-07"
 },
 {
+"id": "m-k-alagiri",
+"name": "M. K. Alagiri",
+"born": "1951-01-30",
+"birthPlace": "Madras, Madras State, India (now Chennai, Tamil Nadu)",
+"desc": "Indian politician (born 1951)",
+"article": "M. K. Alagiri",
+"rev": 1351864608,
+"asof": "2026-04-30",
+"partyText": [
+"Dravida Munnetra Kazagham (until 2000 & 2001 - 2014)"
+],
+"known": "Union minister of chemicals and fertilisers, 2009–2013"
+},
+{
 "id": "m-k-narayanan",
 "name": "M. K. Narayanan",
 "born": "1934-03-10",
@@ -9183,6 +10653,21 @@
 "name": "M. M. K. Wali"
 },
 {
+"id": "m-m-pallam-raju",
+"name": "M. M. Pallam Raju",
+"born": "1962-01-24",
+"birthPlace": "Pitapuram, Andhra Pradesh, India",
+"edu": "Temple University (MBA)",
+"desc": "Indian politician",
+"article": "M. M. Pallam Raju",
+"rev": 1350049354,
+"asof": "2026-04-20",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of education, 2012–2014"
+},
+{
 "id": "m-m-rajendran",
 "name": "M. M. Rajendran",
 "born": "1935-04-12",
@@ -9268,6 +10753,24 @@
 "img": "/img/people/m-p-sivagnanam.webp"
 },
 {
+"id": "m-p-veerendra-kumar",
+"name": "M. P. Veerendra Kumar",
+"born": "1937-08-15",
+"birthPlace": "Wayanad, Kerala, India",
+"died": "2020-05-28",
+"deathPlace": "Kozhikode, Kerala, India",
+"edu": "Ramakrishna Mission Vivekananda College, Chennai (Master of Philosophy)",
+"desc": "Indian politician and writer (1936–2020)",
+"article": "M. P. Veerendra Kumar",
+"rev": 1347651490,
+"asof": "2026-04-07",
+"partyText": [
+"Loktantrik Janata Dal (from 24 March 2018)",
+"Janata Dal (United) (till 20 December 2017), Socialist Janata (Democratic), Janata Dal (Secular)"
+],
+"known": "Union minister of labour and urban development between 1997 and 1998"
+},
+{
 "id": "m-patanjali-sastri",
 "name": "M. Patanjali Sastri",
 "born": "1889-01-04",
@@ -9291,6 +10794,23 @@
 "article": "M. R. Sachdev",
 "rev": 1349693164,
 "asof": "2026-04-18"
+},
+{
+"id": "m-rajasekara-murthy",
+"name": "M. Rajasekara Murthy",
+"born": "1922-05-10",
+"birthPlace": "Malangi, Kingdom of Mysore, British India",
+"died": "2010-12-05",
+"deathPlace": "New Delhi, India",
+"edu": "B.A., B.Com. and LL.B.",
+"desc": "Indian politician",
+"article": "M. Rajasekara Murthy",
+"rev": 1349176069,
+"asof": "2026-04-16",
+"partyText": [
+"JD(S) (2006)"
+],
+"known": "Union minister of transport, 1995–1996"
 },
 {
 "id": "m-ramunni",
@@ -9604,6 +11124,21 @@
 "img": "/img/people/mahendra-mohan-choudhry.webp"
 },
 {
+"id": "mahendra-nath-pandey",
+"name": "Mahendra Nath Pandey",
+"born": "1957-10-15",
+"birthPlace": "Pakhapur, Uttar Pradesh, India",
+"edu": "Banaras Hindu University (M.A. and Ph.D)",
+"desc": "Indian politician",
+"article": "Mahendra Nath Pandey",
+"rev": 1347652359,
+"asof": "2026-04-07",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of heavy industries, 2021–2024"
+},
+{
 "id": "mahendra-singh-tikait",
 "name": "Mahendra Singh Tikait",
 "born": "1935-10-06",
@@ -9616,6 +11151,21 @@
 "asof": "2026-02-08",
 "known": "Farmers’ leader from western Uttar Pradesh",
 "img": "/img/people/mahendra-singh-tikait.webp"
+},
+{
+"id": "mahesh-sharma",
+"name": "Mahesh Sharma",
+"born": "1959-09-30",
+"birthPlace": "Manethi, Alwar, Rajasthan, India",
+"edu": "University College of Medical Sciences, Delhi University",
+"desc": "Indian politician from Uttar Pradesh",
+"article": "Mahesh Sharma",
+"rev": 1350817042,
+"asof": "2026-04-24",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of tourism and culture between 2014 and 2019"
 },
 {
 "id": "mahipal-shastri",
@@ -9644,6 +11194,23 @@
 "article": "Mairembam Koireng Singh",
 "rev": 1344605759,
 "asof": "2026-03-21"
+},
+{
+"id": "makhan-lal-fotedar",
+"name": "Makhan Lal Fotedar",
+"born": "1932-03-05",
+"birthPlace": "Mattan, Jammu & Kashmir, India",
+"died": "2017-09-28",
+"deathPlace": "Gurgaon, Haryana",
+"desc": "Indian politician (1932–2017)",
+"article": "Makhan Lal Fotedar",
+"rev": 1349177153,
+"asof": "2026-04-16",
+"partyText": [
+"Indian National Congress",
+"All India Indira Congress (Tiwari) (1996–1998)"
+],
+"known": "Union minister of steel, mines and three other ministries between 1987 and 1993"
 },
 {
 "id": "malati-choudhury",
@@ -9735,6 +11302,21 @@
 ]
 },
 {
+"id": "mani-shankar-aiyar",
+"name": "Mani Shankar Aiyar",
+"born": "1941-04-10",
+"birthPlace": "Lahore, Punjab, British India (now Punjab, Pakistan)",
+"edu": "St. Stephen's College, Delhi (BA) Trinity Hall, Cambridge (BA, MA)",
+"desc": "Indian politician and former diplomat",
+"article": "Mani Shankar Aiyar",
+"rev": 1347331970,
+"asof": "2026-04-06",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of petroleum and sports between 2004 and 2008"
+},
+{
 "id": "manik-saha",
 "name": "Manik Saha",
 "born": "1953-01-08",
@@ -9793,6 +11375,21 @@
 ],
 "known": "Deputy Chief Minister of Delhi, 2015–23",
 "img": "/img/people/manish-sisodia.webp"
+},
+{
+"id": "manish-tewari",
+"name": "Manish Tewari",
+"born": "1965-12-08",
+"birthPlace": "Chandigarh, India",
+"edu": "Bachelor of Laws",
+"desc": "Indian politician and lawyer born 1965",
+"article": "Manish Tewari",
+"rev": 1351237937,
+"asof": "2026-04-26",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of information and broadcasting, 2012–2014"
 },
 {
 "id": "manmohan-singh",
@@ -9941,6 +11538,50 @@
 "img": "/img/people/mansukh-mandaviya.webp"
 },
 {
+"id": "manubhai-kotadia",
+"name": "Manubhai Kotadia",
+"born": "1936-07-31",
+"birthPlace": "Kubada, Amreli District, British India",
+"died": "2003-07-23",
+"deathPlace": "New Delhi, Delhi, India",
+"desc": "Indian politician (1936–2003)",
+"article": "Manubhai Kotadia",
+"rev": 1350055827,
+"asof": "2026-04-20",
+"partyText": [
+"Janata Dal"
+],
+"known": "Union minister of water resources and transport between 1989 and 1991"
+},
+{
+"id": "manubhai-shah",
+"name": "Manubhai Shah",
+"born": "1915-11-01",
+"birthPlace": "Surendranagar, Wadhwan State, Kathiawar Agency, British Raj (now Gujarat, India)",
+"died": "2000-12-28",
+"deathPlace": "New Delhi, India",
+"edu": "Institute of Chemical Technology, Mumbai",
+"desc": "Indian politician",
+"article": "Manubhai Shah",
+"rev": 1324047226,
+"asof": "2025-11-25",
+"known": "Union minister of heavy industries and commerce between 1956 and 1967"
+},
+{
+"id": "maragatham-chandrasekar",
+"name": "Maragatham Chandrasekar",
+"born": "1917-11-11",
+"died": "2001-10-26",
+"desc": "Indian politician (1917–2001)",
+"article": "Maragatham Chandrasekar",
+"rev": 1350664421,
+"asof": "2026-04-23",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of social justice, 1984–1985"
+},
+{
 "id": "margaret-alva",
 "name": "Margaret Alva",
 "born": "1942-04-14",
@@ -10069,6 +11710,19 @@
 "rev": 1337306569,
 "asof": "2026-02-08",
 "img": "/img/people/mehdi-nawaz-jung.webp"
+},
+{
+"id": "mehr-chand-khanna",
+"name": "Mehr Chand Khanna",
+"born": "1897-06-01",
+"birthPlace": "Peshawar, (British India, British India (now in Khyber Pakhtunkhwa, Pakistan)",
+"died": "1970-06-20",
+"deathPlace": "Delhi, India",
+"desc": "Indian politician",
+"article": "Mehr Chand Khanna",
+"rev": 1317421334,
+"asof": "2025-10-18",
+"known": "Union minister of urban development, 1962–1967"
 },
 {
 "id": "mehr-chand-mahajan",
@@ -10331,6 +11985,39 @@
 "known": "Seven-term member of Parliament for Dadra and Nagar Haveli"
 },
 {
+"id": "mohan-dharia",
+"name": "Mohan Dharia",
+"born": "1925-02-14",
+"birthPlace": "Raigad district",
+"died": "2013-10-14",
+"edu": "Savitribai Phule Pune University",
+"awards": "Padma Vibhushan (social work)",
+"desc": "Indian politician (1925–2013)",
+"article": "Mohan Dharia",
+"rev": 1288789136,
+"asof": "2025-05-04",
+"partyText": [
+"Janata Party"
+],
+"known": "Union minister of commerce and food between 1977 and 1979"
+},
+{
+"id": "mohan-kumaramangalam",
+"name": "Mohan Kumaramangalam",
+"born": "1916-11-01",
+"birthPlace": "London, United Kingdom",
+"died": "1973-05-31",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "Mohan Kumaramangalam",
+"rev": 1349873052,
+"asof": "2026-04-19",
+"partyText": [
+"Communist Party of India (1938–1967) Indian National Congress (1967–1973)"
+],
+"known": "Union minister of steel, heavy industries and mines between 1971 and 1973"
+},
+{
 "id": "mohan-lal-sukhadia",
 "name": "Mohan Lal Sukhadia",
 "born": "1916-07-31",
@@ -10378,6 +12065,54 @@
 "rev": 1352683235,
 "asof": "2026-05-05",
 "img": "/img/people/mohinder-singh-randhawa.webp"
+},
+{
+"id": "mohite-subodh-baburao",
+"name": "Mohite Subodh Baburao",
+"born": "1961-10-17",
+"birthPlace": "Nagpur, Maharashtra",
+"desc": "Indian politician",
+"article": "Mohite Subodh Baburao",
+"rev": 1349738510,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress",
+"Shiv Sena"
+],
+"known": "Union minister of heavy industries, 2003–2004"
+},
+{
+"id": "mohsina-kidwai",
+"name": "Mohsina Kidwai",
+"born": "1932-01-01",
+"birthPlace": "Barabanki, United Provinces of Agra and Oudh, British India",
+"died": "2026-04-08",
+"desc": "Indian politician (1932–2026)",
+"article": "Mohsina Kidwai",
+"rev": 1350845800,
+"asof": "2026-04-24",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of rural development, health and four other ministries between 1984 and 1989"
+},
+{
+"id": "moinul-hoque-choudhury",
+"name": "Moinul Hoque Choudhury",
+"born": "1923-05-23",
+"birthPlace": "Sonabarighat, Cachar, Assam",
+"died": "1976-02-13",
+"deathPlace": "Delhi",
+"edu": "Cotton College, Guwahati Murari Chand College, Sylhet Presidency College Kolkata Aligarh Muslim University",
+"desc": "Indian politician (1923-1976)",
+"article": "Moinul Hoque Choudhury",
+"rev": 1353530026,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress",
+"Muslim League (before 1951)"
+],
+"known": "Union minister of industry, 1971–1972"
 },
 {
 "id": "morarji-desai",
@@ -10503,6 +12238,21 @@
 "img": "/img/people/mukul-sangma.webp"
 },
 {
+"id": "mukul-wasnik",
+"name": "Mukul Wasnik",
+"born": "1959-09-27",
+"birthPlace": "New Delhi, India",
+"edu": "BSc, MBA",
+"desc": "Indian politician",
+"article": "Mukul Wasnik",
+"rev": 1353647899,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of social justice, 2009–2012"
+},
+{
 "id": "mukut-mithi",
 "name": "Mukut Mithi",
 "born": "1952-01-01",
@@ -10535,6 +12285,40 @@
 "Bharatiya Lok Dal"
 ],
 "img": "/img/people/mulayam-singh-yadav.webp"
+},
+{
+"id": "murasoli-maran",
+"name": "Murasoli Maran",
+"born": "1934-08-17",
+"birthPlace": "Thirukuvalai, Madras Presidency, British India (now Tamil Nadu, India)",
+"died": "2003-11-23",
+"deathPlace": "Chennai, Tamil Nadu, India",
+"edu": "Pachaiyappa's College, Madras Law College",
+"desc": "Indian politician (1934 – 2003)",
+"article": "Murasoli Maran",
+"rev": 1352190723,
+"asof": "2026-05-02",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "Union minister of urban development, industry and commerce between 1989 and 2002"
+},
+{
+"id": "murli-deora",
+"name": "Murli Deora",
+"born": "1937-01-10",
+"birthPlace": "Bombay, Bombay Presidency, British India",
+"died": "2014-11-24",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "Bombay University",
+"desc": "Indian politician, Mayor of Mumbai (1937–2014)",
+"article": "Murli Deora",
+"rev": 1351554227,
+"asof": "2026-04-28",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of petroleum between 2006 and 2011"
 },
 {
 "id": "murli-manohar-joshi",
@@ -10702,6 +12486,22 @@
 "img": "/img/people/n-janardhana-reddy.webp"
 },
 {
+"id": "n-k-p-salve",
+"name": "N. K. P. Salve",
+"born": "1921-03-18",
+"birthPlace": "Chhindwara, Madhya Pradesh, India",
+"died": "2012-04-01",
+"deathPlace": "Delhi, India",
+"desc": "Indian politician",
+"article": "N. K. P. Salve",
+"rev": 1350842126,
+"asof": "2026-04-24",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of information and broadcasting, steel and two other ministries between 1982 and 1996"
+},
+{
 "id": "n-n-wanchoo",
 "name": "N. N. Wanchoo",
 "born": "1910-05-01",
@@ -10748,6 +12548,15 @@
 "Telugu Desam Party"
 ],
 "img": "/img/people/n-t-rama-rao.webp"
+},
+{
+"id": "n-t-shanmugam",
+"name": "N. T. Shanmugam",
+"desc": "Indian politician",
+"article": "N. T. Shanmugam",
+"rev": 1284991809,
+"asof": "2025-04-11",
+"known": "Union minister of health and coal between 1999 and 2001"
 },
 {
 "id": "n-v-ramana",
@@ -11078,6 +12887,22 @@
 "article": "Narinder Nath Vohra",
 "rev": 1350924536,
 "asof": "2026-04-24"
+},
+{
+"id": "nathuram-mirdha",
+"name": "Nathuram Mirdha",
+"born": "1921-10-20",
+"birthPlace": "Kuchera, Nagaur, Rajasthan",
+"died": "1996-08-30",
+"edu": "Lucknow University",
+"desc": "Indian politician",
+"article": "Nathuram Mirdha",
+"rev": 1349701539,
+"asof": "2026-04-18",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of food, 1989–1990"
 },
 {
 "id": "natwar-singh",
@@ -11472,6 +13297,22 @@
 "img": "/img/people/o-panneerselvam.webp"
 },
 {
+"id": "o-v-alagesan",
+"name": "O. V. Alagesan",
+"born": "1911-09-06",
+"birthPlace": "Ozhalur Village, Chengalpattu District",
+"died": "1992-01-03",
+"edu": "Presidency College, Chennai",
+"desc": "Indian politician",
+"article": "O. V. Alagesan",
+"rev": 1348218986,
+"asof": "2026-04-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of power, water resources and two other ministries between 1963 and 1967"
+},
+{
 "id": "okram-ibobi-singh",
 "name": "Okram Ibobi Singh",
 "born": "1948-06-19",
@@ -11641,6 +13482,22 @@
 "Indian National Congress"
 ],
 "img": "/img/people/oommen-chandy.webp"
+},
+{
+"id": "oscar-fernandes",
+"name": "Oscar Fernandes",
+"born": "1941-03-27",
+"birthPlace": "Udupi, Madras Presidency, British India (now in Karnataka, India)",
+"died": "2021-09-13",
+"deathPlace": "Mangalore, Karnataka, India",
+"desc": "Indian politician (1941–2021)",
+"article": "Oscar Fernandes",
+"rev": 1348222958,
+"asof": "2026-04-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of sports, labour and transport between 2005 and 2014"
 },
 {
 "id": "oudh-narayan-shrivastava",
@@ -11984,6 +13841,23 @@
 "img": "/img/people/p-sundarayya.webp"
 },
 {
+"id": "p-upendra",
+"name": "P. Upendra",
+"born": "1936-07-14",
+"birthPlace": "Pothunuru, presently in Eluru district",
+"died": "2009-11-16",
+"deathPlace": "Hyderabad, India",
+"desc": "Indian politician",
+"article": "P. Upendra",
+"rev": 1350823076,
+"asof": "2026-04-24",
+"partyText": [
+"Praja Rajyam Party (2008–2009)",
+"Indian National Congress (1994–2008) Telugu Desam Party (1982–1994)"
+],
+"known": "Union minister of information and broadcasting and parliamentary affairs between 1989 and 1990"
+},
+{
 "id": "p-v-cherian",
 "name": "P. V. Cherian",
 "born": "1893-07-09",
@@ -12067,6 +13941,21 @@
 "img": "/img/people/padmanabha-acharya.webp"
 },
 {
+"id": "panabaka-lakshmi",
+"name": "Panabaka Lakshmi",
+"born": "1958-10-06",
+"birthPlace": "Kavali, Andhra Pradesh",
+"desc": "Indian politician (born 1958)",
+"article": "Panabaka Lakshmi",
+"rev": 1349705034,
+"asof": "2026-04-18",
+"partyText": [
+"Telugu Desam Party (From 2019)",
+"Indian National Congress (Till 2019)"
+],
+"known": "Union minister of health in 2009"
+},
+{
 "id": "panampilly-govinda-menon",
 "name": "Panampilly Govinda Menon",
 "born": "1906-10-01",
@@ -12081,6 +13970,24 @@
 "Indian National Congress"
 ],
 "img": "/img/people/panampilly-govinda-menon.webp"
+},
+{
+"id": "panjabrao-deshmukh",
+"name": "Panjabrao Deshmukh",
+"born": "1898-12-27",
+"birthPlace": "Papal, Berar Province, British India (now in Maharashtra, India)",
+"died": "1965-04-10",
+"deathPlace": "Delhi, India",
+"edu": "Fergusson College University of Cambridge (M.A.), (Ph.D.)",
+"desc": "Indian social activist and politician (1898–1965)",
+"article": "Panjabrao Deshmukh",
+"rev": 1348226534,
+"asof": "2026-04-11",
+"partyText": [
+"Indian National Congress",
+"Independent Labour Party Satya Shodhak Samaj"
+],
+"known": "Union minister of agriculture and food in 1954"
 },
 {
 "id": "paravoor-t-k-narayana-pillai",
@@ -12448,6 +14355,21 @@
 "img": "/img/people/praful-khoda-patel.webp"
 },
 {
+"id": "praful-patel",
+"name": "Praful Patel",
+"born": "1957-02-17",
+"birthPlace": "Kolkata, West Bengal, India",
+"desc": "Indian politician and sports administrator (born 1957)",
+"article": "Praful Patel",
+"rev": 1347335623,
+"asof": "2026-04-06",
+"partyText": [
+"Nationalist Congress Party",
+"National Democratic Alliance (2023–present)"
+],
+"known": "Union minister of civil aviation and heavy industries between 2004 and 2014"
+},
+{
 "id": "prafulla-chandra-ghosh",
 "name": "Prafulla Chandra Ghosh",
 "born": "1891-12-24",
@@ -12524,6 +14446,21 @@
 "known": "Writer and leader of the campaign for Samyukta Maharashtra"
 },
 {
+"id": "prahlad-singh-patel",
+"name": "Prahlad Singh Patel",
+"born": "1960-06-28",
+"birthPlace": "Narsinghpur, Madhya Pradesh, India",
+"edu": "Government Science College, Jabalpur University of Jabalpur",
+"desc": "Indian politician",
+"article": "Prahlad Singh Patel",
+"rev": 1351703950,
+"asof": "2026-04-29",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of tourism and culture between 2019 and 2021"
+},
+{
 "id": "prakash-ambedkar",
 "name": "Prakash Ambedkar",
 "born": "1954-05-10",
@@ -12556,6 +14493,21 @@
 "img": "/img/people/prakash-chandra-sethi.webp"
 },
 {
+"id": "prakash-javadekar",
+"name": "Prakash Javadekar",
+"born": "1951-01-30",
+"birthPlace": "Village Apta in Panvel Taluka, Raigad District, India (Maharashtra, India)",
+"edu": "University of Pune",
+"desc": "Indian politician",
+"article": "Prakash Javadekar",
+"rev": 1350589795,
+"asof": "2026-04-22",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of information and broadcasting, environment and two other ministries between 2014 and 2021"
+},
+{
 "id": "prakash-karat",
 "name": "Prakash Karat",
 "born": "1948-02-07",
@@ -12579,6 +14531,21 @@
 "rev": 1282045571,
 "asof": "2025-03-23",
 "img": "/img/people/prakash-mehrotra.webp"
+},
+{
+"id": "pralhad-joshi",
+"name": "Pralhad Joshi",
+"born": "1962-11-27",
+"birthPlace": "Bijapur, Mysore State, India (now Karnataka)",
+"edu": "Railway School New English School",
+"desc": "Indian politician (born 1962)",
+"article": "Pralhad Joshi",
+"rev": 1350120356,
+"asof": "2026-04-20",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of parliamentary affairs, coal and three other ministries since 2019"
 },
 {
 "id": "pramod-mahajan",
@@ -12646,6 +14613,24 @@
 ],
 "known": "Election strategist who founded the Jan Suraaj Party",
 "img": "/img/people/prashant-kishor.webp"
+},
+{
+"id": "pratap-chandra-chunder",
+"name": "Pratap Chandra Chunder",
+"born": "1919-09-01",
+"birthPlace": "Calcutta, Bengal Presidency, British India",
+"died": "2008-01-01",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "B.A (hons) in history Presidency College LLB Calcutta University D. Phil Calcutta University",
+"desc": "Indian politician (1919–2008)",
+"article": "Pratap Chandra Chunder",
+"rev": 1353360263,
+"asof": "2026-05-09",
+"partyText": [
+"Janata Dal",
+"Janata Party Indian National Congress"
+],
+"known": "Union minister of education and social justice between 1977 and 1979"
 },
 {
 "id": "pratapsingh-rane",
@@ -12823,6 +14808,23 @@
 "img": "/img/people/purushottam-kakodkar.webp"
 },
 {
+"id": "purushottam-kaushik",
+"name": "Purushottam Kaushik",
+"born": "1930-09-24",
+"birthPlace": "Mahasamund, Central Provinces, British India",
+"died": "2017-10-05",
+"deathPlace": "Mahasamund, Chhattisgarh, India",
+"desc": "Indian politician (1930–2017)",
+"article": "Purushottam Kaushik",
+"rev": 1349202841,
+"asof": "2026-04-16",
+"partyText": [
+"Janata Dal",
+"Samyukta Socialist Party, Janata Party"
+],
+"known": "Union minister of civil aviation, tourism and information and broadcasting between 1977 and 1980"
+},
+{
 "id": "pushkar-singh-dhami",
 "name": "Pushkar Singh Dhami",
 "born": "1975-09-16",
@@ -12864,6 +14866,22 @@
 ]
 },
 {
+"id": "r-k-dhawan",
+"name": "R. K. Dhawan",
+"born": "1937-07-16",
+"birthPlace": "Chiniot, Punjab, British India (now Punjab, Pakistan)",
+"died": "2018-08-06",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "R. K. Dhawan",
+"rev": 1348283916,
+"asof": "2026-04-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of urban development, 1995–1996"
+},
+{
 "id": "r-k-mathur",
 "name": "R. K. Mathur",
 "born": "1953-11-25",
@@ -12893,6 +14911,21 @@
 "img": "/img/people/r-k-shanmukham-chetty.webp"
 },
 {
+"id": "r-k-singh",
+"name": "R. K. Singh",
+"born": "1952-12-20",
+"birthPlace": "Supaul, Bihar, India",
+"edu": "St. Stephen's College, Delhi (BA) Delhi University Magadh University (LLB) Delft University of Technology, Netherlands",
+"desc": "Indian politician",
+"article": "R. K. Singh",
+"rev": 1351206954,
+"asof": "2026-04-26",
+"partyText": [
+"Bharatiya Janata Party (2013-2025)"
+],
+"known": "Union minister of power, 2017–2024"
+},
+{
 "id": "r-k-trivedi",
 "name": "R. K. Trivedi",
 "desc": "Indian politician",
@@ -12919,6 +14952,24 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "r-l-jalappa",
+"name": "R. L. Jalappa",
+"born": "1925-10-19",
+"birthPlace": "Tubagere, Kingdom of Mysore, British India",
+"died": "2021-12-17",
+"deathPlace": "Kolar, Karnataka, India",
+"edu": "Maharaja's College, Mysore",
+"desc": "Indian politician (1925–2021)",
+"article": "R. L. Jalappa",
+"rev": 1352267365,
+"asof": "2026-05-03",
+"partyText": [
+"Indian National Congress (till 1979; 1998–present)",
+"Janata Dal (1989–1998) Janata Party (1980–1989) Karnataka Kranti Ranga (1979–1980)"
+],
+"known": "Union minister of textiles, 1996–1998"
 },
 {
 "id": "r-m-kantawala",
@@ -13069,6 +15120,21 @@
 "img": "/img/people/rabri-devi.webp"
 },
 {
+"id": "radha-mohan-singh",
+"name": "Radha Mohan Singh",
+"born": "1949-09-01",
+"birthPlace": "Narha Panapur, Bihar, India",
+"edu": "M.S. College, Bihar University, Motihari",
+"desc": "Indian politician (born 1949)",
+"article": "Radha Mohan Singh",
+"rev": 1348284801,
+"asof": "2026-04-11",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of agriculture, 2014–2019"
+},
+{
 "id": "radhabinod-koijam",
 "name": "Radhabinod Koijam",
 "born": "1948-07-19",
@@ -13104,6 +15170,37 @@
 "partyText": [
 "Janata Party"
 ]
+},
+{
+"id": "rafi-ahmed-kidwai",
+"name": "Rafi Ahmed Kidwai",
+"born": "1894-02-18",
+"birthPlace": "Barabanki, North-Western Provinces, British India",
+"died": "1954-10-24",
+"deathPlace": "Delhi, India",
+"edu": "Muhammadan Anglo-Oriental College, now called Aligarh Muslim University",
+"desc": "Indian politician (1894-1954)",
+"article": "Rafi Ahmed Kidwai",
+"rev": 1349524521,
+"asof": "2026-04-17",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of communications, agriculture and food between 1947 and 1954"
+},
+{
+"id": "rafique-alam",
+"name": "Rafique Alam",
+"born": "1929-06-01",
+"birthPlace": "Kashibari, Purnia (now in Kishanganj) Bihar, India",
+"died": "2011-04-03",
+"edu": "Aligarh Muslim University",
+"awards": "Indira Gandhi Award for National Integration (1988)",
+"desc": "Indian politician",
+"article": "Rafique Alam",
+"rev": 1350679580,
+"asof": "2026-04-23",
+"known": "Union minister of health in 1989"
 },
 {
 "id": "raghbir-singh",
@@ -13182,6 +15279,40 @@
 "Indian National Congress"
 ],
 "img": "/img/people/rahul-gandhi.webp"
+},
+{
+"id": "raj-bahadur",
+"name": "Raj Bahadur",
+"born": "1912-08-21",
+"birthPlace": "Basan Gate, Bharatpur (now Rajasthan, India)",
+"died": "1990-09-22",
+"deathPlace": "New Delhi, India",
+"edu": "Bachelor of Laws Master of Arts",
+"desc": "Indian politician (1912–1990)",
+"article": "Raj Bahadur",
+"rev": 1319075102,
+"asof": "2025-10-27",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of communications, transport and four other ministries between 1956 and 1976"
+},
+{
+"id": "raj-mangal-pande",
+"name": "Raj Mangal Pande",
+"born": "1920-05-10",
+"birthPlace": "Sohang, Deoria, Gorakhpur district, United Provinces, British India",
+"died": "1993-11-22",
+"deathPlace": "Kanpur, India",
+"desc": "Indian politician (1920–1993)",
+"article": "Raj Mangal Pande",
+"rev": 1350124257,
+"asof": "2026-04-20",
+"partyText": [
+"Samajwadi Janata Party (Rashtriya)",
+"Congress (1940–1977) Janata Party (1977–1979) Congress (S) (1979–1983) Congress (I) (1983–1989) Janata Dal (1989–1990)"
+],
+"known": "Union minister of education, 1990–1991"
 },
 {
 "id": "raj-narain",
@@ -13317,6 +15448,22 @@
 "img": "/img/people/rajendra-prasad.webp"
 },
 {
+"id": "rajesh-pilot",
+"name": "Rajesh Pilot",
+"born": "1945-02-10",
+"birthPlace": "Vedpura, Gautam Buddha Nagar, Greater Noida, Uttar Pradesh, India",
+"died": "2000-06-11",
+"deathPlace": "Jaipur, Rajasthan, India",
+"desc": "Indian politician (1945–2000)",
+"article": "Rajesh Pilot",
+"rev": 1353487546,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of transport, communications and environment between 1986 and 1996"
+},
+{
 "id": "rajinder-kaur-bhattal",
 "name": "Rajinder Kaur Bhattal",
 "born": "1945-09-30",
@@ -13359,6 +15506,22 @@
 "rev": 1351589701,
 "asof": "2026-04-28",
 "img": "/img/people/rajiv-kumar.webp"
+},
+{
+"id": "rajiv-pratap-rudy",
+"name": "Rajiv Pratap Rudy",
+"born": "1962-03-30",
+"birthPlace": "Amnour, Bihar, India",
+"edu": "Panjab University",
+"desc": "Indian politician and commercial pilot (born 1962)",
+"article": "Rajiv Pratap Rudy",
+"rev": 1347301781,
+"asof": "2026-04-05",
+"partyText": [
+"Bharatiya Janata Party (since 1999)",
+"Bihar People's Party (1995-1999)"
+],
+"known": "Union minister of civil aviation, 2003–2004"
 },
 {
 "id": "rajkumar-dorendra-singh",
@@ -13420,6 +15583,22 @@
 "img": "/img/people/rajnath-singh.webp"
 },
 {
+"id": "rajyavardhan-singh-rathore",
+"name": "Rajyavardhan Singh Rathore",
+"born": "1970-01-29",
+"birthPlace": "Jaisalmer, Rajasthan, India",
+"edu": "National Defence Academy, Pune",
+"awards": "Padma Shri",
+"desc": "Indian politician",
+"article": "Rajyavardhan Singh Rathore",
+"rev": 1350358957,
+"asof": "2026-04-21",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of sports and information and broadcasting between 2017 and 2019"
+},
+{
 "id": "rakesh-tikait",
 "name": "Rakesh Tikait",
 "born": "1969-06-04",
@@ -13450,6 +15629,24 @@
 "img": "/img/people/ram-dulari-sinha.webp"
 },
 {
+"id": "ram-jethmalani",
+"name": "Ram Jethmalani",
+"born": "1923-09-14",
+"birthPlace": "Shikarpur, Bombay Presidency, British India (now Sindh, Pakistan)",
+"died": "2019-09-08",
+"deathPlace": "New Delhi, India",
+"edu": "S.C. Shahani Law College, Karachi - University of Bombay",
+"desc": "Indian lawyer and politician (1923–2019)",
+"article": "Ram Jethmalani",
+"rev": 1347458167,
+"asof": "2026-04-06",
+"partyText": [
+"Rashtriya Janata Dal (2016–2019)",
+"Bharatiya Janata Party (1980–1985, 2010–2013) Janata Dal (1989–1993) Pavitra Hindustan Kazhagam (1995)"
+],
+"known": "Union minister of law and urban development between 1996 and 2000"
+},
+{
 "id": "ram-kapse",
 "name": "Ram Kapse",
 "born": "1933-12-01",
@@ -13461,6 +15658,24 @@
 "article": "Ram Kapse",
 "rev": 1350125835,
 "asof": "2026-04-20"
+},
+{
+"id": "ram-kinkar",
+"name": "Ram Kinkar",
+"born": "1922-02-02",
+"birthPlace": "Sarai Rajai Village, Atarsan, P. O., Pratapgarh District",
+"died": "2003-09-12",
+"deathPlace": "New Delhi, Delhi, India",
+"edu": "B.A., LL.B.",
+"desc": "Indian politician (1922–2003)",
+"article": "Ram Kinkar",
+"rev": 1349711979,
+"asof": "2026-04-18",
+"partyText": [
+"Janata Party (Secular)",
+"Bharatiya Lok Dal Jana Congress Indian National Congress Janata Party"
+],
+"known": "Union minister of urban development, 1979–1980"
 },
 {
 "id": "ram-kishan",
@@ -13486,6 +15701,23 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "ram-lakhan-singh-yadav",
+"name": "Ram Lakhan Singh Yadav",
+"born": "1920-03-09",
+"birthPlace": "Amdehari Hari Rampur, Patna District, Bihar, British India",
+"died": "2006-01-16",
+"deathPlace": "Patna, Bihar",
+"desc": "Indian politician (1920-2006)",
+"article": "Ram Lakhan Singh Yadav",
+"rev": 1353538482,
+"asof": "2026-05-10",
+"partyText": [
+"Janata Dal",
+"Indian National Congress"
+],
+"known": "Union minister of chemicals and fertilisers, 1994–1996"
 },
 {
 "id": "ram-manohar-lohia",
@@ -13661,6 +15893,20 @@
 ]
 },
 {
+"id": "ramakant-khalap",
+"name": "Ramakant Khalap",
+"born": "1946-07-05",
+"birthPlace": "Mandrem, Goa, Portuguese India",
+"desc": "Indian politician (born 1946)",
+"article": "Ramakant Khalap",
+"rev": 1350126459,
+"asof": "2026-04-20",
+"partyText": [
+"Maharashtrawadi Gomantak Party Bharatiya Janata Party Indian National Congress"
+],
+"known": "Union minister of law, 1996–1998"
+},
+{
 "id": "ramakrishna-hegde",
 "name": "Ramakrishna Hegde",
 "born": "1926-08-29",
@@ -13724,6 +15970,22 @@
 "Indian National Congress",
 "Scheduled Castes Federation"
 ]
+},
+{
+"id": "ramchandra-prasad-singh",
+"name": "Ramchandra Prasad Singh",
+"born": "1958-07-06",
+"birthPlace": "Mustaffapur, Nalanda, Bihar, India",
+"edu": "Patna University Jawaharlal Nehru University",
+"desc": "Indian politician and former bureaucrat",
+"article": "Ramchandra Prasad Singh",
+"rev": 1348289549,
+"asof": "2026-04-11",
+"partyText": [
+"Jan Suraaj Party (2025–present)",
+"Aap Sabki Aawaz (2024–2025) Bharatiya Janata Party (2023–2024) Janata Dal (United) (2010–2022)"
+],
+"known": "Union minister of steel, 2021–2022"
 },
 {
 "id": "ramdas-athawale",
@@ -13870,6 +16132,24 @@
 "img": "/img/people/ranganath-ramachandra-diwakar.webp"
 },
 {
+"id": "rangarajan-kumaramangalam",
+"name": "Rangarajan Kumaramangalam",
+"born": "1952-05-12",
+"died": "2000-08-23",
+"deathPlace": "New Delhi",
+"edu": "Kirori Mal College",
+"desc": "Indian politician (1952–2000)",
+"article": "Rangarajan Kumaramangalam",
+"rev": 1351196085,
+"asof": "2026-04-26",
+"partyText": [
+"BJP (1997–2000)",
+"INC (1973–1995)",
+"IC(T) (1995-1997)"
+],
+"known": "Union minister of power, parliamentary affairs and two other ministries between 1998 and 2000"
+},
+{
 "id": "rani-gaidinliu",
 "name": "Rani Gaidinliu",
 "born": "1915-01-26",
@@ -13946,6 +16226,39 @@
 "known": "First woman from Nagaland in the Lok Sabha"
 },
 {
+"id": "rao-inderjit-singh",
+"name": "Rao Inderjit Singh",
+"born": "1951-02-11",
+"birthPlace": "Rewari, Punjab, India (now Haryana)",
+"edu": "Hindu College, University of Delhi",
+"desc": "Indian politician (born 1951)",
+"article": "Rao Inderjit Singh",
+"rev": 1351184594,
+"asof": "2026-04-26",
+"partyText": [
+"Bharatiya Janata Party",
+"Indian National Congress (until April 2014)"
+],
+"known": "Union minister of planning since 2014"
+},
+{
+"id": "rasheed-masood",
+"name": "Rasheed Masood",
+"born": "1947-08-15",
+"birthPlace": "Gangoh, United Provinces, India",
+"died": "2020-10-05",
+"deathPlace": "Saharanpur, Uttar Pradesh, India",
+"desc": "Indian politician (1947–2020)",
+"article": "Rasheed Masood",
+"rev": 1353639821,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress",
+"Janata Dal, Janata Party"
+],
+"known": "Union minister of health in 1990"
+},
+{
 "id": "rasiklal-umedchand-parikh",
 "name": "Rasiklal Umedchand Parikh",
 "desc": "Indian politician",
@@ -13987,6 +16300,30 @@
 "known": "A leader of the armed struggle in Telangana, elected to the first Lok Sabha"
 },
 {
+"id": "ravi-shankar-prasad",
+"name": "Ravi Shankar Prasad",
+"born": "1954-08-30",
+"birthPlace": "Patna, Bihar, India",
+"edu": "Patna University (B.A, M.A, LL.B)",
+"desc": "Indian politician and lawyer (born 1954)",
+"article": "Ravi Shankar Prasad",
+"rev": 1350273714,
+"asof": "2026-04-21",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of information and broadcasting, law and communications between 2003 and 2021"
+},
+{
+"id": "ravindra-varma",
+"name": "Ravindra Varma",
+"desc": "Indian politician",
+"article": "Ravindra Varma",
+"rev": 1353360721,
+"asof": "2026-05-09",
+"known": "Union minister of labour and parliamentary affairs between 1977 and 1979"
+},
+{
 "id": "ravishankar-shukla",
 "name": "Ravishankar Shukla",
 "born": "1877-08-02",
@@ -14016,6 +16353,22 @@
 "Bharatiya Janata Party (since 2002)"
 ],
 "img": "/img/people/rekha-gupta.webp"
+},
+{
+"id": "renuka-chowdhury",
+"name": "Renuka Chowdhury",
+"born": "1954-08-13",
+"birthPlace": "Visakhapatnam, Andhra State, India",
+"edu": "Karnatak University",
+"desc": "Indian politician",
+"article": "Renuka Chowdhury",
+"rev": 1350544161,
+"asof": "2026-04-22",
+"partyText": [
+"Indian National Congress (1998–present)",
+"Telugu Desam Party (1984–1998)"
+],
+"known": "Union minister of tourism and women and child development between 2004 and 2009"
 },
 {
 "id": "revanth-reddy",
@@ -14191,6 +16544,31 @@
 {
 "id": "s-k-desai",
 "name": "S. K. Desai"
+},
+{
+"id": "s-k-dey",
+"name": "S. K. Dey",
+"born": "1906-09-13",
+"birthPlace": "Sylhet District, Bengal Presidency",
+"died": "1989-05-24",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1906–1989)",
+"article": "S. K. Dey",
+"rev": 1337323439,
+"asof": "2026-02-08",
+"known": "Union minister of mines, 1966–1967"
+},
+{
+"id": "s-k-patil",
+"name": "S. K. Patil",
+"born": "1898-08-14",
+"birthPlace": "Zarap, Kudal Taluka, Sindhudurg district, Bombay Presidency",
+"died": "1981-05-24",
+"desc": "Indian politician",
+"article": "S. K. Patil",
+"rev": 1353360518,
+"asof": "2026-05-09",
+"known": "Union minister of power, water resources and four other ministries between 1957 and 1967"
 },
 {
 "id": "s-l-shakdhar",
@@ -14573,6 +16951,21 @@
 "img": "/img/people/sahib-singh-verma.webp"
 },
 {
+"id": "saifuddin-soz",
+"name": "Saifuddin Soz",
+"born": "1937-11-23",
+"birthPlace": "Sopore, Jammu and Kashmir, British India",
+"edu": "University of Kashmir",
+"desc": "Indian politician",
+"article": "Saifuddin Soz",
+"rev": 1349209979,
+"asof": "2026-04-16",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of environment and water resources between 1997 and 2009"
+},
+{
 "id": "saiyid-nurul-hasan",
 "name": "Saiyid Nurul Hasan",
 "born": "1921-12-26",
@@ -14583,6 +16976,15 @@
 "article": "Saiyid Nurul Hasan",
 "rev": 1353571915,
 "asof": "2026-05-11"
+},
+{
+"id": "saleem-iqbal-shervani",
+"name": "Saleem Iqbal Shervani",
+"desc": "Indian politician",
+"article": "Saleem Iqbal Shervani",
+"rev": 1346354139,
+"asof": "2026-03-31",
+"known": "Union minister of health, 1996–1997"
 },
 {
 "id": "salman-khurshid",
@@ -14681,6 +17083,22 @@
 "img": "/img/people/sanjay-gandhi.webp"
 },
 {
+"id": "sanjaya-sinh",
+"name": "Sanjaya Sinh",
+"born": "1951-09-25",
+"birthPlace": "Amethi, Uttar Pradesh, India",
+"edu": "Awadh University",
+"desc": "Indian politician (born 1951)",
+"article": "Sanjaya Sinh",
+"rev": 1352271611,
+"asof": "2026-05-03",
+"partyText": [
+"Bharatiya Janata Party",
+"Indian National Congress (till July 2019)"
+],
+"known": "Union minister of communications, 1990–1991"
+},
+{
 "id": "sanjiv-khanna",
 "name": "Sanjiv Khanna",
 "born": "1960-05-14",
@@ -14706,6 +17124,22 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/santosh-gangwar.webp"
+},
+{
+"id": "santosh-mohan-dev",
+"name": "Santosh Mohan Dev",
+"born": "1934-04-01",
+"birthPlace": "Silchar, Assam Province, British India",
+"died": "2017-08-02",
+"deathPlace": "Silchar, Assam, India",
+"desc": "Indian politician",
+"article": "Santosh Mohan Dev",
+"rev": 1350297605,
+"asof": "2026-04-21",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of steel, heavy industries and water resources between 1991 and 2009"
 },
 {
 "id": "sarat-chandra-sinha",
@@ -14788,6 +17222,19 @@
 "img": "/img/people/sarojini-naidu.webp"
 },
 {
+"id": "sartaj-singh",
+"name": "Sartaj Singh",
+"born": "1940-05-26",
+"birthPlace": "Ujjain, Gwalior State, India",
+"died": "2023-10-12",
+"deathPlace": "Bhopal, Madhya Pradesh, India",
+"desc": "Indian politician (1940–2023)",
+"article": "Sartaj Singh (politician)",
+"rev": 1350298505,
+"asof": "2026-04-21",
+"known": "Union minister of health in 1996"
+},
+{
 "id": "sarup-singh",
 "name": "Sarup Singh",
 "born": "1917-01-09",
@@ -14817,6 +17264,22 @@
 "img": "/img/people/sarvepalli-radhakrishnan.webp"
 },
 {
+"id": "sathyavani-muthu",
+"name": "Sathyavani Muthu",
+"born": "1923-02-15",
+"died": "1999-11-11",
+"desc": "Indian politician",
+"article": "Sathyavani Muthu",
+"rev": 1353012720,
+"asof": "2026-05-07",
+"partyText": [
+"Dravida Munnetra Kazhagam (1949–1974), (1989–1999)",
+"All India Anna Dravida Munnetra Kazhagam (1977–1989)",
+"Thazhthapattor Munnetra Kazhagam (1974–1977)"
+],
+"known": "Union minister of social justice in 1979"
+},
+{
 "id": "satish-chandra",
 "name": "Satish Chandra (judge)"
 },
@@ -14835,6 +17298,22 @@
 "Indian National Congress",
 "Bhartiya Janata Party"
 ]
+},
+{
+"id": "satish-sharma",
+"name": "Satish Sharma",
+"born": "1947-10-11",
+"birthPlace": "Secunderabad, Hyderabad State",
+"died": "2021-02-17",
+"deathPlace": "Goa, India",
+"desc": "Indian politician (1947–2021)",
+"article": "Satish Sharma",
+"rev": 1350298775,
+"asof": "2026-04-21",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of petroleum, 1993–1996"
 },
 {
 "id": "satya-gopal",
@@ -14874,6 +17353,23 @@
 "img": "/img/people/satya-pal-malik.webp"
 },
 {
+"id": "satya-prakash-malaviya",
+"name": "Satya Prakash Malaviya",
+"born": "1934-06-25",
+"birthPlace": "Allahabad, United Provinces, British India",
+"died": "2018-09-16",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician (1934–2018)",
+"article": "Satya Prakash Malaviya",
+"rev": 1348321128,
+"asof": "2026-04-12",
+"partyText": [
+"Indian National Congress",
+"Bhartiya Kranti Dal (Before 1975) Janata Party (1977-1980) Lokdal (1984–1990) Janata Dal (1990) Samajwadi Janata Party (Rashtriya) (1991–2000)"
+],
+"known": "Union minister of parliamentary affairs, petroleum and chemicals and fertilisers between 1990 and 1991"
+},
+{
 "id": "satyadev-narayan-arya",
 "name": "Satyadev Narayan Arya",
 "born": "1939-07-01",
@@ -14886,6 +17382,21 @@
 "Bharatiya Janata Party"
 ],
 "img": "/img/people/satyadev-narayan-arya.webp"
+},
+{
+"id": "satyanarayan-jatiya",
+"name": "Satyanarayan Jatiya",
+"born": "1946-02-04",
+"birthPlace": "Jawad, Gwalior State, British India",
+"edu": "B.Sc., M.A., LL.B., Ph.D.",
+"desc": "Indian politician",
+"article": "Satyanarayan Jatiya",
+"rev": 1350298921,
+"asof": "2026-04-21",
+"partyText": [
+"BJP"
+],
+"known": "Union minister of labour and social justice between 1998 and 2004"
 },
 {
 "id": "satyendra-narayan-sinha",
@@ -14905,6 +17416,23 @@
 "img": "/img/people/satyendra-narayan-sinha.webp"
 },
 {
+"id": "sedapatti-r-muthiah",
+"name": "Sedapatti R. Muthiah",
+"born": "1945-10-04",
+"birthPlace": "Muthappanpatti, Madras Presidency, British India",
+"died": "2022-09-21",
+"deathPlace": "Madurai, Tamil Nadu, India",
+"desc": "Indian politician (1945–2022)",
+"article": "Sedapatti R. Muthiah",
+"rev": 1349212005,
+"asof": "2026-04-16",
+"partyText": [
+"Dravida Munnetra Kazhagam",
+"All India Anna Dravida Munnetra Kazhagam (1972 - 2000)"
+],
+"known": "Union minister of transport in 1998"
+},
+{
 "id": "seth-govind-das",
 "name": "Seth Govind Das",
 "born": "1896-10-16",
@@ -14919,6 +17447,15 @@
 "Indian National Congress"
 ],
 "known": "Member of Parliament from Jabalpur who campaigned for Hindi"
+},
+{
+"id": "shakeelur-rehman",
+"name": "Shakeelur Rehman",
+"desc": " Indian politician and writer (1931–2016)",
+"article": "Shakeelur Rehman",
+"rev": 1317155734,
+"asof": "2025-10-16",
+"known": "Union minister of health, 1990–1991"
 },
 {
 "id": "shambhu-nath-shukla",
@@ -15027,6 +17564,24 @@
 "known": "Socialist leader in Mysore"
 },
 {
+"id": "shanti-bhushan",
+"name": "Shanti Bhushan",
+"born": "1925-11-11",
+"birthPlace": "Bijnor, United Provinces, British India (now Uttar Pradesh, India)",
+"died": "2023-01-31",
+"deathPlace": "Delhi, India",
+"edu": "Ewing Christian College, Allahabad, Uttar Pradesh",
+"desc": "Indian politician and lawyer (1925–2023)",
+"article": "Shanti Bhushan",
+"rev": 1353360249,
+"asof": "2026-05-09",
+"partyText": [
+"Swaraj Abhiyan",
+"Congress(O), Janata Party, Bharatiya Janata Party, Aam Aadmi Party"
+],
+"known": "Union minister of law, 1977–1979"
+},
+{
 "id": "shanti-swaroop-dhavan",
 "name": "Shanti Swaroop Dhavan",
 "born": "1906-07-02",
@@ -15131,6 +17686,22 @@
 "img": "/img/people/shashikala-kakodkar.webp"
 },
 {
+"id": "shatrughan-sinha",
+"name": "Shatrughan Sinha",
+"born": "1946-07-15",
+"birthPlace": "Patna, Bihar, British India",
+"edu": "Patna Science College, Patna FTII, Pune",
+"desc": "Indian actor and politician (born 1946)",
+"article": "Shatrughan Sinha",
+"rev": 1353515247,
+"asof": "2026-05-10",
+"partyText": [
+"All India Trinamool Congress (since 2022)",
+"Indian National Congress (2019–2022) Bharatiya Janata Party (1980–2019)"
+],
+"known": "Union minister of health and shipping between 2002 and 2004"
+},
+{
 "id": "shaukatullah-shah-ansari",
 "name": "Shaukatullah Shah Ansari",
 "born": "1908-05-12",
@@ -15205,6 +17776,11 @@
 "img": "/img/people/shekhar-dutt.webp"
 },
 {
+"id": "sher-singh-kadyan",
+"name": "Sher Singh",
+"known": "Union minister of communications in 1971"
+},
+{
 "id": "shibu-soren",
 "name": "Shibu Soren",
 "born": "1944-01-11",
@@ -15231,6 +17807,23 @@
 "rev": 1350348541,
 "asof": "2026-04-21",
 "img": "/img/people/shilendra-kumar-singh.webp"
+},
+{
+"id": "shish-ram-ola",
+"name": "Shish Ram Ola",
+"born": "1927-07-30",
+"birthPlace": "Jhunjhunu, Rajasthan",
+"died": "2013-12-15",
+"deathPlace": "Gurgaon, India",
+"awards": "Padma Shri (1968)",
+"desc": "Indian politician",
+"article": "Shish Ram Ola",
+"rev": 1350348777,
+"asof": "2026-04-21",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of chemicals and fertilisers, water resources and two other ministries between 1996 and 2013"
 },
 {
 "id": "shiv-charan-mathur",
@@ -15370,6 +17963,20 @@
 ]
 },
 {
+"id": "shripad-naik",
+"name": "Shripad Naik",
+"born": "1952-10-04",
+"birthPlace": "Adpai, Goa, Portuguese India",
+"desc": "Indian politician (born 1952)",
+"article": "Shripad Naik",
+"rev": 1348391696,
+"asof": "2026-04-12",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of culture and tourism in 2014"
+},
+{
 "id": "shurhozelie-liezietsu",
 "name": "Shürhozelie Liezietsu",
 "born": "1936-11-20",
@@ -15407,6 +18014,18 @@
 "article": "Shyam Nandan Prasad Mishra",
 "rev": 1353360456,
 "asof": "2026-05-09"
+},
+{
+"id": "shyam-nath-kacker",
+"name": "Shyam Nath Kacker",
+"desc": "Indian politician",
+"article": "Shyam Nath Kacker",
+"rev": 1349529733,
+"asof": "2026-04-17",
+"partyText": [
+"Janata Party (Secular)"
+],
+"known": "Union minister of law, petroleum and chemicals and fertilisers between 1979 and 1980"
 },
 {
 "id": "shyama-charan-shukla",
@@ -15572,6 +18191,20 @@
 "img": "/img/people/sitaram-yechury.webp"
 },
 {
+"id": "smriti-irani",
+"name": "Smriti Irani",
+"born": "1976-03-23",
+"birthPlace": "New Delhi, Delhi, India",
+"desc": "Indian actress and politician (born 1976)",
+"article": "Smriti Irani",
+"rev": 1352872934,
+"asof": "2026-05-06",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of education, textiles and two other ministries between 2014 and 2024"
+},
+{
 "id": "soli-sorabjee",
 "name": "Soli Sorabjee",
 "born": "1930-03-09",
@@ -15673,6 +18306,21 @@
 "asof": "2026-04-06"
 },
 {
+"id": "srikant-kumar-jena",
+"name": "Srikant Kumar Jena",
+"born": "1950-06-18",
+"birthPlace": "Jajpur, Odisha, India",
+"desc": "Indian politician (born 1950)",
+"article": "Srikant Kumar Jena",
+"rev": 1350823238,
+"asof": "2026-04-24",
+"partyText": [
+"Indian National Congress",
+"Janata Dal"
+],
+"known": "Union minister of parliamentary affairs, tourism and chemicals and fertilisers between 1996 and 2014"
+},
+{
 "id": "srinivas-kumar-sinha",
 "name": "Srinivas Kumar Sinha",
 "born": "1926-01-07",
@@ -15684,6 +18332,15 @@
 "rev": 1350973298,
 "asof": "2026-04-25",
 "img": "/img/people/srinivas-kumar-sinha.webp"
+},
+{
+"id": "sripati-chandrasekhar",
+"name": "Sripati Chandrasekhar",
+"desc": "Indian demographer, economist, sociologist and scholar",
+"article": "Sripati Chandrasekhar",
+"rev": 1339314975,
+"asof": "2026-02-19",
+"known": "Union minister of health in 1967"
 },
 {
 "id": "sripati-mishra",
@@ -15700,6 +18357,22 @@
 "partyText": [
 "Indian National Congress"
 ]
+},
+{
+"id": "sriprakash-jaiswal",
+"name": "Sriprakash Jaiswal",
+"born": "1944-09-25",
+"birthPlace": "Kanpur, United Provinces, British India",
+"died": "2025-11-28",
+"deathPlace": "Kanpur, Uttar Pradesh, India",
+"desc": "Indian politician (1944–2025)",
+"article": "Sriprakash Jaiswal",
+"rev": 1353607737,
+"asof": "2026-05-11",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of coal, 2009–2014"
 },
 {
 "id": "stan-swamy",
@@ -15727,6 +18400,37 @@
 "rev": 1346128683,
 "asof": "2026-03-30",
 "known": "Leader of the Gorkhaland movement of the 1980s"
+},
+{
+"id": "subodh-kant-sahay",
+"name": "Subodh Kant Sahay",
+"born": "1951-06-11",
+"birthPlace": "Latehar, Bihar, India",
+"desc": "Indian politician (born 1951)",
+"article": "Subodh Kant Sahay",
+"rev": 1353398196,
+"asof": "2026-05-10",
+"partyText": [
+"Indian National Congress (1989–present)",
+"Janata Dal (till 1989)"
+],
+"known": "Union minister of tourism, 2011–2012"
+},
+{
+"id": "subramanian-swamy",
+"name": "Subramanian Swamy",
+"born": "1939-09-15",
+"birthPlace": "Mylapore, Madras Presidency, British India (now Tamil Nadu, India)",
+"edu": "University of Delhi (BA) Indian Statistical Institute (MStat) Harvard University (PhD)",
+"desc": "Indian politician",
+"article": "Subramanian Swamy",
+"rev": 1351864556,
+"asof": "2026-04-30",
+"partyText": [
+"Bharatiya Janata Party (2013–present)",
+"Bharatiya Jana Sangh (1974–1977) Janata Party (1977–2003; 2003–2013) All India Progressive Janata Dal (2003)"
+],
+"known": "Union minister of commerce and law between 1990 and 1991"
 },
 {
 "id": "sucheta-kripalani",
@@ -15853,6 +18557,25 @@
 "asof": "2026-04-21"
 },
 {
+"id": "sukh-ram",
+"name": "Sukh Ram",
+"born": "1927-07-27",
+"birthPlace": "Mandi, Punjab, British India",
+"died": "2022-05-11",
+"deathPlace": "New Delhi, India",
+"edu": "Delhi Law School",
+"desc": "Indian politician (1927–2022)",
+"article": "Sukh Ram",
+"rev": 1352271786,
+"asof": "2026-05-03",
+"partyText": [
+"Indian National Congress",
+"Bharatiya Janata Party (2017–2019)",
+"Himachal Vikas Congress (1998–2017)"
+],
+"known": "Union minister of food, planning and communications between 1988 and 1996"
+},
+{
 "id": "sukhamoy-sen-gupta",
 "name": "Sukhamoy Sen Gupta",
 "born": "1919-09",
@@ -15893,6 +18616,24 @@
 "Indian National Congress"
 ],
 "img": "/img/people/sukhdev-prasad.webp"
+},
+{
+"id": "sukhdev-singh-dhindsa",
+"name": "Sukhdev Singh Dhindsa",
+"born": "1936-04-09",
+"birthPlace": "Ubhawal, Sangrur district, Punjab Province, British India",
+"died": "2025-05-28",
+"deathPlace": "Mohali, Punjab, India",
+"awards": "Padma Bhushan (2019)",
+"desc": "Indian politician (1936–2025)",
+"article": "Sukhdev Singh Dhindsa",
+"rev": 1353363202,
+"asof": "2026-05-09",
+"partyText": [
+"Shiromani Akali Dal (Sanyukt)",
+"Shiromani Akali Dal (until 2021)"
+],
+"known": "Union minister of sports, mines and chemicals and fertilisers between 2000 and 2004"
 },
 {
 "id": "sukhdev-singh-kang",
@@ -16028,6 +18769,24 @@
 "img": "/img/people/sunil-arora.webp"
 },
 {
+"id": "sunil-dutt",
+"name": "Sunil Dutt",
+"born": "1929-06-06",
+"birthPlace": "Khurd, Punjab, British India (now Punjab, Pakistan)",
+"died": "2005-05-25",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "Jai Hind College",
+"awards": "Padma Shri (1968)",
+"desc": "Indian film actor and politician (1929–2005)",
+"article": "Sunil Dutt",
+"rev": 1352021341,
+"asof": "2026-05-01",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of sports, 2004–2005"
+},
+{
 "id": "sunith-francis-rodrigues",
 "name": "Sunith Francis Rodrigues",
 "born": "1933-09-19",
@@ -16113,6 +18872,22 @@
 ]
 },
 {
+"id": "suresh-prabhu",
+"name": "Suresh Prabhu",
+"born": "1953-07-11",
+"birthPlace": "Bombay, Bombay State, India (now Maharashtra)",
+"edu": "University of Mumbai",
+"desc": "Indian politician (born 1953)",
+"article": "Suresh Prabhu",
+"rev": 1347049837,
+"asof": "2026-04-04",
+"partyText": [
+"Bharatiya Janata Party (since 2014)",
+"Shiv Sena (before 2014)"
+],
+"known": "Union minister of industry, environment and six other ministries between 1996 and 2019"
+},
+{
 "id": "surjit-singh-barnala",
 "name": "Surjit Singh Barnala",
 "born": "1925-10-21",
@@ -16162,6 +18937,19 @@
 "rev": 1350660643,
 "asof": "2026-04-23",
 "img": "/img/people/sushil-chandra.webp"
+},
+{
+"id": "sushila-nayyar",
+"name": "Sushila Nayyar",
+"born": "1914-12-26",
+"birthPlace": "Kunjah, British India",
+"died": "2001-01-03",
+"edu": "Lady Hardinge Medical College, Johns Hopkins School of Public Health",
+"desc": "Indian politician and physician",
+"article": "Sushila Nayyar",
+"rev": 1338671771,
+"asof": "2026-02-16",
+"known": "Union minister of health, 1962–1967"
 },
 {
 "id": "sushilkumar-shinde",
@@ -16343,6 +19131,20 @@
 "img": "/img/people/syed-nasim-ahmad-zaidi.webp"
 },
 {
+"id": "syed-shahnawaz-hussain",
+"name": "Syed Shahnawaz Hussain",
+"born": "1968-12-12",
+"birthPlace": "Supaul, Bihar, India",
+"desc": "Indian politician",
+"article": "Syed Shahnawaz Hussain",
+"rev": 1350434644,
+"asof": "2026-04-21",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of coal, civil aviation and textiles between 2001 and 2004"
+},
+{
 "id": "syed-sibtey-razi",
 "name": "Syed Sibtey Razi",
 "born": "1939-03-07",
@@ -16358,6 +19160,18 @@
 "Indian National Congress"
 ],
 "img": "/img/people/syed-sibtey-razi.webp"
+},
+{
+"id": "t-a-pai",
+"name": "T. A. Pai",
+"born": "1922-01-17",
+"died": "1981-05-29",
+"edu": "Sydenham College of Commerce and Economics, Mumbai",
+"desc": "Indian banker and politician",
+"article": "T. A. Pai",
+"rev": 1344981953,
+"asof": "2026-03-23",
+"known": "Union minister of railways, heavy industries and seven other ministries between 1972 and 1980"
 },
 {
 "id": "t-anjaiah",
@@ -16420,6 +19234,20 @@
 "Indian National Congress (joined in 1999)"
 ],
 "img": "/img/people/t-n-seshan.webp"
+},
+{
+"id": "t-r-baalu",
+"name": "T. R. Baalu",
+"born": "1941-12-13",
+"birthPlace": "as per official records) Thalikottai, Madras Presidency, British Raj (now Tamil Nadu, India",
+"desc": "Indian politician (born 1941)",
+"article": "T. R. Baalu",
+"rev": 1353265233,
+"asof": "2026-05-09",
+"partyText": [
+"Dravida Munnetra Kazhagam"
+],
+"known": "Union minister of environment, transport and shipping between 1999 and 2009"
 },
 {
 "id": "t-r-satishchandran",
@@ -16803,6 +19631,21 @@
 "known": "Founder of the Kaira milk cooperative"
 },
 {
+"id": "triguna-sen",
+"name": "Triguna Sen",
+"born": "1905-12-24",
+"birthPlace": "Zakiganj, Assam, British India",
+"died": "1998-01-11",
+"deathPlace": "Kolkata, West Bengal, India",
+"edu": "Jadavpur University, LMU Munich, Vijaygarh Jyotish Ray College",
+"awards": "Padma Bhushan (1965)",
+"desc": "Indian politician",
+"article": "Triguna Sen",
+"rev": 1352074422,
+"asof": "2026-05-01",
+"known": "Union minister of education, petroleum and mines between 1967 and 1971"
+},
+{
 "id": "trivendra-singh-rawat",
 "name": "Trivendra Singh Rawat",
 "born": "1960-12-20",
@@ -16941,6 +19784,20 @@
 "img": "/img/people/uma-shankar-dikshit.webp"
 },
 {
+"id": "ummareddy-venkateswarlu",
+"name": "Ummareddy Venkateswarlu",
+"born": "1935-07-01",
+"desc": "Indian politician (born 1935)",
+"article": "Ummareddy Venkateswarlu",
+"rev": 1353641007,
+"asof": "2026-05-11",
+"partyText": [
+"YSR Congress Party (since 2012)",
+"Telugu Desam Party (1983–2012)"
+],
+"known": "Union minister of urban development between 1997 and 1998"
+},
+{
 "id": "upendranath-brahma",
 "name": "Upendranath Brahma",
 "born": "1956-03-31",
@@ -17012,6 +19869,23 @@
 ]
 },
 {
+"id": "v-dhananjay-kumar",
+"name": "V. Dhananjay Kumar",
+"born": "1951-07-04",
+"birthPlace": "Venur, Karnataka",
+"died": "2019-03-04",
+"deathPlace": "Mangalore",
+"desc": "Indian politician (1951–2019)",
+"article": "V. Dhananjay Kumar",
+"rev": 1350973996,
+"asof": "2026-04-25",
+"partyText": [
+"Indian National Congress",
+"Bharatiya Janata Party Janata Dal (Secular)"
+],
+"known": "Union minister of civil aviation and tourism in 1996"
+},
+{
 "id": "v-k-krishna-menon",
 "name": "V. K. Krishna Menon",
 "born": "1896-05-03",
@@ -17050,6 +19924,19 @@
 "rev": 1339168590,
 "asof": "2026-02-19",
 "known": "Civil servant who became an aide to Naveen Patnaik"
+},
+{
+"id": "v-k-r-v-rao",
+"name": "V. K. R. V. Rao",
+"born": "1908-07-08",
+"birthPlace": "Kancheepuram, Madras Presidency, British India",
+"died": "1991-07-25",
+"awards": "Padma Vibhushan (1974)",
+"desc": "Indian Economist and Founder of D-School, University of Delhi",
+"article": "V. K. R. V. Rao",
+"rev": 1350660017,
+"asof": "2026-04-23",
+"known": "Union minister of transport and education between 1967 and 1971"
 },
 {
 "id": "v-k-sasikala",
@@ -17422,6 +20309,22 @@
 ]
 },
 {
+"id": "vasant-sathe",
+"name": "Vasant Sathe",
+"born": "1925-03-05",
+"birthPlace": "Nashik, Bombay Presidency, British India",
+"died": "2011-09-23",
+"deathPlace": "Gurgaon, Haryana, India",
+"desc": "Indian politician (1925–2011)",
+"article": "Vasant Sathe",
+"rev": 1350456704,
+"asof": "2026-04-22",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of information and broadcasting, chemicals and fertilisers and four other ministries between 1980 and 1989"
+},
+{
 "id": "vasantdada-patil",
 "name": "Vasantdada Patil",
 "born": "1917-11-13",
@@ -17469,6 +20372,36 @@
 "img": "/img/people/vasundhara-raje.webp"
 },
 {
+"id": "vayalar-ravi",
+"name": "Vayalar Ravi",
+"born": "1937-06-04",
+"birthPlace": "Alappuzha, Travancore, British India",
+"desc": "Indian politician (born 1937)",
+"article": "Vayalar Ravi",
+"rev": 1352493638,
+"asof": "2026-05-04",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of parliamentary affairs, civil aviation and science and technology between 2008 and 2012"
+},
+{
+"id": "vazhappady-k-ramamurthy",
+"name": "Vazhappady K. Ramamurthy",
+"born": "1940-01-18",
+"died": "2002-10-27",
+"desc": "Indian politician",
+"article": "Vazhappady K. Ramamurthy",
+"rev": 1350457056,
+"asof": "2026-04-22",
+"partyText": [
+"Tamizhaga Rajiv Congress (1998–2002)",
+"Dravidar Kazhagam (1950–1960)",
+"Tamil National Party (1961–1964)"
+],
+"known": "Union minister of labour and petroleum between 1991 and 1999"
+},
+{
 "id": "ved-marwah",
 "name": "Ved Marwah",
 "born": "1932-09-15",
@@ -17481,6 +20414,23 @@
 "rev": 1352172809,
 "asof": "2026-05-02",
 "img": "/img/people/ved-marwah.webp"
+},
+{
+"id": "ved-prakash-goyal",
+"name": "Ved Prakash Goyal",
+"born": "1926-01-31",
+"birthPlace": "Karnal, Punjab, British India (now Haryana, India)",
+"died": "2008-12-17",
+"deathPlace": "Mumbai, Maharashtra, India",
+"edu": "B.Tech IIT-BHU",
+"desc": "Indian politician",
+"article": "Ved Prakash Goyal",
+"rev": 1353791375,
+"asof": "2026-05-12",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of shipping, 2001–2003"
 },
 {
 "id": "vedpal-tyagi",
@@ -17619,6 +20569,21 @@
 "img": "/img/people/vijay-bahuguna.webp"
 },
 {
+"id": "vijay-goel",
+"name": "Vijay Goel",
+"born": "1954-01-04",
+"birthPlace": "Delhi, India",
+"edu": "Shri Ram College of Commerce, Delhi (M.Com.) Law Center, University of Delhi, Delhi (LL.B.)",
+"desc": "Indian politician",
+"article": "Vijay Goel (politician)",
+"rev": 1350459480,
+"asof": "2026-04-22",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of sports, 2016–2017"
+},
+{
 "id": "vijay-kumar",
 "name": "Vijay Kumar (administrator)"
 },
@@ -17726,6 +20691,20 @@
 "asof": "2026-04-12",
 "known": "Founder of India’s space programme",
 "img": "/img/people/vikram-sarabhai.webp"
+},
+{
+"id": "vikram-verma",
+"name": "Vikram Verma",
+"born": "1944-01-23",
+"birthPlace": "Dharampuri, Central India Agency, British India",
+"desc": "Indian politician",
+"article": "Vikram Verma",
+"rev": 1350460137,
+"asof": "2026-04-22",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of sports, 2002–2004"
 },
 {
 "id": "vilasrao-deshmukh",
@@ -17890,6 +20869,21 @@
 "img": "/img/people/virendra-kataria.webp"
 },
 {
+"id": "virendra-kumar-khatik",
+"name": "Virendra Kumar Khatik",
+"born": "1954-02-27",
+"birthPlace": "Sagar, Madhya Pradesh, India",
+"edu": "PhD",
+"desc": "Indian politician (born 1954)",
+"article": "Virendra Kumar Khatik",
+"rev": 1350462155,
+"asof": "2026-04-22",
+"partyText": [
+"Bharatiya Janata Party"
+],
+"known": "Union minister of social justice since 2021"
+},
+{
 "id": "virendra-kumar-sakhlecha",
 "name": "Virendra Kumar Sakhlecha",
 "born": "1930-03-04",
@@ -17992,6 +20986,20 @@
 "article": "Viswanathan Ratnam",
 "rev": 1301363877,
 "asof": "2025-07-19"
+},
+{
+"id": "vitthalrao-gadgil",
+"name": "Vitthalrao Gadgil",
+"born": "1928-09-22",
+"died": "2001",
+"desc": "Indian politician",
+"article": "Vitthalrao Gadgil",
+"rev": 1350463262,
+"asof": "2026-04-22",
+"partyText": [
+"INC"
+],
+"known": "Union minister of information and broadcasting, 1984–1986"
 },
 {
 "id": "vizol-angami",
@@ -18251,6 +21259,20 @@
 "img": "/img/people/yogi-adityanath.webp"
 },
 {
+"id": "yoginder-k-alagh",
+"name": "Yoginder K Alagh",
+"born": "1939-02-14",
+"birthPlace": "Chakwal, Punjab, British India",
+"died": "2022-12-06",
+"deathPlace": "Ahmedabad, Gujarat, India",
+"edu": "University of Pennsylvania (M.Sc., Ph.D.) University of Rajasthan (M.Sc)",
+"desc": "Indian economist (1939–2022)",
+"article": "Yoginder K Alagh",
+"rev": 1353200573,
+"asof": "2026-05-08",
+"known": "Union minister of planning, science and technology and power between 1996 and 1998"
+},
+{
 "id": "yumnam-khemchand-singh",
 "name": "Yumnam Khemchand Singh",
 "born": "1963-03-01",
@@ -18297,6 +21319,21 @@
 "img": "/img/people/zakir-husain.webp"
 },
 {
+"id": "ziaur-rahman-ansari",
+"name": "Ziaur Rahman Ansari",
+"born": "1925-03-09",
+"died": "1992-10-06",
+"deathPlace": "New Delhi, India",
+"desc": "Indian politician",
+"article": "Ziaur Rahman Ansari",
+"rev": 1350627833,
+"asof": "2026-04-23",
+"partyText": [
+"Indian National Congress"
+],
+"known": "Union minister of transport and environment between 1984 and 1989"
+},
+{
 "id": "zoramthanga",
 "name": "Zoramthanga",
 "born": "1944-07-13",
@@ -18310,5 +21347,21 @@
 "National Democratic Alliance"
 ],
 "img": "/img/people/zoramthanga.webp"
+},
+{
+"id": "zulfiquarulla",
+"name": "Zulfiquarulla",
+"born": "1903-01-01",
+"birthPlace": "Moradabad, United Provinces of Agra and Oudh, British India (now in Uttar Pradesh)",
+"died": "1997-01-17",
+"deathPlace": "Allahabad, Uttar Pradesh, India",
+"desc": "Indian businessman and politician",
+"article": "Zulfiquarulla",
+"rev": 1349548691,
+"asof": "2026-04-17",
+"partyText": [
+"Janata Party (Secular)"
+],
+"known": "Union minister of communications in 1979"
 }
 ]

@@ -6,10 +6,11 @@ import ListFilter from '@/components/ui/ListFilter.astro';
 import { getCollection } from 'astro:content';
 import { people, person, termsOf, unit, party, OFFICE, tenures } from '@/lib/data';
 import { headline } from '@/lib/people';
+import { ministriesOf, ministry } from '@/lib/ministers';
 import { num, yearOf } from '@/lib/format';
 const docs = await getCollection('people');
 const has = new Set(docs.map((d) => d.id));
-const office: [string, string][] = [['figure', 'Other public figures'], ...[...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string])];
+const office: [string, string][] = [['figure', 'Other public figures'], ['union-minister', 'Head of another Union ministry'], ...[...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string])];
 const list = [...people].filter((p) => has.has(p.id) || p.known || termsOf(p.id).length).sort((a, b) => a.name.localeCompare(b.name));
 const letters = [...new Set(list.map((p) => p.name[0].toUpperCase()))].sort();
 const life = (p: (typeof people)[number]) => (p.born || p.died ? `${p.born ? yearOf(p.born) : ''}–${p.died ? yearOf(p.died) : ''}` : '');
@@ -18,11 +19,11 @@ const feature = docs.filter((d) => person(d.id).img).sort((a, b) => a.data.order
 <Base title="Political personalities" description={`${num(list.length)} people who have held high office in India since 1947, from Prime Ministers and Governors to judges and Election Commissioners.`} kind="People" aliases={['leaders', 'politicians', 'biographies']} weight={3}>
   <PageHead title="Political personalities" lead={`${num(list.length)} people who held high office or shaped public life after 1947. ${num(docs.length)} have a written biography; the others have a page made from the record of the offices they held.`} crumbs={[{ title: 'People and parties' }, { title: 'Personalities' }]} />
   <div class="wrap">
-    <nav class="jump" aria-label="Lists by office"><a href="/prime-ministers/">Prime Ministers</a><a href="/presidents/">Presidents and Vice-Presidents</a><a href="/chief-ministers/">Chief Ministers</a><a href="/parliament/officers/">Speakers, ministers and leaders of the opposition</a><a href="/judiciary/">Chief Justices</a><a href="/constitution/election-commission/">Election Commissioners</a></nav>
+    <nav class="jump" aria-label="Lists by office"><a href="/prime-ministers/">Prime Ministers</a><a href="/presidents/">Presidents and Vice-Presidents</a><a href="/chief-ministers/">Chief Ministers</a><a href="/parliament/officers/">Speakers, ministers and leaders of the opposition</a><a href="/parliament/ministers/">Union ministers</a><a href="/judiciary/">Chief Justices</a><a href="/constitution/election-commission/">Election Commissioners</a></nav>
     <ul class="feat">{feature.map((d) => <li><a href={`/people/${d.id}/`}><Portrait id={d.id} size="s" /><b>{person(d.id).name}</b></a></li>)}</ul>
     <ListFilter target="#ppl" label="Find a person" placeholder="Name, party or state" groups={office} groupLabel="Office" noun={['person', 'people']} />
     <nav class="az" aria-label="By letter">{letters.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
-    <div id="ppl">{letters.map((l) => <section data-block id={`l-${l}`}><h2>{l}</h2><ul>{list.filter((p) => p.name[0].toUpperCase() === l).map((p) => { const ts = termsOf(p.id); return <li data-f={`${p.name} ${[...new Set(ts.flatMap((t) => [t.unit ? unit(t.unit).name : '', ...(t.party ?? []).flatMap((x) => [party(x).abbr, party(x).name])]))].join(' ')}`} data-g={[...new Set(ts.map((t) => t.office))].join(' ') || 'figure'}><a href={`/people/${p.id}/`} class:list={{ w: has.has(p.id) }}>{p.name}</a> <span class="label">{life(p)}</span><p>{headline(p.id, 2)}</p></li>; })}</ul></section>)}</div>
+    <div id="ppl">{letters.map((l) => <section data-block id={`l-${l}`}><h2>{l}</h2><ul>{list.filter((p) => p.name[0].toUpperCase() === l).map((p) => { const ts = termsOf(p.id), ms = ministriesOf(p.id); return <li data-f={`${p.name} ${[...new Set(ts.flatMap((t) => [t.unit ? unit(t.unit).name : '', ...(t.party ?? []).flatMap((x) => [party(x).abbr, party(x).name])]).concat(ms.flatMap((h) => [ministry(h.ministry).name, h.party ? party(h.party).abbr : ''])))].join(' ')}`} data-g={[...new Set(ts.map((t) => t.office)), ms.length && 'union-minister'].filter(Boolean).join(' ') || 'figure'}><a href={`/people/${p.id}/`} class:list={{ w: has.has(p.id) }}>{p.name}</a> <span class="label">{life(p)}</span><p>{headline(p.id, 2)}</p></li>; })}</ul></section>)}</div>
   </div>
 </Base>
 <style>

@@ -31,7 +31,7 @@ Out, for now: local elections, by-elections, members of legislatures other than 
 | 4 | Historical timeline | Done. More events for small States would help |
 | 5 | National election database | Done: 18 general elections, every seat |
 | 6 | Encyclopaedia of States and Union Territories | Done: 36 portals with written histories. District history is thin |
-| 7 | Chief Ministers and political personalities | Done as a first release: all terms of all 417 Chief Ministers, each with a written biography, and 1258 biographies in all. The other 79 people, all of them Governors, have offices and dates, or a short note, only |
+| 7 | Chief Ministers and political personalities | Done as a first release: all terms of all 417 Chief Ministers, each with a written biography, and 1,258 biographies in all. The other 281 people, Governors, administrators and Union ministers, have offices and dates, or a short note, only |
 | 8 | Parties | Partly done. 115 full profiles, 109 short notes |
 | 9 | Constitution, Parliament, judiciary | Done: 33 topics, 107 amendments, 44 judgments, 11 pages on Parliament |
 | 10 | Policies and movements | Done: 58 and 25 articles, and 18 on ideologies |

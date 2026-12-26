@@ -8,13 +8,13 @@ What was tested, how, and what came out. A test that was not run is listed as no
 
 | Check | Command | Result |
 |---|---|---|
-| Build | `npm run build` | Passed: 2,525 pages in about 15 seconds, 6,808 files, 170 MB, no file over 25 MiB |
-| Data and articles | `npm run validate` | Passed: about 7,74,000 checks, no errors, 62 notes on overlaps and gaps that are in the record itself |
-| Automatic tests | `npm test` | 33 of 33 passed. The test for biographies now also covers every Chief Election Commissioner and Attorney General |
-| In a real browser | `npm run test:browser` | 16 of 16 passed in one run |
-| Accessibility | `npm run a11y` | Passed: 110 page views, no problem found. An earlier run found two kinds of problem, which were corrected |
+| Build | `npm run build` | Passed: 2,763 pages in about 15 seconds, 7,300 files, 160 MB, no file over 25 MiB |
+| Data and articles | `npm run validate` | Passed: about 7,94,000 checks, no errors, 62 notes on overlaps and gaps that are in the record itself |
+| Automatic tests | `npm test` | 34 of 34 passed. The test for biographies now also covers every Chief Election Commissioner and Attorney General |
+| In a real browser | `npm run test:browser` | 17 of 17 passed in one run |
+| Accessibility | `npm run a11y` | Passed: 114 page views, no problem found. An earlier run found two kinds of problem, which were corrected |
 | Types | `npm run check` | Passed: no errors. Its first run found 13, which were corrected |
-| Links inside the site | `npm run links` | Passed: 1,79,826 links and anchors, none broken |
+| Links inside the site | `npm run links` | Passed: 1,96,055 links and anchors, none broken |
 | Speed and search engines | Lighthouse 13.9.1, phone, slow 4G | Speed 100 on the homepage, a biography, a general election and search; 99 on the atlas and a State. Accessibility and good practice 100 on all six. Search engines 100 on five; the search page scores 66 because it asks not to be listed |
 | Fresh copy | `git clone`, `npm ci`, `npm run build` | Passed on 25 December with everything installed anew, in 21 seconds. Since then each version is built, validated and checked for broken links in a clean copy before it is pushed |
 | Links to other sites | `npm run links:external` | All 872 picture pages on Wikimedia Commons still answer. The addresses of the other sources were **not checked** as a set, because the network where the site was built blocks most of them. Run `npm run links:external` on an ordinary connection |

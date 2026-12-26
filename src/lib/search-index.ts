@@ -13,6 +13,7 @@ import { registry } from './links';
 import { photos } from './archive';
 import { primeMinisters } from './ge';
 import { mentions } from './mentions';
+import { ministry } from './ministers';
 import { allSections } from './nav';
 import { bit, kindOf, type KindId } from './kinds';
 import { fold, type Row } from './search-core';
@@ -108,7 +109,8 @@ export async function searchRows(): Promise<Row[]> {
     const old = rows.find((r) => r[1] === l.href);
     if (old) { old[3] = list(old[3], ...(f?.aliases ?? []), alias(l.id), l.title); continue; }
     const r = [...(f?.related ?? []).map((x) => reg.get(x)?.href), ...(f?.people ?? []).slice(0, 2).map((x) => `/people/${x}/`)].filter(Boolean) as string[];
-    add(l.title, l.href, bit(kindOf(l.kind === 'Register' ? 'Data' : l.kind)), list(...(f?.aliases ?? []), alias(l.id)), cut(l.summary ?? ''), 7, r.slice(0, 6));
+    const mi = /^parliament\/ministers\/(.+)/.exec(l.id);
+    add(l.title, l.href, bit(kindOf(l.kind === 'Register' ? 'Data' : l.kind)), list(...(f?.aliases ?? []), mi ? `${ministry(mi[1]).name} minister; ${ministry(mi[1]).name} ministry; ${ministry(mi[1]).post}` : undefined, alias(l.id)), cut(l.summary ?? ''), 7, r.slice(0, 6));
   }
 
   // amendments, governments, central rule, events and years

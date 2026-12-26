@@ -11,11 +11,12 @@ import { departure, coalitionOf } from '@/lib/states';
 import { eventsDuring } from '@/lib/events';
 import { aeHref } from '@/lib/ae';
 import Related from '@/components/ui/Related.astro';
-import { people, person, party, hasImage, image, general, unit, nameOn, electionFor, VERIFIED } from '@/lib/data';
+import { people, person, party, hasImage, image, general, unit, nameOn, electionFor, VERIFIED, TODAY } from '@/lib/data';
 import { career, officeOf, officeUrl, headline, lifespan, record, span, neighbours, segments, segColor, rank } from '@/lib/people';
-import { fmtDate, yearOf, geLabel } from '@/lib/format';
+import { fmtDate, yearOf, geLabel, duration } from '@/lib/format';
 import { registry, resolve, type Link } from '@/lib/links';
 import { mentions } from '@/lib/mentions';
+import { ministriesOf, ministry, ministryUrl, rankOf } from '@/lib/ministers';
 
 export async function getStaticPaths() {
   const docs = new Map((await getCollection('people')).map((e) => [e.id, e]));
@@ -24,7 +25,8 @@ export async function getStaticPaths() {
 const { p, entry } = Astro.props;
 const R = entry ? await render(entry) : null;
 const ts = career(p.id);
-const parties = [...new Set(ts.flatMap((t) => t.party ?? []))].filter((x) => x !== 'ind');
+const ms = ministriesOf(p.id);
+const parties = [...new Set([...ts.flatMap((t) => t.party ?? []), ...ms.map((h) => h.party ?? '')])].filter(Boolean).filter((x) => x !== 'ind');
 const main = [...ts].sort((a, b) => rank(a) - rank(b))[0];
 const head = headline(p.id, 4);
 const life = lifespan(p.id);
@@ -37,7 +39,8 @@ const groups = new Map<string, typeof ts>();
 for (const t of ts) { const k = t.office + (t.unit ?? ''); groups.set(k, [...(groups.get(k) ?? []), t]); }
 const cites = [...(R?.remarkPluginFrontmatter.cites ?? [])];
 if (p.article && !cites.includes('w:' + p.article)) cites.push('w:' + p.article);
-for (const c of ts.flatMap((t) => t.cites ?? [])) if (!cites.includes(c)) cites.push(c);
+for (const c of [...ts, ...ms].flatMap((t) => t.cites ?? [])) if (!cites.includes(c)) cites.push(c);
+if (ms.length) for (const c of [...new Set(ms.map((h) => ministry(h.ministry).cites[0]))]) if (!cites.includes(c)) cites.push(c);
 const reg = await registry();
 const seen = await mentions('people', p.id);
 const rel = [...(entry ? await resolve(entry.data.related) : []), ...seen].filter((l, i, a) => a.findIndex((x) => x.id === l.id) === i).slice(0, 9);
@@ -92,6 +95,20 @@ if (!kinds.length) kinds.push('leader');
           </ol>
         </section>
       )}
+      {ms.length > 0 && (
+        <section class="off" id="ministries">
+          <h2>Union ministries headed</h2>
+          <p class="mi">From the lists of <a href="/parliament/ministers/">who headed each major ministry</a>. Posts as a junior minister are not in them.</p>
+          <ol class="terms">
+            {ms.map((h) => (
+              <li>
+                <p class="when year">{fmtDate(h.start, true)} – {h.end ? fmtDate(h.end, true) : 'present'}</p>
+                <div><h3><a href={ministryUrl(h.ministry)}>{ministry(h.ministry).name}</a></h3>
+                  <p class="m">{h.party && <PartyTag id={h.party} />}<span>{duration(h.start, h.end ?? TODAY)}</span>{h.part && <span>{h.part}</span>}{rankOf(h) && <span>{rankOf(h) === 'Prime Minister' ? 'Held as Prime Minister' : rankOf(h)}</span>}</p></div>
+              </li>))}
+          </ol>
+        </section>
+      )}
       <Sources cites={cites} further={entry?.data.further} verified={entry?.data.verified ?? VERIFIED} extra={p.asof ? `Dates and places come from the article as it stood on ${fmtDate(p.asof)}.` : ''} />
     </div>
     <aside>
@@ -125,7 +142,7 @@ if (!kinds.length) kinds.push('leader');
   .terms > li { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: .3rem 1.6rem; padding: 1.05rem 0 .95rem; border-top: 1px solid var(--rule); }
   .when { margin: 0; font-size: 1.1rem; color: var(--indigo); line-height: 1.35; }
   .terms h3 { font-size: 1.25rem; } .terms h3 a { color: var(--ink); text-decoration-color: var(--rule-strong); }
-  .m { margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; font-size: 1rem; color: var(--ink-2); }
+  .mi { max-width: 40rem; margin: 0; } .m { margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; font-size: 1rem; color: var(--ink-2); }
   .n { margin: .45rem 0 0; max-width: 40rem; } .nb { margin: .35rem 0 0; }
   .during ul { list-style: none; margin: .35rem 0 .2rem; padding: 0 0 0 1rem; border-left: 2px solid var(--rule); } .during li { padding: .22rem 0; line-height: 1.45; } .during .label { margin-right: .35rem; }
   @media (max-width: 60rem) { .body { grid-template-columns: 1fr; } .main > .prose > :global(p:first-child) { margin-top: 0; } aside { order: -1; padding-top: 1.5rem; } }

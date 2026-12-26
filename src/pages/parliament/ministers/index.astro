@@ -1,0 +1,103 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { person, VERIFIED, TODAY } from '@/lib/data';
+import { fmtDate, num, yearOf } from '@/lib/format';
+import { ministries, groups, heads, headsOf, headNow, ministryUrl, GREAT, greatHeads, rankOf, headDays, type Head } from '@/lib/ministers';
+const greatUrl = (o: string) => (o === 'prime-minister' ? '/prime-ministers/' : `/parliament/officers/#${o}`);
+const rows: { id: string; name: string; href: string; group: string; now?: Head }[] = [
+  ...GREAT.map(([id, name]) => ({ id, name, href: greatUrl(id), group: 'Head of government and the four main offices', now: greatHeads(id).find((h) => !h.end) })),
+  ...ministries.map((m) => ({ id: m.id, name: m.name, href: ministryUrl(m.id), group: m.group, now: headNow(m.id) })),
+];
+const all = [...heads.filter((h) => rankOf(h) !== 'Prime Minister'), ...GREAT.slice(1).flatMap(([o]) => greatHeads(o)).filter((h) => !greatHeads('prime-minister').some((p) => p.person === h.person && p.start <= h.start && (p.end ?? '9999') > h.start))];
+const names = new Map([...GREAT, ...ministries.map((m) => [m.id, m.name] as [string, string])]);
+const many = [...Map.groupBy(all, (h) => h.person)].map(([id, L]) => ({ id, m: [...new Set(L.sort((a, b) => a.start.localeCompare(b.start)).map((h) => h.ministry))], a: L[0].start })).sort((a, b) => b.m.length - a.m.length || a.a.localeCompare(b.a)).slice(0, 10);
+const long = [...all].sort((a, b) => headDays(b) - headDays(a)).slice(0, 10);
+const count = new Set(heads.map((h) => h.person)).size;
+const QUICK: [string, string][] = [['1947-08-15', 'Independence'], ['1975-06-25', 'Emergency'], ['1977-03-28', 'First Janata cabinet'], ['1991-07-24', 'Reform budget'], [TODAY, 'Today']];
+---
+<Base title="Union ministers since 1947" description={`Who headed each of ${ministries.length} major Union ministries, from railways and agriculture to law and health, on any day since 15 August 1947.`} kind="Parliament" aliases={['cabinet ministers', 'Union cabinet', 'council of ministers', 'list of ministers', 'Union ministers of India']} weight={4}>
+  <PageHead title="Union ministers since 1947" lead={`Who headed ${ministries.length} major ministries, and when. The lists name ${num(count)} people. Choose a day to see who was in charge of what.`} crumbs={[{ title: 'Parliament', href: '/parliament/' }, { title: 'Union ministers' }]} />
+  <div class="wrap">
+    <section class="first" id="day" data-day>
+      <h2>In charge on <span data-when>{fmtDate(TODAY)}</span></h2>
+      <div class="bar" data-bar hidden>
+        <label for="mday">Day <input id="mday" type="date" min="1947-08-15" max={TODAY} value={TODAY} /></label>
+        <span class="q">{QUICK.map(([d, t]) => <button type="button" data-d={d}>{t}</button>)}</span>
+        <span class="q"><button type="button" data-step="-1">Previous change</button><button type="button" data-step="1">Next change</button></span>
+      </div>
+      <p class="sr" role="status" data-status></p>
+      <div class="tbl-scroll"><table class="data"><caption class="sr">Heads of the Union ministries on the chosen day</caption>
+        <thead><tr><th scope="col">Ministry</th><th scope="col">Minister</th><th scope="col">Party</th><th scope="col">In the post</th></tr></thead>
+        {[...new Set(rows.map((r) => r.group))].map((g) => <tbody><tr class="gr"><th colspan="4" scope="colgroup">{g}</th></tr>{rows.filter((r) => r.group === g).map(({ id, name, href, now }) => <tr data-m={id}><th scope="row"><a href={href}>{name}</a></th><td>{now ? <><a href={`/people/${now.person}/`}>{person(now.person).name}</a>{!GREAT.some(([x]) => x === id) && rankOf(now) && <small>{rankOf(now)}</small>}</> : 'No separate minister'}</td><td>{now?.party && <PartyTag id={now.party} />}</td><td class="nw">{now && `since ${fmtDate(now.start)}`}</td></tr>)}</tbody>)}
+      </table></div>
+      <p class="label">“No separate minister” means that the source names nobody for that day. The subject then belonged to another ministry, or the Prime Minister kept it. Lists run to {fmtDate(TODAY)}.</p>
+    </section>
+    <section class="two">
+      <div><h2>Most ministries headed</h2><p class="it">Different ministries among these {ministries.length} and home, finance, defence and external affairs. Subjects that a Prime Minister kept are not counted.</p><ol class="rk">{many.map((x) => <li><a href={`/people/${x.id}/`}>{person(x.id).name}</a> <b>{x.m.length}</b><small>{x.m.map((k) => names.get(k)!.toLowerCase()).join(', ')}</small></li>)}</ol></div>
+      <div><h2>Longest without a break</h2><p class="it">Years in one ministry in a single stretch.</p><ol class="rk">{long.map((h) => <li><a href={`/people/${h.person}/`}>{person(h.person).name}</a> <b>{(headDays(h) / 365.25).toFixed(1)}</b><small>{names.get(h.ministry)}, {yearOf(h.start)}–{h.end ? yearOf(h.end) : 'today'}</small></li>)}</ol></div>
+    </section>
+    <section class="prose">
+      <h2>What the lists cover</h2>
+      <p>They name the person in charge of each ministry: a cabinet minister, a Minister of State with independent charge, or the Prime Minister. Ministers of State who worked under a cabinet minister are not listed. Nor are small or short-lived ministries, such as supply or rehabilitation. The Home, Finance, Defence and External Affairs ministers have <a href="/parliament/officers/">tables of their own</a>.</p>
+      <p>Ministries are often split, merged and renamed. Each page follows one subject through these changes and says what the post was called. Dates come from the lists on Wikipedia. They were compared with its articles on each government, and corrected where the two showed a slip.</p>
+      <p><a href="/data/ministers.json">Download the data</a> (JSON).</p>
+    </section>
+    <Sources cites={['w:Union Council of Ministers', ...ministries.map((m) => m.cites[0])].filter((c, i, a) => a.indexOf(c) === i)} verified={VERIFIED} />
+  </div>
+</Base>
+<script>
+  type Row = [start: string, end: string | 0, person: string, party: string, note: string];
+  interface Data { to: string; people: Record<string, string>; parties: Record<string, [string, string]>; posts: Record<string, Row[]> }
+  const root = document.querySelector<HTMLElement>('[data-day]')!;
+  const input = root.querySelector<HTMLInputElement>('#mday')!, when = root.querySelector('[data-when]')!, status = root.querySelector('[data-status]')!;
+  const say = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const el = (tag: string, text = '', cls = '') => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+  let data: Data | undefined, stops: string[] = [];
+  const load = async () => {
+    if (data) return data;
+    const r = await fetch('/data/ministers.json'); if (!r.ok) throw new Error(String(r.status));
+    data = (await r.json()) as Data;
+    stops = [...new Set(Object.values(data.posts).flat().map((t) => t[0]))].filter((d) => d >= input.min).sort();
+    return data;
+  };
+  async function show(day: string) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(day) || day < input.min || day > input.max) return;
+    let D: Data; try { D = await load(); } catch { status.textContent = 'The lists could not be loaded.'; status.className = ''; return; }
+    let n = 0;
+    for (const tr of root.querySelectorAll<HTMLElement>('tr[data-m]')) {
+      const on = D.posts[tr.dataset.m!].filter((t) => t[0] <= day && (!t[1] || t[1] > day)), [, who, party, time] = tr.children;
+      if (on.length) n++;
+      who.replaceChildren(); party.replaceChildren(); time.replaceChildren();
+      if (!on.length) who.textContent = 'No separate minister';
+      for (const [a, b, id, p, note] of on) {
+        const link = el('a', D.people[id]) as HTMLAnchorElement; link.href = `/people/${id}/`;
+        const w = el('div'); w.append(link); if (note) w.append(el('small', note)); who.append(w);
+        if (p) { const s = el('div'), i = el('i', '', 'swatch'); i.style.setProperty('--c', D.parties[p][1]); s.append(i, D.parties[p][0]); party.append(s); }
+        time.append(el('div', b ? `${say(a)} to ${say(b)}` : `since ${say(a)}`));
+      }
+    }
+    input.value = day; when.textContent = say(day); status.textContent = `${n} posts filled on ${say(day)}`;
+    history.replaceState(null, '', day === D.to ? location.pathname : `${location.pathname}?date=${day}`);
+  }
+  root.querySelector<HTMLElement>('[data-bar]')!.hidden = false;
+  input.addEventListener('change', () => show(input.value));
+  root.addEventListener('click', async (e) => {
+    const b = (e.target as HTMLElement).closest('button'); if (!b) return;
+    if (b.dataset.d) return show(b.dataset.d);
+    try { await load(); } catch { return show(input.value); }
+    const next = b.dataset.step === '1' ? stops.find((d) => d > input.value) : stops.filter((d) => d < input.value).at(-1);
+    if (next) show(next);
+  });
+  const asked = new URLSearchParams(location.search).get('date');
+  if (asked) show(asked);
+</script>
+<style>
+  .first { padding-top: 2.4rem; } h2 { font-size: 2rem; } .bar { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem 1.6rem; margin: 1.1rem 0 1.4rem; } .bar[hidden] { display: none; } .bar label { font-family: var(--cond); font-weight: 600; } .bar input { display: block; font: inherit; padding: .4rem .6rem; border: 1px solid var(--rule-strong); background: var(--paper, #fff); color: var(--ink); }
+  .q { display: flex; flex-wrap: wrap; gap: .4rem; } .q button { font: inherit; font-family: var(--cond); font-weight: 600; padding: .42rem .8rem; border: 1px solid var(--rule-strong); background: none; color: var(--ink); cursor: pointer; } .q button:hover { background: var(--parchment); }
+  .gr th { padding-top: 1.5rem; font-family: var(--cond); font-size: 1.05rem; color: var(--gold-text); } .nw { white-space: nowrap; } td :global(small) { display: block; color: var(--ink-2); } td :global(div + div) { margin-top: .35rem; } .first > .label { max-width: 46rem; margin-top: 1rem; }
+  .two { padding-top: var(--sec); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.6rem 4rem; } .it { margin: .5rem 0 1rem; max-width: 34rem; } .rk { list-style: none; padding: 0; margin: 0; border-top: 1.5px solid var(--rule-strong); } .rk li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; padding: .6rem 0; border-bottom: 1px solid var(--rule); } .rk b { font-family: var(--cond); font-size: 1.2rem; color: var(--maroon); } .rk small { grid-column: 1 / -1; color: var(--ink-2); line-height: 1.4; } .prose { margin-top: var(--sec); }
+  @media (max-width: 60rem) { .two { grid-template-columns: minmax(0, 1fr); } }
+</style>

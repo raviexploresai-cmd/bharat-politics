@@ -102,6 +102,7 @@ Tab-separated files with a header line. Lists inside a cell are separated by sem
 | File | One record |
 |---|---|
 | `tenures.json` | `office`, `person`, `start`; and where they apply `unit`, `end`, `party` (list), `acting`, `con` (constituency), `by` (appointed by), `exit`, `note`, `shift` (change of party in mid-term), `cites` |
+| `ministers.json` | `ministries`: `id`, `name`, `post`, `group`, `note`, `cites`, `names` (what the post was called, with the first day). `terms`: `ministry`, `person`, `start`, `end`, `party`, `part` (food or civil supplies, when they were two ministries), `rank` (`cabinet`, `independent`, `state`, `below-cabinet`, `state-then-cabinet`), `cites`. Made by `build_ministers.py` from `data/curated/ministries.tsv` and `minister_overrides.py` |
 | `people.json` | `id`, `name`; `born`, `died`, places, education, `desc`, `article`, `partyText`, `img` |
 | `parties.json` | By id: `abbr`, `name`, `color`, `founded`, `ended`, `family`, `note`, `cites`. `auto` marks small parties known only by a code in the reports |
 | `units.json` | As in `units.tsv`, with sources |

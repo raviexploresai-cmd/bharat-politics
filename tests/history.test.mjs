@@ -31,6 +31,13 @@ test('Chief Ministers on given days', () => {
     assert.deepEqual(holder('chief-minister', day, unit), [who], `${unit} ${day}`);
 });
 
+test('heads of Union ministries on given days', () => {
+  const heads = json('src/data/ministers.json').terms;
+  for (const [m, day, who] of [['railways', '1956-11-23', 'lal-bahadur-shastri'], ['law', '1950-01-26', 'b-r-ambedkar'], ['agriculture', '1965-06-01', 'chidambaram-subramaniam'], ['railways', '1974-05-08', 'lalit-narayan-mishra'], ['information', '1975-07-01', 'vidya-charan-shukla'], ['commerce', '1991-07-24', 'p-chidambaram'],
+    ['communications', '2008-01-10', 'a-raja'], ['railways', '2010-01-01', 'mamata-banerjee'], ['education', '2026-06-01', 'dharmendra-pradhan'], ['education', '2026-08-01', 'pralhad-joshi'], ['youth-sports', '2013-01-01', 'bhanwar-jitendra-singh'], ['rural-development', '2015-01-01', 'chaudhary-birender-singh']])
+    assert.deepEqual(heads.filter((h) => h.ministry === m && h.start <= day && (h.end ?? '9999') > day).map((h) => h.person), [who], `${m} ${day}`);
+});
+
 test('people of a similar name are kept apart', () => {
   for (const [unit, day, who] of [['kerala', '2016-01-01', 'p-sathasivam'], ['kerala', '1998-01-01', 'sukhdev-singh-kang'], ['odisha', '1953-01-01', 'fazl-ali'], ['rajasthan', '2000-01-01', 'anshuman-singh'], ['himachal-pradesh', '2005-01-01', 'vishnu-sadashiv-kokje'], ['jharkhand', '2003-01-01', 'rama-jois'], ['andhra-pradesh', '2024-01-01', 'syed-abdul-nazeer'], ['delhi', '1991-06-01', 'markandey-singh']])
     assert.deepEqual(holder('governor', day, unit), [who], `Governor of ${unit}, ${day}`);

@@ -10,9 +10,9 @@ What to write, collect or check next, most useful first. Each item says what is 
 
 ## 2. People
 
-* **Biographies.** 1,258 are written, among them all 417 Chief Ministers, every Chief Justice of India, Chief Election Commissioner and Attorney General, every presiding officer of both Houses, and everybody who is here for another reason than an office: leaders of parties and movements, makers of the Constitution, scientists and officials. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write: the other 79 Governors and administrators, and then other Union ministers. The copy of Wikipedia that the site was written from has no article on them, so each needs a search for a newspaper report, a book or an official record. Most were civil servants who ran a small Union Territory, or judges who acted for a few weeks.
-* **Portraits.** 806 of 1,337 people have a freely licensed photograph.
-* Comptrollers and Auditors General, Union ministers outside the four main ministries, and State ministers.
+* **Biographies.** 1,258 are written, among them all 417 Chief Ministers, every Chief Justice of India, Chief Election Commissioner and Attorney General, every presiding officer of both Houses, and everybody who is here for another reason than an office: leaders of parties and movements, makers of the Constitution, scientists and officials. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write: 79 Governors and administrators, on whom the copy of Wikipedia used here has no article, and 202 Union ministers. For the Governors each needs a search for a newspaper report, a book or an official record. Most were civil servants who ran a small Union Territory, or judges who acted for a few weeks.
+* **Portraits.** 806 of 1,539 people have a freely licensed photograph.
+* Comptrollers and Auditors General, Ministers of State at the Union who served under a cabinet minister, small ministries, and State ministers.
 * Rajpramukhs and Chief Commissioners of the units that ended by 1956.
 * Governors of the Central Provinces, later Madhya Pradesh, before 1 November 1956: exact dates for Mangaldas Pakvasa and Pattabhi Sitaramayya, which the sources used do not give.
 * The lives of living people change. Reread the biographies of about 90 party leaders of today together with the contemporary pages.

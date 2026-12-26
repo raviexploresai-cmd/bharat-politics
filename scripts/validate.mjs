@@ -28,6 +28,7 @@ const D = 'src/data/';
 const [amendments, coalitions, events, governments, headElections, images, lineage, people, rules, sources, economy, tenures, units, general, assembly, aeDates, meta] =
   ['amendments', 'coalitions', 'events', 'governments', 'head-of-state-elections', 'images', 'party-lineage', 'people', 'presidents-rule', 'sources', 'state-economy', 'tenures', 'units', 'elections/general', 'elections/assembly', 'elections/assembly-dates', 'meta'].map((f) => json(`${D}${f}.json`));
 const partyMap = json(`${D}parties.json`);
+const ministers = json(`${D}ministers.json`), heads = ministers.terms;
 const curated = Object.values(partyMap).filter((p) => !p.auto);
 const personIds = new Set(people.map((p) => p.id)), unitIds = new Set(units.map((u) => u.id)), sourceIds = new Set(sources.map((s) => s.id));
 const TODAY = meta.dataTo;
@@ -61,6 +62,8 @@ const SHAPES = [
   ['sources', sources, z.object({ id: z.string(), kind: z.enum(['analysis', 'book', 'data', 'document', 'eci', 'encyclopedia', 'judgment', 'law', 'law-report', 'magazine', 'news', 'official', 'paper', 'report']), title: z.string().min(3), publisher: z.string(), url: z.string(), accessed: fullDay })],
   ['images', images, z.object({ id: z.string(), src: z.string(), subject: z.string().min(2), kind: z.enum(['portrait', 'archive']), file: z.string().min(3), page: z.string().url(), licence: z.string().min(2) })],
   ['general elections', general, election], ['assembly elections', assembly.filter((a) => !a.extra), election.extend({ ...state, electors: z.number().int().positive().nullable() })], ['assembly elections (totals)', assembly.filter((a) => a.extra), totals.extend(state)],
+  ['ministries', ministers.ministries, z.object({ id: z.string(), name: z.string().min(3), post: z.string().startsWith('Minister of '), group: z.string().min(3), note: z.string().min(20), cites: z.array(z.string()).min(1) })],
+  ['heads of ministries', heads, z.object({ ministry: z.string(), person: z.string(), start: fullDay, end: fullDay.optional(), party: z.string().optional(), part: z.string().optional(), rank: z.enum(['cabinet', 'independent', 'state', 'below-cabinet', 'state-then-cabinet']), cites: z.array(z.string()).optional() })],
   ['governments', governments, z.object({ id: z.string(), name: z.string(), start: fullDay, end: z.union([fullDay, z.literal('')]), outcome: z.string().min(10), cites: z.array(z.string()).min(1) })],
 ];
 for (const [name, list, shape] of SHAPES) list.forEach((r, i) => { const v = shape.safeParse(r); ok(v.success, `${name} ${r.id ?? r.no ?? r.year ?? i}: ${v.success ? '' : v.error.issues.map((e) => `${e.path.join('.')} ${e.message}`).join('; ')}`); });
@@ -71,6 +74,7 @@ const real = (s) => { const [y, m = 1, d = 1] = s.split('-').map(Number); const 
 const pad = (s, end) => (s.length === 10 ? s : s.length === 7 ? `${s}-${end ? '31' : '01'}` : `${s}-${end ? '12-31' : '01-01'}`);
 const dated = (what, s, { from = '1946-01-01', to = TODAY } = {}) => { if (s == null) return; ok(real(s), `${what}: ${s} is not a date`); ok(pad(s, true) >= from && pad(s) <= to, `${what}: ${s} is outside ${from} to ${to}`); };
 for (const t of tenures) { const w = `${t.office} ${t.unit ?? ''} ${t.person}`; dated(w, t.start); dated(w, t.end); if (t.end) ok(pad(t.start) <= pad(t.end, true), `${w}: ends ${t.end} before it starts ${t.start}`); }
+for (const h of heads) { const w = `ministry ${h.ministry} ${h.person}`; dated(w, h.start); dated(w, h.end); if (h.end) ok(h.start < h.end, `${w}: ends ${h.end} before it starts ${h.start}`); }
 for (const e of events) dated(`event ${e.id}`, e.date);
 for (const a of amendments) { dated(`amendment ${a.no}`, a.date); const later = Number(a.date.slice(0, 4)) - a.year; ok(later >= -7 && later <= 8, `amendment ${a.no}: year ${a.year}, date ${a.date}`); if (later < 0 || later > 1) note(`amendment ${a.no} was passed in ${a.year} and took effect ${later < 0 ? 'backwards, from' : 'on'} ${a.date}`); }
 amendments.forEach((a, i) => ok(a.no === i + 1, `amendment ${a.no} is out of order`));
@@ -79,6 +83,7 @@ for (const r of rules) { dated(r.id, r.start); dated(r.id, r.end); ok(r.start < 
 for (const p of people) { if (p.born) dated(`${p.id} born`, p.born, { from: '1820-01-01' }); if (p.died) { dated(`${p.id} died`, p.died, { from: '1900-01-01' }); if (p.born) { const age = Number(p.died.slice(0, 4)) - Number(p.born.slice(0, 4)); ok(age >= 18 && age <= 112, `${p.id}: lived ${age} years`); } } }
 const personOf = new Map(people.map((p) => [p.id, p]));
 for (const t of tenures) { const p = personOf.get(t.person); if (!p) continue; if (p.born?.length >= 4) ok(Number(t.start.slice(0, 4)) - Number(p.born.slice(0, 4)) >= 24, `${t.office} ${t.unit ?? ''} ${t.person}: took office at under 24`); if (p.died) ok(pad(t.start) <= pad(p.died, true) && (!t.end || pad(t.end) <= `${Number(p.died.slice(0, 4)) + (p.died.length < 10 ? 1 : 0)}${pad(p.died, true).slice(4)}` || span(pad(p.died), pad(t.end)) <= 3), `${t.office} ${t.unit ?? ''} ${t.person}: in office to ${t.end} but died ${p.died}`); }
+for (const h of heads) { const p = personOf.get(h.person); if (!p) continue; if (p.born?.length >= 4) ok(Number(h.start.slice(0, 4)) - Number(p.born.slice(0, 4)) >= 25, `ministry ${h.ministry} ${h.person}: took office at under 25`); if (p.died) ok(h.end && h.end <= `${Number(p.died.slice(0, 4))}-12-31` && (p.died.length < 10 || span(p.died, h.end) <= 45), `ministry ${h.ministry} ${h.person}: in office until ${h.end}, died ${p.died}`); }
 for (const u of units) { dated(`unit ${u.id}`, u.formed); if (u.ended) { dated(`unit ${u.id}`, u.ended); ok(u.formed < u.ended, `unit ${u.id}: ended before it was formed`); } }
 for (const [k, [d]] of Object.entries(aeDates)) { dated(`polling ${k}`, d); ok(Math.abs(Number(d.slice(0, 4)) - Number(k.match(/-(\d{4})(-\d\d)?$/)[1])) <= 1, `polling day ${d} does not fit ${k}`); }
 // A ministry takes office some days after the last vote. A polling day equal to the oath, or later than it, is a slip in the source.
@@ -91,7 +96,7 @@ const used = new Map(); const use = (id, where) => { if (!used.has(id)) used.set
 // "w:Article title" names the Wikipedia article; build_sources.py gives it an id. Both forms must be in the register.
 const titles = new Map(sources.filter((s) => s.kind === 'encyclopedia').map((s) => [s.title.toLowerCase(), s.id]));
 const resolves = (c) => (c.startsWith('w:') ? titles.has(c.slice(2).toLowerCase()) : sourceIds.has(c));
-for (const [name, list] of [['tenure', tenures], ['event', events], ['unit', units], ['government', governments]]) for (const r of list) for (const c of r.cites ?? []) { use(c, `${name} ${r.id ?? r.person}`); ok(resolves(c), `${name} ${r.id ?? r.person}: unknown source "${c}"`); }
+for (const [name, list] of [['tenure', tenures], ['ministry', heads], ['ministry', ministers.ministries], ['event', events], ['unit', units], ['government', governments]]) for (const r of list) for (const c of r.cites ?? []) { use(c, `${name} ${r.id ?? r.person}`); ok(resolves(c), `${name} ${r.id ?? r.person}: unknown source "${c}"`); }
 for (const c of economy.cites) ok(resolves(c), `state income: unknown source "${c}"`);
 for (const s of sources) { ok(/^https?:\/\/\S+$/.test(s.url) || s.kind === 'book', `${s.id}: no web address`); ok(!/[?&](utm_|fbclid|gclid)/.test(s.url), `${s.id}: tracking code in the address`); ok(s.accessed <= '2099' && real(s.accessed), `${s.id}: read on ${s.accessed}`); if (s.date) ok(/^\d{4}/.test(s.date) && s.date.slice(0, 10) <= s.accessed, `${s.id}: dated ${s.date}, read ${s.accessed}`); }
 for (const a of articles) {
@@ -104,6 +109,7 @@ for (const a of articles) {
 begin('Links between records');
 const FAMILY = new Set([...readFileSync(join(ROOT, 'src/lib/party.ts'), 'utf8').match(/export const FAMILY[^{]*\{([\s\S]*?)\n\};/)[1].matchAll(/(\w+): ['"‘]/g)].map((m) => m[1]));
 for (const t of tenures) { ok(personIds.has(t.person), `${t.office}: unknown person ${t.person}`); if (t.unit) ok(unitIds.has(t.unit), `${t.office} ${t.person}: unknown unit ${t.unit}`); for (const p of t.party ?? []) ok(partyMap[p], `${t.office} ${t.person}: unknown party ${p}`); }
+for (const h of heads) { ok(personIds.has(h.person), `ministry ${h.ministry}: unknown person ${h.person}`); ok(!h.party || partyMap[h.party], `ministry ${h.ministry} ${h.person}: unknown party ${h.party}`); ok(ministers.ministries.some((m) => m.id === h.ministry), `unknown ministry ${h.ministry}`); }
 for (const e of events) for (const u of e.units ?? []) ok(unitIds.has(u), `event ${e.id}: unknown unit ${u}`);
 for (const r of rules) ok(unitIds.has(r.unit), `${r.id}: unknown unit`);
 for (const p of curated) ok(FAMILY.has(p.family), `party ${p.id}: unknown family ${p.family}`);
@@ -125,6 +131,7 @@ begin('Duplicates');
 const unique = (name, list, key) => { const seen = new Map(); for (const r of list) { const k = key(r); ok(!seen.has(k), `${name}: "${k}" appears twice`); seen.set(k, r); } };
 unique('people', people, (p) => p.id); unique('events', events, (e) => e.id); unique('events', events, (e) => `${e.date} ${e.title.toLowerCase()}`); unique('sources', sources, (s) => s.id); unique('images', images, (i) => i.id); unique('images', images, (i) => i.src);
 unique('parties', curated, (p) => p.name.toLowerCase()); unique('assembly elections', assembly, (a) => `${a.u} ${a.key ?? a.year} ${a.label ?? ''}`); unique('general elections', general, (g) => g.year); unique('amendments', amendments, (a) => a.no); unique('central rule', rules, (r) => r.id);
+unique('ministries', ministers.ministries, (m) => m.id); unique('heads of ministries', heads, (h) => `${h.ministry} ${h.person} ${h.start}`);
 unique('terms', tenures, (t) => `${t.office} ${t.unit ?? ''} ${t.person} ${t.start}`);
 { const seen = new Map(); for (const p of people) { if (!p.article) continue; ok(!seen.has(p.article), `people: ${p.id} and ${seen.get(p.article)} share the article "${p.article}"`); seen.set(p.article, p.id); } }
 { const seen = new Map(); for (const s of sources) { const u = s.url.replace(/\/$/, ''); if (s.url && seen.has(u)) note(`${s.id} and ${seen.get(u)} have the same address`); else seen.set(u, s.id); } }
@@ -180,6 +187,11 @@ for (const [post, list] of byPost) {
     const over = span(pad(next.start), pad(t.end)); const exact = t.end.length === 10 && next.start.length === 10;
     if (exact && over > 1) (over <= 45 || t.acting || next.acting ? note : (m) => ok(false, m))(`${post}: ${t.person} (to ${t.end}) overlaps ${next.person} (from ${next.start}) by ${over} days`);
   });
+}
+// One head at a time, except where a ministry was divided into two (part) and for Raj Bahadur, who ran shipping beside a transport minister from 1962 to 1963.
+for (const [post, list] of Map.groupBy(heads, (h) => `${h.ministry} ${h.part ?? ''}`.trim())) {
+  const L = list.slice().sort((a, b) => (a.start < b.start ? -1 : 1));
+  L.forEach((h, i) => { const next = L[i + 1]; if (!next) return; ok(h.end, `ministry ${post}: ${h.person} has no end date but ${next.person} follows`); if (post === 'transport' && next.person === 'raj-bahadur' && next.start === '1962-04-10') return; const over = span(next.start, h.end); ok(over <= 1, `ministry ${post}: ${h.person} (to ${h.end}) overlaps ${next.person} (from ${next.start}) by ${over} days`); });
 }
 const cms = Map.groupBy(tenures.filter((t) => t.office === 'chief-minister'), (t) => t.unit);
 for (const r of rules) for (const t of cms.get(r.unit) ?? []) { const a = pad(t.start) > r.start ? pad(t.start) : r.start, b = pad(t.end ?? TODAY, true) < r.end ? pad(t.end ?? TODAY, true) : r.end; const d = span(a, b); if (d > 1) ok(false, `${r.unit}: ${t.person} (${t.start} to ${t.end}) overlaps central rule (${r.start} to ${r.end}) by ${d} days`); else n++; }

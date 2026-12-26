@@ -7,6 +7,7 @@ import { assembly, current, general, people, parties, rulesIn, terms, unit } fro
 import { aeKey } from '@/lib/ae';
 import { seatsUrl, seatUnits } from '@/lib/seats';
 import { incomeUnits } from '@/lib/coverage';
+import { heads, ministries } from '@/lib/ministers';
 import { num, yearOf } from '@/lib/format';
 
 const read = (f: string) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : undefined);
@@ -19,7 +20,8 @@ const rows = current.map((u) => {
 const sum = (k: 'ae' | 'seats' | 'maps' | 'cm' | 'pr') => rows.reduce((a, r) => a + r[k], 0);
 const c = async (x: string) => (await getCollection(x as 'history')).length;
 const [hist, pol, mov, cases, amend, contemp, docs] = await Promise.all([c('history'), c('policies'), c('movements'), c('cases'), 107, c('contemporary'), c('documents')]);
-const bios = await c('people');
+const written = new Set((await getCollection('people')).map((e) => e.id)), bios = written.size;
+const headed = new Set(heads.map((h) => h.person)), rest = people.filter((p) => !written.has(p.id));
 const undated = assembly.filter((a) => !(aeDates as Record<string, unknown>)[`${a.u}-${aeKey(a)}`]).length;
 const main = parties.filter((p) => !p.auto && !['ind', 'oth'].includes(p.id)).length;
 const withArt = await c('parties');
@@ -31,7 +33,8 @@ const withArt = await c('parties');
     <li><strong>Assembly elections:</strong> {assembly.length}, of which {sum('seats') + assembly.filter((a) => unit(a.u).kind === 'former').filter((a) => read(`public/data/ae/${a.u}-${aeKey(a)}.json`)?.acs?.length).length} have results for every seat.</li>
     <li><strong>Heads of government:</strong> every Prime Minister and every Chief Minister since 1947, with dates, party and how each term ended.</li>
     <li><strong>National history:</strong> {hist} articles. <strong>Policies:</strong> {pol}. <strong>Movements:</strong> {mov}. <strong>Judgments:</strong> {cases}. <strong>Constitutional amendments:</strong> all {amend}. <strong>Developments since 2024:</strong> {contemp}. <strong>Documents:</strong> {docs}.</li>
-    <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {num(bios)} have a written biography, and the other {num(people.length - bios)}, all of them Governors or administrators, are records only.</li>
+    <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {num(bios)} have a written biography, and the other {num(people.length - bios)} are records only: {num(rest.filter((p) => !headed.has(p.id)).length)} Governors and administrators{rest.some((p) => headed.has(p.id)) && <>, and {num(rest.filter((p) => headed.has(p.id)).length)} Union ministers</>}.</li>
+    <li><strong>Union ministers:</strong> everyone who has headed one of {ministries.length + 4} major ministries since 1947. Ministers of State who served under a cabinet minister, and small ministries, are not recorded.</li>
     <li><strong>Parties:</strong> {main} have a page with their record, colour and line of descent. {withArt} have a written profile, and the others a short note with its sources.</li>
   </ul>
 

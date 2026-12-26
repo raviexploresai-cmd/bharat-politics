@@ -1,0 +1,46 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHead from '@/components/ui/PageHead.astro';
+import PartyTag from '@/components/ui/PartyTag.astro';
+import Ribbon from '@/components/charts/Ribbon.astro';
+import Sources from '@/components/ui/Sources.astro';
+import { person, party, VERIFIED, TODAY } from '@/lib/data';
+import { fmtDate, duration, yearOf } from '@/lib/format';
+import { ministries, headsOf, headNow, ministryUrl, plural, pmsDuring, rankOf, headDays, headColor, surname, type Ministry } from '@/lib/ministers';
+export const getStaticPaths = () => ministries.map((m) => ({ params: { id: m.id }, props: { m } }));
+const { m } = Astro.props as { m: Ministry };
+const H = headsOf(m.id), now = headNow(m.id);
+const total = new Map<string, number>();
+for (const h of H) total.set(h.person, (total.get(h.person) ?? 0) + headDays(h));
+const [top, most] = [...total].sort((a, b) => b[1] - a[1])[0];
+const from = yearOf(H[0].start);
+const divided = H.some((h) => h.part), ranked = H.some((h) => rankOf(h));
+const near = ministries.filter((x) => x.group === m.group && x.id !== m.id);
+const cites = [...m.cites, ...H.flatMap((h) => h.cites ?? [])].filter((c, i, a) => a.indexOf(c) === i);
+// A post keeps one title until the next; a title is listed once with every year it began.
+const names = m.names.filter(([, t], i) => i === 0 || m.names[i - 1][1] !== t);
+const title = `${plural(m)} since ${from < 1948 ? 1947 : from}`;
+const label = m.name.toLowerCase();
+---
+<Base title={title} description={`Everyone who has headed the Union ministry for ${label} since ${from}, with dates and parties. ${total.size} people have held the post.`} kind="Parliament" aliases={[m.post, `${m.name} minister`, `${m.name} ministry`]} weight={2}>
+  <PageHead title={plural(m)} lead={m.note} crumbs={[{ title: 'Parliament', href: '/parliament/' }, { title: 'Union ministers', href: '/parliament/ministers/' }, { title: m.name }]} />
+  <div class="wrap">
+    <p class="fig">{now ? <><a href={`/people/${now.person}/`}>{person(now.person).name}</a> has held the post since {fmtDate(now.start)}.</> : 'Nobody holds this post today.'} {total.size} people have headed the ministry in this list{total.size > 3 && <>, <a href={`/people/${top}/`}>{person(top).name}</a> for longest: {duration(new Date(Date.parse(TODAY) - most * 864e5).toISOString().slice(0, 10), TODAY)}{H.filter((h) => h.person === top).length > 1 && ' in all'}</>}.</p>
+    <Ribbon height="2.4rem" min={5} rows={[{ bars: H.map((h) => ({ start: h.start, end: h.end, color: headColor(h), title: `${person(h.person).name}${h.party ? `, ${party(h.party).abbr || party(h.party).name}` : ''}`, text: surname(h.person), href: `/people/${h.person}/` })) }]} />
+    <section class="s" id="list">
+      <h2>The list</h2>
+      <div class="tbl-scroll"><table class="data"><caption class="sr">{title}</caption>
+        <thead><tr><th scope="col">Name</th><th scope="col">Party</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Length</th><th scope="col">Prime Minister of the time</th></tr></thead>
+        <tbody>{H.map((h) => <tr><th scope="row"><a href={`/people/${h.person}/`}>{person(h.person).name}</a>{(h.part || rankOf(h)) && <small>{[h.part, rankOf(h)].filter(Boolean).join('. ')}</small>}</th><td>{h.party && <PartyTag id={h.party} />}</td><td class="nw">{fmtDate(h.start)}</td><td class="nw">{h.end ? fmtDate(h.end) : 'in office'}</td><td class="nw">{duration(h.start, h.end ?? TODAY)}</td><td>{rankOf(h) === 'Prime Minister' ? 'held the post in person' : pmsDuring(h).map((p) => person(p.person).name).join(', ')}</td></tr>)}</tbody>
+      </table></div>
+      <p class="label">Between some terms there are gaps. They are days on which the source names no minister, or years in which the subject belonged to another ministry.{divided && ' Where food and civil supplies had separate ministers, the line under the name says which.'}{ranked && ' A Minister of State with independent charge runs a ministry without a cabinet minister above.'}</p>
+    </section>
+    {names.length > 1 && <section class="s"><h2>What the post was called</h2><ol class="nm">{names.map(([d, t]) => <li><span class="label">from {yearOf(d)}</span> {t}</li>)}</ol></section>}
+    <nav class="s" aria-label="Other ministries"><h2>{m.group}: other ministries</h2><p class="ot">{near.map((x) => <a href={ministryUrl(x.id)}>{x.name}</a>)}<a href="/parliament/ministers/">All ministries</a></p></nav>
+    <Sources cites={cites} verified={VERIFIED} />
+  </div>
+</Base>
+<style>
+  .fig { max-width: 46rem; margin: 2rem 0 1.6rem; font-size: 1.15rem; line-height: 1.55; } .s { padding-top: 2.6rem; } h2 { font-size: 1.7rem; margin-bottom: .8rem; } .nw { white-space: nowrap; } th small { display: block; font-weight: 400; color: var(--ink-2); } .s > .label { max-width: 46rem; margin-top: .9rem; }
+  .nm { list-style: none; padding: 0; margin: 0; max-width: 46rem; } .nm li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; padding: .4rem 0; border-top: 1px solid var(--rule); } .ot { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: 0; }
+</style>
