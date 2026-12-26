@@ -4,7 +4,7 @@ summary: "Diplomat who was Atal Bihari Vajpayee's principal secretary and India'
 known: [First National Security Adviser, Principal Secretary to Vajpayee]
 aliases: [Brajesh Chandra Mishra]
 related: [history/vajpayee-era, history/pokhran-1998, people/atal-bihari-vajpayee, history/indo-us-nuclear-deal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Brajesh Mishra, born in September 1928, was a son of [Dwarka Prasad Mishra](/people/dwarka-prasad-mishra/), Chief Minister of Madhya Pradesh. He joined the foreign service in 1951. As India's representative at the United Nations he had to defend his government's view of the Soviet invasion of Afghanistan. He did not agree with it, and that was one reason why he resigned [@w:Brajesh Mishra].

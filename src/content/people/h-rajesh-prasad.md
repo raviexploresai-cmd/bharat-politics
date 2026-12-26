@@ -3,7 +3,7 @@ title: "H. Rajesh Prasad"
 summary: "Civil servant who was Administrator of Lakshadweep from 2012 to 2015 and became Chief Secretary of Chandigarh in 2025."
 known: [Administrator of Lakshadweep from 2012 to 2015, Chief Secretary of Chandigarh]
 related: [states/lakshadweep, states/chandigarh, states/jammu-and-kashmir, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 H. Rajesh Prasad was born in [Karnataka](/states/karnataka/) on 1 June 1967 and joined the Indian Administrative Service in 1995, in the cadre for the Union Territories and three small States. He was collector of the South Delhi district and worked in Arunachal Pradesh [@im-prasad-2025].

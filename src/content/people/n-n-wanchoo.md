@@ -4,7 +4,7 @@ summary: "Civil servant whose committee advised on industry in backward areas, a
 known: [Committee on industry in backward areas, Governor of Kerala]
 aliases: [Niranjan Nath Wanchoo]
 related: [states/kerala, states/madhya-pradesh, people/c-achutha-menon, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Wanchoo was born at Satna, now in [Madhya Pradesh](/states/madhya-pradesh/), on 1 May 1910. He studied in Lahore and Cambridge and joined the Indian Civil Service in 1934. For the Planning Commission he led a committee on industry in backward areas. It advised the government to spend the money in a few chosen places, and not to spread it thinly over all [@w:N. N. Wanchoo].

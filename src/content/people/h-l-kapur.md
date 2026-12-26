@@ -4,7 +4,7 @@ summary: "Air Force officer and sports administrator who was Lieutenant Governor
 known: [Lieutenant Governor of Delhi 1985-88, President of the Handball Federation]
 aliases: [Harkrishan Lal Kapur]
 related: [states/delhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Harkrishan Lal Kapur was born at Rohtak on 10 December 1923. He was commissioned in the Royal Indian Air Force in January 1943 and rose to the rank of Air Vice Marshal. He headed the sports board of the services and, from 1976 to 1985, the Handball Federation of India [@w:H. L. Kapur].

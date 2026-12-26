@@ -4,7 +4,7 @@ summary: "Chief Justice from 1959 to 1964, who wrote the judgment that kept the 
 known: [Kedar Nath Singh judgment, Chief Justice of India 1959–64]
 aliases: [B. P. Sinha]
 related: [cases/kedar-nath-singh, people/p-b-gajendragadkar, constitution/fundamental-rights]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sinha was born in 1899 in Shahabad, now Bhojpur in Bihar. He taught law in Patna, became a judge of the Patna High Court in 1943 and Chief Justice of the Nagpur High Court in 1951. He joined the Supreme Court in December 1954 and led it from 1 October 1959 to 31 January 1964 [@w:Bhuvaneshwar Prasad Sinha].

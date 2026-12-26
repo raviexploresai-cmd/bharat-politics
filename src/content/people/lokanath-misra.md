@@ -3,7 +3,7 @@ title: "Lokanath Misra"
 summary: "Member of the Rajya Sabha for the Swatantra Party who was Governor of Assam from 1991 to 1997."
 known: [Member of the Rajya Sabha 1960-78, Governor of Assam 1991-97]
 related: [states/assam, states/nagaland, parties/swatantra, states/odisha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lokanath Misra was born at Banapur in the Khordha district of [Odisha](/states/odisha/). He began in the Congress, moved to the [Swatantra Party](/parties/swatantra/) and later joined the Janata Party. He sat in the Rajya Sabha from 1960 to 1978 [@w:Lokanath Misra].

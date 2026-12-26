@@ -3,7 +3,7 @@ title: "R. V. S. Peri Sastri"
 summary: "A drafter of laws who was Chief Election Commissioner during the election of 1989 and who held out against the government of the day."
 known: [General election of 1989, Drafting of laws, Proposals for electoral reform]
 related: [history/rajiv-gandhi-years, people/rajiv-gandhi, people/v-p-singh, people/t-n-seshan, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Peri Sastri was born in 1929 at Bhimilipatnam in what is now Andhra Pradesh. He taught English and law, joined the Law Commission in 1956–57 and rose to be the government's chief draftsman of laws. He became Chief Election Commissioner on 1 January 1986 [@w:R. V. S. Peri Sastri].

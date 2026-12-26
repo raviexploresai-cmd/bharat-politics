@@ -4,7 +4,7 @@ summary: "Statistician whose model shaped the Second Five-Year Plan and its turn
 known: [Second Five-Year Plan, Indian Statistical Institute, Large sample surveys]
 aliases: [Prasanta Chandra Mahalanobis]
 related: [policies/five-year-plans, history/planning-commission, history/nehru-era, ideologies/nehruvianism]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prasanta Chandra Mahalanobis was born in Calcutta in June 1893 and studied physics at Cambridge. He founded the Indian Statistical Institute, which was registered in 1932, and worked out ways to survey a large country by samples [@w:Prasanta Chandra Mahalanobis].

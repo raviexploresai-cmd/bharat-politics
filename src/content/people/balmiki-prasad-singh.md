@@ -4,7 +4,7 @@ summary: "Home Secretary, World Bank director and writer who was Governor of Sik
 known: [Home Secretary from 1997 to 1999, Executive director at the World Bank, Governor of Sikkim]
 aliases: [B. P. Singh]
 related: [states/sikkim, states/assam]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Balmiki Prasad Singh was born on 1 January 1942 and joined the Indian Administrative Service, working for many years in [Assam](/states/assam/). He was Culture Secretary from 1995 and Home Secretary from 1997 to 1999. From 1999 to 2002 he was an executive director of the World Bank, representing India, Bangladesh, Bhutan and Sri Lanka [@w:Balmiki Prasad Singh].

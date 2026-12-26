@@ -4,7 +4,7 @@ summary: "Physicist who founded India's space programme and, from 1966, also led
 known: [Space programme, Physical Research Laboratory]
 aliases: []
 related: [policies/space-programme, policies/nuclear-energy, people/homi-j-bhabha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vikram Sarabhai was born into a family of mill owners in Ahmedabad in August 1919 and studied at Cambridge. In November 1947 he founded the Physical Research Laboratory in Ahmedabad, where Indian space science began [@w:Vikram Sarabhai].

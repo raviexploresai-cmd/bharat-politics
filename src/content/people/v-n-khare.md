@@ -4,7 +4,7 @@ summary: "The Chief Justice whose Court ordered the Best Bakery case to be tried
 known: [Best Bakery retrial, Right to fly the national flag]
 aliases: [Vishweshwar Nath Khare]
 related: [history/gujarat-2002, people/indira-gandhi, cases/indira-nehru-gandhi-v-raj-narain, people/narendra-modi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khare was born in Allahabad in 1939 and played first-class cricket for Uttar Pradesh. In 1975 he and his uncle S. C. Khare were lawyers for [Indira Gandhi](/people/indira-gandhi/) in the case about her election. He became a judge of the Allahabad High Court in 1983 and of the Supreme Court in March 1997 [@w:V. N. Khare].

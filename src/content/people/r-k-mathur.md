@@ -4,7 +4,7 @@ summary: "Defence Secretary and Chief Information Commissioner who was the first
 known: [Defence Secretary from 2013 to 2015, Chief Information Commissioner, First Lieutenant Governor of Ladakh]
 aliases: [Radha Krishna Mathur]
 related: [states/ladakh, contemporary/ladakh, contemporary/india-china-border, policies/right-to-information]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Radha Krishna Mathur was born on 25 November 1953 and joined the Indian Administrative Service in the Tripura cadre. He was Chief Secretary of [Tripura](/states/tripura/) from 2003 to 2006 and Defence Secretary from May 2013 to 2015. He was then Chief Information Commissioner, the head of the body that hears appeals under the [Right to Information Act](/policies/right-to-information/), until November 2018 [@w:R. K. Mathur].

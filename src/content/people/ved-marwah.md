@@ -4,7 +4,7 @@ summary: "Police chief of Delhi and writer on terrorism who was Governor of Mani
 known: [Commissioner of Police in Delhi 1985-88, Books on terrorism, Governor of Manipur 1999-2003, Governor of Jharkhand 2003-04]
 aliases: [Ved Prakash Marwah]
 related: [states/manipur, states/jharkhand, states/mizoram, states/delhi, movements/insurgency-and-peace]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ved Marwah was born in Peshawar on 15 September 1932. He served in the Indian Police Service for 36 years. He was Commissioner of Police in [Delhi](/states/delhi/) from 1985 to 1988 and then headed the National Security Guard until 1990. He was an adviser to the Governors of [Jammu and Kashmir](/states/jammu-and-kashmir/) and of Bihar [@w:Ved Marwah].

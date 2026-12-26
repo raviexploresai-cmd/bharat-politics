@@ -4,7 +4,7 @@ summary: "Army chief from 1981 to 1983 who was Governor of three north-eastern S
 known: [Chief of the Army Staff, Governor of Nagaland, Manipur and Tripura 1984-89, Governor of Jammu and Kashmir 1989-90 and 1993-98]
 aliases: [Kotikalapudi Venkata Krishna Rao]
 related: [states/jammu-and-kashmir, states/nagaland, states/manipur, movements/kashmir-insurgency, history/bangladesh-war]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kotikalapudi Venkata Krishna Rao was born on 16 July 1923 and joined the army in 1942. He fought in Kashmir in 1947-48. In the [war of 1971](/history/bangladesh-war/) his division took the Sylhet region of what is now Bangladesh. He later became Chief of the Army Staff and, in 1982 and 1983, chairman of the three service chiefs [@w:K. V. Krishna Rao].

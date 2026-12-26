@@ -4,7 +4,7 @@ summary: "Judge and civil servant who advised the Constituent Assembly and wrote
 known: [First draft of the Constitution, Adviser to the Constituent Assembly]
 aliases: [Benegal Narsing Rau, B. N. Rao]
 related: [constitution/making, people/b-r-ambedkar, documents/constitution-original]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Benegal Narsing Rau was born in Mangalore in February 1887 and studied at Madras and Cambridge. He entered the civil service in 1910, spent two years revising India's whole statute book, and was a judge of the Calcutta High Court [@w:B. N. Rau].

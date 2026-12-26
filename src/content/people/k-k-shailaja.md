@@ -4,7 +4,7 @@ summary: "Health Minister of Kerala from 2016 to 2021, praised for the state's e
 known: [Health Minister of Kerala, Nipah outbreak of 2018, Covid-19 in Kerala]
 aliases: [Shailaja Teacher]
 related: [parties/cpim, states/kerala, history/covid-19, policies/public-health, people/pinarayi-vijayan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. K. Shailaja was born at Mattanur in [Kerala](/states/kerala/) on 20 November 1956. She taught science in a high school for 23 years and joined the [CPI(M)](/parties/cpim/) through its student and youth groups. She was first elected to the Assembly in 1996 [@w:K. K. Shailaja].

@@ -4,7 +4,7 @@ summary: "Poet and DMK leader in Parliament, who was jailed in the 2G case in 20
 known: [DMK, 2G spectrum case, Thoothukkudi]
 aliases: [Kanimozhi Karunanidhi]
 related: [parties/dmk, states/tamil-nadu, history/upa-years, policies/telecom, people/m-karunanidhi, people/m-k-stalin, people/a-raja]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kanimozhi was born in Madras on 5 January 1968, a daughter of [M. Karunanidhi](/people/m-karunanidhi/) and half-sister of [M. K. Stalin](/people/m-k-stalin/). She was a journalist and is a poet. She entered the Rajya Sabha in 2007 [@w:Kanimozhi].

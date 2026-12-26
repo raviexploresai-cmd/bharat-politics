@@ -4,7 +4,7 @@ summary: "Lawyer who founded the Self-Employed Women's Association, a trade unio
 known: [Self-Employed Women's Association, Women's World Banking]
 aliases: [Elaben Bhatt, Ela Ramesh Bhatt]
 related: [states/gujarat, movements/womens-movement, movements/labour-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ela Bhatt was born in Ahmedabad in September 1933 and studied law. In 1955 she joined the legal department of the city's old union of textile workers, and in 1968 she became head of its women's wing [@w:Ela Bhatt].

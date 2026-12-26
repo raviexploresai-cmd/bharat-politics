@@ -4,7 +4,7 @@ summary: "Civil servant who was the closest aide of Naveen Patnaik in Odisha. He
 known: [Aide to Naveen Patnaik, 5T programme in Odisha]
 aliases: [Karthikeya Pandian, V. Karthikeya Pandian]
 related: [parties/bjd, states/odisha, people/naveen-patnaik]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 V. K. Pandian was born in Madurai district of Tamil Nadu on 29 May 1974 and joined the Indian Administrative Service in 2000. He served as a district officer in [Odisha](/states/odisha/), and was private secretary to the Chief Minister, [Naveen Patnaik](/people/naveen-patnaik/), from 2011 [@w:V. K. Pandian].

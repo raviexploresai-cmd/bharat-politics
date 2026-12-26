@@ -4,7 +4,7 @@ summary: "Congress minister who proposed a one-third share for women in local co
 known: [Minister for women and children under Rajiv Gandhi, Governor of Uttarakhand and of Rajasthan, Opposition candidate for Vice-President in 2022]
 aliases: [Margaret Nazareth Alva]
 related: [states/uttarakhand, states/rajasthan, states/karnataka, movements/womens-movement, people/jagdeep-dhankhar, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Margaret Alva was born in Mangalore on 14 April 1942 and trained as a lawyer. The [Congress](/parties/inc/) sent her to the Rajya Sabha in 1974, and she was elected three more times. In the government of [Rajiv Gandhi](/people/rajiv-gandhi/) she was responsible for women and children. In 1989 she proposed that a third of the seats in village and district councils should be reserved for women, which became law in 1993. From 1999 to 2004 she represented Uttara Kannada in the Lok Sabha [@w:Margaret Alva].

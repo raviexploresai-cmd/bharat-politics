@@ -4,7 +4,7 @@ summary: "Seven times member of Parliament for Dadra and Nagar Haveli, and a lea
 known: [Dadra and Nagar Haveli, Adivasi rights]
 aliases: [Mohanbhai Sanjibhai Delkar]
 related: [states/dadra-and-nagar-haveli-and-daman-and-diu, movements/tribal-movements, people/praful-khoda-patel]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mohan Delkar was born at Silvassa on 19 December 1962. His father had been member of Parliament for Dadra and Nagar Haveli in 1967. He founded an organisation for the rights of the tribal people of the territory [@w:Mohanbhai Sanjibhai Delkar].

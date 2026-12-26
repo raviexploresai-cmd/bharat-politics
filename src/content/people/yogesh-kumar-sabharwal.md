@@ -4,7 +4,7 @@ summary: "The Chief Justice who opened the Ninth Schedule to review and ordered 
 known: [I. R. Coelho judgment, Bihar Assembly judgment, Delhi sealing drive]
 aliases: [Y. K. Sabharwal]
 related: [cases/i-r-coelho, cases/rameshwar-prasad, constitution/basic-structure, people/buta-singh, states/delhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sabharwal was born on 14 January 1942. He became a judge of the Delhi High Court in 1986 and Chief Justice of the Bombay High Court in 1999. He was Chief Justice of India from 1 November 2005 to 13 January 2007 [@w:Yogesh Kumar Sabharwal].

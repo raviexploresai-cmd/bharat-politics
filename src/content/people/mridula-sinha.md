@@ -3,7 +3,7 @@ title: "Mridula Sinha"
 summary: "Hindi writer and leader of the women’s wing of the BJP who was the first woman Governor of Goa."
 known: [Author of novels and stories in Hindi, President of the BJP women’s wing, First woman Governor of Goa]
 related: [states/goa, people/manohar-parrikar, parties/bjp, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mridula Sinha was born in a village of the Muzaffarpur district of [Bihar](/states/bihar/) on 27 November 1942. She wrote novels, stories and essays in Hindi and led the women's wing of the [BJP](/parties/bjp/) [@w:Mridula Sinha].

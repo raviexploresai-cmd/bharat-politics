@@ -4,7 +4,7 @@ summary: "The Chief Justice who wept before the Prime Minister as he asked for m
 known: [Appeal for more judges, Cricket board judgment]
 aliases: [Tirath Singh Thakur]
 related: [cases/nabam-rebia, cases/njac, cases/ramesh-prabhoo, states/jammu-and-kashmir, people/rajendra-mal-lodha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thakur was born in 1952 in Jammu and Kashmir. His father, [Devi Das Thakur](/people/devi-das-thakur/), was a judge and later Governor of Assam. He became a judge in 1994, sat in the High Courts of Karnataka and Delhi, and joined the Supreme Court on 17 November 2009 [@w:T. S. Thakur].

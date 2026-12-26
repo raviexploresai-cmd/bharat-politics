@@ -4,7 +4,7 @@ summary: "Head of government in Madras in the 1920s, who proposed to open the te
 known: [Temple entry bill of 1932, First Minister of Madras, Union Minister of Transport]
 aliases: [Paramasivan Subbarayan]
 related: [states/tamil-nadu, states/maharashtra, people/c-rajagopalachari, movements/dalit-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Subbarayan was born in the Salem district of [Tamil Nadu](/states/tamil-nadu/) on 11 September 1889. He was First Minister of the Madras Presidency from 1926 to 1930. In 1932 he proposed a law to open Hindu temples to Dalits and others who were kept out. He joined the Congress in 1933 and was a minister under [C. Rajagopalachari](/people/c-rajagopalachari/) from 1937 [@w:P. Subbarayan].

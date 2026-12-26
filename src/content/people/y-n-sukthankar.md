@@ -4,7 +4,7 @@ summary: "India's second Cabinet Secretary, and Governor of Orissa from 1957 to 
 known: [Second Cabinet Secretary]
 aliases: [Yashwant Narayan Sukthankar]
 related: [states/odisha, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sukthankar was born on 24 August 1897. He studied in Bombay and Cambridge and joined the Indian Civil Service in October 1922. He knew foreign trade well and was Secretary of the Ministry of Commerce [@w:Y. N. Sukthankar].

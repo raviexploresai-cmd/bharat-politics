@@ -3,7 +3,7 @@ title: "Kushabhau Thakre"
 summary: "Organiser of the Jana Sangh and the BJP in Madhya Pradesh, and president of the BJP when Vajpayee was Prime Minister."
 known: [Building the BJP in Madhya Pradesh, President of the BJP 1998–2000]
 related: [parties/bjp, parties/bjs, states/madhya-pradesh, history/vajpayee-era, elections/1999]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kushabhau Thakre was born at Dhar in central India on 15 August 1922. In 1942 he became a full-time worker of the Rashtriya Swayamsevak Sangh, in the country around Ratlam. In 1956 he became the organising secretary of the [Jana Sangh](/parties/bjs/) in [Madhya Pradesh](/states/madhya-pradesh/). During the [Emergency](/history/emergency/) he was in jail for 19 months [@w:Kushabhau Thakre].

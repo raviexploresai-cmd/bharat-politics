@@ -3,7 +3,7 @@ title: "Chirag Paswan"
 summary: "Son of Ram Vilas Paswan, who lost control of his father's party in 2021, built his own, and became a Union minister in 2024."
 known: [Lok Janshakti Party (Ram Vilas), Minister of Food Processing Industries]
 related: [parties/ljprv, parties/ljp, states/bihar, movements/dalit-movement, people/ram-vilas-paswan, people/nitish-kumar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chirag Paswan was born in Delhi on 31 October 1982, the son of [Ram Vilas Paswan](/people/ram-vilas-paswan/), a Dalit leader from [Bihar](/states/bihar/). He acted in a Hindi film in 2011. He won the Lok Sabha seat of Jamui in 2014 and 2019 [@w:Chirag Paswan; @india-election-data].

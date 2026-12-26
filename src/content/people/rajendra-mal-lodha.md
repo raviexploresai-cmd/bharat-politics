@@ -4,7 +4,7 @@ summary: "The Chief Justice of 2014 whose bench cancelled 214 coal blocks, and w
 known: [Coal blocks judgment, Lodha Committee on cricket, Caged parrot remark]
 aliases: [R. M. Lodha]
 related: [history/upa-years, cases/njac, cases/vineet-narain, movements/anti-corruption]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lodha was born in Jodhpur in 1949. He became a judge in Rajasthan in January 1994, spent thirteen years at the Bombay High Court and was Chief Justice of the Patna High Court before he joined the Supreme Court in 2008 [@w:Rajendra Mal Lodha].

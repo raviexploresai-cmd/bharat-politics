@@ -4,7 +4,7 @@ summary: "Principal secretary to Indira Gandhi in her last years, Governor of Ta
 known: [Principal secretary to Indira Gandhi, Governor of Tamil Nadu 1988-90, Governor of Maharashtra 1993-2002]
 aliases: [Padinjarethalakal Cherian Alexander]
 related: [people/indira-gandhi, states/maharashtra, states/tamil-nadu, states/goa]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 P. C. Alexander was born at Mavelikara in Travancore on 20 March 1921 and entered the Indian Administrative Service in 1948. He worked for the United Nations and in the Commerce Ministry. As principal secretary to [Indira Gandhi](/people/indira-gandhi/) after her return to power he was one of the most influential officials in the country [@w:P. C. Alexander].

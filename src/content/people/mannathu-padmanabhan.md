@@ -4,7 +4,7 @@ summary: "Founder of the Nair Service Society and leader of the agitation that e
 known: [Nair Service Society, Liberation struggle of 1959, Vaikom satyagraha]
 aliases: [Mannathu Padmanabha Pillai, Mannam]
 related: [states/kerala, parties/kec, people/e-m-s-namboodiripad, centre-state/presidents-rule]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mannathu Padmanabhan was born in Travancore in January 1878. He was a schoolteacher and then a lawyer. From 1915 he gave all his time to the Nair Service Society, which he had founded to reform and educate the Nair community. He took part in the campaigns to open the roads and temples of Vaikom and Guruvayur to the castes that were kept out [@w:Mannathu Padmanabha Pillai].

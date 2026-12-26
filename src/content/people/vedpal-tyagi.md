@@ -4,7 +4,7 @@ summary: "Minister, then leader of the opposition, then judge, who acted as Gove
 known: [Acting Governor of Rajasthan 1977]
 aliases: [Ved Pal Tyagi]
 related: [states/rajasthan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vedpal Tyagi was a cabinet minister in charge of law and of rehabilitation, and later leader of the opposition, before he became a judge [@w:Vedpal Tyagi].

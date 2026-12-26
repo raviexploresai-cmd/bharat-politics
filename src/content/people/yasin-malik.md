@@ -4,7 +4,7 @@ summary: "Leader of the Jammu Kashmir Liberation Front, who gave up arms in 1994
 known: [Jammu Kashmir Liberation Front, Ceasefire of 1994, Conviction of 2022]
 aliases: [Mohammad Yasin Malik]
 related: [states/jammu-and-kashmir, movements/kashmir-insurgency, policies/anti-terror-law, people/syed-ali-shah-geelani]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Yasin Malik was born in Srinagar in April 1966. He worked for the Muslim United Front in the Assembly election of 1987, and was arrested and held for months without trial. He then led the Jammu Kashmir Liberation Front, the first group to take up arms in the valley [@w:Yasin Malik].

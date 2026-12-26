@@ -4,7 +4,7 @@ summary: "Akali president who signed the Punjab accord with Rajiv Gandhi in July
 known: [Punjab accord of 1985, Shiromani Akali Dal]
 aliases: [Sant Longowal]
 related: [history/punjab-accord, documents/punjab-settlement-1985, history/punjab-crisis, people/rajiv-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Harchand Singh Longowal was born in January 1932 in the State of Patiala and was a Sikh preacher. He was elected to the Punjab Assembly in 1969. During the [Emergency](/history/emergency/) he led the Akali protests that went on until January 1977 [@w:Harchand Singh Longowal].

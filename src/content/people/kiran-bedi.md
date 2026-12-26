@@ -3,7 +3,7 @@ title: "Kiran Bedi"
 summary: "First woman officer of the Indian Police Service, later Lieutenant Governor of Puducherry in open conflict with its elected government."
 known: [First woman officer of the Indian Police Service, Reform of Tihar Jail and the Magsaysay Award, Lieutenant Governor of Puducherry from 2016 to 2021]
 related: [states/puducherry, states/delhi, people/v-narayanasamy, history/anti-corruption-movement, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kiran Bedi was born in Amritsar on 9 June 1949. She was a national tennis champion as a girl. In 1972 she became the first woman officer of the Indian Police Service. As head of Tihar Jail in Delhi she introduced classes and other reforms and received the Ramon Magsaysay Award in 1994. She left the service in 2007 [@w:Kiran Bedi].

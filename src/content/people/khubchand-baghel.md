@@ -4,7 +4,7 @@ summary: "Doctor and freedom fighter who was among the first to ask for a State 
 known: [First demand for Chhattisgarh, Chhattisgarh Bhratri Sangh]
 aliases: [Dr Khubchand Baghel]
 related: [states/chhattisgarh, states/madhya-pradesh, movements/statehood-movements, history/new-states-2000]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khubchand Baghel was born in Raipur district in July 1900. He left his medical studies for the Non-cooperation Movement, later qualified, and gave up a government post to join the salt campaign of 1930. The British jailed him in 1931 and 1932 [@w:Khubchand Baghel].

@@ -4,7 +4,7 @@ summary: "General secretary of the CPI(M) since April 2025, and Education Minist
 known: [General secretary of the CPI(M), Education Minister of Kerala]
 aliases: [Marian Alexander Baby]
 related: [parties/cpim, states/kerala, ideologies/communism, policies/education-policy, people/sitaram-yechury, people/prakash-karat]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 M. A. Baby was born at Prakkulam in Kollam district of [Kerala](/states/kerala/) on 5 April 1954. He rose through the student movement of the [CPI(M)](/parties/cpim/), and sat in the Rajya Sabha from 1986 to 1998 [@w:M. A. Baby].

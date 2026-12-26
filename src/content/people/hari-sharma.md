@@ -3,7 +3,7 @@ title: "Hari Sharma"
 summary: "Civil servant in charge of the Union Territories, who headed Goa for some weeks."
 known: [Union Territories in the Home Ministry]
 related: [states/goa, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hari Sharma was born in 1910 and joined the central secretariat under British rule. He dealt with the princely states after independence and was a minister in Patiala and then in Rajasthan before those States had elected governments of their own [@w:Hari Sharma].

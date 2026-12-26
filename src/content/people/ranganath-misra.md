@@ -4,7 +4,7 @@ summary: "Chief Justice, first head of the National Human Rights Commission and 
 known: [National Human Rights Commission, Inquiry into the 1984 riots, Report on minorities]
 aliases: [Ranganath Mishra]
 related: [history/anti-sikh-riots-1984, policies/reservations, history/bhopal-disaster, parties/inc, states/odisha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Misra was born at Banapur in Orissa in 1926, the son of a writer and Congress minister. He became a judge of the Orissa High Court in 1969, its Chief Justice in 1981 and a judge of the Supreme Court in 1983 [@w:Ranganath Misra].

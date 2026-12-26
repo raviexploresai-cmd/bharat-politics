@@ -3,7 +3,7 @@ title: "Niren De"
 summary: "Attorney General through the Emergency, remembered for telling the Supreme Court that a person shot by the police would have no remedy."
 known: [Emergency detention case, Kesavananda case]
 related: [cases/adm-jabalpur, history/emergency, cases/kesavananda-bharati, people/h-r-khanna, people/indira-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 De was born in Calcutta on 17 August 1908. He was Solicitor General and then Attorney General from November 1968 to March 1977, under [Indira Gandhi](/people/indira-gandhi/). He received the Padma Vibhushan in 1974 [@w:Niren De].

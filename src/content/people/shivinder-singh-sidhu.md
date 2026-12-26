@@ -4,7 +4,7 @@ summary: "Civil servant who headed the world body for civil aviation and was Gov
 known: [Secretary General of the International Civil Aviation Organization 1988-91, Governor of Manipur 2004-08, Governor of Goa 2008-11]
 aliases: [S. S. Sidhu]
 related: [states/manipur, states/goa, states/meghalaya, people/okram-ibobi-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shivinder Singh Sidhu was born on 13 October 1929. He was an officer of the Indian Administrative Service with a doctorate and degrees in economics. From 1985 to 1987 he was in charge of civil aviation and chairman of Air India and Indian Airlines. He was Secretary General of the International Civil Aviation Organization from 1988 to 1991 [@w:Shivinder Singh Sidhu].

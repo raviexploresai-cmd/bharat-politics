@@ -4,7 +4,7 @@ summary: "Tamil film star who founded the DMDK and became Leader of the Oppositi
 known: [DMDK, Leader of the Opposition in Tamil Nadu]
 aliases: [Captain, Vijayaraj Alagarswami]
 related: [parties/dmdk, states/tamil-nadu, people/j-jayalalithaa]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vijayakanth was born at Madurai on 25 August 1952. He acted in more than 150 Tamil films, and the film *Captain Prabhakaran* of 1991 gave him the name "Captain". He was president of the film actors' association from 2000 to 2006 [@w:Vijayakanth].

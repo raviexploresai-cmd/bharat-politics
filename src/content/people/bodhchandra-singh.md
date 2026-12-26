@@ -4,7 +4,7 @@ summary: "Last ruler of Manipur, who gave it an elected government in 1948 and s
 known: [Merger of Manipur with India, Manipur constitution of 1947]
 aliases: [Bodhachandra Singh, Bodhchandra]
 related: [states/manipur, history/partition-and-integration, movements/insurgency-and-peace, people/hijam-irabot]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bodhchandra Singh was born in Imphal in July 1908 and became Maharaja of [Manipur](/states/manipur/) in 1941. He acceded to India on 11 August 1947. The same year a constitution for the State was passed, and an elected Assembly met in 1948 [@w:Bodhchandra Singh; @w:Manipur].

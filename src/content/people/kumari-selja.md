@@ -4,7 +4,7 @@ summary: "Congress leader from Haryana, five times elected to the Lok Sabha, and
 known: [Congress in Haryana, Union minister]
 aliases: [Selja Kumari, Selja]
 related: [parties/inc, states/haryana, movements/dalit-movement, history/upa-years, people/bhupinder-singh-hooda, people/manmohan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kumari Selja was born on 24 September 1962 in [Haryana](/states/haryana/), into a Dalit family. Her father, Dalbir Singh, was a Congress member of Parliament. She became president of the state's women's Congress in 1990 and won the Lok Sabha seat of Sirsa in 1991 and 1996 [@w:Selja Kumari].

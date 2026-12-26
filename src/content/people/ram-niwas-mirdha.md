@@ -3,7 +3,7 @@ title: "Ram Niwas Mirdha"
 summary: "Speaker of the Rajasthan Assembly for ten years, minister, and head of Parliament's inquiry into the securities scandal of 1992."
 known: [Speaker in Rajasthan 1957 to 1967, Inquiry into the securities scandal, Sangeet Natak Akademi]
 related: [states/rajasthan, people/hari-dev-joshi, history/economic-liberalisation, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mirdha was born at Kuchera in [Rajasthan](/states/rajasthan/) on 24 August 1924 and studied in Allahabad, Lucknow and Geneva. He left the State's civil service in 1953 to enter politics. From 1957 to 1967 he was Speaker of the Rajasthan Assembly, longer than anybody else [@w:Ram Niwas Mirdha].

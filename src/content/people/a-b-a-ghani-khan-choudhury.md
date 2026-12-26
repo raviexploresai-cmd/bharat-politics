@@ -4,7 +4,7 @@ summary: "Congress leader who won Malda eight times in a row and, as Railway Min
 known: [Malda, Railway Minister, Kolkata Metro]
 aliases: [Barkatda, Abu Barkat Ataur Ghani Khan Choudhury]
 related: [parties/inc, states/west-bengal, policies/railways, people/indira-gandhi, people/rajiv-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 A. B. A. Ghani Khan Choudhury was born in Malda district of [West Bengal](/states/west-bengal/) on 1 November 1927. He entered the state's Assembly in 1957 and was a minister in the state from 1972 to 1977 [@w:A. B. A. Ghani Khan Choudhury].

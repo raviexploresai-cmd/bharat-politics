@@ -4,7 +4,7 @@ summary: "Nephew of Bal Thackeray, who left the Shiv Sena and founded the Mahara
 known: [Maharashtra Navnirman Sena, Campaign for Marathi speakers]
 aliases: [Raj Shrikant Thackeray]
 related: [parties/mns, parties/shs, states/maharashtra, ideologies/regionalism, people/bal-thackeray, people/uddhav-thackeray]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Raj Thackeray was born in Mumbai on 14 June 1968. He began as a cartoonist on the weekly of his uncle [Bal Thackeray](/people/bal-thackeray/) and led the student wing of the [Shiv Sena](/parties/shs/). He resigned from it in November 2005 and founded the [Maharashtra Navnirman Sena](/parties/mns/) on 9 March 2006 [@w:Raj Thackeray].

@@ -3,7 +3,7 @@ title: "Shriniwas Patil"
 summary: "Civil servant who joined Sharad Pawar’s party, was Governor of Sikkim for five years and then won the Satara by-election of 2019."
 known: [Member of the Lok Sabha for Karad and for Satara, Governor of Sikkim from 2013 to 2018]
 related: [states/sikkim, states/maharashtra, people/sharad-pawar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shriniwas Patil was born in the Satara district on 11 February 1941. He was an officer of the Indian Administrative Service and collector of the Beed district. He left the service for politics and represented Karad in the Lok Sabha from 1999 to 2009 for the Nationalist Congress Party of [Sharad Pawar](/people/sharad-pawar/) [@w:Shriniwas Patil].

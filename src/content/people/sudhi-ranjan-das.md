@@ -4,7 +4,7 @@ summary: "Chief Justice from 1956 to 1959, who later ran Visva-Bharati Universit
 known: [Chief Justice of India 1956–59, Das Commission on Kairon]
 aliases: [S. R. Das]
 related: [people/partap-singh-kairon, people/bijan-kumar-mukherjea, cases/champakam-dorairajan, constitution/directive-principles]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Das was born in Calcutta in 1894 and was one of the first pupils of Rabindranath Tagore's school at Santiniketan. He read law in London, practised in Calcutta and became a judge there in 1942. He was Chief Justice of the Punjab High Court when he joined the Federal Court in January 1950, days before it became the Supreme Court [@w:Sudhi Ranjan Das].

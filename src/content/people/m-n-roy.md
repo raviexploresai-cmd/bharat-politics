@@ -4,7 +4,7 @@ summary: "Revolutionary who founded the first Communist Party of India abroad in
 known: [Founder of the Communist Party of India, Radical humanism, Radical Democratic Party]
 aliases: [Manabendra Nath Roy, Narendra Nath Bhattacharya]
 related: [ideologies/communism, ideologies/marxism, parties/cpi, people/v-m-tarkunde]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narendra Nath Bhattacharya was born in Bengal in March 1887 and joined a secret group that wanted to drive out the British by force. He travelled in search of arms, took the name M. N. Roy, and in 1917 founded the party in Mexico that became its Communist Party [@w:M. N. Roy].

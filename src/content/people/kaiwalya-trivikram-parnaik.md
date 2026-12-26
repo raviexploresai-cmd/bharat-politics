@@ -4,7 +4,7 @@ summary: "Retired Lieutenant General and former head of the Army’s Northern Co
 known: [Head of the Northern Command from 2011 to 2013, Governor of Arunachal Pradesh]
 aliases: [K. T. Parnaik]
 related: [states/arunachal-pradesh, people/pema-khandu, contemporary/india-china-border, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kaiwalya Trivikram Parnaik was born on 28 June 1953. He was the first officer from [Maharashtra](/states/maharashtra/) to head the Army's Northern Command, which guards the borders with Pakistan and China in Kashmir and Ladakh. He retired on 30 June 2013 [@w:Kaiwalya Trivikram Parnaik].

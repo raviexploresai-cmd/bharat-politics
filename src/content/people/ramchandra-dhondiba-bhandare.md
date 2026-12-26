@@ -4,7 +4,7 @@ summary: "Follower of B. R. Ambedkar and president of the Republican Party, who 
 known: [Republican Party of India, Governor of Bihar in the movement of 1974]
 aliases: [R. D. Bhandare]
 related: [people/b-r-ambedkar, parties/rpi, movements/dalit-movement, states/bihar, movements/jp-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhandare was born at Vita, now in [Maharashtra](/states/maharashtra/), on 11 April 1916. He worked with [B. R. Ambedkar](/people/b-r-ambedkar/) and for the textile workers of Bombay. He was a founder of the [Republican Party of India](/parties/rpi/) and its president from 1964 to 1966, and before that leader of the opposition in the Assembly [@w:Ramchandra Dhondiba Bhandare].

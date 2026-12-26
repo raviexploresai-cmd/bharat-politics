@@ -4,7 +4,7 @@ summary: "Teacher and thinker who gave Indian democratic socialism much of its t
 known: [Congress Socialist Party, Praja Socialist Party, Democratic socialism]
 aliases: [Acharya Narendra Dev]
 related: [ideologies/democratic-socialism, parties/psp, people/jayaprakash-narayan, states/uttar-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narendra Deva was born at Sitapur in October 1889. He taught history and studied both Marxism and Buddhism. In 1934 he was one of the leaders of the new Congress Socialist Party, a group inside the Congress. He argued that socialism could be reached without violence, through satyagraha [@w:Narendra Deva].

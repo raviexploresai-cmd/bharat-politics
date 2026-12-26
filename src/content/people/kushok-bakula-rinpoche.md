@@ -4,7 +4,7 @@ summary: "Buddhist head lama of Ladakh who spoke for the region in Kashmir's pol
 known: [Voice of Ladakh, Ambassador to Mongolia]
 aliases: [19th Kushok Bakula Rinpoche, Bakula Rinpoche]
 related: [states/ladakh, states/jammu-and-kashmir, contemporary/ladakh, people/thupstan-chhewang]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ngawang Lobzang Thupstan Chognor was born in May 1918 into the former royal family of [Ladakh](/states/ladakh/). As a child he was recognised as the reincarnation of a Buddhist saint, Bakula [@w:19th Kushok Bakula Rinpoche].

@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner in 2005–06, when the Commission found th
 known: [Bihar election of 2005, Office of profit rulings]
 aliases: [Brij Bihari Tandon]
 related: [states/bihar, people/nitish-kumar, people/sonia-gandhi, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tandon joined the Indian Administrative Service in 1965 and worked in Himachal Pradesh. He became an Election Commissioner in June 2001 and was Chief Election Commissioner from 16 May 2005 to 29 June 2006 [@w:B. B. Tandon].

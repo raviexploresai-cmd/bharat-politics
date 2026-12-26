@@ -4,7 +4,7 @@ summary: "First woman in India to stand for a legislature, socialist, and revive
 known: [First woman candidate for a legislature, Handicrafts, Faridabad township for refugees]
 aliases: []
 related: [movements/womens-movement, history/partition-and-integration, ideologies/socialism, states/karnataka]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kamaladevi was born in Mangalore in April 1903. In 1926 she stood for the Madras legislature, the first woman in India to contest such a seat, and lost. She was one of two women whom Gandhi put in the group that made salt on the beach at Bombay in 1930 [@w:Kamaladevi Chattopadhyay].

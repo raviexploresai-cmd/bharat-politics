@@ -4,7 +4,7 @@ summary: "Lawyer and grandson of B. R. Ambedkar, who leads the Vanchit Bahujan A
 known: [Vanchit Bahujan Aghadi, Akola pattern]
 aliases: [Balasaheb Ambedkar]
 related: [parties/vba, parties/rpi, states/maharashtra, movements/dalit-movement, ideologies/ambedkarite-thought, people/b-r-ambedkar, people/ramdas-athawale]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prakash Ambedkar was born in Bombay on 10 May 1954. He is a lawyer and a grandson of [B. R. Ambedkar](/people/b-r-ambedkar/). He has sat in both houses of Parliament, and won the Lok Sabha seat of Akola in 1998 and 1999 [@w:Prakash Yashwant Ambedkar; @india-election-data].

@@ -4,7 +4,7 @@ summary: "The Chief Justice whose Court approved the Bhopal settlement of 1989, 
 known: [Bhopal settlement, International Court of Justice, Oil-for-food inquiry]
 aliases: [Raghunandan Swarup Pathak]
 related: [history/bhopal-disaster, people/gopal-swarup-pathak, people/natwar-singh, people/ranganath-misra]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pathak was born on 25 November 1924, the son of [Gopal Swarup Pathak](/people/gopal-swarup-pathak/), who later became Vice President. He practised in Allahabad, became a judge of the High Court there in 1962 and Chief Justice of the Himachal Pradesh High Court in 1972. He joined the Supreme Court in 1978 and became Chief Justice on 21 December 1986 [@w:Raghunandan Swarup Pathak].

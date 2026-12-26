@@ -4,7 +4,7 @@ summary: "The Chief Justice who struck down a law on migrants in Assam and barre
 known: [Sarbananda Sonowal judgment, Inamdar judgment]
 aliases: [R. C. Lahoti]
 related: [people/sarbananda-sonowal, history/assam-accord, policies/reservations, cases/ashoka-kumar-thakur, states/assam]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lahoti was born at Guna in Madhya Pradesh in 1940. He served for a year as a district judge and then went back to practice. He became a judge of the Madhya Pradesh High Court in 1988, moved to Delhi in 1994 and joined the Supreme Court on 9 December 1998 [@w:Ramesh Chandra Lahoti].

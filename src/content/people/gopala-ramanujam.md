@@ -4,7 +4,7 @@ summary: "Trade unionist trained in Gandhi’s Ahmedabad union who led the India
 known: [Leader of the Indian National Trade Union Congress, Governor of Goa 1994-95, Governor of Odisha 1995-97]
 aliases: [G. Ramanujam]
 related: [states/odisha, states/goa, movements/labour-movement, states/tamil-nadu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gopala Ramanujam was born at Edircottal in the Ramanathapuram district on 28 May 1915. From 1945 to 1947 he learned union work in Ahmedabad with the textile labour association that Gandhi had founded. He was one of the founders of the Indian National Trade Union Congress. He was its president from 1958 to 1960, general secretary from 1964 to 1984 and president again until August 1994 [@w:Gopala Ramanujam].

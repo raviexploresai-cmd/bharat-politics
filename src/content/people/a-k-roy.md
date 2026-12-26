@@ -4,7 +4,7 @@ summary: "Engineer who became a leader of the workers in the coal belt of Dhanba
 known: [Coal miners' unions, Marxist Co-ordination Committee]
 aliases: [Arun Kumar Roy]
 related: [states/jharkhand, movements/labour-movement, parties/jmm, people/binod-bihari-mahato]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Arun Kumar Roy was born in Rajshahi, now in Bangladesh, in June 1935 and came to Sindri near Dhanbad as a chemical engineer. He lost his job there for supporting a strike of workers [@w:A. K. Roy].

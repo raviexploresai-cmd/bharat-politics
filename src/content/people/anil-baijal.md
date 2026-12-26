@@ -3,7 +3,7 @@ title: "Anil Baijal"
 summary: "Civil servant who was Lieutenant Governor of Delhi when the Supreme Court ruled in 2018 on the limits of that office."
 known: [Union Home Secretary, Lieutenant Governor of Delhi from 2016 to 2022, Supreme Court judgment of 2018 on Delhi]
 related: [states/delhi, people/arvind-kejriwal, cases/delhi-services, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anil Baijal was born in Allahabad on 1 November 1946 and joined the Indian Administrative Service in 1969. He led the Delhi Development Authority, Indian Airlines and Prasar Bharati and was Union Home Secretary in 2004. He retired in 2006 as Secretary for urban development [@w:Anil Baijal].

@@ -4,7 +4,7 @@ summary: "Last ruler of Bastar, who spoke for its tribal people and was shot dea
 known: [Bastar, Police firing at Jagdalpur in 1966]
 aliases: [Maharaja of Bastar]
 related: [states/chhattisgarh, states/madhya-pradesh, movements/tribal-movements, history/privy-purses]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pravir Chandra Bhanj Deo was born in June 1929 and became ruler of Bastar as a child, in October 1936. He was the last ruler of the State, which is now part of [Chhattisgarh](/states/chhattisgarh/). In 1957 he was elected to the Assembly of Madhya Pradesh from Jagdalpur [@w:Pravir Chandra Bhanj Deo].

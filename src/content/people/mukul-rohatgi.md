@@ -3,7 +3,7 @@ title: "Mukul Rohatgi"
 summary: "The first Attorney General of the Modi government, who defended its commission for appointing judges and doubted that privacy is a fundamental right."
 known: [Judicial appointments case, Privacy argument of 2015, Attorney General 2014 to 2017]
 related: [cases/njac, cases/puttaswamy, policies/aadhaar, people/narendra-modi, people/k-k-venugopal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rohatgi was born on 17 August 1955 and studied law in Mumbai. The Delhi High Court named him a senior lawyer in 1993, and he was an Additional Solicitor General under the government of [Atal Bihari Vajpayee](/people/atal-bihari-vajpayee/) from 1999 [@w:Mukul Rohatgi].

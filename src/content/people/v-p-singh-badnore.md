@@ -4,7 +4,7 @@ summary: "BJP member of Parliament from Rajasthan who was Governor of Punjab and
 known: [Member of the Lok Sabha for Bhilwara, Member of the Rajya Sabha for Rajasthan, Governor of Punjab from 2016 to 2021]
 aliases: [Vijayender Pal Singh Badnore]
 related: [states/punjab, states/chandigarh, states/rajasthan, people/amarinder-singh, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vijayender Pal Singh Badnore was born at Badnor in [Rajasthan](/states/rajasthan/) on 12 May 1948. He was elected to the State Assembly four times between 1977 and 1998. For the [BJP](/parties/bjp/) he represented Bhilwara in the Lok Sabha from 1999 to 2009 and sat in the Rajya Sabha from 2010 to 2016 [@w:V. P. Singh Badnore].

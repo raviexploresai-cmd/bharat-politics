@@ -4,7 +4,7 @@ summary: "An expert on Parliament who, as Chief Election Commissioner, proposed 
 known: [Voting machines, Practice and Procedure of Parliament, Garhwal by-election]
 aliases: [S. L. Shakdher]
 related: [constitution/election-commission-of-india, people/hemwati-nandan-bahuguna, states/kerala, history/janata-to-1984, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shakdhar was born in 1918 and came from Jammu and Kashmir. He was Secretary-General of the Lok Sabha for years, and wrote a standard work on the practice of Parliament [@w:S. L. Shakdhar].

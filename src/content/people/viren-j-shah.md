@@ -3,7 +3,7 @@ title: "Viren J. Shah"
 summary: "Steel industrialist jailed in the Emergency who was Governor of West Bengal under two Communist Chief Ministers."
 known: [Mukand steel company, Accused in the Baroda dynamite case, Governor of West Bengal 1999-2004]
 related: [states/west-bengal, history/emergency, people/george-fernandes, people/jyoti-basu, people/buddhadeb-bhattacharjee, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Viren J. Shah was born in Calcutta on 12 May 1926. He was managing director of the steel company Mukand for 27 years. He sat in the Lok Sabha from 1967 to 1970 and later had two terms in the Rajya Sabha, and was treasurer of the [Bharatiya Janata Party](/parties/bjp/) [@w:Viren J. Shah].

@@ -4,7 +4,7 @@ summary: "Chairman of the National Socialist Council of Nagaland, who fought for
 known: [National Socialist Council of Nagaland, Naga peace talks]
 aliases: [Isak Swu]
 related: [states/nagaland, movements/insurgency-and-peace, movements/peace-accords, people/thuingaleng-muivah]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Isak Chishi Swu was born in November 1929 at Chishilimi in the Naga hills, the son of the first Christian evangelist of his tribe, the Sümi. He studied in Shillong and joined the Naga National Council in 1958. He became its foreign secretary [@w:Isak Chishi Swu].

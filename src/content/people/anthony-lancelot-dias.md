@@ -4,7 +4,7 @@ summary: "Civil servant honoured for his work in the Bihar drought, and Governor
 known: [Bihar drought of 1966 to 1967, Governor of West Bengal]
 aliases: [A. L. Dias]
 related: [states/west-bengal, states/tripura, people/siddhartha-shankar-ray, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dias was born in Bombay on 14 March 1910, in a family from Goa, and joined the Indian Civil Service. He received the Padma Vibhushan in 1970 for his work in a drought in [Bihar](/states/bihar/) [@w:Anthony Lancelot Dias].

@@ -4,7 +4,7 @@ summary: "The last to be recognised as Maharaja of Gwalior, who joined the Congr
 known: [Railway Minister, Gwalior election of 1984]
 aliases: [Madhavrao Jiwajirao Scindia, Madhavrao II]
 related: [parties/inc, states/madhya-pradesh, policies/railways, history/rajiv-gandhi-years, history/privy-purses, people/vijaya-raje-scindia, people/atal-bihari-vajpayee, people/jyotiraditya-scindia]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Madhavrao Scindia was born in Bombay on 10 March 1945. He became Maharaja of Gwalior in title when his father died in 1961, until such titles were [abolished in 1971](/history/privy-purses/). His mother, [Vijaya Raje Scindia](/people/vijaya-raje-scindia/), was a leader of the Jana Sangh. He won Guna for that party in 1971, held it as an independent in 1977 and joined the [Congress](/parties/inc/) by 1980 [@w:Madhavrao Scindia].

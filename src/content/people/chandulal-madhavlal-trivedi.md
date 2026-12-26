@@ -4,7 +4,7 @@ summary: "Civil servant who governed Punjab after Partition and was the first Go
 known: [First Governor of East Punjab, First Governor of Andhra Pradesh]
 aliases: [C. M. Trivedi]
 related: [states/punjab, states/andhra-pradesh, history/partition-and-integration, history/planning-commission, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Trivedi was born at Kapadvanj, now in [Gujarat](/states/gujarat/), on 2 July 1893, and joined the Indian Civil Service. He was Governor of Orissa before independence [@w:Chandulal Madhavlal Trivedi].

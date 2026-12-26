@@ -4,7 +4,7 @@ summary: "Historian and journalist who spent his life on the union of the Kannad
 known: [Unification of Karnataka, Jaya Karnataka]
 aliases: [Alur Venkata Rao, Karnataka Kulapurohita]
 related: [states/karnataka, history/states-reorganisation, movements/statehood-movements]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Aluru Venkata Rao was born at Bijapur in July 1880, when speakers of Kannada lived under several governments: the princely State of Mysore, the provinces of Bombay and Madras, and Hyderabad [@w:Aluru Venkata Rao].

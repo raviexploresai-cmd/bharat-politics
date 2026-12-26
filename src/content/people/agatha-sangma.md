@@ -4,7 +4,7 @@ summary: "Member of Parliament for Tura who became a Union minister at 29, the y
 known: [Minister of State for Rural Development, Tura]
 aliases: [Agatha Kongkal Sangma]
 related: [states/meghalaya, parties/npp, people/p-a-sangma, people/conrad-sangma]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Agatha Sangma was born in New Delhi in July 1980, the daughter of [P. A. Sangma](/people/p-a-sangma/). She studied law in Pune and environmental management in Nottingham. She was first elected from Tura in a by-election of May 2008, after her father gave up the seat [@w:Agatha Sangma].

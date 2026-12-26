@@ -4,7 +4,7 @@ summary: "Police chief of Bihar who was the first Governor of Chhattisgarh and t
 known: [First Governor of Chhattisgarh 2000-03, Governor of Tripura 2003-09]
 aliases: [D. N. Sahay]
 related: [states/chhattisgarh, states/tripura, history/new-states-2000, people/ajit-jogi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dinesh Nandan Sahay was born at Madhepur in [Bihar](/states/bihar/) on 2 February 1936. He taught English at a college in Arrah before he joined the Indian Police Service in 1960. He became Director General of Police in Bihar [@w:Dinesh Nandan Sahay].

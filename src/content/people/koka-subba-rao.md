@@ -4,7 +4,7 @@ summary: "The Chief Justice who held that Parliament could not amend fundamental
 known: [Golaknath judgment, Opposition candidate for President in 1967]
 aliases: [K. Subba Rao]
 related: [cases/golaknath, cases/kesavananda-bharati, people/zakir-husain, constitution/amending-power, constitution/fundamental-rights]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Subba Rao was born in 1902 at Rajahmundry and became a judge of the Madras High Court in March 1948. He was the first Chief Justice of the High Court of the new Andhra State, and joined the Supreme Court on 31 January 1958 [@w:Koka Subba Rao].

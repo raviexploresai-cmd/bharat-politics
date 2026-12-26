@@ -3,7 +3,7 @@ title: "Gopal Singh"
 summary: "Writer who translated the Guru Granth Sahib into English and was the first Governor of the State of Goa."
 known: [An English translation of the Guru Granth Sahib, First Governor of the State of Goa 1987-89]
 related: [states/goa, states/nagaland, states/daman-and-diu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gopal Singh was born on 29 November 1917. He translated the Guru Granth Sahib, the scripture of the Sikhs, into English and compiled an English-Punjabi dictionary. He was a nominated member of the Rajya Sabha from 1962 to 1968 and headed the commission for minorities [@w:Gopal Singh (politician)].

@@ -3,7 +3,7 @@ title: "S. K. Bhatnagar"
 summary: "Defence Secretary when the Bofors contract was signed, later Governor of Sikkim. He was charged in the case and died before it ended."
 known: [Defence Secretary during the Bofors purchase, Governor of Sikkim 1989-90]
 related: [states/sikkim, history/bofors, people/rajiv-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 S. K. Bhatnagar was born on 1 June 1930. He was Defence Secretary when the contract for the Bofors gun was signed on 24 March 1986, under the government of [Rajiv Gandhi](/people/rajiv-gandhi/). He was Governor of [Sikkim](/states/sikkim/) from March 1989 to February 1990 [@w:S. K. Bhatnagar].

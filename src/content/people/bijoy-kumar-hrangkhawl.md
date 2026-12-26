@@ -4,7 +4,7 @@ summary: "Leader of an armed group in Tripura who made peace in 1988 and has sin
 known: [Tripura National Volunteers, Accord of 1988, Tipra Motha Party]
 aliases: [Bijoy Hrangkhawl]
 related: [states/tripura, movements/peace-accords, parties/tmp, movements/insurgency-and-peace]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bijoy Kumar Hrangkhawl was born in January 1946. From 1978 he led the Tripura National Volunteers, which wanted to drive out the Bengalis who had become the majority in [Tripura](/states/tripura/). It was helped by the Mizo National Front [@w:Bijoy Kumar Hrangkhawl; @w:Tripura National Volunteers].

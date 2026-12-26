@@ -3,7 +3,7 @@ title: "Udhayanidhi Stalin"
 summary: "Film producer and actor who became Deputy Chief Minister of Tamil Nadu in 2024 and Leader of the Opposition in 2026."
 known: [DMK, Deputy Chief Minister of Tamil Nadu, Sanatana Dharma remarks]
 related: [parties/dmk, states/tamil-nadu, ideologies/dravidian-ideology, contemporary/state-elections-2026, people/m-k-stalin, people/m-karunanidhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Udhayanidhi Stalin was born on 27 November 1977, the son of [M. K. Stalin](/people/m-k-stalin/) and grandson of [M. Karunanidhi](/people/m-karunanidhi/). He founded a film company in 2008 and acted in films [@w:Udhayanidhi Stalin].

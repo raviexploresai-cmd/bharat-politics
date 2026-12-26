@@ -4,7 +4,7 @@ summary: "Congress leader and writer from Karnataka, minister for broadcasting a
 known: [Minister of Information and Broadcasting, Governor of Bihar]
 aliases: [R. R. Diwakar]
 related: [states/bihar, states/karnataka, people/jawaharlal-nehru, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Diwakar was born on 30 September 1894 and joined the Congress during the freedom movement. He was a member of the [Constituent Assembly](/constitution/making/) for Bombay, and Minister of Information and Broadcasting under [Jawaharlal Nehru](/people/jawaharlal-nehru/) until April 1952 [@w:Ranganath Ramachandra Diwakar].

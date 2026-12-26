@@ -4,7 +4,7 @@ summary: "Hindu monk who led the peasants of Bihar and was first president of th
 known: [All India Kisan Sabha, Peasant movement in Bihar]
 aliases: [Swami Sahajanand]
 related: [movements/farmers-movements, movements/land-and-tenancy, policies/land-reform, states/bihar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sahajanand Saraswati was born in the United Provinces in February 1889 and became a monk. He settled at an ashram at Bihta, near Patna [@w:Sahajanand Saraswati].

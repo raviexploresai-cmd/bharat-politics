@@ -4,7 +4,7 @@ summary: "Leader of the Anglo-Indian community, who sat for it in Parliament for
 known: [Anglo-Indian community, Constituent Assembly, ICSE schools]
 aliases: []
 related: [constitution/making, constitution/official-languages, policies/education-policy, parliament/lok-sabha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Frank Anthony was born in Jabalpur in September 1908 and practised law. He became president of the All India Anglo-Indian Association in 1942 and was a member of the Central Legislative Assembly and then of the Constituent Assembly [@w:Frank Anthony].

@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who invited parties to try to break in
 known: [Voting machine challenge of 2017, State elections of 2017]
 aliases: [Nasim Zaidi]
 related: [constitution/election-commission-of-india, states/uttar-pradesh, states/tamil-nadu, people/achal-kumar-jyoti]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Zaidi was born in Dehradun on 6 July 1952 and joined the Indian Administrative Service in 1976, in Uttar Pradesh. He represented India at the international body for civil aviation and retired as Secretary for aviation in 2012. He was Chief Election Commissioner from 19 April 2015 to 5 July 2017 [@w:Syed Nasim Ahmad Zaidi].

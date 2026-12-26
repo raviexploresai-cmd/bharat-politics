@@ -3,7 +3,7 @@ title: "Sadiq Ali"
 summary: "Freedom fighter and general secretary of the undivided Congress who led the Congress (O) and was Governor of Maharashtra and of Tamil Nadu."
 known: [President of the Congress (O) 1971-73, The party symbol case of 1971, Governor of Maharashtra and of Tamil Nadu]
 related: [history/congress-split, states/maharashtra, states/tamil-nadu, people/s-nijalingappa]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sadiq Ali was born at Udaipur in 1910. As a student in Allahabad he saw the Nehru family at work in the freedom movement. He was jailed for breaking the salt law in 1930 and again in the 1940s. He sat in the Provisional Parliament from 1950 to 1952 and in the Rajya Sabha from 1957 to 1970 [@w:Sadiq Ali (freedom fighter)].

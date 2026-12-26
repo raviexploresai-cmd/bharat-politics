@@ -4,7 +4,7 @@ summary: "Engineer and education reformer who became the best-known campaigner f
 known: [Safeguards for Ladakh, School reform, Ice stupa]
 aliases: []
 related: [states/ladakh, contemporary/ladakh, movements/environmental-movements, constitution/scheduled-areas]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sonam Wangchuk was born in Ladakh in September 1966 and trained as an engineer. In 1988 he helped to found a students' movement that changed how government schools in the region teach. He also invented the ice stupa, a cone of ice that stores winter water for the spring. He received the Ramon Magsaysay Award in 2018 [@w:Sonam Wangchuk].

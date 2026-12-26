@@ -4,7 +4,7 @@ summary: "Chief Justice for 85 days in 1992–93, who held that a Speaker should
 known: [Dissent on the anti-defection law, Chief Justice of India 1992–93]
 aliases: [L. M. Sharma]
 related: [cases/kihoto-hollohan, people/m-h-kania, people/m-n-venkatachaliah, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sharma was born in 1928 in a village near Gaya in Bihar. His father, Lal Narayan Sinha, was Solicitor General and then Attorney General of India. He practised in Patna, became a judge of the High Court there in April 1973 and joined the Supreme Court on 5 October 1987 [@w:Lalit Mohan Sharma].

@@ -4,7 +4,7 @@ summary: "The first woman to be President of the United Nations General Assembly
 known: [First woman President of the UN General Assembly, Ambassador, Opposition to the Emergency]
 aliases: [Swarup Kumari Nehru]
 related: [people/jawaharlal-nehru, people/indira-gandhi, states/maharashtra, history/emergency, movements/womens-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pandit was born in Allahabad on 18 August 1900, the sister of [Jawaharlal Nehru](/people/jawaharlal-nehru/). She was in prison several times in the freedom movement. In 1937 she became minister for health and local government in the United Provinces, and in 1946 a member of the [Constituent Assembly](/constitution/making/). Her husband died in 1944 after he had fallen ill in prison [@w:Vijaya Lakshmi Pandit].

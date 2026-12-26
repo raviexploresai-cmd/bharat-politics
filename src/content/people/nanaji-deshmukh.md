@@ -4,7 +4,7 @@ summary: "Jana Sangh organiser who helped to bring opposition parties together a
 known: [Bharatiya Jana Sangh, Chitrakoot villages, Bharat Ratna]
 aliases: [Chandikadas Amritrao Deshmukh]
 related: [parties/bjs, history/janata-government, history/fourth-general-elections-1967, policies/rural-development]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chandikadas Amritrao Deshmukh was born in October 1916 in what is now Maharashtra and joined the Rashtriya Swayamsevak Sangh in 1940. In 1950 he started its first school at Gorakhpur [@w:Nanaji Deshmukh].

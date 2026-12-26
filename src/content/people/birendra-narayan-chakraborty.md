@@ -3,7 +3,7 @@ title: "Birendra Narayan Chakraborty"
 summary: "Diplomat who was Governor of Haryana for more than eight years, from the time when members kept changing sides."
 known: [Governor of Haryana 1967 to 1976, End of the Haryana government in 1967]
 related: [states/haryana, history/anti-defection-law, people/bansi-lal, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chakraborty was born on 20 December 1904, studied in Calcutta and London and joined the Indian Civil Service. He served in the government of Bengal, was ambassador in the Netherlands and represented India in Britain and Canada [@w:Birendra Narayan Chakraborty].

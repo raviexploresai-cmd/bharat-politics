@@ -4,7 +4,7 @@ summary: "Doctor who led the Vanniyar agitation of 1987 for reservation and foun
 known: [Vanniyar reservation agitation, Pattali Makkal Katchi]
 aliases: [Ramadoss, Marutthuvar Ayya]
 related: [parties/pmk, states/tamil-nadu, movements/backward-class-movements, policies/reservations, people/anbumani-ramadoss, people/thol-thirumavalavan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 S. Ramadoss was born on 25 July 1939 at Kilsiviri village in what is now [Tamil Nadu](/states/tamil-nadu/), and became a doctor. He led the Vanniyar Sangham, an association of the Vanniyar community [@w:S. Ramadoss].

@@ -4,7 +4,7 @@ summary: "Revolutionary, prisoner in the Andamans and author of 'Hindutva', whos
 known: [Hindutva, Hindu Mahasabha, Cellular Jail]
 aliases: [V. D. Savarkar, Veer Savarkar]
 related: [ideologies/hindu-nationalism, parties/hms, ideologies/secularism, people/syama-prasad-mookerjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Savarkar was born near Nasik in May 1883. As a student he formed a secret society and wrote for armed revolt against the British. He was arrested in London in March 1910, sentenced to transportation for life, and held in the Cellular Jail in the Andamans from 1911. He sent several petitions for mercy. He was released in 1924 and kept to the Ratnagiri district until 1937 [@w:Vinayak Damodar Savarkar].

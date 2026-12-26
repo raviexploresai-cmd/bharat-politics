@@ -4,7 +4,7 @@ summary: "Poet, president of the Congress in 1925, and the first woman to govern
 known: [First woman Governor, Congress president in 1925, Poet]
 aliases: [Nightingale of India]
 related: [movements/womens-movement, states/uttar-pradesh, centre-state/governors, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sarojini Chattopadhyay was born in Hyderabad in February 1879 and studied in London and Cambridge. Gandhi called her the Nightingale of India for her verse in English [@w:Sarojini Naidu].

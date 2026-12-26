@@ -4,7 +4,7 @@ summary: "Chief Justice from 1964 to 1966, who shaped labour law and set limits 
 known: [Keshav Singh reference, Labour law, Law Commission]
 aliases: [Pralhad Balacharya Gajendragadkar]
 related: [people/bhuvaneshwar-prasad-sinha, cases/golaknath, constitution/judicial-review, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gajendragadkar was born in Satara in 1901. He became a judge of the Bombay High Court in 1945 and of the Supreme Court in 1956 [@w:P. B. Gajendragadkar]. He was made Chief Justice in February 1964 ahead of a senior colleague, Justice Imam, who was gravely ill [@sco-superseded].

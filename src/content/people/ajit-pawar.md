@@ -4,7 +4,7 @@ summary: "Six times Deputy Chief Minister of Maharashtra, who split the National
 known: [Deputy Chief Minister of Maharashtra, Split of the NCP, Baramati]
 aliases: [Ajit Anantrao Pawar, Ajitdada Pawar]
 related: [parties/ncp, parties/ncpsp, states/maharashtra, history/anti-defection-law, people/sharad-pawar, people/supriya-sule, people/devendra-fadnavis]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ajit Pawar was born on 22 July 1959 and rose under his uncle, [Sharad Pawar](/people/sharad-pawar/), through the sugar and banking cooperatives of [Maharashtra](/states/maharashtra/). He won the Lok Sabha seat of Baramati in 1991 and gave it up for his uncle. He then held the Assembly seat of Baramati until his death [@w:Ajit Pawar; @india-election-data].

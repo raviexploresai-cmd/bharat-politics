@@ -4,7 +4,7 @@ summary: "Chief Justice for five weeks, who wrote the bank nationalisation and p
 known: [Shah Commission, Bank nationalisation judgment, Privy purses judgment]
 aliases: [J. C. Shah]
 related: [cases/r-c-cooper, history/emergency, history/bank-nationalisation, history/privy-purses, people/indira-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shah was born in Ahmedabad in 1906. He was on the legal team that prosecuted Nathuram Godse for the murder of Mahatma Gandhi. He became a judge of the Bombay High Court in 1949 and of the Supreme Court in October 1959 [@w:Jayantilal Chhotalal Shah].

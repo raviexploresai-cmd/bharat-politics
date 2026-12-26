@@ -3,7 +3,7 @@ title: "Krishna Pal Singh"
 summary: "Socialist from Shahdol, seven times elected in Madhya Pradesh, who was Governor of Gujarat during the crisis of 1996."
 known: [Minister in Madhya Pradesh, Governor of Gujarat 1996-98]
 related: [states/gujarat, states/madhya-pradesh, people/shankersinh-vaghela, people/suresh-mehta, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Krishna Pal Singh was born in the Shahdol district on 10 January 1922. He joined the Socialist Party in 1946, worked with [Jayaprakash Narayan](/people/jayaprakash-narayan/) and [Ram Manohar Lohia](/people/ram-manohar-lohia/), and moved to the Congress in 1965. He was elected to the [Madhya Pradesh](/states/madhya-pradesh/) assembly seven times and was a minister under several Chief Ministers [@w:Krishna Pal Singh].

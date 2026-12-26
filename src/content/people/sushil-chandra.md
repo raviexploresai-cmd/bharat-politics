@@ -3,7 +3,7 @@ title: "Sushil Chandra"
 summary: "A tax officer who was Chief Election Commissioner during the second wave of Covid-19."
 known: [Elections of 2021 and 2022, Central Board of Direct Taxes, Lokpal]
 related: [history/covid-19, states/west-bengal, states/uttar-pradesh, policies/lokpal, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sushil Chandra was born on 15 May 1957 at Chandausi in Uttar Pradesh, studied engineering at Roorkee and joined the income tax service in 1980. He headed the Central Board of Direct Taxes, became an Election Commissioner in February 2019 and was Chief Election Commissioner from 13 April 2021 to 14 May 2022 [@w:Sushil Chandra].

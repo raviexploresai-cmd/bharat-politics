@@ -4,7 +4,7 @@ summary: "Marathi poet and one of the founders of the Dalit Panthers in 1972."
 known: [Dalit Panthers, Golpitha]
 aliases: [Namdeo Laxman Dhasal]
 related: [states/maharashtra, movements/dalit-movement, ideologies/ambedkarite-thought, parties/rpi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Namdeo Dhasal was born in a village near Pune in February 1949. In 1972 he published *Golpitha*, his first book of poems [@w:Namdeo Dhasal].

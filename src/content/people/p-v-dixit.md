@@ -4,7 +4,7 @@ summary: "Chief Justice of Madhya Pradesh for almost ten years, who acted as Gov
 known: [Chief Justice of Madhya Pradesh]
 aliases: [Purushottam Vinayak Dixit]
 related: [states/madhya-pradesh, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dixit was born on 19 March 1907 and became a lawyer in London in 1931. He was Chief Justice in the princely state of Gwalior from 1946 and later in Madhya Bharat [@w:P. V. Dixit].

@@ -3,7 +3,7 @@ title: "Vidya Stokes"
 summary: "Congress leader who won eight elections to the Himachal Pradesh Assembly and was its Speaker and a minister."
 known: [Himachal Pradesh Assembly, Theog]
 related: [parties/inc, states/himachal-pradesh, people/virbhadra-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vidya Stokes was born at Kotgarh on 8 December 1927. She married into the family of Satyananda Stokes, an American who settled in the hills and began the growing of apples in [Himachal Pradesh](/states/himachal-pradesh/). Her husband, Lal Chand Stokes, won the Assembly seat of Theog in 1972 [@w:Vidya Stokes; @outlook-stokes-2024; @india-election-data].

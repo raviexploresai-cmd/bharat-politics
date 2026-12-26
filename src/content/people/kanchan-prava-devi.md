@@ -4,7 +4,7 @@ summary: "Queen and regent of Tripura, who signed its merger with India in Septe
 known: [Merger of Tripura with India]
 aliases: [Maharani Kanchan Prabha Devi]
 related: [states/tripura, history/partition-and-integration, people/pradyot-bikram-manikya-deb-barma]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kanchan Prava Devi was a princess of Panna in central India and the wife of Bir Bikram Kishore, the ruler of [Tripura](/states/tripura/). He died in 1947, shortly before independence, and she became regent for their young son. The State was almost surrounded by East Pakistan [@w:Kanchan Prava Devi; @w:Kirit Bikram Kishore Deb Barman; @w:Tripura].

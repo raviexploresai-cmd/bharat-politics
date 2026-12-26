@@ -4,7 +4,7 @@ summary: "Ambedkarite leader from Amravati who was Governor of Bihar and of Kera
 known: [Republican Party of India (Gavai), Chairman of the Maharashtra Legislative Council, Governor of Bihar and of Kerala]
 aliases: [Ramkrishna Suryabhan Gavai, Dadasaheb Gavai]
 related: [states/kerala, states/bihar, states/maharashtra, movements/dalit-movement, people/pinarayi-vijayan, people/b-r-gavai]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ramkrishna Suryabhan Gavai was born at Darapur in the Amravati district on 30 October 1929. A follower of [B. R. Ambedkar](/people/b-r-ambedkar/), he led his own branch of the Republican Party of India. He sat in the Legislative Council of [Maharashtra](/states/maharashtra/) from 1964 to 1994 and was its chairman from 1978 to 1984. In 1998 he won Amravati for the Lok Sabha [@w:R. S. Gavai].

@@ -4,7 +4,7 @@ summary: "BJP leader from Telangana who was Governor of Maharashtra and had char
 known: [Minister of State for Home under Vajpayee, Governor of Maharashtra from 2014 to 2019, Additional charge of Tamil Nadu in 2016 and 2017]
 aliases: [Chennamaneni Vidyasagar Rao]
 related: [states/maharashtra, states/tamil-nadu, states/telangana, people/v-k-sasikala, people/o-panneerselvam, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chennamaneni Vidyasagar Rao was born in the Karimnagar region, now in [Telangana](/states/telangana/), on 12 February 1941. He represented Metpally in the Andhra Pradesh Assembly from 1985 to 1998 and Karimnagar in the Lok Sabha from 1998 to 2004. From 1999 he was a Minister of State under [A. B. Vajpayee](/people/atal-bihari-vajpayee/) [@w:C. Vidyasagar Rao].

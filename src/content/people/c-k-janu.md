@@ -4,7 +4,7 @@ summary: "Leader of the landless tribal people of Kerala, who led the camp in th
 known: [Adivasi Gothra Maha Sabha, Muthanga]
 aliases: [Chekot Karian Janu]
 related: [states/kerala, movements/tribal-movements, movements/land-and-tenancy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 C. K. Janu was born about 1970 near Mananthavady in Wayanad, in a tribe whose members had once been bonded workers. She became a house servant at seven and learned to read in a literacy campaign. She worked for a union of farm workers until 1987 [@w:C. K. Janu].

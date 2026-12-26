@@ -4,7 +4,7 @@ summary: "The Chief Justice who wrote the judgment that removed J. Jayalalithaa 
 known: [Judgment on Jayalalithaa's appointment, Dissent on Ayodhya land]
 aliases: [S. P. Bharucha]
 related: [people/j-jayalalithaa, history/ayodhya, cases/judges-cases, people/aziz-mushabber-ahmadi, constitution/chief-minister]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bharucha was born in Gangtok in 1937. He became a judge of the Bombay High Court in 1977, Chief Justice of the Karnataka High Court in 1991 and a judge of the Supreme Court in 1992 [@w:Sam Piroj Bharucha].

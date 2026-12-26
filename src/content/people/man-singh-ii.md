@@ -4,7 +4,7 @@ summary: "Last ruling Maharaja of Jaipur, who took the place of a Governor in Ra
 known: [Last ruler of Jaipur, Rajpramukh of Rajasthan, Polo]
 aliases: [Sawai Man Singh]
 related: [states/rajasthan, history/partition-and-integration, people/gayatri-devi, history/privy-purses]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Man Singh was born on 21 August 1912. The Maharaja of Jaipur, who had no heir, adopted him, and he became ruler at the age of ten, in 1922. He began land reform in his state with laws that protected tenants [@w:Man Singh II].

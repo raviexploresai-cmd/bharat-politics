@@ -4,7 +4,7 @@ summary: "The second Chief Justice of India, whose appointment settled that the 
 known: [Romesh Thappar judgment, Rule of seniority]
 aliases: [Mandakolathur Patanjali Sastri]
 related: [people/h-j-kania, cases/romesh-thappar, cases/a-k-gopalan, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sastri was born in 1889 in the Madras Presidency and made his name there as a tax lawyer. He became a judge of the Madras High Court in 1939 and of the Federal Court in December 1947 [@w:M. Patanjali Sastri].

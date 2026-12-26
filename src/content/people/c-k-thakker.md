@@ -4,7 +4,7 @@ summary: "Chief Justice of the Bombay High Court who acted as Governor of Mahara
 known: [Chief Justice of the Bombay High Court, Acting Governor of Maharashtra 2002, Judge of the Supreme Court]
 aliases: [Chunilal Karsandas Thakker]
 related: [states/maharashtra, states/gujarat, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chunilal Karsandas Thakker was born at Mander in the Porbandar district of [Gujarat](/states/gujarat/) on 10 November 1943. He practised in the Gujarat High Court from 1968 and taught law in Ahmedabad until he became a judge of the court in June 1990 [@w:C. K. Thakker].

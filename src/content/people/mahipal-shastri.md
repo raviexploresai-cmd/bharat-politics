@@ -4,7 +4,7 @@ summary: "Politician from Uttar Pradesh who was Governor of Gujarat for less tha
 known: [Governor of Gujarat 1990]
 aliases: [Mahipal Singh Shastri Yadav]
 related: [states/gujarat, states/uttar-pradesh, people/chimanbhai-patel]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mahipal Shastri was born at Makur in the United Provinces, now [Uttar Pradesh](/states/uttar-pradesh/), on 19 January 1924 [@w:Mahipal Shastri].

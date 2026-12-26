@@ -4,7 +4,7 @@ summary: "Communications Minister when 2G telecom licences were issued in 2008. 
 known: [2G spectrum case, Communications Minister]
 aliases: [Andimuthu Raja]
 related: [parties/dmk, states/tamil-nadu, history/upa-years, policies/telecom, people/kanimozhi, people/manmohan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 A. Raja was born at Andimadam in [Tamil Nadu](/states/tamil-nadu/) on 26 October 1963 and is a lawyer. He won the Lok Sabha seat of Perambalur for the [DMK](/parties/dmk/) in 1996, 1999 and 2004, and Nilgiris in 2009 [@w:A. Raja; @india-election-data]. He became Union Minister of Communications in May 2007 [@w:A. Raja].

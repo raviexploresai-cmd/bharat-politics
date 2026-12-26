@@ -4,7 +4,7 @@ summary: "Minister for information technology in the first two governments of Te
 known: [Information technology in Telangana, Bharat Rashtra Samithi]
 aliases: [KTR, Kalvakuntla Taraka Rama Rao]
 related: [parties/brs, states/telangana, history/telangana, people/k-chandrashekar-rao, people/k-kavitha, people/revanth-reddy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. T. Rama Rao, known as KTR, was born in Karimnagar district on 24 July 1976, the son of [K. Chandrashekar Rao](/people/k-chandrashekar-rao/). He gave up a job abroad to join his father's campaign for a [separate Telangana](/history/telangana/) [@w:K. T. Rama Rao].

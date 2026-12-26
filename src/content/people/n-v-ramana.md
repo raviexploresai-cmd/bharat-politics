@@ -4,7 +4,7 @@ summary: "The Chief Justice who suspended the law of sedition and set up the inq
 known: [Sedition order of 2022, Pegasus inquiry, More judges appointed]
 aliases: [Nuthalapati Venkata Ramana]
 related: [cases/kedar-nath-singh, people/y-s-jagan-mohan-reddy, policies/criminal-law-2023, states/andhra-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ramana was born in 1957 in a village in Andhra Pradesh and worked for the newspaper Eenadu in 1979–80 before he turned to law. He became Chief Justice of the Delhi High Court in September 2013 and a judge of the Supreme Court on 17 February 2014 [@w:N. V. Ramana].

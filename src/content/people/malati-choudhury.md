@@ -4,7 +4,7 @@ summary: "Gandhian and socialist who left the Constituent Assembly to walk with 
 known: [Constituent Assembly, Schools for tribal and Dalit children]
 aliases: [Malati Devi Choudhury, Numa]
 related: [states/odisha, constitution/making, movements/tribal-movements, people/nabakrushna-choudhuri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Malati Sen was born in July 1904 and studied at Rabindranath Tagore's Santiniketan. She married [Nabakrushna Choudhuri](/people/nabakrushna-choudhuri/), later Chief Minister of Odisha, and settled with him among villagers. The British jailed her several times. In 1933 the couple formed a socialist group in the province [@w:Malati Choudhury].

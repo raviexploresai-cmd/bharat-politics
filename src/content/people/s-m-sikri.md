@@ -4,7 +4,7 @@ summary: "The Chief Justice who presided over the Kesavananda Bharati case and l
 known: [Kesavananda Bharati, First judge appointed straight from the bar]
 aliases: [Sarv Mittra Sikri]
 related: [cases/kesavananda-bharati, cases/golaknath, constitution/basic-structure, people/a-n-ray]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sikri was born in Lahore on 26 April 1908 and was a barrister at Lincoln's Inn in London before he returned to practise in Lahore. After independence he became Advocate-General of Punjab [@w:S. M. Sikri]. On 3 February 1964 he was appointed to the Supreme Court straight from the bar, without having been a High Court judge. No lawyer had been chosen in that way before [@sco-sikri].

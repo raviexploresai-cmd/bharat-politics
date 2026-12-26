@@ -3,7 +3,7 @@ title: "Siddheshwar Prasad"
 summary: "College teacher from Nalanda, three times a member of the Lok Sabha, who was Governor of Tripura from 1995 to 2000."
 known: [Member of the Lok Sabha for Nalanda, Governor of Tripura 1995-2000]
 related: [states/tripura, states/bihar, people/manik-sarkar, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Siddheshwar Prasad was born at Bind in the Nalanda area of [Bihar](/states/bihar/) on 19 January 1929. He taught at Nalanda College and won Nalanda for the Congress in 1962, 1967 and 1971 [@w:Siddheshwar Prasad].

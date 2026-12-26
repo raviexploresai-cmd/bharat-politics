@@ -4,7 +4,7 @@ summary: "Communist scholar and orator who sat for a Calcutta seat in the Lok Sa
 known: [Parliamentary oratory, Communist Party of India]
 aliases: [Hirendranath Mukhopadhyay, Hirendranath Mukherjee]
 related: [parties/cpi, parliament/lok-sabha, parliament/debates, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hirendranath Mukhopadhyay was born in Calcutta in November 1907, studied at Oxford and qualified as a barrister. He joined the Communist Party in 1936, when it was still illegal. He was held without trial in 1948 and 1949 [@w:Hirendranath Mukherjee].

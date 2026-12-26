@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who set up National Voters' Day and di
 known: [National Voters' Day, First disqualification for paid news, Books on elections]
 aliases: [Shahabuddin Yaqoob Quraishi]
 related: [constitution/election-commission-of-india, people/navin-chawla, contemporary/waqf-law, contemporary/special-intensive-revision, states/haryana]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Quraishi was born in Delhi on 11 June 1947 and joined the Indian Administrative Service in 1971, in [Haryana](/states/haryana/). He was Chief Election Commissioner from 30 July 2010 to 10 June 2012 [@w:S. Y. Quraishi].

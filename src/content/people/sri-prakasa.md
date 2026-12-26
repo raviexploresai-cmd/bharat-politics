@@ -3,7 +3,7 @@ title: "Sri Prakasa"
 summary: "Freedom fighter from Varanasi, Governor of three large States, whose choice of Chief Minister in Madras in 1952 is still debated."
 known: [Rajagopalachari's appointment in 1952, First High Commissioner to Pakistan]
 related: [people/c-rajagopalachari, states/tamil-nadu, states/maharashtra, states/assam, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sri Prakasa was born in Varanasi on 3 August 1890. He was in jail from 1942 to 1944, in the Quit India movement. In August 1947 he became India's first High Commissioner to Pakistan. He was then Governor of [Assam](/states/assam/), a Union minister, and Governor of Madras from March 1952 to December 1956 [@w:Sri Prakasa].

@@ -4,7 +4,7 @@ summary: "Farmers’ leader and former Speaker from Maharashtra who has been Gov
 known: [Speaker of the Maharashtra Assembly from 2014 to 2019, Minister in Maharashtra, Governor of Rajasthan]
 aliases: [Haribhau Kisanrao Bagade]
 related: [states/rajasthan, states/maharashtra, people/bhajan-lal-sharma, people/devendra-fadnavis, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Haribhau Bagade was born in a village near Aurangabad, now Chhatrapati Sambhajinagar, on 17 August 1945. He was first elected to the [Maharashtra](/states/maharashtra/) Assembly in 1985 and was a minister in the State. He came to be seen as a voice of the countryside in the [BJP](/parties/bjp/) [@w:Haribhau Bagade].

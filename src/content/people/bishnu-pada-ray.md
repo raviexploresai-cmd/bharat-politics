@@ -3,7 +3,7 @@ title: "Bishnu Pada Ray"
 summary: "BJP member of Parliament for the Andaman and Nicobar Islands, elected in 1999, 2009, 2014 and 2024."
 known: [Andaman and Nicobar Islands]
 related: [states/andaman-and-nicobar-islands, parties/bjp, people/manoranjan-bhakta]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bishnu Pada Ray was born at Ashoknagar in West Bengal on 19 June 1950 and took a degree in commerce at the University of Calcutta in 1973 [@w:Bishnu Pada Ray].

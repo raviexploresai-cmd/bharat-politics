@@ -3,7 +3,7 @@ title: "Romesh Bhandari"
 summary: "Foreign Secretary who, as Governor of Uttar Pradesh, dismissed Kalyan Singh in February 1998, a step the High Court undid in two days."
 known: [Foreign Secretary, The dismissal of Kalyan Singh in 1998, Governor of Uttar Pradesh 1996-98]
 related: [states/uttar-pradesh, people/kalyan-singh, constitution/governor, states/goa, states/tripura, states/delhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Romesh Bhandari was born in Lahore on 29 March 1928 and joined the Indian Foreign Service in 1950. He was ambassador to Thailand and to Iraq and rose to be Foreign Secretary. He was Lieutenant Governor of [Delhi](/states/delhi/) from August 1988 to December 1989, then of the Andamans for a short time, and Governor of [Tripura](/states/tripura/) and of [Goa](/states/goa/) between 1993 and 1996 [@w:Romesh Bhandari].

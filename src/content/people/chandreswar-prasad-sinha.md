@@ -3,7 +3,7 @@ title: "Chandreswar Prasad Sinha"
 summary: "Chief Justice of the High Court of Assam who acted as Governor for some weeks in 1959."
 known: [Chief Justice in Assam]
 related: [states/assam, people/fazl-ali, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sinha was born on 1 February 1901. He practised as a lawyer in Patna from 1925 and became a judge there in 1950. In February 1959 he was made Chief Justice of the High Court of [Assam](/states/assam/) [@w:Chandreswar Prasad Sinha].

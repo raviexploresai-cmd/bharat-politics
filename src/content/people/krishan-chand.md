@@ -4,7 +4,7 @@ summary: "Former officer of the Indian Civil Service who was Lieutenant Governor
 known: [Lieutenant Governor of Delhi from 1974 to 1978, Arrests on the first night of the Emergency]
 aliases: [Kishan Chand]
 related: [states/delhi, history/emergency, people/sanjay-gandhi, people/navin-chawla, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Krishan Chand belonged to the Indian Civil Service. He was Lieutenant Governor of [Delhi](/states/delhi/) from October 1974 to March 1978. The historian Gyan Prakash writes that he owed the post to [Sanjay Gandhi](/people/sanjay-gandhi/) [@prakash-shadow-2020].

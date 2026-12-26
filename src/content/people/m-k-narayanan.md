@@ -4,7 +4,7 @@ summary: "Intelligence chief who was National Security Adviser during the nuclea
 known: [Director of the Intelligence Bureau, National Security Adviser from 2005 to 2010, Governor of West Bengal]
 aliases: [Mayankodu Kelath Narayanan]
 related: [states/west-bengal, history/indo-us-nuclear-deal, history/mumbai-attacks-2008, people/mamata-banerjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mayankodu Kelath Narayanan was born at Ottapalam on 10 March 1934 and joined the Indian Police Service in 1955. He led the Intelligence Bureau from 1987 to 1990 and again in 1991 and 1992. In January 2005 he became National Security Adviser to Prime Minister Manmohan Singh and had a large part in the negotiations for the [nuclear agreement with the United States](/history/indo-us-nuclear-deal/). After the [attacks on Mumbai](/history/mumbai-attacks-2008/) in 2008 he offered to resign [@w:M. K. Narayanan].

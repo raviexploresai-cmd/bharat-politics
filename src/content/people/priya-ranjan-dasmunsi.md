@@ -4,7 +4,7 @@ summary: "Congress leader from Bengal's student politics, minister under Manmoha
 known: [Information and Broadcasting Minister, All India Football Federation]
 aliases: [Priyaranjan Das Munshi, Priya Ranjan Das Munshi]
 related: [parties/inc, states/west-bengal, history/upa-2004, people/siddhartha-shankar-ray, people/manmohan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Priya Ranjan Dasmunsi was born on 13 November 1945 at Chirirbandar, which is now in Bangladesh. He led the Youth Congress in [West Bengal](/states/west-bengal/) in 1970 and 1971. He won the Lok Sabha seat of Calcutta South in 1971, aged 25, against the communist Ganesh Ghosh [@w:Priya Ranjan Dasmunsi; @india-election-data].

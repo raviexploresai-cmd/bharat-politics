@@ -3,7 +3,7 @@ title: "Iqbal Singh"
 summary: "Congress politician from Punjab who was Lieutenant Governor of Puducherry from 2009 to 2013."
 known: [Member of the Rajya Sabha for Punjab, Lieutenant Governor of Puducherry]
 related: [states/puducherry, states/punjab, parties/inc, people/n-rangaswamy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Iqbal Singh was born in Lahore on 4 June 1945. He belonged to the [Congress](/parties/inc/) and was a member of the Rajya Sabha from 1992 to 1998 [@w:Iqbal Singh (politician, born 1945)].

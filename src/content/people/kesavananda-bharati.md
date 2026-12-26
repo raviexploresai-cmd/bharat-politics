@@ -4,7 +4,7 @@ summary: "Head of a monastery in Kerala whose case over its land produced the ru
 known: [Kesavananda Bharati case]
 aliases: [Sri Kesavananda Bharati Sripadagalvaru]
 related: [cases/kesavananda-bharati, constitution/basic-structure, constitution/amending-power, people/nani-palkhivala]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kesavananda Bharati became head of the Hindu monastery at Edneer, in the Kasaragod district of Kerala, in 1961 and led it until his death [@w:Kesavananda Bharati].

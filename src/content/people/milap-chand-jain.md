@@ -3,7 +3,7 @@ title: "Milap Chand Jain"
 summary: "Chief Justice of the Delhi High Court who led the inquiry into the conspiracy behind the assassination of Rajiv Gandhi."
 known: [The Jain Commission on the assassination of Rajiv Gandhi, Chief Justice of the Delhi High Court]
 related: [states/rajasthan, history/assassination-of-rajiv-gandhi, people/inder-kumar-gujral]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Milap Chand Jain was born in Jodhpur on 21 July 1929. He became a judge of the [Rajasthan](/states/rajasthan/) High Court in 1978 and was later Chief Justice of the Delhi High Court. He acted as Governor of Rajasthan for ten days in February 1990 [@w:Milap Chand Jain].

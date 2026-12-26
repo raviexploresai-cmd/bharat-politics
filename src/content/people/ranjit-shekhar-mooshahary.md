@@ -4,7 +4,7 @@ summary: "Police officer from Assam who led the Border Security Force and was Go
 known: [Director General of the National Security Guard and the Border Security Force, First Chief Information Commissioner of Assam, Governor of Meghalaya]
 aliases: [R. S. Mooshahary]
 related: [states/meghalaya, states/assam, policies/right-to-information]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ranjit Shekhar Mooshahary was born in 1946 at Odlaguri in the Kokrajhar district of [Assam](/states/assam/). He served in the Indian Police Service in Kerala and was commissioner of police in Cochin. In February 2002 he became Director General of the National Security Guard. He then led the Border Security Force until 2006, the first police officer from the north-east to do so [@w:Ranjit Shekhar Mooshahary].

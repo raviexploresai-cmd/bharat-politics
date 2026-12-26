@@ -4,7 +4,7 @@ summary: "Civil servant who headed Goa, Daman and Diu when it got its first elec
 known: [Lieutenant Governor of Goa]
 aliases: [Mulk Raj Sachdev]
 related: [states/goa, people/dayanand-bandodkar, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sachdev was born on 12 October 1903 and joined the civil service in Punjab. He was in charge of supplies in the Second World War and later Secretary of the Union Ministry of Works and Housing [@w:M. R. Sachdev].

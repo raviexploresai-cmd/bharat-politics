@@ -3,7 +3,7 @@ title: "Nitin Nabin"
 summary: "President of the BJP since January 2026, and the youngest person to hold the post."
 known: [Youngest president of the BJP]
 related: [parties/bjp, states/bihar, parties/jan-suraaj, contemporary/state-elections-2026]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nitin Nabin was born at Ranchi on 23 May 1980. After his father's death in 2006 he won the by-election for the Patna West seat in the [Bihar](/states/bihar/) Assembly. He won Bankipur in Patna for the [BJP](/parties/bjp/) at the four elections from 2010 to 2025 [@w:Nitin Nabin; @india-election-data].

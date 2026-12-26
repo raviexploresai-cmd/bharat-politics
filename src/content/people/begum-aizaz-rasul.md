@@ -4,7 +4,7 @@ summary: "The only Muslim woman in the Constituent Assembly. She opposed separat
 known: [Constituent Assembly, Against separate electorates]
 aliases: [Qudsia Aizaz Rasul]
 related: [constitution/making, constitution/elections, movements/womens-movement, states/uttar-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Qudsia, born in Lahore in April 1909, married the landowner Nawab Aizaz Rasul of Sandila in Hardoi district. The couple joined the Muslim League. In 1937 she was one of the few women to win a seat that was not reserved, and she sat in the legislature of the United Provinces [@w:Begum Aizaz Rasul].

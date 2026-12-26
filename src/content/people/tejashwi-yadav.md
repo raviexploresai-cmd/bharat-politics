@@ -4,7 +4,7 @@ summary: "Leader of the Rashtriya Janata Dal and twice Deputy Chief Minister of 
 known: [Rashtriya Janata Dal, Deputy Chief Minister of Bihar]
 aliases: [Tejashwi Prasad Yadav]
 related: [parties/rjd, states/bihar, people/lalu-prasad-yadav, people/rabri-devi, people/nitish-kumar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tejashwi Yadav was born on 9 November 1989, the younger son of [Lalu Prasad Yadav](/people/lalu-prasad-yadav/) and [Rabri Devi](/people/rabri-devi/), who were both Chief Ministers of [Bihar](/states/bihar/). He played cricket for Jharkhand before he entered politics [@w:Tejashwi Yadav].

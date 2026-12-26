@@ -3,7 +3,7 @@ title: "Babu Parmanand"
 summary: "Speaker of the Jammu and Kashmir assembly who was Governor of Haryana until he was removed in 2004."
 known: [Speaker of the Jammu and Kashmir assembly 1980, Governor of Haryana 2000-04, The removal of four Governors in 2004]
 related: [states/haryana, states/jammu-and-kashmir, centre-state/governors]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Babu Parmanand was born at Sarore in the Samba area of [Jammu and Kashmir](/states/jammu-and-kashmir/) on 10 August 1932. He was first elected to the State assembly from Ramgarh in 1962 and was its Speaker in 1980 [@w:Babu Parmanand].

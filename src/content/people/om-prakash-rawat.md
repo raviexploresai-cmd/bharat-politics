@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner in 2018, who said that the note ban had do
 known: [State elections of 2018, Remarks on the note ban and electoral bonds]
 aliases: [O. P. Rawat]
 related: [history/demonetisation, history/electoral-bonds, states/madhya-pradesh, policies/election-finance, cases/electoral-bonds-verdict]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rawat was born on 2 December 1953 and studied physics in Varanasi. He joined the Indian Administrative Service in 1977, in [Madhya Pradesh](/states/madhya-pradesh/), where he won a prize for his work on the law that gives forest dwellers rights to land. He became an Election Commissioner in August 2015 [@w:Om Prakash Rawat].

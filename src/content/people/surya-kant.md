@@ -3,7 +3,7 @@ title: "Surya Kant"
 summary: "Chief Justice since November 2025, whose Court upheld the Election Commission's revision of the voters' lists."
 known: [Judgment on the voters' lists, Judgment on Assam's citizenship cut-off, Chief Justice of India since 2025]
 related: [cases/special-intensive-revision-verdict, contemporary/special-intensive-revision, cases/article-370-verdict, policies/citizenship, states/haryana]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Surya Kant was born in 1962 in a village in the Hisar district of [Haryana](/states/haryana/). In July 2000 he became the youngest Advocate General of the state. He became a judge of the Punjab and Haryana High Court in January 2004, Chief Justice of the Himachal Pradesh High Court in October 2018 and a judge of the Supreme Court on 24 May 2019 [@w:Surya Kant]. A judge who was consulted, A. K. Goel, had objected to the post in Himachal Pradesh, but the senior judges went ahead [@sco-surya-kant].

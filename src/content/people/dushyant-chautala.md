@@ -3,7 +3,7 @@ title: "Dushyant Chautala"
 summary: "Great-grandson of Devi Lal and founder of the Jannayak Janta Party, who was Deputy Chief Minister of Haryana from 2019 to 2024."
 known: [Jannayak Janta Party, Deputy Chief Minister of Haryana]
 related: [parties/jjp, parties/inld, states/haryana, people/devi-lal, people/om-prakash-chautala]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dushyant Chautala was born at Hisar in [Haryana](/states/haryana/) on 3 April 1988. He is the grandson of [Om Prakash Chautala](/people/om-prakash-chautala/) and great-grandson of [Devi Lal](/people/devi-lal/). He won the Lok Sabha seat of Hisar in 2014, aged 26, for the [Indian National Lok Dal](/parties/inld/) [@w:Dushyant Chautala; @india-election-data].

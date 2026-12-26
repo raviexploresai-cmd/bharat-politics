@@ -3,7 +3,7 @@ title: "Manish Sisodia"
 summary: "Education Minister and Deputy Chief Minister of Delhi, who spent 17 months in jail in the liquor policy case and was discharged in 2026."
 known: [Schools in Delhi, Delhi liquor policy case]
 related: [parties/aap, states/delhi, policies/education-policy, movements/anti-corruption, people/arvind-kejriwal, people/anna-hazare]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Manish Sisodia was born at Hapur in Uttar Pradesh on 5 January 1972 and was a journalist. He took part in [Anna Hazare's](/people/anna-hazare/) campaign against corruption in 2011, and was one of the founders of the [Aam Aadmi Party](/parties/aap/) [@w:Manish Sisodia].

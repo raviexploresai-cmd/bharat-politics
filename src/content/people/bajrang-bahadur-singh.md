@@ -4,7 +4,7 @@ summary: "Landowner from Bhadri in Uttar Pradesh who headed Himachal Pradesh for
 known: [Lieutenant Governor of Himachal Pradesh, Pantnagar university]
 aliases: [Raja of Bhadri]
 related: [states/himachal-pradesh, states/uttar-pradesh, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bajrang Bahadur Singh was born in 1906 and held the estate of Bhadri in Oudh, now in [Uttar Pradesh](/states/uttar-pradesh/). He took part in the freedom movement. He was also the first Vice-Chancellor of the agricultural university at Pantnagar [@w:Bajrang Bahadur Singh].

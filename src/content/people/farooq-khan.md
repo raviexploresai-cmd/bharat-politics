@@ -3,7 +3,7 @@ title: "Farooq Khan"
 summary: "Police officer from Jammu who set up a counter-insurgency unit of the State police, joined the BJP and was Administrator of Lakshadweep from 2016 to 2019."
 known: [Special Task Force of the Jammu and Kashmir Police, Administrator of Lakshadweep from 2016 to 2019, Adviser in Jammu and Kashmir]
 related: [states/lakshadweep, states/jammu-and-kashmir, movements/kashmir-insurgency, people/satya-pal-malik, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Farooq Khan, born in 1955, joined the police of [Jammu and Kashmir](/states/jammu-and-kashmir/) in 1984. In 1995 he set up and led its Special Task Force, which drew the local police into the fight against [militants](/movements/kashmir-insurgency/) and was later renamed the Special Operations Group [@w:Farooq Khan].

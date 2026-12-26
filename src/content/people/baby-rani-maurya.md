@@ -3,7 +3,7 @@ title: "Baby Rani Maurya"
 summary: "First woman mayor of Agra who was Governor of Uttarakhand and then returned to politics as a minister in Uttar Pradesh."
 known: [First woman mayor of Agra, Governor of Uttarakhand from 2018 to 2021, Minister in Uttar Pradesh since 2022]
 related: [states/uttarakhand, states/uttar-pradesh, people/yogi-adityanath, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Baby Rani Maurya was born on 15 August 1956. In 1995 she was elected mayor of Agra for the [BJP](/parties/bjp/), the first woman in that post. She worked in the party's Scheduled Caste wing and in 2002 became a member of the National Commission for Women [@w:Baby Rani Maurya].

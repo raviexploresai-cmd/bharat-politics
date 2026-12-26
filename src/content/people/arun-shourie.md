@@ -3,7 +3,7 @@ title: "Arun Shourie"
 summary: "Editor of the Indian Express whose reports brought down a Chief Minister, and later the minister who sold public companies."
 known: [Reports on A. R. Antulay, Minister of disinvestment]
 related: [policies/privatisation, history/vajpayee-era, history/emergency, parties/bjp, history/economic-liberalisation]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Arun Shourie was born at Jalandhar on 2 November 1941. He took a doctorate in economics at Syracuse University and worked for the World Bank. In 1975 he began to write in the Indian Express against the [Emergency](/history/emergency/), and later became its editor. In 1982 his reports led to the resignation of [A. R. Antulay](/people/a-r-antulay/), Chief Minister of [Maharashtra](/states/maharashtra/). He received the Ramon Magsaysay Award that year [@w:Arun Shourie].

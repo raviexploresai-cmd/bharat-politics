@@ -3,7 +3,7 @@ title: "Sukumar Sen"
 summary: "The first Chief Election Commissioner, who organised India's first two general elections."
 known: [First general election, Second general election, Sudan's election of 1953]
 related: [history/first-general-election, constitution/election-commission-of-india, states/west-bengal, people/kalyan-sundaram]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sen was born in a Bengali family in 1898 or 1899; his biography gives both years. He studied in Calcutta and London, where he won a gold medal in mathematics, and joined the Indian Civil Service in 1921. In 1947 he became Chief Secretary of [West Bengal](/states/west-bengal/) [@w:Sukumar Sen (civil servant)].

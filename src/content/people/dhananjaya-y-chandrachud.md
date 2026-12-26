@@ -4,7 +4,7 @@ summary: "Chief Justice from 2022 to 2024, who wrote leading judgments on privac
 known: [Privacy judgment, Electoral bonds judgment, Article 370 judgment, Live streaming of hearings]
 aliases: [D. Y. Chandrachud]
 related: [cases/puttaswamy, cases/electoral-bonds-verdict, cases/article-370-verdict, cases/supriyo, people/y-v-chandrachud]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chandrachud was born in Bombay in 1959, the son of [Y. V. Chandrachud](/people/y-v-chandrachud/), who served longer as Chief Justice than anyone else. He studied in Delhi and at Harvard. He became a judge of the Bombay High Court in 2000, Chief Justice of the Allahabad High Court in 2013 and a judge of the Supreme Court in May 2016 [@w:Dhananjaya Y. Chandrachud].

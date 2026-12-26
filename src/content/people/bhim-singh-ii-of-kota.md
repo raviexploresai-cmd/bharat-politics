@@ -4,7 +4,7 @@ summary: "Last ruler of the princely state of Kota, the first Rajpramukh of Raja
 known: [Last ruler of Kota, First Rajpramukh of the Rajasthan Union, Captain of the Indian shooting team at the Olympic Games of 1976]
 aliases: [Maharao Bhim Singh II]
 related: [states/rajasthan, people/bhupal-singh, people/gokul-lal-asawa, history/partition-and-integration]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhim Singh was born on 14 September 1909. He became ruler of the princely state of Kota when his father died in 1940 and served as an officer in the Second World War. He signed the instrument by which Kota joined India on 15 August 1947 [@wp-bhim-singh-ii].

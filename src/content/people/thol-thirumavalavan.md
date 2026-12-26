@@ -4,7 +4,7 @@ summary: "Leader of the Viduthalai Chiruthaigal Katchi since 1990, who joins Amb
 known: [Viduthalai Chiruthaigal Katchi, Dalit politics in Tamil Nadu]
 aliases: [Thirumavalavan, Tholkappiyan Thirumavalavan]
 related: [parties/vck, states/tamil-nadu, movements/dalit-movement, ideologies/ambedkarite-thought, ideologies/dravidian-ideology, people/s-ramadoss]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thol. Thirumavalavan was born at Anganur in [Tamil Nadu](/states/tamil-nadu/) on 17 August 1962. He worked in the government's forensic department. At Madurai in 1988 he met the state leader of the Dalit Panthers, and in January 1990 he was chosen to lead the group. It became the [Viduthalai Chiruthaigal Katchi](/parties/vck/), the Liberation Panthers' Party [@w:Thol. Thirumavalavan].

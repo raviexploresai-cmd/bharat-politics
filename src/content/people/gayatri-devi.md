@@ -4,7 +4,7 @@ summary: "Former queen of Jaipur who won three Lok Sabha elections for the Swata
 known: [Swatantra Party, Member for Jaipur, Jailed in the Emergency]
 aliases: [Maharani Gayatri Devi, Rajmata of Jaipur]
 related: [parties/swatantra, states/rajasthan, history/emergency, history/privy-purses]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gayatri Devi was born in London in May 1919, a princess of Cooch Behar, and married Sawai Man Singh II, the ruler of Jaipur. In 1943 she started a school for girls there [@w:Gayatri Devi].

@@ -4,7 +4,7 @@ summary: "Peasant leader of Assam who was elected to the Assembly from prison in
 known: [Krishak Mukti Sangram Samiti, Protests against the citizenship law, Raijor Dal]
 aliases: []
 related: [states/assam, parties/raijor, history/citizenship-amendment, movements/farmers-movements]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Akhil Gogoi studied English at Cotton College in Guwahati and became a leader of the Krishak Mukti Sangram Samiti, a union of peasants. He used the law on the right to information to show how money for rural work had been misused, and led protests against large dams [@w:Akhil Gogoi].

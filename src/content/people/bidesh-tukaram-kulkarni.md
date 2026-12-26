@@ -3,7 +3,7 @@ title: "Bidesh Tukaram Kulkarni"
 summary: "Congress member of the Rajya Sabha from Maharashtra who was Lieutenant Governor of Puducherry from 1976 to 1980."
 known: [Lieutenant Governor of Puducherry 1976-80]
 related: [states/puducherry, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bidesh Tukaram Kulkarni was born on 15 September 1909. The Congress sent him to the Rajya Sabha from [Maharashtra](/states/maharashtra/) [@w:Bidesh Tukaram Kulkarni].

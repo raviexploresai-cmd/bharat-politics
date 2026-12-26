@@ -4,7 +4,7 @@ summary: "Congress leader from Rohtak who sat in the Constituent Assembly and in
 known: [Constituent Assembly, Congress in Haryana]
 aliases: [Chaudhary Ranbir Singh]
 related: [states/haryana, constitution/making, people/bhupinder-singh-hooda, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ranbir Singh was born in November 1914 in the village of Sanghi in Rohtak district. He was first arrested in 1941 and jailed several times in the freedom movement [@w:Ranbir Singh Hooda].

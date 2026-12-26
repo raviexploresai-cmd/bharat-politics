@@ -3,7 +3,7 @@ title: "Gopalkrishna Gandhi"
 summary: "Diplomat and writer, grandson of Mahatma Gandhi and Rajagopalachari, who as Governor of West Bengal criticised the police action at Nandigram."
 known: [High Commissioner in South Africa and Sri Lanka, Governor of West Bengal 2004-09, Candidate for Vice President in 2017]
 related: [states/west-bengal, movements/land-acquisition, people/mahatma-gandhi, people/c-rajagopalachari, people/buddhadeb-bhattacharjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gopalkrishna Gandhi was born in Delhi on 22 April 1945. He is a grandson of [Mahatma Gandhi](/people/mahatma-gandhi/) and of [C. Rajagopalachari](/people/c-rajagopalachari/). He was in the Indian Administrative Service until 1992. He then headed the Nehru Centre in London, was High Commissioner in South Africa and in Sri Lanka, and Secretary to the President from 1997 to 2000 [@w:Gopalkrishna Gandhi].

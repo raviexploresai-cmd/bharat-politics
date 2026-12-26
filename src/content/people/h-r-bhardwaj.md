@@ -4,7 +4,7 @@ summary: "Congress lawyer who was Law Minister from 2004 to 2009 and, as Governo
 known: [Union Minister of Law and Justice, Governor of Karnataka from 2009 to 2014, Two recommendations of President’s Rule that were not accepted]
 aliases: [Hansraj Bhardwaj]
 related: [states/karnataka, people/b-s-yediyurappa, centre-state/governors, history/bofors, history/anti-defection-law, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hansraj Bhardwaj was born on 16 May 1939 in a village in what is now Haryana. A lawyer, he sat in the Rajya Sabha from 1982. He was Minister of State for law for nine years and cabinet minister from 2004 to 2009, so that only Ashoke Kumar Sen spent longer in that ministry. In 2009 he was criticised for having let two London bank accounts of Ottavio Quattrocchi, an accused man in the [Bofors case](/history/bofors/), be released [@w:H. R. Bhardwaj; @w:Ottavio Quattrocchi].

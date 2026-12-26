@@ -3,7 +3,7 @@ title: "Sabyasachi Mukharji"
 summary: "The Chief Justice who asked a fellow judge to stop hearing cases until charges about his spending were cleared, and who died in office."
 known: [Ramaswami affair, Bhopal claims judgment]
 related: [people/ranganath-misra, history/bhopal-disaster, people/a-r-antulay, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mukharji was born in Calcutta in 1927 and was active in student politics there and among Indian socialists in London. He became a judge of the Calcutta High Court in July 1968 and of the Supreme Court on 15 March 1983 [@w:Sabyasachi Mukharji].

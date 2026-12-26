@@ -3,7 +3,7 @@ title: "Dinesh Sharma"
 summary: "Former Mayor of Lucknow and Deputy Chief Minister of Uttar Pradesh who became Lieutenant Governor of the Andaman and Nicobar Islands in 2026."
 known: [Mayor of Lucknow, Deputy Chief Minister of Uttar Pradesh from 2017 to 2022, Lieutenant Governor of the Andaman and Nicobar Islands]
 related: [states/andaman-and-nicobar-islands, states/uttar-pradesh, people/yogi-adityanath, constitution/union-territories, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dinesh Sharma was born on 12 January 1964. He joined the University of Lucknow in 1988 and became a professor of commerce there. He was elected Mayor of Lucknow in 2006 and was made a national vice-president of the [BJP](/parties/bjp/) in 2014 [@w:Dinesh Sharma (politician)].

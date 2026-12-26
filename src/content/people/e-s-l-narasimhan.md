@@ -4,7 +4,7 @@ summary: "Former head of the Intelligence Bureau who was Governor of Andhra Prad
 known: [Director of the Intelligence Bureau, Governor of Andhra Pradesh when it was divided, First Governor of Telangana]
 aliases: [Ekkadu Srinivasan Lakshmi Narasimhan]
 related: [states/andhra-pradesh, states/telangana, states/chhattisgarh, history/telangana, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ekkadu Srinivasan Lakshmi Narasimhan was born in Tamil Nadu on 4 November 1945. He was an officer of the Indian Police Service and spent most of his career in the Intelligence Bureau. He was its director from February 2005 to December 2006 and became Governor of [Chhattisgarh](/states/chhattisgarh/) the next month [@w:E. S. L. Narasimhan].

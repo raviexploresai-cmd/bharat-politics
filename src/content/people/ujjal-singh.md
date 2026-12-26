@@ -3,7 +3,7 @@ title: "Ujjal Singh"
 summary: "Sikh landowner and politician from Punjab, who was Governor of Madras when the DMK came to power."
 known: [Round Table Conference 1930, Governor of Punjab in the war of 1965, Governor of Tamil Nadu]
 related: [states/punjab, states/tamil-nadu, people/c-n-annadurai, people/m-karunanidhi, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ujjal Singh was born at Hadali, now in Pakistan, on 27 December 1895, in a family with much land. He took part in the first Round Table Conference in London in 1930. He gave up a post in the government of Punjab before independence, and was later Finance Minister of the State [@w:Ujjal Singh].

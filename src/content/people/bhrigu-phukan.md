@@ -4,7 +4,7 @@ summary: "Student leader who signed the Assam Accord and became home minister of
 known: [Assam movement, Assam Accord, Asom Gana Parishad]
 aliases: [Bhrigu Kumar Phukan]
 related: [states/assam, history/assam-movement, history/assam-accord, parties/agp, people/prafulla-kumar-mahanta]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhrigu Phukan was born at Sibsagar in April 1956. He was general secretary of the All Assam Students Union from 1979 to 1985 and led the [Assam movement](/history/assam-movement/) with [Prafulla Kumar Mahanta](/people/prafulla-kumar-mahanta/). He was one of the signatories of the [Assam Accord](/history/assam-accord/) of August 1985 [@w:Bhrigu Phukan].

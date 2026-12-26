@@ -3,7 +3,7 @@ title: "Omesh Saigal"
 summary: "Civil servant who was Administrator of Lakshadweep from 1982 to 1985 and a critic of the changes proposed for the islands in 2021."
 known: [Administrator of Lakshadweep from 1982 to 1985, Chief Secretary of Delhi]
 related: [states/lakshadweep, states/delhi, people/praful-khoda-patel, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Omesh Saigal was Administrator of [Lakshadweep](/states/lakshadweep/) from July 1982 to July 1985. An administrator governs the islands for the Union Government, because the territory has no Assembly. He was later Chief Secretary of [Delhi](/states/delhi/) [@wire-saigal-2021].

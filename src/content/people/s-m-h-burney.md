@@ -4,7 +4,7 @@ summary: "Home Secretary of the Union who was Governor of Nagaland, Manipur, Tri
 known: [Governor of three north-eastern States 1981-84, Governor of Haryana 1984-88, Chairman of the Minorities Commission]
 aliases: [Sayed Muzaffar Hussain Burney]
 related: [states/haryana, states/nagaland, states/manipur, states/tripura]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sayed Muzaffar Hussain Burney was born on 14 August 1924 and studied at Bareilly College. He joined the Indian Administrative Service in Orissa, became Chief Secretary there and then Home Secretary of the Union [@w:S. M. H. Burney].

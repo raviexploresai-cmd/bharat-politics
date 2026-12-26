@@ -4,7 +4,7 @@ summary: "General secretary of the National Socialist Council of Nagaland, who f
 known: [National Socialist Council of Nagaland, Ceasefire of 1997, Framework agreement of 2015]
 aliases: [Th. Muivah]
 related: [states/nagaland, states/manipur, movements/insurgency-and-peace, movements/peace-accords, people/isak-chishi-swu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thuingaleng Muivah was born in March 1934 at Somdal in the Naga hills of [Manipur](/states/manipur/). He joined the Naga National Council, an armed group that wanted to leave India. He called the leaders who signed the Shillong Accord of 1975 traitors, and in 1980 he, [Isak Chishi Swu](/people/isak-chishi-swu/) and S. S. Khaplang formed the National Socialist Council of Nagaland [@w:Thuingaleng Muivah].

@@ -3,7 +3,7 @@ title: "Shyam Lal Yadav"
 summary: "Congress politician from Varanasi and Deputy Chairman of the Rajya Sabha from 1980 to 1984."
 known: [Deputy Chairman of the Rajya Sabha, Member for Varanasi]
 related: [states/uttar-pradesh, people/charan-singh, people/kamalapati-tripathi, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Yadav was born on 1 May 1927. In 1957 he won the seat of Mughalsarai in the [Uttar Pradesh](/states/uttar-pradesh/) Assembly for the Congress. He left that party with [Charan Singh](/people/charan-singh/) in 1967 and was a minister in Charan Singh's first government. He came back to the Congress later [@w:Shyam Lal Yadav].

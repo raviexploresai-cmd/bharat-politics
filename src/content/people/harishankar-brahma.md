@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner for three months in 2015, who began to lin
 known: [Linking voters' lists with Aadhaar]
 aliases: [H. S. Brahma]
 related: [policies/aadhaar, cases/puttaswamy, states/assam, people/v-s-sampath]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Brahma was born on 19 April 1950 at Gossaigaon in [Assam](/states/assam/), in a Bodo family. He joined the Indian Administrative Service in 1975, worked in Andhra Pradesh and retired as Union Power Secretary in 2010. He became an Election Commissioner in August that year. He was the second member of the Commission from the north-east, after J. M. Lyngdoh [@w:Harishankar Brahma].

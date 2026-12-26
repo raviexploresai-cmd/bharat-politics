@@ -3,7 +3,7 @@ title: "Rajiv Kumar"
 summary: "Chief Election Commissioner from 2022 to 2025, who ran the general election of 2024 and gave the party names of the Shiv Sena and the NCP to the groups allied with the BJP."
 known: [General election of 2024, Shiv Sena and NCP disputes, Jammu and Kashmir election of 2024]
 related: [cases/subhash-desai, parties/shs, people/eknath-shinde, people/ajit-pawar, states/jammu-and-kashmir]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajiv Kumar was born on 19 February 1960 at Hasanpur in Uttar Pradesh and joined the Indian Administrative Service in 1984, in Bihar and later Jharkhand. He was Finance Secretary from 2017 to 2020 and helped to reform the public banks. He became an Election Commissioner in September 2020 and was Chief Election Commissioner from 15 May 2022 to 18 February 2025 [@w:Rajiv Kumar (civil servant)].

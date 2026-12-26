@@ -3,7 +3,7 @@ title: "Charanjit Singh Atwal"
 summary: "Speaker of the Punjab Assembly twice, and Deputy Speaker of the Lok Sabha from 2004 to 2009."
 known: [Deputy Speaker 2004 to 2009, Speaker in Punjab]
 related: [states/punjab, parties/sad, parties/bjp, people/parkash-singh-badal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Atwal was born on 15 March 1937 at Montgomery, now in Pakistan, in a Mazhabi Sikh family, one of the communities on the list of Scheduled Castes. He was elected to the [Punjab](/states/punjab/) Assembly in 1977, after he had been in jail during the [Emergency](/history/emergency/) [@w:Charanjit Singh Atwal].

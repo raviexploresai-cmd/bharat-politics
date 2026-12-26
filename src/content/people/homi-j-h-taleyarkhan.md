@@ -3,7 +3,7 @@ title: "Homi J. H. Taleyarkhan"
 summary: "Maharashtra minister and ambassador who was the second Governor of Sikkim, from 1981 to 1984."
 known: [Second Governor of Sikkim 1981-84, Ambassador to Libya]
 related: [states/sikkim, people/nar-bahadur-bhandari, states/maharashtra]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Homi Taleyarkhan, a member of the Parsi community, was born in 1912. He was minister for housing and civil supplies in [Maharashtra](/states/maharashtra/) and India's ambassador to Libya [@w:Homi J. H. Taleyarkhan].

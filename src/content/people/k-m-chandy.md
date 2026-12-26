@@ -4,7 +4,7 @@ summary: "Congress leader from Pala who built up the rubber growers’ organisat
 known: [Chairman of the Rubber Board, Lieutenant Governor of Puducherry, Governor of Gujarat and of Madhya Pradesh]
 aliases: [Kizhakkayil Mathai Chandy]
 related: [states/madhya-pradesh, states/gujarat, states/kerala, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. M. Chandy was born at Pala in [Kerala](/states/kerala/) on 6 August 1921. He was in jail for his part in the freedom movement in Travancore on the day India became independent. He sat in the assemblies of Travancore and of Travancore-Cochin. He founded a growers' association in 1966 and a marketing federation in 1971 for rubber, and was chairman of the Rubber Board until 1978, when he resigned to rebuild the Congress in the State [@w:K. M. Chandy].

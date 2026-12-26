@@ -3,7 +3,7 @@ title: "S. Rajendra Babu"
 summary: "Chief Justice for thirty days in 2004, who later led the National Human Rights Commission."
 known: [Danial Latifi judgment, National Human Rights Commission]
 related: [cases/shah-bano, history/anti-sikh-riots-1984, people/v-n-khare, states/karnataka]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajendra Babu was born in Bangalore on 1 June 1939. He became a judge of the Karnataka High Court in 1988 and of the Supreme Court on 25 September 1997 [@w:S. Rajendra Babu].

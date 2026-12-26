@@ -4,7 +4,7 @@ summary: "Attorney General twice, and a lifelong defender of free speech."
 known: [Free speech cases, Kesavananda case, Bommai case, Attorney General twice]
 aliases: [Soli Jehangir Sorabjee]
 related: [cases/kesavananda-bharati, cases/shreya-singhal, cases/s-r-bommai, history/anti-sikh-riots-1984, constitution/fundamental-rights]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sorabjee was born in Bombay on 9 March 1930 in a Parsi family and became a lawyer in 1953 [@w:Soli Sorabjee]. In the [Kesavananda case](/judiciary/cases/kesavananda-bharati/) he worked with Nani Palkhivala against the government [@w:Kesavananda Bharati v. State of Kerala]. During the [Emergency](/history/emergency/) he helped political prisoners [@w:Soli Sorabjee].

@@ -4,7 +4,7 @@ summary: "Leader of the Akalis who opposed Partition and began the campaign for 
 known: [Punjabi Suba campaign, Shiromani Akali Dal, Fast of 1961]
 aliases: [Tara Singh, Tara Singh Malhotra]
 related: [parties/sad, states/punjab, movements/statehood-movements, people/fateh-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tara Singh was born near Rawalpindi in June 1885 into a Hindu family and became a Sikh. He was a teacher, which gave him the name Master. He helped to build up the elected committee that runs the Sikh shrines and led the [Shiromani Akali Dal](/parties/sad/) [@w:Tara Singh (activist)].

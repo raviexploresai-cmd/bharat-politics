@@ -4,7 +4,7 @@ summary: "Gandhian of the Himalaya who carried the message of the Chipko movemen
 known: [Chipko movement, Protest against the Tehri dam]
 aliases: [Sundarlal Bahuguna]
 related: [states/uttarakhand, movements/environmental-movements, people/chandi-prasad-bhatt, people/gaura-devi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sunderlal Bahuguna was born near Tehri in January 1927. He followed Gandhi's ideas, fought against untouchability, and led hill women in campaigns against alcohol. He and his wife Vimla lived in an ashram in a village [@w:Sunderlal Bahuguna].

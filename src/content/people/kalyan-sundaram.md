@@ -4,7 +4,7 @@ summary: "India's first Law Secretary, who then ran its elections for almost nin
 known: [Longest-serving Chief Election Commissioner, First Law Secretary, Law Commission]
 aliases: [K. V. K. Sundaram]
 related: [constitution/election-commission-of-india, history/states-reorganisation, history/fourth-general-elections-1967, people/sukumar-sen]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sundaram was born in the Madras Presidency in 1904 and studied at Christ Church, Oxford. He joined the Indian Civil Service and began work in the Central Provinces in 1927. He became Law Secretary in 1948 and held the post for ten years [@w:Kalyan Sundaram].

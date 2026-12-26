@@ -3,7 +3,7 @@ title: "Gulab Chand Kataria"
 summary: "BJP leader from Udaipur and three times a minister in Rajasthan who has been Governor of Assam and, since July 2024, of Punjab."
 known: [Home Minister of Rajasthan, Leader of the Opposition in Rajasthan, Governor of Assam and Punjab]
 related: [states/punjab, states/chandigarh, states/assam, states/rajasthan, people/bhagwant-mann, people/vasundhara-raje, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gulab Chand Kataria was born on 13 October 1944. He was first elected to the [Rajasthan](/states/rajasthan/) Assembly in 1977 and represented Udaipur in the Lok Sabha from 1989 to 1991. In the [BJP](/parties/bjp/) governments of the State he was minister for education in the 1990s and twice Home Minister. He was also Leader of the Opposition several times, the last from 2019 to 2023 [@w:Gulab Chand Kataria].

@@ -4,7 +4,7 @@ summary: "Social activist who led the movement of people displaced by the dams o
 known: [Narmada Bachao Andolan, National Alliance of People's Movements]
 aliases: [Medha Khanolkar]
 related: [movements/environmental-movements, movements/land-acquisition, states/madhya-pradesh, states/gujarat, movements/rights-campaigns]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Medha Patkar was born in Bombay in December 1954 and taught at the Tata Institute of Social Sciences, which she left for work in the field. In 1985 she visited the villages that the Sardar Sarovar dam would flood, and became a founder of the Narmada Bachao Andolan, the movement to save the Narmada [@w:Medha Patkar; @w:Narmada Bachao Andolan].

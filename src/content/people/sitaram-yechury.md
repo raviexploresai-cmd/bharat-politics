@@ -3,7 +3,7 @@ title: "Sitaram Yechury"
 summary: "General secretary of the CPI(M) from 2015 until his death in 2024, who helped to put together three national coalitions."
 known: [Coalition-building, General secretary of the CPI(M), President of the JNU Students’ Union]
 related: [parties/cpim, movements/student-movements, history/united-front, history/upa-2004, ideologies/communism]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sitaram Yechury was born in Madras on 12 August 1952 and grew up in Hyderabad. He studied economics in Delhi, at St. Stephen's College and Jawaharlal Nehru University. He was arrested in 1975 during the [Emergency](/history/emergency/). After it he was elected president of the university's students' union three times within a year [@w:Sitaram Yechury].

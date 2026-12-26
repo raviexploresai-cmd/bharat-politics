@@ -3,7 +3,7 @@ title: "Altamas Kabir"
 summary: "Chief Justice in 2012–13, whose last weeks in office brought a disputed ruling on medical entrance and a fellow judge's complaint."
 known: [Ruling on the medical entrance test, Domestic violence judgments]
 related: [policies/public-health, policies/women-safety, constitution/supreme-court, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kabir was born in Calcutta in 1948. His father, Jehangir Kabir, was a trade union leader and a minister in West Bengal. He became a judge of the Calcutta High Court in 1990 and Chief Justice of the Jharkhand High Court in March 2005, and joined the Supreme Court later that year [@w:Altamas Kabir].

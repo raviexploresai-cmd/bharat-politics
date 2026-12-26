@@ -4,7 +4,7 @@ summary: "Gandhian from Gopeshwar whose village cooperative began the Chipko mov
 known: [Chipko movement, Dasholi Gram Swarajya Sangh]
 aliases: []
 related: [states/uttarakhand, movements/environmental-movements, people/sunderlal-bahuguna, people/gaura-devi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chandi Prasad Bhatt was born at Gopeshwar in the Himalaya in June 1934, in a family of priests. A speech by [Jayaprakash Narayan](/people/jayaprakash-narayan/) in 1956 changed his life. He left his job with a bus company, and in 1964 he founded a cooperative that gave villagers work with wood and herbs from the forest [@w:Chandi Prasad Bhatt].

@@ -3,7 +3,7 @@ title: "Phagu Chauhan"
 summary: "Politician from Ghosi in Uttar Pradesh, elected there six times for different parties, who was Governor of Bihar and Meghalaya."
 known: [Member of the Uttar Pradesh Assembly for Ghosi six times, Governor of Bihar from 2019 to 2023, Governor of Meghalaya]
 related: [states/bihar, states/meghalaya, states/uttar-pradesh, people/nitish-kumar, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Phagu Chauhan was born in eastern [Uttar Pradesh](/states/uttar-pradesh/) on 1 January 1948. He first won Ghosi in 1985 and was elected there six times in all, for the Lok Dal, the Bahujan Samaj Party and the [BJP](/parties/bjp/), most recently in 2017 [@w:Phagu Chauhan].

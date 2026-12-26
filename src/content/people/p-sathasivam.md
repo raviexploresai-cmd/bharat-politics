@@ -4,7 +4,7 @@ summary: "The first former Chief Justice to become a Governor, whose Court gave 
 known: [NOTA judgment, Mercy petitions judgment, Governor of Kerala]
 aliases: [Palanisamy Sathasivam]
 related: [cases/nota, constitution/governor, states/kerala, centre-state/governors, people/amit-shah]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sathasivam was born in 1949 in a village in the Erode district of Tamil Nadu. He became a judge of the Madras High Court in January 1996 and of the Supreme Court on 21 August 2007 [@w:P. Sathasivam].

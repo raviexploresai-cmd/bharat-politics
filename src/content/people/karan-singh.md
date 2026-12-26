@@ -3,7 +3,7 @@ title: "Karan Singh"
 summary: "Son of the last Maharaja of Jammu and Kashmir, elected head of the State at 21, who dismissed Sheikh Abdullah in 1953."
 known: [Dismissal of Sheikh Abdullah in 1953, Last Sadr-i-Riyasat, Union minister]
 related: [states/jammu-and-kashmir, people/sheikh-abdullah, history/article-370, history/privy-purses, people/indira-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Karan Singh was born in Cannes in France on 9 March 1931. In 1949, when he was eighteen, his father Hari Singh left the state of [Jammu and Kashmir](/states/jammu-and-kashmir/) and made him regent. In 1952 the rule of his family ended, and he was chosen as Sadr-i-Riyasat, the head of the State [@w:Karan Singh].

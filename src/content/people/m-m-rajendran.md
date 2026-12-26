@@ -4,7 +4,7 @@ summary: "Chief Secretary of Tamil Nadu who became Governor of Odisha weeks afte
 known: [Relief after the Odisha cyclone of 1999, Governor of Odisha 1999-2004]
 aliases: [Moberly Manoah Rajendran]
 related: [states/odisha, states/tamil-nadu, people/naveen-patnaik]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 M. M. Rajendran was born on 12 April 1935. He joined the Indian Administrative Service and began as sub-collector at Sivakasi in 1959. He was made Chief Secretary of [Tamil Nadu](/states/tamil-nadu/) on 5 February 1988, when the State was under President's Rule [@w:M. M. Rajendran].

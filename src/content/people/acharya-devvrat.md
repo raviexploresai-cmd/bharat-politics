@@ -3,7 +3,7 @@ title: "Acharya Devvrat"
 summary: "Head of an Arya Samaj school who has been Governor of Himachal Pradesh and, since 2019, of Gujarat."
 known: [Principal of the Gurukul at Kurukshetra, Governor of Himachal Pradesh, Governor of Gujarat since 2019, Campaign for natural farming]
 related: [states/gujarat, states/himachal-pradesh, states/maharashtra]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Acharya Devvrat was born on 18 January 1959 at Samalkha, now in Haryana. He is a preacher of the Arya Samaj and for many years was principal of its residential school, the Gurukul at Kurukshetra [@w:Acharya Devvrat].

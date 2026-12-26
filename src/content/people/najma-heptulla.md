@@ -3,7 +3,7 @@ title: "Najma Heptulla"
 summary: "Deputy Chairman of the Rajya Sabha for about sixteen years for the Congress, then a minister and Governor for the BJP."
 known: [Deputy Chairman of the Rajya Sabha, Inter-Parliamentary Union, Governor of Manipur]
 related: [constitution/parliament, people/abul-kalam-azad, people/narendra-modi, states/manipur, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Heptulla was born in Bhopal on 13 April 1940 and is a grand-niece of [Maulana Azad](/people/abul-kalam-azad/). She entered the Rajya Sabha for the Congress in 1980. She was its Deputy Chairman in 1985 and 1986 and again from 1988 to 2004, longer than anybody else. In 1999 she became President of the Inter-Parliamentary Union, the world body of parliaments [@w:Najma Heptulla].

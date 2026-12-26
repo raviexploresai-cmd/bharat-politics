@@ -4,7 +4,7 @@ summary: "BJP leader and former member of the Rajya Sabha for Haryana who became
 known: [Work in the BJP’s Scheduled Caste wing, Member of the Rajya Sabha for Haryana, Governor of Sikkim]
 aliases: [Dushyant Gautam]
 related: [states/sikkim, states/haryana, people/prem-singh-tamang, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dushyant Kumar Gautam worked for many years in the wing of the [BJP](/parties/bjp/) for the Scheduled Castes. From 2020 to 2022 he sat in the Rajya Sabha for [Haryana](/states/haryana/). He filled the rest of the term of Ram Kumar Kashyap, who had resigned after he was elected to the State Assembly [@w:Dushyant Kumar Gautam].

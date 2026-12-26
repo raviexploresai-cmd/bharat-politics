@@ -3,7 +3,7 @@ title: "Hardik Patel"
 summary: "Leader of the Patidar protests of 2015 for reservation in Gujarat, who later joined the Congress and then the BJP."
 known: [Patidar reservation agitation, Viramgam]
 related: [parties/bjp, parties/inc, states/gujarat, movements/backward-class-movements, policies/reservations]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hardik Patel was born at Viramgam in [Gujarat](/states/gujarat/) on 20 July 1993. In July 2015 he began a campaign for the Patidars, a farming and business community, to be counted among the backward classes. Thousands came to his rally in Ahmedabad on 25 August. His arrest that night was followed by riots [@w:Hardik Patel; @w:Patidar reservation agitation].

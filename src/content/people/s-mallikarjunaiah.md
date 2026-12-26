@@ -3,7 +3,7 @@ title: "S. Mallikarjunaiah"
 summary: "Jana Sangh and BJP leader from Tumkur in Karnataka, Deputy Speaker of the Lok Sabha from 1991 to 1996."
 known: [Deputy Speaker 1991 to 1996, Jana Sangh in Karnataka]
 related: [states/karnataka, parties/bjp, parties/bjs, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mallikarjunaiah was born at Tumkur in [Karnataka](/states/karnataka/) on 26 June 1931. He led the Jana Sangh in the State, and sat in its upper house from 1971 to 1991, for the Jana Sangh, the Janata Party and then the [Bharatiya Janata Party](/parties/bjp/) [@w:S. Mallikarjunaiah].

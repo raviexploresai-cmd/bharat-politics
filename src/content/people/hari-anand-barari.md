@@ -3,7 +3,7 @@ title: "Hari Anand Barari"
 summary: "Director of the Intelligence Bureau from 1984 to 1987 who was then Governor of Haryana."
 known: [Director of the Intelligence Bureau 1984-87, Governor of Haryana 1988-90]
 related: [states/haryana, states/himachal-pradesh, people/devi-lal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hari Anand Barari was born at Bikrampur in Bengal on 1 April 1929. He was director of the Intelligence Bureau from November 1984, just after the assassination of [Indira Gandhi](/people/indira-gandhi/), to March 1987 [@w:Hari Anand Barari].

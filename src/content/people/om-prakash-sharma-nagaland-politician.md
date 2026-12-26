@@ -3,7 +3,7 @@ title: "Om Prakash Sharma"
 summary: "Former police chief of Punjab who was Governor of Nagaland when the cease-fire with Naga rebels began."
 known: [Governor of Nagaland 1996-2002, Director General of Police in Punjab]
 related: [states/nagaland, states/punjab, movements/peace-accords, people/s-c-jamir]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Om Prakash Sharma was an officer of the Indian Police Service and was Director General of Police in [Punjab](/states/punjab/) [@w:Om Prakash Sharma (Nagaland politician)].

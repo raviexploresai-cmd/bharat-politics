@@ -4,7 +4,7 @@ summary: "Chief Justice of the Patna High Court who acted as Governor of Bihar f
 known: [Chief Justice of the Patna High Court, Acting Governor of Bihar 1990]
 aliases: [Gangadhar Ganesh Sohoni]
 related: [states/bihar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gangadhar Ganesh Sohani, whose name is also written Sohoni, was Chief Justice of the Patna High Court [@w:Gangadhar Ganesh Sohani].

@@ -4,7 +4,7 @@ summary: "BJP leader who widened the party's support among the backward classes 
 known: [Deputy Chief Minister of Maharashtra, BJP among backward classes]
 aliases: [Gopinathrao Munde]
 related: [parties/bjp, states/maharashtra, movements/backward-class-movements, people/pramod-mahajan, people/manohar-joshi, people/bal-thackeray]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gopinath Munde was born on 12 December 1949 at Parli in what is now [Maharashtra](/states/maharashtra/), and was a member of the RSS. He lost his first Assembly election in 1978 and won Renapur in 1980. He and his brother-in-law [Pramod Mahajan](/people/pramod-mahajan/) built up the [BJP](/parties/bjp/) in the state and its alliance with the Shiv Sena [@w:Gopinath Munde].

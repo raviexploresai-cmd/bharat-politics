@@ -4,7 +4,7 @@ summary: "Freedom fighter and writer on Hindu-Muslim unity who was Governor of O
 known: [Writing on Hindu-Muslim unity, President of the Congress in Uttar Pradesh 1980-83, Governor of Odisha 1983-88]
 aliases: [B. N. Pande]
 related: [states/odisha, states/uttar-pradesh, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bishambhar Nath Pande was born on 23 December 1906. He took part in the freedom movement and gave much of his life to spreading Gandhi's ideas and to friendship between Hindus and Muslims, on which he wrote several books. He was close to [Jawaharlal Nehru](/people/jawaharlal-nehru/) and later to [Indira Gandhi](/people/indira-gandhi/) [@w:Bishambhar Nath Pande].

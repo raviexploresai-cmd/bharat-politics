@@ -3,7 +3,7 @@ title: "Bhagwan Sahay"
 summary: "Civil servant who governed Kerala and Jammu and Kashmir, and led a committee on how Governors should act."
 known: [Committee of Governors 1970 to 1971]
 related: [constitution/governor, states/jammu-and-kashmir, states/kerala, states/himachal-pradesh, people/v-v-giri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhagwan Sahay was born in February 1905 and joined the Indian Civil Service. He was Lieutenant Governor of [Himachal Pradesh](/states/himachal-pradesh/) from August 1963, Governor of [Kerala](/states/kerala/) from February 1966 to May 1967 and of [Jammu and Kashmir](/states/jammu-and-kashmir/) from May 1967 to July 1973 [@w:Bhagwan Sahay].

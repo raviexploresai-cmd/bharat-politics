@@ -3,7 +3,7 @@ title: "Rameshwar Thakur"
 summary: "Chartered accountant and Union minister who was Governor of Odisha, Andhra Pradesh, Karnataka and Madhya Pradesh."
 known: [President of the Institute of Chartered Accountants 1966-67, Governor of Karnataka 2007-09, Governor of Madhya Pradesh 2009-11]
 related: [states/karnataka, states/odisha, states/madhya-pradesh, states/andhra-pradesh, people/b-s-yediyurappa, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rameshwar Thakur was born at Thakur Gangti, now in [Jharkhand](/states/jharkhand/), on 28 July 1925. He was a chartered accountant and headed the institute of his profession in 1966 and 1967. He became a minister in the Union government and was twice president of the Bharat Scouts and Guides [@w:Rameshwar Thakur].

@@ -4,7 +4,7 @@ summary: "Congress leader from Bastar who organised the Salwa Judum against the 
 known: [Salwa Judum, Attack in the Darbha valley]
 aliases: []
 related: [states/chhattisgarh, movements/naxalism, movements/tribal-movements, parties/inc, people/ajit-jogi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mahendra Karma was born in Dantewada in August 1950. He began in the Communist Party of India, for which he was elected in 1980, and later joined the Congress. He represented Bastar in the Lok Sabha from 1996 as an independent. He was a minister in Madhya Pradesh, and then in [Ajit Jogi's](/people/ajit-jogi/) government in the new State of [Chhattisgarh](/states/chhattisgarh/) [@w:Mahendra Karma].

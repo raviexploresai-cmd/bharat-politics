@@ -3,7 +3,7 @@ title: "Supriya Sule"
 summary: "Member of Parliament for Baramati since 2009 and working president of the NCP group led by her father, Sharad Pawar."
 known: [Baramati, Nationalist Congress Party (Sharadchandra Pawar)]
 related: [parties/ncpsp, parties/ncp, states/maharashtra, people/sharad-pawar, people/ajit-pawar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Supriya Sule was born in Pune on 30 June 1969, the only child of [Sharad Pawar](/people/sharad-pawar/). She entered the Rajya Sabha in 2006. In 2009 she won her father's old Lok Sabha seat, Baramati, and has held it since [@w:Supriya Sule; @india-election-data].

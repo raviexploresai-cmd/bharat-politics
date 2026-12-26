@@ -4,7 +4,7 @@ summary: "Six times member of the Lok Sabha for Amritsar who signed the border p
 known: [Member of the Lok Sabha for Amritsar, The border agreement with China in 1993, Governor of Kerala 2004-08]
 aliases: [Raghunandan Lal Bhatia]
 related: [states/kerala, states/bihar, states/punjab, policies/neighbourhood-policy, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Raghunandan Lal Bhatia was born in Amritsar on 3 July 1920. He first won the city for the Congress in 1972 and was elected again in 1980, 1985, 1992, 1996 and 1999. He was president of the Congress in [Punjab](/states/punjab/) from 1982 to 1984. As Minister of State for External Affairs he signed the agreement with China on peace along the border [@w:R. L. Bhatia].

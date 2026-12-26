@@ -3,7 +3,7 @@ title: "Sanjiv Khanna"
 summary: "Chief Justice for six months in 2024–25, who froze new suits over places of worship and ordered the inquiry into cash at a judge's house."
 known: [Order on places of worship, Inquiry into Justice Varma, Judges' assets made public]
 related: [people/h-r-khanna, history/ayodhya, cases/electoral-bonds-verdict, cases/article-370-verdict, contemporary/waqf-law]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khanna was born in New Delhi in 1960. His uncle [H. R. Khanna](/people/h-r-khanna/) was passed over as Chief Justice in 1977 after his dissent in the Emergency. He became a judge of the Delhi High Court in June 2005 and of the Supreme Court on 18 January 2019, ahead of 32 judges who were senior to him [@w:Sanjiv Khanna]. He was on the benches that struck down [electoral bonds](/judiciary/cases/electoral-bonds-verdict/) and upheld the end of [Article 370](/judiciary/cases/article-370-verdict/) [@ik-bonds-2024; @ik-article-370].

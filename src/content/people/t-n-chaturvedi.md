@@ -4,7 +4,7 @@ summary: "Comptroller and Auditor General of India from 1984 to 1990, whose repo
 known: [Comptroller and Auditor General 1984-90, The audit report on the Bofors purchase, Governor of Karnataka 2002-07]
 aliases: [Triloki Nath Chaturvedi]
 related: [states/karnataka, states/kerala, people/rajiv-gandhi, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Triloki Nath Chaturvedi was born at Kannauj on 18 January 1928. He entered the Indian Administrative Service in 1950 and served in Rajasthan. He was Chief Commissioner of [Chandigarh](/states/chandigarh/) from 1976 to 1978 and Education Secretary of the Union for a short time in 1982 [@w:T. N. Chaturvedi].

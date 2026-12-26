@@ -4,7 +4,7 @@ summary: "Senior advocate and Congress member of the Rajya Sabha who was Governo
 known: [President of the Supreme Court Bar Association, Member of the Rajya Sabha for three terms, Governor of Odisha]
 aliases: [M. C. Bhandare]
 related: [states/odisha, states/maharashtra, parties/inc, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Murlidhar Chandrakant Bhandare was born in Bombay on 10 December 1928. He practised as a senior advocate of the [Supreme Court](/constitution/supreme-court/) and was twice president of its Bar Association. He sat in the Rajya Sabha for the [Congress](/parties/inc/) from 1980 to 1994 [@w:Murlidhar Chandrakant Bhandare].

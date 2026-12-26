@@ -3,7 +3,7 @@ title: "Raghuvansh Prasad Singh"
 summary: "Socialist from Bihar who, as Minister for Rural Development, brought in the law that guarantees work in the villages."
 known: [Rural employment guarantee law, Vaishali]
 related: [parties/rjd, states/bihar, policies/mgnrega, history/upa-2004, people/lalu-prasad-yadav, people/manmohan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Raghuvansh Prasad Singh was born on 6 June 1946 in Vaishali district of [Bihar](/states/bihar/). He was jailed in the socialist movement and in the [JP movement](/movements/jp-movement/). He entered the Bihar Assembly in 1977 and was a minister under [Karpoori Thakur](/people/karpoori-thakur/) [@w:Raghuvansh Prasad Singh].

@@ -3,7 +3,7 @@ title: "Dharmendra Pradhan"
 summary: "BJP leader from Odisha who was minister of petroleum for seven years, and resigned as education minister in July 2026 after protests over a leaked examination."
 known: [Ujjwala cooking-gas scheme, Education minister 2021–2026]
 related: [contemporary/exam-protests-2026, policies/education-policy, parties/bjp, states/odisha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dharmendra Pradhan was born at Talcher in [Odisha](/states/odisha/) on 26 June 1969, son of a minister in the Vajpayee government. He came up through the student wing of the RSS. He won an Assembly seat in 2000 and the Lok Sabha seat of Deogarh in 2004, and led the [BJP](/parties/bjp/)'s youth wing [@w:Dharmendra Pradhan; @india-election-data].

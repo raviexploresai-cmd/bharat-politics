@@ -4,7 +4,7 @@ summary: "Former intelligence officer and negotiator with the Naga groups whose 
 known: [Negotiator of the Naga framework agreement of 2015, Governor of Tamil Nadu from 2021 to 2026, Supreme Court case on bills held back, Governor of West Bengal since 2026]
 aliases: [Ravindra Narayana Ravi]
 related: [states/tamil-nadu, states/nagaland, states/west-bengal, contemporary/governors-assent, movements/peace-accords, people/m-k-stalin]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ravindra Narayana Ravi was born in Patna on 3 April 1952. After a short time as a journalist he joined the Indian Police Service in 1976 and worked in the Central Bureau of Investigation and the Intelligence Bureau. In 2014 the Union Government made him its negotiator with the Naga groups, and in August 2015 he signed a [framework agreement](/movements/peace-accords/) with the largest of them. He was Governor of [Nagaland](/states/nagaland/) from August 2019 to September 2021, when the talks had stalled and the group asked for another negotiator [@w:R. N. Ravi; @w:Naga Peace Accord].

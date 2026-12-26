@@ -4,7 +4,7 @@ summary: "BJP leader who represented Bareilly in the Lok Sabha for most of the y
 known: [Member of the Lok Sabha for Bareilly, Minister of State for Labour and Employment, Governor of Jharkhand]
 aliases: [Santosh Kumar Gangwar]
 related: [states/jharkhand, states/uttar-pradesh, people/hemant-soren, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Santosh Gangwar was born in Bareilly in [Uttar Pradesh](/states/uttar-pradesh/) on 1 November 1948. He helped to found a cooperative bank in the city. He was first elected to the Lok Sabha from Bareilly in 1989 and lost the seat only once afterwards, by a narrow margin in 2009 [@w:Santosh Gangwar].

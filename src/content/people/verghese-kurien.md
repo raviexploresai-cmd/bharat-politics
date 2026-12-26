@@ -4,7 +4,7 @@ summary: "Dairy engineer who built Amul with the farmers of Anand and took their
 known: [Operation Flood, Amul, National Dairy Development Board]
 aliases: [Milkman of India]
 related: [policies/white-revolution, people/tribhuvandas-kishibhai-patel, states/gujarat, people/lal-bahadur-shastri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Verghese Kurien was born in Calicut in November 1921 and studied engineering in the United States. In 1949 the government sent him to run a small creamery at Anand. There he worked for the farmers' milk cooperative of Kaira district, led by [Tribhuvandas Patel](/people/tribhuvandas-kishibhai-patel/), which became known as Amul [@w:Verghese Kurien].

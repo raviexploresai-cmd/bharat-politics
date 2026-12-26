@@ -4,7 +4,7 @@ summary: "Physicist who founded India's atomic energy programme and led it until
 known: [Atomic energy programme, Tata Institute of Fundamental Research]
 aliases: [Homi Jehangir Bhabha]
 related: [policies/nuclear-energy, history/pokhran-1974, people/vikram-sarabhai, people/jawaharlal-nehru]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Homi Bhabha was born in Bombay in October 1909 and studied at Cambridge. In 1944 he wrote to the Tata trusts proposing a school for research in fundamental physics, which became the Tata Institute of Fundamental Research [@w:Homi J. Bhabha].

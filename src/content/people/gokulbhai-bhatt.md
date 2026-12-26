@@ -4,7 +4,7 @@ summary: "Gandhian of Sirohi who fought to keep Mount Abu in Rajasthan."
 known: [Mount Abu, Constituent Assembly]
 aliases: [Gokulbhai Daulatram Bhatt]
 related: [states/rajasthan, states/gujarat, history/partition-and-integration, constitution/making]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gokulbhai Bhatt was born in February 1898 at Hathal in the princely State of Sirohi. In January 1939 he and seven others founded a Praja Mandal there, a movement for the rights of the people under princely rule, and he was jailed [@w:Gokulbhai Bhatt].

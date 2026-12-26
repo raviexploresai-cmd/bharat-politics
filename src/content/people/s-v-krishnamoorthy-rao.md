@@ -3,7 +3,7 @@ title: "S. V. Krishnamoorthy Rao"
 summary: "The first Deputy Chairman of the Rajya Sabha, and later Deputy Speaker of the Lok Sabha."
 known: [First Deputy Chairman of the Rajya Sabha]
 related: [constitution/parliament, parties/inc, people/violet-alva, states/karnataka]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Krishnamoorthy Rao was born at Shimoga, now in [Karnataka](/states/karnataka/), on 15 November 1902. He belonged to the Congress [@w:S. V. Krishnamoorthy Rao].

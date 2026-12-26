@@ -4,7 +4,7 @@ summary: "Police and intelligence officer who spent most of his career in the no
 known: [Governor of Manipur 1994-99, Governor of Nagaland 1994-96]
 aliases: [O. N. Shrivastava]
 related: [states/manipur, states/nagaland, movements/peace-accords]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Oudh Narayan Shrivastava was born at Bhopal in April 1935. He was an officer of the Indian Police Service and of the Intelligence Bureau, and spent his last eighteen years of service in the north-eastern States. He received the Padma Shri in 1992 [@w:Oudh Narayan Shrivastava].

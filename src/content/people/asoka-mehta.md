@@ -4,7 +4,7 @@ summary: "Socialist who joined the Congress and planned with it, and who headed 
 known: [Asoka Mehta Committee, Praja Socialist Party, Planning Commission]
 aliases: [Ashok Mehta, Ashoka Mehta]
 related: [constitution/local-government, parties/psp, history/planning-commission, parties/nco]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Asoka Mehta was born at Bhavnagar in October 1911 and helped to found the socialist group inside the Congress in the 1930s. The British jailed him in 1932 and in 1942. In 1952 he and Ram Manohar Lohia played a main part in the merger that created the [Praja Socialist Party](/parties/psp/) [@w:Asoka Mehta].

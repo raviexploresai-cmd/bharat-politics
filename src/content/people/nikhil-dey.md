@@ -4,7 +4,7 @@ summary: "Activist of Rajasthan who helped to build the campaigns for the right 
 known: [Mazdoor Kisan Shakti Sangathan, Right to Information Act, Rural employment guarantee]
 aliases: []
 related: [states/rajasthan, policies/right-to-information, policies/mgnrega, movements/rights-campaigns, people/aruna-roy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nikhil Dey was born in 1963. After a short time with a union of tribal farm workers in Madhya Pradesh, he went in 1987 with [Aruna Roy](/people/aruna-roy/) and Shankar Singh to Devdungri, a village in Rajasthan. There they helped to form the Mazdoor Kisan Shakti Sangathan [@w:Nikhil Dey].

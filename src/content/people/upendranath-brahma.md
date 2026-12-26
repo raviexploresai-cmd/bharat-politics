@@ -4,7 +4,7 @@ summary: "Student leader who began the movement for Bodoland in 1987 and is hono
 known: [Bodoland movement, All Bodo Students' Union]
 aliases: [Bodofa]
 related: [states/assam, movements/regional-autonomy, movements/peace-accords, people/hagrama-mohilary]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Upendranath Brahma was born in Kokrajhar district of [Assam](/states/assam/) in March 1956 and took degrees in physics and law at Guwahati [@w:Upendranath Brahma].

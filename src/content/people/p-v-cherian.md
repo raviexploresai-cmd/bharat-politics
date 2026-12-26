@@ -4,7 +4,7 @@ summary: "Surgeon and mayor of Madras who was Governor of Maharashtra for five y
 known: [First Indian Surgeon General of Madras, Mayor of Madras]
 aliases: [Palathinkal Varkey Cherian]
 related: [states/maharashtra, states/tamil-nadu, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Cherian was born at Alleppey, now in [Kerala](/states/kerala/), on 9 July 1893. He was a surgeon, led the Madras medical college and became the first Indian Surgeon General of the province. Both he and his wife Tara were mayors of Madras, she in 1956 as the first woman after independence [@w:P. V. Cherian].

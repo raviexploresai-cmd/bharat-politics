@@ -4,7 +4,7 @@ summary: "Head of the Intelligence Bureau who later held five Governors’ posts
 known: [Director of the Intelligence Bureau, Governor of Sikkim and of West Bengal, Governor of Uttar Pradesh 2004-09]
 aliases: [Thangavelu Rajeswar]
 related: [states/uttar-pradesh, states/west-bengal, states/sikkim, states/arunachal-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 T. V. Rajeswar was born in the Salem district on 28 August 1926. He entered the Indian Police Service in 1949 and became head of the Intelligence Bureau [@w:T. V. Rajeswar].

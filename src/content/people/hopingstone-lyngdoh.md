@@ -4,7 +4,7 @@ summary: "Khasi leader who asked for a full hill State and was never beaten in a
 known: [Hill State People's Democratic Party, Statehood of Meghalaya]
 aliases: [H. S. Lyngdoh]
 related: [states/meghalaya, parties/hspdp, parties/aphlc, movements/statehood-movements]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hopingstone Lyngdoh was born in March 1929 at Nonglait in the Khasi hills. He was a farmer and a schoolteacher, and entered the district council of the hills in 1957 and the Assembly of Assam in 1962 [@w:Hopingstone Lyngdoh].

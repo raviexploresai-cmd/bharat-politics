@@ -4,7 +4,7 @@ summary: "The first woman to represent Nagaland in Parliament, elected to the Lo
 known: [Lok Sabha election of 1977, Prohibition in Nagaland]
 aliases: [Rano Mese Shaiza]
 related: [states/nagaland, elections/1977, movements/womens-movement, people/angami-zapu-phizo]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rano Mese Shaiza was born at Phek in the Naga hills in November 1928. Her mother was the elder sister of [A. Z. Phizo](/people/angami-zapu-phizo/), who founded the Naga separatist movement. She taught in a school, led the women's federation of the movement and was in prison for 19 months in the 1960s [@w:Rano M. Shaiza].

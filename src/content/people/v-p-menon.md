@@ -4,7 +4,7 @@ summary: "The civil servant who, with Sardar Patel, brought more than 560 prince
 known: [Joining of the princely states, Plan for Partition]
 aliases: [Vappala Pangunni Menon]
 related: [history/partition-and-integration, people/vallabhbhai-patel, states/odisha, constitution/making]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Menon was born at Ottapalam, now in [Kerala](/states/kerala/), on 30 September 1893. He was adviser on constitutional reform to the last three Viceroys [@w:V. P. Menon].

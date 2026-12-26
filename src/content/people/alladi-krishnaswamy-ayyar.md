@@ -4,7 +4,7 @@ summary: "Lawyer from Madras on the committee that drafted the Constitution. Amb
 known: [Drafting committee of the Constitution, Advocate General of Madras]
 aliases: [Alladi Krishnaswamy Iyer, Alladi]
 related: [constitution/making, cases/champakam-dorairajan, documents/ambedkar-closing-speech, people/b-r-ambedkar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ayyar was born in May 1883 in a village of what is now Nellore district. He was Advocate General of Madras from 1929 to 1944 [@w:Alladi Krishnaswamy Iyer].

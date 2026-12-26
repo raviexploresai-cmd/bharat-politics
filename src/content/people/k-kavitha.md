@@ -4,7 +4,7 @@ summary: "Founder of Telangana Jagruthi and a former member of Parliament, who l
 known: [Telangana Jagruthi, Delhi liquor policy case, Telangana Rakshana Sena]
 aliases: [Kalvakuntla Kavitha]
 related: [parties/brs, states/telangana, history/telangana, people/k-chandrashekar-rao, people/k-t-rama-rao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. Kavitha was born at Karimnagar on 13 March 1978, the daughter of [K. Chandrashekar Rao](/people/k-chandrashekar-rao/). In 2006 she founded Telangana Jagruthi, a cultural organisation that made the flower festival of Bathukamma a part of the campaign for a [separate state](/history/telangana/) [@w:K. Kavitha].

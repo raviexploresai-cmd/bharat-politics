@@ -4,7 +4,7 @@ summary: "The tenth Chief Justice, a former civil servant who came to the bench 
 known: [Report on Andhra State, Dissent in Golaknath, Direct Taxes Committee]
 aliases: [K. N. Wanchoo]
 related: [cases/golaknath, states/andhra-pradesh, movements/statehood-movements, people/koka-subba-rao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Wanchoo was born in Allahabad in 1903 into a Kashmiri Pandit family. He studied there and at Oxford and joined the Indian Civil Service in 1926 [@w:Kailas Nath Wanchoo]. He had no degree in law [@livelaw-51-cjis]. He became a judge of the Allahabad High Court in 1947 and was Chief Justice of the Rajasthan High Court from 1951 to 1958 [@w:Kailas Nath Wanchoo].

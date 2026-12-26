@@ -3,7 +3,7 @@ title: "Manoj Sinha"
 summary: "BJP leader and former Union Minister from Uttar Pradesh who has been Lieutenant Governor of Jammu and Kashmir since August 2020."
 known: [Three terms in the Lok Sabha for Ghazipur, Minister of State for Railways and for Communications, Lieutenant Governor of Jammu and Kashmir]
 related: [states/jammu-and-kashmir, contemporary/jammu-and-kashmir, history/article-370, people/omar-abdullah, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Manoj Sinha was born in the Ghazipur district of [Uttar Pradesh](/states/uttar-pradesh/) on 1 July 1959. He studied civil engineering at Banaras Hindu University and was president of its students' union in 1982. He won the Ghazipur seat in the Lok Sabha for the [BJP](/parties/bjp/) in 1996, 1999 and 2014. From 2014 he was Minister of State for Railways, and from 2016 also for Communications [@w:Manoj Sinha].

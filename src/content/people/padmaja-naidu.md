@@ -3,7 +3,7 @@ title: "Padmaja Naidu"
 summary: "Daughter of Sarojini Naidu and Governor of West Bengal for more than ten years."
 known: [Governor of West Bengal 1956 to 1967, Red Cross]
 related: [states/west-bengal, people/sarojini-naidu, people/bidhan-chandra-roy, people/jawaharlal-nehru, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Padmaja Naidu was born in Hyderabad on 17 November 1900. She was the daughter of the poet [Sarojini Naidu](/people/sarojini-naidu/), who was India's first woman Governor. She took part in the freedom movement and became a member of Parliament in 1950 [@w:Padmaja Naidu].

@@ -4,7 +4,7 @@ summary: "BJP leader from Madhya Pradesh who was Union Minister for Social Justi
 known: [Minister for Social Justice and Empowerment from 2014 to 2021, Governor of Karnataka, Sanction to prosecute Siddaramaiah in 2024]
 aliases: [Thaawarchand Gehlot]
 related: [states/karnataka, people/siddaramaiah, constitution/governor, centre-state/governors, contemporary/governors-assent, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thawar Chand Gehlot was born in a Dalit family near Nagda in [Madhya Pradesh](/states/madhya-pradesh/) on 18 May 1948. He represented Shajapur in the Lok Sabha for the [BJP](/parties/bjp/) from 1996 to 2009 and later sat in the Rajya Sabha. He was Union Minister for Social Justice and Empowerment from 2014 to 2021 [@w:Thawar Chand Gehlot].

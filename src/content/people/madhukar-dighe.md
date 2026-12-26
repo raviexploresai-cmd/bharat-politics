@@ -3,7 +3,7 @@ title: "Madhukar Dighe"
 summary: "Minister in the Janata government of Uttar Pradesh who was Governor of Meghalaya when its government was wrongly dismissed in 1991."
 known: [Governor of Meghalaya 1990-95, The Meghalaya case of 1991]
 related: [states/meghalaya, states/uttar-pradesh, cases/s-r-bommai, people/b-b-lyngdoh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Madhukar Dighe was born on 26 October 1920. He was a cabinet minister in [Uttar Pradesh](/states/uttar-pradesh/) in the government of [Ram Naresh Yadav](/people/ram-naresh-yadav/) from 1977 to 1979 [@w:Madhukar Dighe].

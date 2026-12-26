@@ -4,7 +4,7 @@ summary: "Leader of the movement for Uttarakhand, whose fast in 1994 brought it 
 known: [Uttarakhand movement, Fast at Pauri in 1994]
 aliases: [Gandhi of Uttarakhand]
 related: [states/uttarakhand, movements/statehood-movements, parties/ukd, history/new-states-2000]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Indramani Badoni was born in December 1925 in the princely State of Tehri Garhwal. He was a teacher and led a troupe of folk artists, who danced at the Republic Day parade in 1956. He was first elected to the Assembly of [Uttar Pradesh](/states/uttar-pradesh/) from Devprayag as an independent in 1967 and won twice more [@w:Indramani Badoni].

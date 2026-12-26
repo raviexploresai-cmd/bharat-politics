@@ -4,7 +4,7 @@ summary: "A pioneer of public interest litigation, which let anyone write to the
 known: [Public interest litigation, Maneka Gandhi opinion, Absolute liability]
 aliases: [Prafullachandra Natwarlal Bhagwati]
 related: [cases/maneka-gandhi, cases/judges-cases, cases/adm-jabalpur, cases/minerva-mills, movements/rights-campaigns]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhagwati was born in Ahmedabad in 1921 and was arrested in 1942 in the freedom movement. He became Chief Justice of the Gujarat High Court in 1967 and joined the Supreme Court in July 1973 [@w:P. N. Bhagwati].

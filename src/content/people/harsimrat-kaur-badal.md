@@ -3,7 +3,7 @@ title: "Harsimrat Kaur Badal"
 summary: "Member of Parliament for Bathinda since 2009, who resigned as a Union minister in 2020 in protest against the farm laws."
 known: [Resignation over the farm laws, Bathinda]
 related: [parties/sad, states/punjab, history/farm-laws, people/sukhbir-singh-badal, people/parkash-singh-badal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Harsimrat Kaur Badal was born in New Delhi on 25 July 1966 and is married to [Sukhbir Singh Badal](/people/sukhbir-singh-badal/). She ran a campaign called Nanhi Chhaan against the abortion of female foetuses in [Punjab](/states/punjab/) [@w:Harsimrat Kaur Badal].

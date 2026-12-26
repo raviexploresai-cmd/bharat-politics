@@ -4,7 +4,7 @@ summary: "Follower of Gandhi who walked across India asking landowners to give l
 known: [Bhoodan movement, First individual satyagrahi, Bharat Ratna]
 aliases: [Vinayak Narahari Bhave, Acharya Vinoba Bhave]
 related: [policies/land-reform, movements/land-and-tenancy, ideologies/gandhian-thought, people/jayaprakash-narayan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vinayak Narahar Bhave was born in the Konkan in September 1895 and joined Mahatma Gandhi's ashram in 1916. In 1940 Gandhi chose him as the first person to offer individual civil disobedience against the war. He spent long periods in British jails [@w:Vinoba Bhave].

@@ -4,7 +4,7 @@ summary: "Chief Justice for three and a half months in 1966, remembered for the 
 known: [Separate opinions, Chief Justice of India 1966]
 aliases: [A. K. Sarkar]
 related: [people/p-b-gajendragadkar, people/koka-subba-rao, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sarkar was born in Dhaka in 1901, studied in Calcutta and was called to the bar in London in 1929. He became a judge of the Calcutta High Court in January 1949 and of the Supreme Court in March 1957 [@w:Amal Kumar Sarkar].

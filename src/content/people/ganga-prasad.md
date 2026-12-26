@@ -4,7 +4,7 @@ summary: "Member of the Bihar Legislative Council for 18 years who was Governor 
 known: [Leader of the BJP in the Bihar Legislative Council, Governor of Meghalaya, Governor of Sikkim from 2018 to 2023]
 aliases: [Ganga Prasad Chaurasia]
 related: [states/sikkim, states/meghalaya, states/bihar, history/emergency, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ganga Prasad was born in Patna on 8 July 1939. He joined the Jan Sangh and stood for the Assembly of [Bihar](/states/bihar/) without success in 1967. He was arrested during the protests of 1974 and went into hiding during the [Emergency](/history/emergency/). He was a member of the Legislative Council for 18 years from 1994 and led the [BJP](/parties/bjp/) there [@w:Ganga Prasad].

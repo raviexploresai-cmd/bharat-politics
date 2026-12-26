@@ -4,7 +4,7 @@ summary: "General who was Governor of Punjab from 1994 to 1999, the years in whi
 known: [Governor of Punjab 1994-99]
 aliases: [Bakshi Krishan Nath Chhibber]
 related: [states/punjab, states/chandigarh, history/punjab-crisis, people/beant-singh, people/parkash-singh-badal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bakshi Krishan Nath Chhibber was born at Burewala, now in Pakistan, on 10 February 1936. His family came to India in 1947. He joined the Gorkha Rifles in 1956 and rose to lieutenant general [@w:B. K. N. Chhibber].

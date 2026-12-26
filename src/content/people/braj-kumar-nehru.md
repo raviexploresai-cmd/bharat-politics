@@ -4,7 +4,7 @@ summary: "Diplomat of the Nehru family who governed eight States, and was moved 
 known: [Ambassador to the United States, Kashmir 1984, Governor of the north-eastern States]
 aliases: [B. K. Nehru]
 related: [people/farooq-abdullah, people/indira-gandhi, states/jammu-and-kashmir, states/assam, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nehru was born in Allahabad on 4 September 1909, a cousin of [Jawaharlal Nehru](/people/jawaharlal-nehru/). He joined the Indian Civil Service in 1934. He raised foreign loans for India's plans and was ambassador to the United States from 1961 to 1968 [@w:Braj Kumar Nehru].

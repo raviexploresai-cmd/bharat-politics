@@ -4,7 +4,7 @@ summary: "Cabinet Secretary to V. P. Singh who, as Governor of Bihar in 2000, sw
 known: [Cabinet Secretary 1989-90, Governor of Bihar 1999-2003, The hung Bihar assembly of 2000]
 aliases: [Vinod Chandra Pande]
 related: [states/bihar, people/v-p-singh, people/nitish-kumar, people/rabri-devi, states/arunachal-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vinod Chandra Pande was born in Jammu on 16 February 1932 and served in the [Rajasthan](/states/rajasthan/) cadre of the Indian Administrative Service. He was Revenue Secretary when [V. P. Singh](/people/v-p-singh/) was Finance Minister, and Cabinet Secretary in 1989 and 1990 when Singh was Prime Minister [@w:V. C. Pande].

@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner from 1967 to 1972, who had to say which ha
 known: [Congress split of 1969, General election of 1971]
 aliases: [S. P. Sen-Varma]
 related: [history/congress-split, people/indira-gandhi, people/jagjivan-ram, people/s-nijalingappa, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sen Verma was Chief Election Commissioner from 1 October 1967 to 30 September 1972 [@w:S. P. Sen Verma]. In November 1969, a week before the Congress expelled [Indira Gandhi](/people/indira-gandhi/), he told officials to bring the voters' lists up to date within two months. The work often took far longer. When the Lok Sabha was dissolved a year early in December 1970, the lists were ready [@dh-senvarma-2019].

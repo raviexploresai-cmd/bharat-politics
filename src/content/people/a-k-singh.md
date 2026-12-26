@@ -4,7 +4,7 @@ summary: "Army commander who was Lieutenant Governor of the Andaman and Nicobar 
 known: [Head of the Southern Command of the army, Lieutenant Governor of the Andaman and Nicobar Islands, Additional charge of Puducherry]
 aliases: [Ajay Kumar Singh]
 related: [states/andaman-and-nicobar-islands, states/puducherry, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ajay Kumar Singh was born on 11 January 1953 and studied at the National Defence Academy. He rose to lieutenant general and led the Southern Command of the Indian Army [@w:A. K. Singh].

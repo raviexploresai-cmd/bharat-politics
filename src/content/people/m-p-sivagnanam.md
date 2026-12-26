@@ -4,7 +4,7 @@ summary: "Tamil scholar and politician who campaigned to keep Madras and Tirutta
 known: [Campaign to keep Madras city, Tamil Arasu Kazhagam, Return of Tiruttani]
 aliases: [Ma. Po. Si., Ma. Po. Sivagnanam]
 related: [states/tamil-nadu, history/states-reorganisation, parties/dmk, people/c-rajagopalachari]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mylai Ponnuswamy Sivagnanam was born in Madras in June 1906 and joined the freedom movement. In 1946 he founded the Tamil Arasu Kazhagam, an association for Tamil interests that at first worked with the Congress and against the Dravidian movement [@w:M. P. Sivagnanam; @w:Tamil Arasu Kazhagam].

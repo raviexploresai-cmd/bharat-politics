@@ -3,7 +3,7 @@ title: "Arjun Ram Meghwal"
 summary: "Minister of Law and MP for Bikaner, who moved the Bills on simultaneous elections and on a larger Lok Sabha."
 known: [Minister of Law, Bills on simultaneous elections and delimitation]
 related: [parties/bjp, states/rajasthan, contemporary/simultaneous-elections, contemporary/delimitation, constitution/womens-reservation]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Arjun Ram Meghwal was born near Bikaner in [Rajasthan](/states/rajasthan/) on 20 December 1953. He took degrees in law, arts and business. In 2009 he won the Lok Sabha seat of Bikaner for the [BJP](/parties/bjp/), and he has held it at every election since. He was the party's chief whip in the House [@w:Arjun Ram Meghwal; @india-election-data].

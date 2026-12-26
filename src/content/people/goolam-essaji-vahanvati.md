@@ -3,7 +3,7 @@ title: "Goolam Essaji Vahanvati"
 summary: "Attorney General from 2009 to 2014, whose part in the telecom and coal cases was questioned."
 known: [Attorney General 2009 to 2014, Telecom licence case, Coal inquiry dispute]
 related: [history/upa-years, people/manmohan-singh, constitution/attorney-general, people/rajendra-mal-lodha, movements/anti-corruption]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vahanvati was born in Bombay on 7 May 1949. He was Advocate General of Maharashtra from 1999 and Solicitor General from 2004. He became Attorney General in June 2009, and was given two more years in 2012 [@w:Goolam Essaji Vahanvati].

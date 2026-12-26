@@ -4,7 +4,7 @@ summary: "Governor of Tamil Nadu when the DMK government was dismissed during th
 known: [Dismissal of the DMK government in 1976]
 aliases: [K. K. Shah]
 related: [states/tamil-nadu, people/m-karunanidhi, history/emergency, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shah was born on 15 October 1908 at Gabat, now in [Gujarat](/states/gujarat/), and was a lawyer [@w:Kodardas Kalidas Shah].

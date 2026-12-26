@@ -4,7 +4,7 @@ summary: "Economist who headed the Reserve Bank in the reform years, was Governo
 known: [Governor of the Reserve Bank of India 1992-97, Governor of Andhra Pradesh 1997-2003, Chairman of the Prime Minister's Economic Advisory Council]
 aliases: [Chakravarthi Rangarajan]
 related: [states/andhra-pradesh, history/economic-liberalisation, people/manmohan-singh, states/tamil-nadu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chakravarthi Rangarajan was born in 1932. He was a deputy governor of the Reserve Bank of India from 1982 to 1991 and its governor from December 1992 to December 1997, the years after the [economic reforms](/history/economic-liberalisation/) [@w:C. Rangarajan].

@@ -3,7 +3,7 @@ title: "Najeeb Jung"
 summary: "Civil servant and Vice-Chancellor who was Lieutenant Governor of Delhi during its longest dispute over who governs the capital."
 known: [Vice-Chancellor of Jamia Millia Islamia, Lieutenant Governor of Delhi from 2013 to 2016, Disputes with the government of Arvind Kejriwal]
 related: [states/delhi, people/arvind-kejriwal, cases/delhi-services, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Najeeb Jung was born in Delhi on 18 January 1951. He joined the Indian Administrative Service in 1973 in Madhya Pradesh and left it in 1999. From 2009 he was Vice-Chancellor of Jamia Millia Islamia, a central university in Delhi [@w:Najeeb Jung].

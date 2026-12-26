@@ -4,7 +4,7 @@ summary: "President of the AJSU Party and twice Deputy Chief Minister of Jharkha
 known: [AJSU Party, Deputy Chief Minister of Jharkhand]
 aliases: [Sudesh Kumar Mahto]
 related: [states/jharkhand, parties/ajsu, parties/bjp, people/arjun-munda]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sudesh Mahto was born in June 1974 and took part in the last years of the movement for [Jharkhand](/states/jharkhand/). He has won the Assembly seat of Silli four times [@w:Sudesh Mahto].

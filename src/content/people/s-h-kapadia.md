@@ -4,7 +4,7 @@ summary: "A Chief Justice who began his working life as an office clerk, and who
 known: [Vodafone tax judgment, Judgment on the vigilance commissioner]
 aliases: [Sarosh Homi Kapadia]
 related: [history/upa-years, history/bhopal-disaster, people/manmohan-singh, movements/anti-corruption, people/pranab-mukherjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kapadia was born in Bombay in 1947. He began work as a clerk and joined the bar in 1974. "The only asset I possess is integrity," he once wrote. He became a judge of the Bombay High Court in 1991 and of the Supreme Court on 18 December 2003 [@w:S. H. Kapadia].

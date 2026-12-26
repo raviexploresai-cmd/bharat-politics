@@ -4,7 +4,7 @@ summary: "Socialist from Bihar who called for power for the backward castes and 
 known: [Shoshit Samaj Dal, Demand for ninety per cent]
 aliases: [Jagdev Prasad, Lenin of Bihar]
 related: [states/bihar, movements/backward-class-movements, ideologies/social-justice, people/satish-prasad-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jagdeo Prasad was born in February 1922 in the Jahanabad area of [Bihar](/states/bihar/) and worked with Ram Manohar Lohia's socialists. He left them because, as he saw it, leaders from the upper castes kept the posts that mattered [@w:Jagdeo Prasad].

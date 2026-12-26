@@ -4,7 +4,7 @@ summary: "Chief Justice in 2014–15, who refused to join the new commission on 
 known: [Stayed out of the appointments commission, National Human Rights Commission]
 aliases: [Handyala Lakshminarayanaswamy Dattu]
 related: [cases/njac, cases/judges-cases, people/narendra-modi, states/karnataka]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dattu was born in 1950 in the Chikmagalur district of what is now Karnataka. He was a lawyer for the state's tax departments and became a judge of the Karnataka High Court in December 1995. He led the High Courts of Chhattisgarh and Kerala in 2007 and joined the Supreme Court on 17 December 2008 [@w:H. L. Dattu].

@@ -4,7 +4,7 @@ summary: "Schoolteacher who founded the People's War group in Andhra Pradesh in 
 known: [People's War, Naxalite movement in Andhra Pradesh]
 aliases: [K. S.]
 related: [movements/naxalism, states/andhra-pradesh, states/telangana, people/kanu-sanyal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kondapalli Seetharamaiah was born in 1914 in Andhra and taught Hindi at a school in Warangal. When the first Naxalite party broke up he joined a group that tried to reorganise it, and led it in Andhra Pradesh from 1974 [@w:Kondapalli Seetharamaiah].

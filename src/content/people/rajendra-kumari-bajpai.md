@@ -3,7 +3,7 @@ title: "Rajendra Kumari Bajpai"
 summary: "Close associate of Indira Gandhi and Union minister who was Lieutenant Governor of Puducherry from 1995 to 1998."
 known: [Member of the Lok Sabha for Sitapur, Union minister 1984-89, Lieutenant Governor of Puducherry 1995-98]
 related: [states/puducherry, states/uttar-pradesh, people/indira-gandhi, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajendra Kumari Bajpai was born at Laluchak in the Bhagalpur district of [Bihar](/states/bihar/) on 8 February 1925. She sat in the assembly of [Uttar Pradesh](/states/uttar-pradesh/) from 1962 to 1977 and headed the Congress in the State. She was close to [Indira Gandhi](/people/indira-gandhi/) [@w:Rajendra Kumari Bajpai].

@@ -4,7 +4,7 @@ summary: "Telugu film star who founded the Jana Sena Party and became Deputy Chi
 known: [Jana Sena Party, Deputy Chief Minister of Andhra Pradesh]
 aliases: [Konidela Pawan Kalyan, Power Star]
 related: [parties/jana-sena, parties/prp, states/andhra-pradesh, people/n-chandrababu-naidu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pawan Kalyan was born on 2 September 1971 and is one of the leading stars of Telugu films. He entered politics in 2008 as head of the youth wing of the [Praja Rajyam Party](/parties/prp/), which his elder brother Chiranjeevi had founded [@w:Pawan Kalyan].

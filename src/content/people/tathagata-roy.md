@@ -3,7 +3,7 @@ title: "Tathagata Roy"
 summary: "Engineer and president of the BJP in West Bengal who was Governor of Tripura and Meghalaya from 2015 to 2020."
 known: [President of the BJP in West Bengal, Governor of Tripura and of Meghalaya, Charge of Arunachal Pradesh when its government was restored in 2016]
 related: [states/tripura, states/meghalaya, states/arunachal-pradesh, states/west-bengal, cases/nabam-rebia, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tathagata Roy was born in Calcutta on 14 September 1945. He was an engineer and founded the department of construction engineering at Jadavpur University. He joined the [BJP](/parties/bjp/) in 1990 and was its president in [West Bengal](/states/west-bengal/) from 2002 to 2006 [@w:Tathagata Roy].

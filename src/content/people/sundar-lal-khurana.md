@@ -4,7 +4,7 @@ summary: "Civil servant who had been Home Secretary of the Union and was Lieuten
 known: [Governor of Tamil Nadu 1982-88, Union Home Secretary]
 aliases: [S. L. Khurana]
 related: [states/tamil-nadu, states/delhi, people/m-g-ramachandran]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sundar Lal Khurana was born in New Delhi on 10 November 1918. He was an officer of the Indian Administrative Service and rose to be Home Secretary of the Union. He was Lieutenant Governor of [Delhi](/states/delhi/) from March 1981 to September 1982 and also held charge of [Puducherry](/states/puducherry/) for some months in 1984 [@w:Sundar Lal Khurana].

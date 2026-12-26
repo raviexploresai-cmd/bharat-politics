@@ -4,7 +4,7 @@ summary: "Leader of the Munda revolt of 1899–1900 against British rule and out
 known: [Munda revolt, Janjatiya Gaurav Divas]
 aliases: [Dharti Aba, Bhagwan Birsa]
 related: [movements/tribal-movements, states/jharkhand, ideologies/tribal-political-thought, policies/forest-rights]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Birsa Munda was born in November 1875 near Khunti, in what is now [Jharkhand](/states/jharkhand/). He went to a mission school, left Christianity, and began a faith of his own that drew many Mundas and Oraons [@w:Birsa Munda].

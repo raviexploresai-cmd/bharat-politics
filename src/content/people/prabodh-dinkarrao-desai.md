@@ -4,7 +4,7 @@ summary: "Chief Justice of three High Courts who acted as Governor of Himachal P
 known: [Chief Justice in Shimla, Calcutta and Bombay]
 aliases: [P. D. Desai]
 related: [states/himachal-pradesh, states/gujarat]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prabodh Dinkarrao Desai was born on 14 December 1930. He became an advocate in 1955 and a judge of the [Gujarat](/states/gujarat/) High Court in February 1970 [@w:Prabodh Dinkarrao Desai].

@@ -4,7 +4,7 @@ summary: "Nationalist of Punjab who died in 1928, weeks after the police beat hi
 known: [Protest against the Simon Commission, Servants of the People Society, Congress president in 1920]
 aliases: [Lajpat Rai, Punjab Kesari]
 related: [parties/inc, parties/hms, states/punjab, people/lal-bahadur-shastri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lala Lajpat Rai was born in Punjab in January 1865 and practised law at Hisar and Lahore. He was active in the Arya Samaj, a movement of Hindu reform, and helped to set up its schools. With Bal Gangadhar Tilak and Bipin Chandra Pal he led those who wanted a bolder Congress. The British deported him to Mandalay in Burma [@w:Lala Lajpat Rai].

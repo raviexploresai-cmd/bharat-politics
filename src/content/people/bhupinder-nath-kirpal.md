@@ -4,7 +4,7 @@ summary: "The Chief Justice of 2002 who led the eleven judges in the case on min
 known: [T. M. A. Pai Foundation judgment, Forest and clean air cases, Linking of rivers]
 aliases: [B. N. Kirpal]
 related: [policies/education-policy, policies/environment-protection, movements/environmental-movements, people/adarsh-sein-anand]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kirpal was born on 8 November 1937 and studied at St Stephen's College in Delhi. He became a judge of the Delhi High Court in 1979, Chief Justice of the Gujarat High Court in 1993 and a judge of the Supreme Court in September 1995 [@w:Bhupinder Nath Kirpal].

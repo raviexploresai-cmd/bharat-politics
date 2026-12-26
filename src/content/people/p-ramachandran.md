@@ -3,7 +3,7 @@ title: "P. Ramachandran"
 summary: "Congress leader in Tamil Nadu who won a Janata seat in 1977 and was Governor of Kerala from 1982 to 1988."
 known: [President of the Congress in Tamil Nadu, Governor of Kerala 1982-88]
 related: [states/kerala, states/tamil-nadu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 P. Ramachandran was born on 11 July 1921. He was elected to the Madras assembly from Cheyyar in 1957 and from Peranamallur in 1962, and was president of the Congress committee of [Tamil Nadu](/states/tamil-nadu/). In 1977 Madras Central sent him to the Lok Sabha as a Janata Party candidate [@w:P. Ramachandran].

@@ -4,7 +4,7 @@ summary: "The first Attorney General of India, for thirteen years, and head of t
 known: [First Attorney General, First Law Commission, Bar Council of India]
 aliases: [Motilal Chimanlal Setalvad]
 related: [constitution/attorney-general, cases/a-k-gopalan, people/jawaharlal-nehru, people/c-k-daphtary, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Setalvad was born in Bombay about 1884, the son of the lawyer Chimanlal Setalvad. He became Advocate General of Bombay, and worked on the drawing of the border with Pakistan and on the Kashmir question at the United Nations [@w:M. C. Setalvad]. He became Attorney General when the Supreme Court opened in January 1950, and spoke for the government in its first great case on liberty, that of [A. K. Gopalan](/judiciary/cases/a-k-gopalan/) [@w:A. K. Gopalan v. State of Madras].

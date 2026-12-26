@@ -3,7 +3,7 @@ title: "Sachin Pilot"
 summary: "Congress leader who was Deputy Chief Minister of Rajasthan until his revolt against Ashok Gehlot in July 2020."
 known: [Rajasthan Congress, Revolt of July 2020]
 related: [parties/inc, states/rajasthan, history/anti-defection-law, people/ashok-gehlot, people/rahul-gandhi, people/jyotiraditya-scindia]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sachin Pilot was born on 7 September 1977. His father, Rajesh Pilot, was a Union minister. He won the Lok Sabha seat of Dausa in 2004, aged 26, and Ajmer in 2009. He was a minister of state and then Minister of Corporate Affairs under [Manmohan Singh](/people/manmohan-singh/) [@w:Sachin Pilot; @india-election-data].

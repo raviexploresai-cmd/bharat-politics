@@ -4,7 +4,7 @@ summary: "Dalit leader from Maharashtra who heads a group of the Republican Part
 known: [Republican Party of India (Athawale), Minister of State for Social Justice]
 aliases: [Ramdas Bandu Athawale]
 related: [parties/rpi-a, parties/rpi, states/maharashtra, movements/dalit-movement, ideologies/ambedkarite-thought, people/prakash-ambedkar, people/namdeo-dhasal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ramdas Athawale was born at Agalgaon in [Maharashtra](/states/maharashtra/) on 25 December 1959. He came up through the Dalit Panthers, after the first group split in 1974, and was a minister in the state from 1990 to 1995 [@w:Ramdas Athawale].

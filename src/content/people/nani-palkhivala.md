@@ -4,7 +4,7 @@ summary: "Lawyer who argued the cases that limited Parliament's power to change 
 known: [Kesavananda Bharati case, Budget speeches, Minerva Mills case]
 aliases: [Nanabhoy Palkhivala]
 related: [cases/kesavananda-bharati, cases/minerva-mills, cases/r-c-cooper, constitution/basic-structure]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nanabhoy Palkhivala was born in Bombay in January 1920. He was lead counsel in many constitutional cases, among them [Golaknath](/judiciary/cases/golaknath/), [Kesavananda Bharati](/judiciary/cases/kesavananda-bharati/) and [Minerva Mills](/judiciary/cases/minerva-mills/). They set the rule that Parliament cannot destroy the [basic structure](/constitution/basic-structure/) of the Constitution [@w:Nani Palkhivala; @w:Kesavananda Bharati v. State of Kerala].

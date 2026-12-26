@@ -3,7 +3,7 @@ title: "Vijai Kapoor"
 summary: "Retired civil servant who was Lieutenant Governor of Delhi for six years, from 1998 to 2004, and saw power pass from the BJP to the Congress."
 known: [Lieutenant Governor of Delhi from 1998 to 2004]
 related: [states/delhi, people/sheila-dikshit, people/sushma-swaraj, people/sahib-singh-verma, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vijai Kapoor was an officer of the Indian Administrative Service. He became Lieutenant Governor of [Delhi](/states/delhi/) on 20 April 1998, after Tejendra Khanna, and stayed until 9 June 2004 [@wp-vijai-kapoor].

@@ -3,7 +3,7 @@ title: "Satya Pal Malik"
 summary: "Last Governor of the State of Jammu and Kashmir, who later became an outspoken critic of the government that had appointed him."
 known: [Last Governor of the State of Jammu and Kashmir, Governor of Bihar, Goa and Meghalaya, Statements on the Pulwama attack]
 related: [states/jammu-and-kashmir, states/bihar, states/goa, states/meghalaya, history/article-370, history/pulwama-balakot, history/farm-laws]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Satya Pal Malik was born in the Meerut region on 24 July 1946. A student leader and socialist, he sat in the Assembly of [Uttar Pradesh](/states/uttar-pradesh/) from 1974, in the Rajya Sabha in the 1980s and in the Lok Sabha for Aligarh from 1989 to 1991. He belonged to several parties before he became a vice-president of the [BJP](/parties/bjp/) in 2012 [@w:Satya Pal Malik].

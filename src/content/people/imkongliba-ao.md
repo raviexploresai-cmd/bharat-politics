@@ -4,7 +4,7 @@ summary: "Naga leader who presided over the convention that asked for a State of
 known: [Naga People's Convention, Statehood of Nagaland]
 aliases: [Imkongliba]
 related: [states/nagaland, movements/statehood-movements, movements/insurgency-and-peace, people/p-shilu-ao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Imkongliba Ao was a leader of the Naga People's Convention. It looked for a settlement with India, while the Naga National Council of [A. Z. Phizo](/people/angami-zapu-phizo/) fought for an independent country [@w:Imkongliba Ao; @w:Nagaland].

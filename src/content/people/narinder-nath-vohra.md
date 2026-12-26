@@ -4,7 +4,7 @@ summary: "Civil servant who gave his name to the 1993 report on crime and politi
 known: [Vohra Committee report of 1993, Principal Secretary to Prime Minister Gujral, Governor of Jammu and Kashmir for ten years]
 aliases: [Narinder Nath Vohra]
 related: [states/jammu-and-kashmir, movements/kashmir-insurgency, contemporary/jammu-and-kashmir, people/mehbooba-mufti, people/omar-abdullah]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narinder Nath Vohra was born on 5 May 1936 and joined the Indian Administrative Service in 1959. He was Defence Secretary from 1990 and became Home Secretary in April 1993, after the bomb attacks in Bombay. The committee he led that year reported on the links between criminal gangs, the police, officials and politicians. Its annexures were not published, and the Vohra Report is still quoted in debates on crime in politics. In 1997 he became Principal Secretary to Prime Minister [I. K. Gujral](/people/inder-kumar-gujral/) [@w:Narinder Nath Vohra; @w:Vohra Report].

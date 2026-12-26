@@ -4,7 +4,7 @@ summary: "India's first Solicitor General and second Attorney General, who later
 known: [First Solicitor General, Attorney General 1963 to 1968]
 aliases: [Chander Kishan Daphtary]
 related: [constitution/attorney-general, people/m-c-setalvad, cases/golaknath, people/niren-de]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Daphtary was born on 1 April 1893, qualified as a barrister in England and practised in the Bombay High Court. He became Advocate General of Bombay in 1945 [@livelaw-daphtary-sinha].

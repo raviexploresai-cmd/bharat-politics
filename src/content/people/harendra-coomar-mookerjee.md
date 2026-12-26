@@ -4,7 +4,7 @@ summary: "Christian scholar from Calcutta who was Vice President of the Constitu
 known: [Vice President of the Constituent Assembly, Committee on minorities]
 aliases: [H. C. Mookerjee]
 related: [constitution/making, states/west-bengal, policies/reservations, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mookerjee was born in Calcutta on 3 October 1887. He was a teacher and a leader of the Christians of Bengal, and led the All-India Council of Indian Christians [@w:Harendra Coomar Mookerjee].

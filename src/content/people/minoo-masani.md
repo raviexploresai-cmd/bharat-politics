@@ -4,7 +4,7 @@ summary: "Socialist turned liberal who helped to found the Swatantra Party and l
 known: [Swatantra Party, Uniform civil code, Classical liberalism]
 aliases: [Minocher Rustom Masani]
 related: [parties/swatantra, ideologies/liberalism, ideologies/economic-liberalism, policies/uniform-civil-code]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Minocher Rustom Masani was born in Bombay in November 1905 and studied in London. In 1934 he and Jayaprakash Narayan, who had met in jail, started the Congress Socialist Party. He later turned against communism and then socialism. He was mayor of Bombay in 1943 [@w:Minoo Masani].

@@ -3,7 +3,7 @@ title: "Ram Naik"
 summary: "BJP leader from Mumbai who was Petroleum Minister under Vajpayee and Governor of Uttar Pradesh from 2014 to 2019."
 known: [Minister of Petroleum and Natural Gas, Local development fund for members of Parliament, Governor of Uttar Pradesh from 2014 to 2019]
 related: [states/uttar-pradesh, states/maharashtra, people/akhilesh-yadav, people/yogi-adityanath, parties/bjp, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ram Naik was born in Sangli in April 1934. He was elected to the Assembly of [Maharashtra](/states/maharashtra/) from Borivali in 1978 and twice again, and later sat in the Lok Sabha for a constituency in the north of Mumbai. In Parliament he worked for the scheme that gives each member a fund for local development. He was Minister of State for Railways in 1998 and Petroleum Minister from 1999 to 2004 [@w:Ram Naik].

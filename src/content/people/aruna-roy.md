@@ -4,7 +4,7 @@ summary: "Former civil servant whose organisation of villagers in Rajasthan bega
 known: [Mazdoor Kisan Shakti Sangathan, Right to Information Act]
 aliases: []
 related: [states/rajasthan, policies/right-to-information, policies/mgnrega, movements/rights-campaigns, people/nikhil-dey]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Aruna Roy was born in Madras in May 1946. She passed the examination for the Indian Administrative Service at 21, and left the service in the 1970s to work with her husband's organisation in the village of Tilonia in Rajasthan [@w:Aruna Roy].

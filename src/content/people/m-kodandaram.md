@@ -4,7 +4,7 @@ summary: "Professor who led the joint committee of parties and other groups in t
 known: [Telangana Joint Action Committee, Telangana Jana Samithi]
 aliases: [Muddasani Kodandaram Reddy]
 related: [states/telangana, history/telangana, movements/statehood-movements, people/k-chandrashekar-rao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Muddasani Kodandaram was born in September 1955, the son of a farmer in what is now [Telangana](/states/telangana/). He taught political science at Osmania University and advised the Supreme Court's commissioners on the right to food [@w:M. Kodandaram].

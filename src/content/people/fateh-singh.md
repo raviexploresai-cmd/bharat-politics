@@ -4,7 +4,7 @@ summary: "Sikh religious leader whose campaign and threatened fasts led to the P
 known: [Punjabi Suba, Shiromani Akali Dal]
 aliases: [Sant Fateh Singh]
 related: [parties/sad, states/punjab, states/haryana, people/master-tara-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Fateh Singh was born in Punjab in October 1911. He had no schooling and learned to read at 13. He moved to Ganganagar, now in Rajasthan, and set up shrines, schools and an orphanage. His followers called him Sant, a holy man [@w:Fateh Singh (Sikh leader)].

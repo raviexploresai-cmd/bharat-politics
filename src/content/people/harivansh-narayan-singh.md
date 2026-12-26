@@ -4,7 +4,7 @@ summary: "Newspaper editor, and Deputy Chairman of the Rajya Sabha since 2018."
 known: [Prabhat Khabar, Farm laws vote of 2020, Deputy Chairman since 2018]
 aliases: [Harivansh]
 related: [history/farm-laws, people/nitish-kumar, parties/jdu, people/chandra-shekhar, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Harivansh was born at Ballia in [Uttar Pradesh](/states/uttar-pradesh/) on 30 June 1956. In 1989 he took over Prabhat Khabar, a small and failing Hindi newspaper in Ranchi, and made it one of the most widely sold in India. He also advised Prime Minister [Chandra Shekhar](/people/chandra-shekhar/) on the press [@w:Harivansh Narayan Singh].

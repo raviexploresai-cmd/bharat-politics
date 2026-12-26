@@ -4,7 +4,7 @@ summary: "Khasi leader and Speaker of the Meghalaya assembly who was Governor of
 known: [Speaker of the Meghalaya assembly 1989-93, Governor of Mizoram 1993-98, Union Minister of Tribal Affairs 2004-09]
 aliases: [P. R. Kyndiah]
 related: [states/meghalaya, states/mizoram, movements/tribal-movements, people/manmohan-singh, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Paty Ripple Kyndiah was born in Shillong on 7 May 1928. He led the opposition in the assembly of [Meghalaya](/states/meghalaya/) from 1979 to 1981 and was its Speaker from 1989 to February 1993 [@w:Paty Ripple Kyndiah].

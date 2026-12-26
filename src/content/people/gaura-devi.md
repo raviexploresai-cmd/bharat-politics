@@ -4,7 +4,7 @@ summary: "Village leader who stopped the felling of the forest at Reni with 27 o
 known: [Chipko movement, Reni forest]
 aliases: []
 related: [states/uttarakhand, movements/environmental-movements, movements/womens-movement, people/chandi-prasad-bhatt]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gaura Devi was born in 1925 at Lata, a village in the high valleys of what is now [Uttarakhand](/states/uttarakhand/). She headed the women's association of the village of Reni [@w:Gaura Devi; @w:Chipko movement].

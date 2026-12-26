@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner in 2017–18, whose advice to disqualify t
 known: [Gujarat election of 2017, Delhi office of profit case]
 aliases: [A. K. Joti]
 related: [states/gujarat, states/delhi, parties/aap, people/arvind-kejriwal, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jyoti was born on 23 January 1953. He joined the Indian Administrative Service in 1975, in [Gujarat](/states/gujarat/). He was Chief Election Commissioner from 6 July 2017 to 22 January 2018 [@w:Achal Kumar Jyoti].

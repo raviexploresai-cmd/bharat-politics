@@ -4,7 +4,7 @@ summary: "President of the committee that runs the Sikh shrines for a record 24 
 known: [Shiromani Gurdwara Parbandhak Committee, Shiromani Akali Dal]
 aliases: [Jathedar Tohra]
 related: [parties/sad, states/punjab, people/parkash-singh-badal, history/operation-blue-star]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gurcharan Singh Tohra was born in September 1924 in Patiala district and was jailed in the freedom movement in 1945. In 1972 he became president of the Shiromani Gurdwara Parbandhak Committee, the elected body that manages the Sikh shrines, their income and their schools. He held the post for 24 years in all [@w:Gurcharan Singh Tohra].

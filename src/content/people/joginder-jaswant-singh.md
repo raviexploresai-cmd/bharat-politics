@@ -4,7 +4,7 @@ summary: "First Sikh to lead the Indian Army, who was later Governor of Arunacha
 known: [Chief of the Army Staff from 2005 to 2007, Governor of Arunachal Pradesh, Author of a book on the McMahon Line]
 aliases: [J. J. Singh, General J. J. Singh]
 related: [states/arunachal-pradesh, states/punjab, parties/sad, contemporary/india-china-border]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Joginder Jaswant Singh was born on 17 September 1945 at Samma Satta in Bahawalpur, which is now in Pakistan. He was Chief of the Army Staff from 31 January 2005 to 30 September 2007 and the first Sikh to hold that post [@w:Joginder Jaswant Singh].

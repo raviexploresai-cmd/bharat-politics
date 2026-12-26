@@ -4,7 +4,7 @@ summary: "English-born anthropologist who advised Nehru's government on the trib
 known: [A Philosophy for NEFA, Tribal policy]
 aliases: []
 related: [policies/tribal-development, states/arunachal-pradesh, movements/tribal-movements, people/jawaharlal-nehru]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Verrier Elwin was born at Dover in August 1902 and came to India as a clergyman. He left the church, worked with Gandhi and the Congress, and then lived for years among the Baiga and Gond peoples of central India. He parted from the nationalists because he thought that they wanted to change tribal life too fast [@w:Verrier Elwin].

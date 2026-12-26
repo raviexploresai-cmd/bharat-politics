@@ -4,7 +4,7 @@ summary: "Member of the Lok Sabha for Ratnagiri in the 1960s and Governor of And
 known: [Member of the Lok Sabha for Ratnagiri, Governor of Andhra Pradesh 1977-78, Governor of Gujarat 1978-83]
 aliases: [Sharada Mukherjee, Sharada Pandit]
 related: [states/gujarat, states/andhra-pradesh, people/vijaya-lakshmi-pandit]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sharda Mukherjee was born Sharada Pandit in a Maharashtrian family on 24 February 1919. An uncle was married to [Vijaya Lakshmi Pandit](/people/vijaya-lakshmi-pandit/). Her own husband, Subroto Mukerjee, was the first Indian head of the Air Force. He died in 1960, and she then entered politics [@w:Sharda Mukherjee].

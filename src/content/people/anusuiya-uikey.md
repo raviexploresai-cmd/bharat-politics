@@ -3,7 +3,7 @@ title: "Anusuiya Uikey"
 summary: "Adivasi leader from Chhindwara who was Governor of Chhattisgarh and of Manipur during the violence of 2023."
 known: [Minister in Madhya Pradesh, Member of the Rajya Sabha, Governor of Chhattisgarh and of Manipur, Dispute over the reservation bills of 2022]
 related: [states/chhattisgarh, states/manipur, states/madhya-pradesh, history/manipur-violence, people/bhupesh-baghel, policies/reservations]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anusuiya Uikey was born in the Chhindwara district of [Madhya Pradesh](/states/madhya-pradesh/) on 10 April 1957. She was elected to the State Assembly for the Congress in 1985 and was minister for women and children under [Arjun Singh](/people/arjun-singh/). She joined the [BJP](/parties/bjp/) in 1998 and entered the Rajya Sabha in 2006 [@w:Anusuiya Uikey].

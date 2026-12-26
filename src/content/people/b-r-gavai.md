@@ -4,7 +4,7 @@ summary: "The second Dalit and first Buddhist Chief Justice, who set rules again
 known: [Judgment on demolitions, Advice on Governors and Bills, Second Dalit Chief Justice]
 aliases: [Bhushan Ramkrishna Gavai]
 related: [contemporary/governors-assent, cases/davinder-singh, people/k-g-balakrishnan, parties/rpi, contemporary/waqf-law]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gavai was born in Amravati in 1960. His father, [R. S. Gavai](/people/r-s-gavai/), led a faction of the [Republican Party of India](/parties/rpi/) and was a Governor. The family is Buddhist and follows [B. R. Ambedkar](/people/b-r-ambedkar/). He became a judge of the Bombay High Court in 2003 and of the Supreme Court on 24 May 2019 [@w:B. R. Gavai].

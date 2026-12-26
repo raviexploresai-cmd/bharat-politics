@@ -4,7 +4,7 @@ summary: "Social worker and Congress leader who sat in the Rajya Sabha for Aruna
 known: [Rajya Sabha, Congress in Arunachal Pradesh]
 aliases: [Omem Deori]
 related: [states/arunachal-pradesh, parties/inc, movements/womens-movement, people/indira-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Omem Moyong Deori was born in July 1943. She received the Padma Shri in 1984 for her social work in [Arunachal Pradesh](/states/arunachal-pradesh/) [@w:Omem Moyong Deori].

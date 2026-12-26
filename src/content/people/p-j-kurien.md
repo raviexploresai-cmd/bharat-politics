@@ -4,7 +4,7 @@ summary: "Congress politician from Kerala and Deputy Chairman of the Rajya Sabha
 known: [Deputy Chairman of the Rajya Sabha]
 aliases: [Pallath Joseph Kurien]
 related: [states/kerala, people/p-v-narasimha-rao, people/harivansh-narayan-singh, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kurien was born at Vennikulam in [Kerala](/states/kerala/) on 28 March 1941. He was elected to the Lok Sabha again and again between 1980 and 1998, was chief whip of the Congress, and a minister of state under [P. V. Narasimha Rao](/people/p-v-narasimha-rao/) [@w:P. J. Kurien].

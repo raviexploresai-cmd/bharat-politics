@@ -4,7 +4,7 @@ summary: "Poet and activist of Manipur who fasted for nearly 16 years against th
 known: [Fast against the Armed Forces (Special Powers) Act]
 aliases: [Irom Sharmila, Iron Lady of Manipur]
 related: [states/manipur, policies/special-powers-act, movements/civil-liberties, movements/womens-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 On 2 November 2000 ten civilians were shot dead at a bus stop at Malom, near Imphal. [[allegation]] The Assam Rifles, a force of the Union government, were accused of the killings. Irom Sharmila, who was 28, began a fast for the repeal of the [Armed Forces (Special Powers) Act](/policies/special-powers-act/) [@w:Irom Sharmila Chanu].

@@ -4,7 +4,7 @@ summary: "Administrator of Delhi in the Emergency, twice Governor of Jammu and K
 known: [Clearances in Delhi during the Emergency, Governor of Jammu and Kashmir 1984-89 and 1990, Union minister for urban development and for tourism]
 aliases: [Jagmohan Malhotra]
 related: [states/jammu-and-kashmir, states/delhi, history/emergency, movements/kashmir-insurgency, people/farooq-abdullah, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jagmohan Malhotra was born at Hafizabad, now in Pakistan, on 25 September 1927. He was vice-chairman of the Delhi Development Authority during the [Emergency](/history/emergency/), when [Sanjay Gandhi](/people/sanjay-gandhi/) wanted the capital "beautified" and many slums were pulled down. Critics spoke of demolition drives. He carried them out as plans for clearance and resettlement [@w:Jagmohan].

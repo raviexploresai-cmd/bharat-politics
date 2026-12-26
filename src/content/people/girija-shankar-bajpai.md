@@ -3,7 +3,7 @@ title: "Girija Shankar Bajpai"
 summary: "The first Secretary General of India's Foreign Ministry, and Governor of Bombay."
 known: [First Secretary General of External Affairs, Governor of Bombay]
 related: [people/jawaharlal-nehru, states/maharashtra, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bajpai was born in Allahabad on 3 April 1891 and joined the Indian Civil Service. He sat in the Viceroy's council from 1940, and from October 1941 he represented India in Washington [@w:Girija Shankar Bajpai].

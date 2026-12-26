@@ -4,7 +4,7 @@ summary: "Judge of the Mysore High Court who acted as Governor in the autumn of 
 known: [Chief Justice in Mysore]
 aliases: [Arni Ramasvami Somanath Iyer]
 related: [states/karnataka, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Somanath Iyer was born on 30 December 1907. He was the State's Advocate General from 1950 to 1954 and a judge of the High Court of Mysore, now [Karnataka](/states/karnataka/), from July 1957 [@w:A. R. Somanath Iyer].

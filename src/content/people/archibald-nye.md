@@ -3,7 +3,7 @@ title: "Archibald Nye"
 summary: "British general who rose from the ranks and was the last British Governor of Madras."
 known: [Last British Governor of Madras, High Commissioner in India]
 related: [states/tamil-nadu, people/jawaharlal-nehru, history/partition-and-integration, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nye was born in Dublin on 23 April 1895. He became an officer from the ranks in 1915 and was the deputy head of the British Army's staff from 1941 to 1946 [@w:Archibald Nye].

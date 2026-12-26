@@ -3,7 +3,7 @@ title: "Ashwini Vaishnaw"
 summary: "Former civil servant who has run the railways and information technology since 2021, and information and broadcasting since 2024."
 known: [Minister of Railways, Data protection law of 2023]
 related: [policies/railways, policies/data-protection, policies/digital-india, parties/bjp, states/odisha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ashwini Vaishnaw was born at Jodhpur in [Rajasthan](/states/rajasthan/) on 18 July 1970 and trained as an engineer. He joined the Indian Administrative Service in [Odisha](/states/odisha/) in 1994. He worked in the office of [Atal Bihari Vajpayee](/people/atal-bihari-vajpayee/), and later in business. In 2019 he was elected to the Rajya Sabha from Odisha for the [BJP](/parties/bjp/), with the help of the [Biju Janata Dal](/parties/bjd/) [@w:Ashwini Vaishnaw].

@@ -4,7 +4,7 @@ summary: "Preacher and supporter of a separate Sikh State who was elected to the
 known: [Win from jail in 2024, Waris Punjab De]
 aliases: [Amritpal Singh Sandhu]
 related: [states/punjab, elections/2024, history/punjab-crisis, policies/anti-terror-law]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Amritpal Singh was born in January 1993 in Amritsar district and worked in Dubai for about ten years. He returned in 2022 as head of Waris Punjab De, a group founded by the actor Deep Sidhu. He preached against drugs and in favour of Khalistan, a separate Sikh State [@w:Amritpal Singh].

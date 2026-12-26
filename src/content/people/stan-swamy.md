@@ -4,7 +4,7 @@ summary: "Jesuit priest who worked for the rights of tribal people in Jharkhand 
 known: [Rights of tribal people, Bhima Koregaon case]
 aliases: [Stanislaus Lourduswamy, Father Stan Swamy]
 related: [states/jharkhand, movements/tribal-movements, movements/civil-liberties, policies/anti-terror-law]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Stanislaus Lourduswamy, known as Stan Swamy, was born near Tiruchirappalli in April 1937 and became a Jesuit priest. He worked for the rights of tribal people in Jharkhand for decades, and for prisoners who waited years for a trial [@w:Stan Swamy].

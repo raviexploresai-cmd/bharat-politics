@@ -4,7 +4,7 @@ summary: "Chief Justice of Gujarat who was moved to Andhra Pradesh during the Em
 known: [Chief Justice of Gujarat and of Andhra Pradesh, Acting Governor of Andhra Pradesh 1977]
 aliases: [Bipinchandra Jivanlal Divan]
 related: [states/andhra-pradesh, states/gujarat, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bipinchandra Jivanlal Divan was born on 20 August 1919 and practised law in Bombay from 1943 to 1954. He was a civil court judge at 35, a judge of the Gujarat High Court from 1962 and its Chief Justice from July 1973 [@w:B. J. Divan].

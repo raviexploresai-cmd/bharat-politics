@@ -4,7 +4,7 @@ summary: "Member of Parliament for Lakshadweep from 2014 to 2024, whose convicti
 known: [Lakshadweep, Disqualification and return of 2023]
 aliases: [Mohammed Faizal Padippura, P. P. Mohammed Faizal]
 related: [states/lakshadweep, parties/ncpsp, parties/ncp, people/p-m-sayeed, people/sharad-pawar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mohammed Faizal was born at Andrott in [Lakshadweep](/states/lakshadweep/) on 28 May 1975. He won the islands' one Lok Sabha seat for the [Nationalist Congress Party](/parties/ncp/) in 2014 by 1,535 votes and in 2019 by 823 [@w:Mohammed Faizal Padippura; @india-election-data].

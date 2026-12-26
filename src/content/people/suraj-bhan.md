@@ -3,7 +3,7 @@ title: "Suraj Bhan"
 summary: "BJP leader from Haryana who was Deputy Speaker, Governor of three States and head of the commission for Scheduled Castes."
 known: [Deputy Speaker 1996 to 1997, Commission for Scheduled Castes]
 related: [states/haryana, people/devi-lal, parties/bjp, constitution/parliament, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Suraj Bhan was born near Yamunanagar, now in [Haryana](/states/haryana/), on 1 October 1928. He won the seat of Ambala in the Lok Sabha four times between 1967 and 1996. He led the [Bharatiya Janata Party](/parties/bjp/) in Haryana, and was Revenue Minister under [Devi Lal](/people/devi-lal/) from 1987 to 1989 [@w:Suraj Bhan].

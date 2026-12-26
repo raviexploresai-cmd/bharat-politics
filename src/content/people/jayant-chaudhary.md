@@ -3,7 +3,7 @@ title: "Jayant Chaudhary"
 summary: "President of the Rashtriya Lok Dal since 2021 and grandson of Charan Singh, who joined the BJP's alliance in 2024."
 known: [Rashtriya Lok Dal, Minister for Skill Development]
 related: [parties/rld, states/uttar-pradesh, movements/farmers-movements, history/farm-laws, people/ajit-singh, people/charan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jayant Chaudhary was born in the United States on 27 December 1978. He is the son of [Ajit Singh](/people/ajit-singh/) and the grandson of [Charan Singh](/people/charan-singh/). He won the Lok Sabha seat of Mathura in 2009 as an ally of the BJP, and lost in 2014 and 2019 [@w:Jayant Chaudhary; @india-election-data].

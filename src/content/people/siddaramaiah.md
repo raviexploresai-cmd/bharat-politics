@@ -4,7 +4,7 @@ summary: "Backward-class leader who came to the Congress from the Janata Dal (Se
 known: [Ahinda politics, Longest-serving Chief Minister of Karnataka, A record number of State budgets]
 aliases: [Siddu]
 related: [states/karnataka, parties/inc, parties/jds, movements/backward-class-movements, contemporary/caste-census]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 ## In the Janata family

@@ -4,7 +4,7 @@ summary: "Chief Justice of the Bombay High Court who acted as Governor of Mahara
 known: [Chief Justice in Bombay]
 aliases: [Sohrab Peshotan Kotval]
 related: [states/maharashtra, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kotval was born in September 1910 and practised as a lawyer in Nagpur from 1932. From 1956 he sat there as a judge of the Bombay High Court, and he was its Chief Justice from August 1966 to September 1972 [@w:S. P. Kotval].

@@ -3,7 +3,7 @@ title: "Mukul Roy"
 summary: "Organiser of the Trinamool Congress from its start, who went to the BJP in 2017 and came back in 2021."
 known: [Trinamool Congress, Railway Minister, Defection case]
 related: [parties/aitc, parties/bjp, states/west-bengal, history/anti-defection-law, people/mamata-banerjee, people/abhishek-banerjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mukul Roy was born at Kanchrapara in [West Bengal](/states/west-bengal/) on 17 April 1954. He was one of the founders of the [Trinamool Congress](/parties/aitc/) in January 1998, and ran its organisation for [Mamata Banerjee](/people/mamata-banerjee/). He entered the Rajya Sabha in 2006, and was Union Minister of Railways for some months in 2012 [@w:Mukul Roy].

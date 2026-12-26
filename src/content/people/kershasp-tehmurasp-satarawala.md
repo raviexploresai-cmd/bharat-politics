@@ -4,7 +4,7 @@ summary: "Civil servant and airline chairman who was Governor of Punjab in the m
 known: [Governor of Punjab 1984-85, Chairman of Indian Airlines, Adviser to several Governors under President's Rule]
 aliases: [K. T. Satarawala]
 related: [states/punjab, states/goa, history/punjab-crisis, history/operation-blue-star]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. T. Satarawala was born at Satara on 15 February 1916. He was a major in the army before he joined the Indian Administrative Service in 1947. He headed Indian Airlines from 1967 to 1971. When States were under President's Rule he was several times sent as adviser to the Governor, to [Gujarat](/states/gujarat/), Orissa and [Jammu and Kashmir](/states/jammu-and-kashmir/) [@w:Kershasp Tehmurasp Satarawala].

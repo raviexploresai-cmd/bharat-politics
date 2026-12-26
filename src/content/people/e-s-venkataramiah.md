@@ -4,7 +4,7 @@ summary: "The first Chief Justice from Karnataka, who criticised the conduct of 
 known: [First Chief Justice from Karnataka, Ganga pollution case]
 aliases: [Engalaguppe Seetharamiah Venkataramiah]
 related: [people/r-s-pathak, people/sabyasachi-mukharji, constitution/supreme-court, policies/environment-protection]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Venkataramiah was born in 1924 and began to practise law in 1946. He was Advocate General of Mysore State for a few months in 1970, became a judge of the High Court in November that year and joined the Supreme Court on 8 March 1979 [@w:E. S. Venkataramiah].

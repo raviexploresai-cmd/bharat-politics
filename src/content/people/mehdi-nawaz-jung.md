@@ -3,7 +3,7 @@ title: "Mehdi Nawaz Jung"
 summary: "Official and minister from Hyderabad who was the first Governor of Gujarat."
 known: [First Governor of Gujarat, Banjara Hills in Hyderabad]
 related: [states/gujarat, states/telangana, people/jivraj-narayan-mehta, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mehdi Nawaz Jung was born in Hyderabad on 23 May 1894. He was secretary to the council that governed for the Nizam, and the city's first municipal commissioner. He opened up Banjara Hills as a place to live, which is now a well-known part of the city [@w:Mehdi Nawaz Jung].

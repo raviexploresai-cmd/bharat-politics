@@ -4,7 +4,7 @@ summary: "Former head of the Khadi commission who was Lieutenant Governor of Del
 known: [Chairman of the Khadi and Village Industries Commission, Lieutenant Governor of Delhi from 2022 to 2026, Defamation case against Medha Patkar]
 aliases: [V. K. Saxena]
 related: [states/delhi, states/ladakh, people/arvind-kejriwal, people/medha-patkar, cases/delhi-services, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vinai Kumar Saxena, a business executive born on 23 March 1958, started a civic group in Ahmedabad in 1991 that supported the Narmada dam. [[court]] In 2001 he sued [Medha Patkar](/people/medha-patkar/), who led the movement against the dam, over a press note that she had issued about him. She was convicted in 2024, and in August 2025 the Supreme Court upheld the conviction but set aside the fine [@w:Vinai Kumar Saxena; @livelaw-patkar-2025].

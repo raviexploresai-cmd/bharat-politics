@@ -3,7 +3,7 @@ title: "Ranjit Singh Narula"
 summary: "Chief Justice of the Punjab and Haryana High Court who acted as Governor of Haryana in 1976 and of Punjab in 1977."
 known: [Chief Justice of the Punjab and Haryana High Court, Committee on the 1984 riot cases]
 related: [states/haryana, states/punjab, history/anti-sikh-riots-1984]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narula was Chief Justice of the Punjab and Haryana High Court from May 1974 to October 1977. He acted as Governor of [Haryana](/states/haryana/) from March to August 1976 and of [Punjab](/states/punjab/) for three weeks in September 1977 [@w:Ranjit Singh Narula].

@@ -4,7 +4,7 @@ summary: "Head of the Punjab police during the insurgency, credited with ending 
 known: [Punjab police, Operation Black Thunder]
 aliases: [Kanwar Pal Singh Gill]
 related: [history/punjab-crisis, movements/insurgency-and-peace, people/beant-singh, states/punjab]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kanwar Pal Singh Gill was born in Ludhiana in December 1934. He joined the police service in 1958 and spent his early career in Assam. He was head of the [Punjab](/states/punjab/) police from 1988 to 1990 and again from 1991 to 1995 [@w:Kanwar Pal Singh Gill].

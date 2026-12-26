@@ -4,7 +4,7 @@ summary: "Naga leader who rebelled against the British as a girl of 16 and later
 known: [Revolt of 1932, Heraka movement, Zeliangrong homeland]
 aliases: [Gaidinliu Pamei]
 related: [states/manipur, states/nagaland, movements/tribal-movements, people/jawaharlal-nehru]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gaidinliu Pamei was born at Longkao in [Manipur](/states/manipur/) in January 1915. At 13 she joined the Heraka religious movement of her cousin Jadonang, which turned against British rule. The British hanged him in August 1931, and she led the fight after him. She was arrested in 1932, at 16, and sentenced to life imprisonment [@w:Rani Gaidinliu].

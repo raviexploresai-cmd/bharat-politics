@@ -4,7 +4,7 @@ summary: "Telugu Desam leader from the former ruling family of Vizianagaram who 
 known: [Seven terms in the Andhra Pradesh Assembly, Union Minister for Civil Aviation from 2014 to 2018, Governor of Goa]
 aliases: [Pusapati Ashok Gajapathi Raju]
 related: [states/goa, states/andhra-pradesh, parties/tdp, people/n-chandrababu-naidu, people/pramod-sawant]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pusapati Ashok Gajapathi Raju, born on 26 June 1951, is the younger son of the last Maharaja of Vizianagaram. He was elected to the [Andhra Pradesh](/states/andhra-pradesh/) Assembly for the Janata Party in 1978 and joined the [Telugu Desam Party](/parties/tdp/) when it was formed in 1982. He won six more elections to the Assembly and was a minister in the State for thirteen years [@w:Ashok Gajapathi Raju].

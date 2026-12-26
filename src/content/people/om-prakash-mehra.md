@@ -4,7 +4,7 @@ summary: "Chief of the Air Staff from 1973 to 1976, head of the Olympic Associat
 known: [Chief of the Air Staff 1973-76, The 1982 Asian Games, Governor of Maharashtra and of Rajasthan]
 aliases: [O. P. Mehra]
 related: [states/maharashtra, states/rajasthan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Om Prakash Mehra was born in Lahore on 19 January 1919 and joined the Air Force as a pilot in November 1940. In 1946 he represented it with the joint chiefs of staff in Australia. He was Chief of the Air Staff from 1973 to 1976 and received the Padma Vibhushan in 1977 [@w:Om Prakash Mehra].

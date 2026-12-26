@@ -3,7 +3,7 @@ title: "Sunder Singh Bhandari"
 summary: "Organiser of the Jana Sangh and the BJP who was Governor of Bihar when Rabri Devi’s government was dismissed and then restored in 1999."
 known: [Organisation of the Jana Sangh, Governor of Bihar 1998-99, Governor of Gujarat 1999-2003]
 related: [states/bihar, states/gujarat, people/rabri-devi, parties/bjs, parties/bjp, people/narendra-modi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sunder Singh Bhandari was born in Udaipur on 12 April 1921 and studied law and psychology in Kanpur. He was a full-time worker of the Rashtriya Swayamsevak Sangh and an organiser of the Jana Sangh. He sat in the Rajya Sabha for three terms between 1966 and 1998, was arrested during the [Emergency](/history/emergency/), and became vice president of the [Bharatiya Janata Party](/parties/bjp/) [@w:Sunder Singh Bhandari].

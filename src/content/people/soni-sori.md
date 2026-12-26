@@ -4,7 +4,7 @@ summary: "Tribal schoolteacher from Bastar who was jailed on the charge of helpi
 known: [Human rights in Bastar, Acquittal of 2022]
 aliases: [Soni Sodi]
 related: [states/chhattisgarh, movements/naxalism, movements/civil-liberties, parties/aap]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Soni Sori was born about 1975 and was a teacher in a village of Dantewada. In October 2011 she was arrested in Delhi. The police said that she had carried money from the steel company Essar to the [Maoists](/movements/naxalism/). She, the company and the Maoists denied it [@w:Soni Sori].

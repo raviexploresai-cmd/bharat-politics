@@ -4,7 +4,7 @@ summary: "Attorney General under two United Front Prime Ministers, when the Supr
 known: [Vineet Narain case, Attorney General 1996 to 1998, Backbay case]
 aliases: [Ashok H. Desai]
 related: [cases/vineet-narain, history/united-front, people/h-d-deve-gowda, people/inder-kumar-gujral, constitution/attorney-general]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Desai was born on 18 December 1932. He studied in Bombay, Pune and Britain, and began to practise in the Bombay High Court in 1956. One of his cases, about cement given to builders who had paid money to a trust, forced the Chief Minister of Maharashtra, [A. R. Antulay](/people/a-r-antulay/), to resign. Another held that the state holds public land in trust for the people [@w:Ashok Desai].

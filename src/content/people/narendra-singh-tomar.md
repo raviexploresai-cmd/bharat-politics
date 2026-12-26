@@ -3,7 +3,7 @@ title: "Narendra Singh Tomar"
 summary: "Agriculture minister during the farmers’ protest of 2020 and 2021, and Speaker of the Madhya Pradesh Assembly since 2023."
 known: [Farm laws of 2020, Speaker of the Madhya Pradesh Assembly]
 related: [history/farm-laws, movements/farmers-movements, parties/bjp, states/madhya-pradesh, policies/farm-support]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narendra Singh Tomar was born at Morar in Gwalior district of [Madhya Pradesh](/states/madhya-pradesh/) on 12 June 1957. He was elected to the Assembly from Gwalior for the [BJP](/parties/bjp/) in 1998 and 2003. He won Lok Sabha seats at Morena in 2009, Gwalior in 2014 and Morena again in 2019 [@w:Narendra Singh Tomar; @india-election-data].

@@ -3,7 +3,7 @@ title: "Syed Sibtey Razi"
 summary: "Congress politician whose choice of Shibu Soren as Chief Minister of Jharkhand in March 2005 lasted ten days."
 known: [The hung Jharkhand assembly of 2005, Governor of Jharkhand 2004-09, Governor of Assam 2009]
 related: [states/jharkhand, states/assam, people/shibu-soren, people/arjun-munda, constitution/governor, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Syed Sibtey Razi was born at Jais in the Rae Bareli district on 7 March 1939. He headed the Youth Congress in [Uttar Pradesh](/states/uttar-pradesh/) from 1971 to 1973, entered the Rajya Sabha in 1980 and was a minister of state in the Union government [@w:Syed Sibtey Razi].

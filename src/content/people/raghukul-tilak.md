@@ -3,7 +3,7 @@ title: "Raghukul Tilak"
 summary: "Governor of Rajasthan from 1977 to 1981, whose appointment led the Supreme Court to rule that a Governor is not a servant of the Union Government."
 known: [Governor of Rajasthan from 1977 to 1981, Hargovind Pant v. Raghukul Tilak, Removal from office in 1981]
 related: [states/rajasthan, constitution/governor, centre-state/governors, people/bhairon-singh-shekhawat, people/prabhudas-patwari]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Raghukul Tilak was born in Meerut on 7 January 1900 and took a master's degree in history. He was a member of the Public Service Commission of [Rajasthan](/states/rajasthan/) in 1958 and 1959 [@wp-raghukul-tilak; @sc-raghukul-tilak-1979].

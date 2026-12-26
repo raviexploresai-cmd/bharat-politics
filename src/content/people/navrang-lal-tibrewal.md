@@ -4,7 +4,7 @@ summary: "Acting Chief Justice of Rajasthan who also acted as the State’s Gove
 known: [Acting Governor of Rajasthan 1998-99, Acting Chief Justice of the Rajasthan High Court]
 aliases: [N. L. Tibrewal]
 related: [states/rajasthan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Navrang Lal Tibrewal was born in the Jhunjhunu district on 17 January 1937. He took his law degree in Jaipur in 1959 and practised before the High Court of [Rajasthan](/states/rajasthan/) from 1965. He became a judge of it in July 1990 and its acting Chief Justice in April 1998 [@w:Navrang Lal Tibrewal].

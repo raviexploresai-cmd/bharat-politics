@@ -4,7 +4,7 @@ summary: "Christian theologian and head of the World Council of Churches’ cent
 known: [Christian social thought in India, World Council of Churches 1968-75, Governor of Nagaland 1990-92]
 aliases: [Madathilparampil Mammen Thomas]
 related: [states/nagaland, states/kerala]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 M. M. Thomas was born at Kozhenchery in [Kerala](/states/kerala/) on 15 May 1916. His father, a printer, was active in the freedom movement. Thomas worked for the youth wing of the Mar Thoma Church and, from 1947 to 1953, for a student federation in Geneva. He wrote widely on faith and social change. From 1968 to 1975 he was moderator of the central committee of the World Council of Churches [@w:M. M. Thomas].

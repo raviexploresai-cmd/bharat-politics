@@ -3,7 +3,7 @@ title: "Satya Narayan Sinha"
 summary: "Congress manager in Parliament for two decades, and Governor of Madhya Pradesh."
 known: [Minister of Parliamentary Affairs, Governor of Madhya Pradesh]
 related: [states/madhya-pradesh, states/bihar, constitution/parliament, people/lal-bahadur-shastri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sinha was born on 9 July 1900 and came from Samastipur in [Bihar](/states/bihar/). He was a member of the [Constituent Assembly](/constitution/making/) and won four elections to the Lok Sabha between 1952 and 1967 [@w:Satya Narayan Sinha].

@@ -3,7 +3,7 @@ title: "M. Thambidurai"
 summary: "Leader of the AIADMK in Parliament, and the last person so far to be Deputy Speaker of the Lok Sabha."
 known: [Deputy Speaker twice, Law Minister 1998 to 1999]
 related: [parties/aiadmk, people/m-g-ramachandran, people/j-jayalalithaa, movements/anti-hindi-agitations, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thambidurai was born on 15 March 1947 in what is now [Tamil Nadu](/states/tamil-nadu/). He was arrested as a student in the [protests against Hindi](/movements/anti-hindi-agitations/) of 1965. In 1972 he left the Dravida Munnetra Kazhagam with [M. G. Ramachandran](/people/m-g-ramachandran/) and was a founder member of the [AIADMK](/parties/aiadmk/) [@w:M. Thambidurai].

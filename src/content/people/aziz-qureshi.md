@@ -3,7 +3,7 @@ title: "Aziz Qureshi"
 summary: "Congress leader from Bhopal who, as Governor of Uttarakhand, went to the Supreme Court when he was asked to resign in 2014."
 known: [Member of the Lok Sabha for Satna, Governor of Uttarakhand from 2012 to 2015, Petition to the Supreme Court against pressure to resign]
 related: [states/uttarakhand, states/mizoram, states/madhya-pradesh, centre-state/governors, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Aziz Qureshi was born in Bhopal on 24 April 1941. He was a minister in [Madhya Pradesh](/states/madhya-pradesh/) in 1973 and represented Satna in the Lok Sabha for the [Congress](/parties/inc/) from 1984 to 1989 [@w:Aziz Qureshi].

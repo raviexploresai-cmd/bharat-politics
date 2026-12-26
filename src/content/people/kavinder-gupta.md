@@ -3,7 +3,7 @@ title: "Kavinder Gupta"
 summary: "BJP leader from Jammu who was Speaker and Deputy Chief Minister of Jammu and Kashmir, Lieutenant Governor of Ladakh and then Governor of Himachal Pradesh."
 known: [First BJP Speaker of the Jammu and Kashmir Assembly, Deputy Chief Minister for 51 days, Governor of Himachal Pradesh]
 related: [states/himachal-pradesh, states/ladakh, states/jammu-and-kashmir, contemporary/ladakh, people/mehbooba-mufti, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kavinder Gupta was born on 2 December 1959. He was in prison for thirteen months during the [Emergency](/history/emergency/). He was Mayor of Jammu from 2005 to 2010 [@w:Kavinder Gupta].

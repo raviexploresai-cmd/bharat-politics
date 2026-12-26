@@ -3,7 +3,7 @@ title: "Jaisukhlal Hathi"
 summary: "Member of the Constituent Assembly and Union minister whose 1975 report shaped policy on medicines, and Governor of Haryana and Punjab."
 known: [Constituent Assembly of India, The Hathi report on medicines, Governor of Haryana and of Punjab]
 related: [states/haryana, states/punjab, constitution/making, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jaisukhlal Hathi was born at Muli in Saurashtra on 19 January 1909. He was a district and sessions judge in Rajkot State before he entered the [Constituent Assembly](/constitution/making/). Between 1952 and 1974 he sat in both Houses of Parliament for the Congress. He held junior posts for irrigation and power, supply, home and defence, and was in charge of labour twice in the 1960s [@w:Jaisukhlal Hathi].

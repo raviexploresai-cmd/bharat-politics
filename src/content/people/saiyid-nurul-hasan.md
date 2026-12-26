@@ -4,7 +4,7 @@ summary: "Historian of medieval India and Education Minister from 1971 to 1977, 
 known: [Union Education Minister 1971-77, The Indian Council of Historical Research, Governor of West Bengal and Odisha]
 aliases: [S. Nurul Hasan]
 related: [states/west-bengal, states/odisha, people/indira-gandhi, movements/womens-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Saiyid Nurul Hasan was born in Lucknow on 26 December 1921. He took his doctorate in Indian history at Oxford and taught in London. As professor at Aligarh Muslim University he did much to build up its department of history. He was president of the Indian History Congress [@w:Saiyid Nurul Hasan].

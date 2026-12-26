@@ -4,7 +4,7 @@ summary: "Police officer who led the Border Security Force and the Union Public 
 known: [Director General of the Border Security Force, Chairman of the Union Public Service Commission, Governor of Manipur]
 aliases: [Gurbachan Singh Jagat]
 related: [states/manipur, states/nagaland, movements/insurgency-and-peace]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gurbachan Jagat was born on 1 July 1942 and joined the Indian Police Service in the 1960s. He served in Delhi, Goa, Meghalaya and Chandigarh and with the Border Security Force, which he led until June 2002. He was then a member of the Union Public Service Commission for five years and its chairman for the last eighteen months [@w:Gurbachan Jagat].

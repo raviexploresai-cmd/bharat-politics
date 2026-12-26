@@ -4,7 +4,7 @@ summary: "Minister in Kerala's first government who brought in its land reform B
 known: [Land reform in Kerala, First Kerala ministry, JSS]
 aliases: [K. R. Gowri Amma, Gouri Amma]
 related: [states/kerala, policies/land-reform, parties/cpim, people/e-m-s-namboodiripad]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. R. Gouri was born near Cherthala in July 1919 and was the first woman of the Ezhava community with a degree in law. She joined the Communist Party in 1948 and was elected to the Assembly of Travancore-Cochin in 1952 and 1954 [@w:K. R. Gouri Amma].

@@ -4,7 +4,7 @@ summary: "Retired army officer who led the Gurjars of Rajasthan in their protest
 known: [Gurjar agitation in Rajasthan]
 aliases: [Colonel Bainsla]
 related: [states/rajasthan, movements/backward-class-movements, policies/reservations, people/vasundhara-raje, people/ashok-gehlot]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kirori Singh Bainsla was born on 12 September 1939 in what is now [Rajasthan](/states/rajasthan/). He served in the army from the time of the war with China in 1962, received a commission in 1964 and retired as a lieutenant colonel [@w:Kirori Singh Bainsla].

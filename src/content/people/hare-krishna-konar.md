@@ -4,7 +4,7 @@ summary: "Peasant leader who, as land minister of West Bengal, took about a mill
 known: [Land reform in West Bengal, All India Kisan Sabha]
 aliases: [H. K. Konar]
 related: [policies/land-reform, movements/land-and-tenancy, parties/cpim, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hare Krishna Konar was born in August 1915 in the Bardhaman district of Bengal. In 1932 the British sent him to the Cellular Jail in the Andamans for a political robbery, and he took part in the hunger strikes there. He was released in 1938 and joined the communist movement [@w:Hare Krishna Konar].

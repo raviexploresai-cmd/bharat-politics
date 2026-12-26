@@ -4,7 +4,7 @@ summary: "Former chief of the Bodo Liberation Tigers who has led the Bodoland co
 known: [Bodoland Territorial Council, Bodo accord of 2003, Bodoland People's Front]
 aliases: [Hagrama Basumatary]
 related: [states/assam, parties/bopf, movements/peace-accords, people/upendranath-brahma]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hagrama Mohilary was born in Kokrajhar district in March 1969. He led the Bodo Liberation Tigers, an armed group that fought for a separate State. It signed an [agreement](/movements/peace-accords/) on 10 February 2003, and its members laid down their arms that December [@w:Hagrama Mohilary; @w:Bodoland Territorial Region].

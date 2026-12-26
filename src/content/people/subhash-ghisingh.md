@@ -4,7 +4,7 @@ summary: "Leader of the violent campaign for Gorkhaland in the 1980s, who then r
 known: [Gorkhaland movement, Darjeeling Gorkha Hill Council]
 aliases: [Subash Ghising]
 related: [states/west-bengal, movements/statehood-movements, movements/regional-autonomy, people/bimal-gurung]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Subhash Ghisingh was born on a tea estate in Darjeeling district in June 1936. In 1980 he founded the Gorkha National Liberation Front to demand a State of Gorkhaland for the Nepali-speaking people of the hills [@w:Subhash Ghisingh].

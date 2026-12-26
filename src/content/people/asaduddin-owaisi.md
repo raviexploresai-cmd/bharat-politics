@@ -4,7 +4,7 @@ summary: "President of the All India Majlis-e-Ittehadul Muslimeen since 2008 and
 known: [AIMIM, Hyderabad]
 aliases: [Owaisi]
 related: [parties/aimim, states/telangana, ideologies/secularism, contemporary/waqf-law, history/citizenship-amendment]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Asaduddin Owaisi was born in Hyderabad on 13 May 1969 and trained as a barrister in London. He sat in the Andhra Pradesh Assembly for Charminar from 1994. In 2004 he took over the Lok Sabha seat of Hyderabad from his father, Sultan Salahuddin Owaisi, and he has won it at every election since [@w:Asaduddin Owaisi; @india-election-data]. In 2008 he succeeded his father as president of the [AIMIM](/parties/aimim/) [@w:Asaduddin Owaisi].

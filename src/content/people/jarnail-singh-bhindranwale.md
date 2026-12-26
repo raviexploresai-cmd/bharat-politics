@@ -4,7 +4,7 @@ summary: "Sikh preacher and militant leader who was killed when the army entered
 known: [Punjab crisis, Operation Blue Star]
 aliases: [Sant Bhindranwale]
 related: [history/punjab-crisis, history/operation-blue-star, documents/anandpur-sahib-resolution, states/punjab]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jarnail Singh was born at Rode in Punjab in June 1947 and in 1977 became head of the Damdami Taksal, an orthodox Sikh school. He became widely known after 1978, when Sikhs died in a clash with the Nirankaris, a sect that he regarded as heretical [@w:Jarnail Singh Bhindranwale].

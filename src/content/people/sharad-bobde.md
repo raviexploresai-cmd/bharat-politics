@@ -4,7 +4,7 @@ summary: "Chief Justice during the first year of the Covid-19 pandemic, who susp
 known: [Stay of the farm laws, Ayodhya judgment, Court by video link]
 aliases: [Sharad Arvind Bobde, S. A. Bobde]
 related: [history/farm-laws, history/covid-19, cases/ayodhya-verdict, cases/njac, people/ranjan-gogoi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bobde was born in Nagpur in 1956 into a family of lawyers. He became a judge of the Bombay High Court in March 2000, Chief Justice of the Madhya Pradesh High Court in 2012 and a judge of the Supreme Court on 12 April 2013. In 2015 he was one of three judges who said that no one may be refused public services for want of an Aadhaar card. He was on the bench that decided the [Ayodhya](/judiciary/cases/ayodhya-verdict/) case in November 2019 [@w:Sharad Bobde].

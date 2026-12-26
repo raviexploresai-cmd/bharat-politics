@@ -4,7 +4,7 @@ summary: "The first Chief Justice of independent India, who led the Supreme Cour
 known: [First Chief Justice of India, A. K. Gopalan case]
 aliases: [Harilal Jekisundas Kania]
 related: [people/m-patanjali-sastri, people/m-h-kania, cases/a-k-gopalan, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kania was born in Navsari in 1890 and practised at the Bombay High Court from 1915. He became a judge there in the 1930s and joined the Federal Court, the forerunner of the Supreme Court, in June 1946. When India became a republic on 26 January 1950 he was appointed the first Chief Justice of the Supreme Court [@w:H. J. Kania].

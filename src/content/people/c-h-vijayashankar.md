@@ -4,7 +4,7 @@ summary: "Former member of the Lok Sabha for Mysuru and minister in Karnataka wh
 known: [Member of the Lok Sabha for Mysore, Minister for Forests in Karnataka, Governor of Meghalaya]
 aliases: [Chandrashekhar H. Vijayashankar]
 related: [states/meghalaya, states/karnataka, people/conrad-sangma, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 C. H. Vijayashankar was born on 21 October 1956. He was elected to the [Karnataka](/states/karnataka/) Assembly from Hunsur in 1994 and to the Lok Sabha from Mysore in 1998 and 2004. The second time he defeated Srikantadatta Narasimharaja Wadiyar, of the family that had ruled the princely state. He was minister for forests in the first [BJP](/parties/bjp/) government of the State [@w:C. H. Vijayashankar].

@@ -4,7 +4,7 @@ summary: "Urdu poet who called for complete independence at the Congress of 1921
 known: [Complete independence, "Inquilab Zindabad", Constituent Assembly]
 aliases: [Syed Fazl-ul-Hasan]
 related: [constitution/making, ideologies/communism, parties/cpi, history/partition-and-integration]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Fazl-ul-Hasan, who wrote as Hasrat Mohani, was born in 1875 in the United Provinces. His college at Aligarh expelled him three times for criticising the British, and he was later jailed [@w:Hasrat Mohani].

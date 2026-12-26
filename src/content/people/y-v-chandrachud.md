@@ -4,7 +4,7 @@ summary: "The longest-serving Chief Justice, in office from 1978 to 1985, whose 
 known: [Longest-serving Chief Justice, Minerva Mills, Shah Bano]
 aliases: [Yeshwant Vishnu Chandrachud]
 related: [cases/minerva-mills, cases/shah-bano, cases/adm-jabalpur, people/dhananjaya-y-chandrachud, history/shah-bano]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chandrachud was born in Pune in 1920 and joined the Supreme Court on 28 August 1972 [@w:Y. V. Chandrachud]. In 1976 he was one of the four judges who held in [ADM Jabalpur](/judiciary/cases/adm-jabalpur/) that a person detained in the Emergency could not ask a court for release. In 2017 the Court overruled that judgment, and his son [D. Y. Chandrachud](/people/dhananjaya-y-chandrachud/) wrote the leading opinion [@ik-adm-jabalpur; @ik-puttaswamy-2017].

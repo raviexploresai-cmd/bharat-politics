@@ -3,7 +3,7 @@ title: "P. K. Dave"
 summary: "Civil servant and ambassador who was Lieutenant Governor of Delhi from 1992 to 1997, when the city again had an elected Assembly and a Chief Minister."
 known: [Chief Secretary of Jammu and Kashmir, Petroleum Secretary, Lieutenant Governor of Delhi from 1992 to 1997]
 related: [states/delhi, people/madan-lal-khurana, people/sahib-singh-verma, constitution/union-territories, states/jammu-and-kashmir]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 P. K. Dave studied in Nagpur and belonged to the first batch of the Indian Administrative Service. He was Chief Secretary of [Jammu and Kashmir](/states/jammu-and-kashmir/) from 1967 to 1971 and Petroleum Secretary until 1976. He was then an adviser to the Governor of Tamil Nadu and, from 1977 to 1981, Ambassador in Brussels [@uni-dave-2006].

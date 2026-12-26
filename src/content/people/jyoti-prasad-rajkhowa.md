@@ -4,7 +4,7 @@ summary: "Civil servant whose decisions as Governor of Arunachal Pradesh in 2015
 known: [Chief Secretary of Assam, Governor of Arunachal Pradesh, Nabam Rebia judgment of 2016]
 aliases: [J. P. Rajkhowa]
 related: [states/arunachal-pradesh, states/assam, cases/nabam-rebia, constitution/governor, people/nabam-tuki, people/kalikho-pul]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jyoti Prasad Rajkhowa was born on 1 November 1944. He joined the Indian Administrative Service in 1968 and retired as Chief Secretary of [Assam](/states/assam/). He became Governor of [Arunachal Pradesh](/states/arunachal-pradesh/) on 1 June 2015 [@w:Jyoti Prasad Rajkhowa].

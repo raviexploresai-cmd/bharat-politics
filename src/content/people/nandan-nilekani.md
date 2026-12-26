@@ -4,7 +4,7 @@ summary: "Co-founder of Infosys who led the authority that issues Aadhaar, and s
 known: [Aadhaar, Infosys]
 aliases: []
 related: [policies/aadhaar, policies/digital-india, cases/puttaswamy, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nandan Nilekani was born in Bangalore in June 1955. He was one of the founders of the software company Infosys and its chief executive from 2002 to 2007 [@w:Nandan Nilekani].

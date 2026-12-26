@@ -4,7 +4,7 @@ summary: "Chief Justice of Kerala and Lokayukta of Himachal Pradesh who was Gove
 known: [Chief Justice of the Kerala High Court, Governor of Punjab 2003-04]
 aliases: [Om Prakash Verma]
 related: [states/punjab, states/chandigarh, states/kerala, states/himachal-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Om Prakash Verma was born at Garhmukteshwar in the United Provinces on 20 March 1937 and studied law in Delhi. He became Chief Justice of the [Kerala](/states/kerala/) High Court and was then Lokayukta of [Himachal Pradesh](/states/himachal-pradesh/), where he also headed the Human Rights Commission [@w:O. P. Verma].

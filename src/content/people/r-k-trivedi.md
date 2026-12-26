@@ -4,7 +4,7 @@ summary: "Chief Election Commissioner during the election of 1984, and later Gov
 known: [General election of 1984, Central Vigilance Commissioner, Governor of Gujarat]
 aliases: [Ram Krishna Trivedi]
 related: [history/assassination-of-indira-gandhi, history/assam-movement, states/gujarat, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Trivedi was born on 1 January 1921 in Burma and studied in Rangoon and Lucknow. He joined the civil service in 1943 and worked mostly in Uttar Pradesh. He was the Union government's vigilance commissioner, whose office watches for corruption, from 1980 to 1982 [@w:R. K. Trivedi; @bs-trivedi-2015].

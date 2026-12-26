@@ -3,7 +3,7 @@ title: "Ashoknath Banerji"
 summary: "Civil servant who was Governor of Himachal Pradesh and then of Karnataka in the years of Ramakrishna Hegde."
 known: [Governor of Himachal Pradesh 1981-83, Governor of Karnataka 1983-88]
 related: [states/himachal-pradesh, states/karnataka, people/ramakrishna-hegde]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ashoknath Banerji was born on 7 October 1929 and was an officer of the Indian Administrative Service [@w:Ashoknath Banerji].

@@ -3,7 +3,7 @@ title: "K. Rahman Khan"
 summary: "Deputy Chairman of the Rajya Sabha from 2004 to 2012, and minister for minorities when the waqf law was changed in 2013."
 known: [Deputy Chairman of the Rajya Sabha, Waqf law of 2013]
 related: [states/karnataka, contemporary/waqf-law, people/manmohan-singh, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rahman Khan was born at Mandya in [Karnataka](/states/karnataka/) on 5 April 1939 and is an accountant by profession. He led the upper house of the State from 1982 to 1984 and its commission for minorities in 1993 and 1994 [@w:K. Rahman Khan].

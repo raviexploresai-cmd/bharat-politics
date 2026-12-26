@@ -3,7 +3,7 @@ title: "Godey Murahari"
 summary: "A member once carried out of the Rajya Sabha, who later presided over both houses as deputy."
 known: [Deputy Chairman of the Rajya Sabha, Deputy Speaker of the Lok Sabha]
 related: [constitution/parliament, history/emergency, history/janata-government, people/s-v-krishnamoorthy-rao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Murahari was born at Jamshedpur on 20 May 1926. He sat in the Rajya Sabha for [Uttar Pradesh](/states/uttar-pradesh/) from 1962 to 1977 [@w:Godey Murahari]. A newspaper called him the first member of that house to be suspended and carried out of it [@wire-murahari-2025].

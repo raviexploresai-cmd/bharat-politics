@@ -3,7 +3,7 @@ title: "Mohammed Usman Arif"
 summary: "Congress leader from Bikaner and Union minister who was Governor of Uttar Pradesh from 1985 to 1990."
 known: [President of the Congress in Rajasthan 1980, Governor of Uttar Pradesh 1985-90]
 related: [states/uttar-pradesh, states/rajasthan, history/ayodhya, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mohammed Usman Arif was born at Bikaner on 5 April 1923. He studied there and at Aligarh Muslim University, where he took a master's degree and a degree in law. He became president of the Congress in [Rajasthan](/states/rajasthan/) in 1980, sat in the Rajya Sabha and was a minister in the Union government from 1980 to 1984 [@w:Mohammed Usman Arif].

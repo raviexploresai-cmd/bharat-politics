@@ -4,7 +4,7 @@ summary: "Farmers’ leader from Uttar Pradesh and minister in the Janata govern
 known: [Minister of State for Agriculture, Governor of Karnataka in 1990, Farmers’ journals]
 aliases: [B. P. Singh]
 related: [states/karnataka, people/veerendra-patil, people/sarekoppa-bangarappa, people/charan-singh, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhanu Pratap Singh was elected to the [Uttar Pradesh](/states/uttar-pradesh/) Assembly in 1962 and 1967 and edited two journals for farmers. He was arrested during the [Emergency](/history/emergency/). He entered the Rajya Sabha in 1977 and was a Minister of State for agriculture and rural development [@uni-bp-singh-2006].

@@ -3,7 +3,7 @@ title: "K. V. Raghunatha Reddy"
 summary: "Labour minister in the 1970s who was Governor of Tripura and then of West Bengal in the time of Jyoti Basu."
 known: [Union Labour Minister, Governor of Tripura 1990-93, Governor of West Bengal 1993-98]
 related: [states/west-bengal, states/tripura, states/odisha, people/jyoti-basu, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. V. Raghunatha Reddy was born on 4 September 1924. He sat in the Rajya Sabha for Andhra Pradesh for three terms, from 1962 to 1980, and was in charge of labour in the Union government [@w:K. V. Raghunatha Reddy].

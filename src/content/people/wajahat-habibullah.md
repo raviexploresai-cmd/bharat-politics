@@ -3,7 +3,7 @@ title: "Wajahat Habibullah"
 summary: "First Chief Information Commissioner of India, earlier Administrator of Lakshadweep and a negotiator at Hazratbal in 1993."
 known: [First Chief Information Commissioner 2005, The Hazratbal negotiations of 1993, Chairperson of the National Commission for Minorities]
 related: [states/lakshadweep, states/jammu-and-kashmir, movements/rights-campaigns]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Wajahat Habibullah was born on 30 September 1945 and studied at the Doon School and St Stephen's College. He was in the Indian Administrative Service from 1968 to 2005. He was Administrator of [Lakshadweep](/states/lakshadweep/) from September 1987 to January 1990 [@w:Wajahat Habibullah].

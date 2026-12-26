@@ -3,7 +3,7 @@ title: "Ajit Prasad Jain"
 summary: "Minister for refugees and for food under Nehru, and Governor of Kerala in a year of President's Rule."
 known: [Minister of Rehabilitation, Minister of Food, Governor of Kerala 1965]
 related: [states/kerala, states/uttar-pradesh, people/jawaharlal-nehru, history/partition-and-integration, constitution/emergency-provisions]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jain was born at Saharanpur in [Uttar Pradesh](/states/uttar-pradesh/) on 6 October 1902. He was a member of the [Constituent Assembly](/constitution/making/) and minister for the refugees of Partition under [Jawaharlal Nehru](/people/jawaharlal-nehru/), and Minister of Food and Agriculture from December 1954 to August 1959 [@w:Ajit Prasad Jain].

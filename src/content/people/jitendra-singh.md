@@ -4,7 +4,7 @@ summary: "Physician from Jammu who has been minister of state in the Prime Minis
 known: [Minister of state in the Prime Minister’s Office, Department of Space]
 aliases: [Jitendra Singh Rana]
 related: [parties/bjp, states/jammu-and-kashmir, policies/space-programme, policies/nuclear-energy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jitendra Singh was born on 6 November 1956. He was a professor of medicine at the Government Medical College in Jammu and a specialist in diabetes. In 2008 he was spokesperson of the committee that led the protests in Jammu over land for the Amarnath pilgrimage. He retired early to join the [BJP](/parties/bjp/) in 2012 [@w:Jitendra Singh Rana].

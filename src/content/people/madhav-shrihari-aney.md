@@ -4,7 +4,7 @@ summary: "Follower of Tilak from Vidarbha, known as Loknayak, who was Governor o
 known: [Loknayak, Governor of Bihar 1948 to 1952]
 aliases: [Bapuji Aney, Loknayak Aney]
 related: [states/bihar, states/maharashtra, constitution/making, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Aney was born at Wani, now in [Maharashtra](/states/maharashtra/), on 29 August 1880. He was a lawyer at Yavatmal, a follower of Bal Gangadhar Tilak and a Sanskrit poet. In 1930 he gave up his seat in the central legislature and broke the forest laws in a protest, after which people called him Loknayak, leader of the people [@w:Madhav Shrihari Aney].

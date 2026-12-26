@@ -3,7 +3,7 @@ title: "Ranjan Gogoi"
 summary: "The Chief Justice who led the Ayodhya judgment, faced a complaint of sexual harassment that his colleagues dismissed, and then sat in the Rajya Sabha."
 known: [Ayodhya judgment, National Register of Citizens, Press conference of 2018, Nominated member of the Rajya Sabha]
 related: [cases/ayodhya-verdict, history/ayodhya, states/assam, people/dipak-misra, people/sharad-bobde]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gogoi was born in Dibrugarh in 1954. His father, [Kesab Chandra Gogoi](/people/kesab-chandra-gogoi/), was Chief Minister of [Assam](/states/assam/) for two months in 1982. He became a judge of the Gauhati High Court in 2001 and of the Supreme Court in 2012. He supervised the making of a new National Register of Citizens in Assam. In January 2018 he was one of the four judges who criticised Chief Justice [Dipak Misra](/people/dipak-misra/) in public [@w:Ranjan Gogoi].

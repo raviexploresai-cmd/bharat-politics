@@ -3,7 +3,7 @@ title: "Pawan Kumar Bansal"
 summary: "Congress member of Parliament for Chandigarh four times, who resigned as Railway Minister in 2013 after his nephew's arrest."
 known: [Chandigarh, Railway Minister]
 related: [parties/inc, states/chandigarh, policies/railways, history/upa-years, people/manmohan-singh, people/kirron-kher]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pawan Kumar Bansal was born at Sunam in Punjab on 16 July 1948. He won the Lok Sabha seat of [Chandigarh](/states/chandigarh/) for the [Congress](/parties/inc/) in 1991, 1999, 2004 and 2009. He lost it in 1996 and 1998, and to [Kirron Kher](/people/kirron-kher/) in 2014 and 2019 [@w:Pawan Kumar Bansal; @india-election-data].

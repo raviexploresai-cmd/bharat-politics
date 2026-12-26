@@ -4,7 +4,7 @@ summary: "Member of the Constituent Assembly who had 'all men' changed to 'all h
 known: [Universal Declaration of Human Rights, Constituent Assembly, All India Women's Conference]
 aliases: [Hansa Jivraj Mehta]
 related: [constitution/making, constitution/fundamental-rights, movements/womens-movement, people/jivraj-narayan-mehta]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hansa Mehta was born in Surat in July 1897. The British jailed her with her husband, the doctor [Jivraj Mehta](/people/jivraj-narayan-mehta/), in 1932. She was president of the All India Women's Conference in 1945 and 1946 [@w:Hansa Mehta].

@@ -3,7 +3,7 @@ title: "Syed Ahmed"
 summary: "Congress leader from Mumbai who was Governor of Jharkhand and died in office as Governor of Manipur in 2015."
 known: [Member of the Maharashtra Assembly for Nagpada, Governor of Jharkhand from 2011 to 2015, Governor of Manipur]
 related: [states/jharkhand, states/manipur, states/maharashtra, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Syed Ahmed was born in Faizabad on 6 March 1943 and made his career in Bombay as a politician and an author. He joined the [Congress](/parties/inc/) in 1977, was elected to the Assembly of [Maharashtra](/states/maharashtra/) five times from Nagpada and was a Minister of State [@w:Syed Ahmed (politician)].

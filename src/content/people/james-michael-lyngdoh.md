@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who put off the Gujarat election after
 known: [Gujarat election of 2002, Jammu and Kashmir election of 2002, Ramon Magsaysay Award]
 aliases: [James Michael Lyngdoh]
 related: [history/gujarat-2002, states/gujarat, states/jammu-and-kashmir, people/narendra-modi, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lyngdoh was born on 8 February 1939. He was an administrative officer, became an Election Commissioner in 1997 and was Chief Election Commissioner from 14 June 2001 to 7 February 2004 [@w:James Michael Lyngdoh].

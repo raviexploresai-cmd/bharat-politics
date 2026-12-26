@@ -3,7 +3,7 @@ title: "Maneka Gandhi"
 summary: "Minister in four governments and campaigner for animals, whose passport case widened the right to personal liberty."
 known: [Maneka Gandhi v. Union of India, Animal welfare, Minister for women and child development]
 related: [cases/maneka-gandhi, parties/bjp, parties/janata-dal, states/uttar-pradesh, policies/environment-protection]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Maneka Gandhi was born in Delhi on 26 August 1956 and married [Sanjay Gandhi](/people/sanjay-gandhi/) in 1974. She edited a news magazine, Surya. In 1977 the Janata government took away her passport without giving a reason. Her [case in the Supreme Court](/judiciary/cases/maneka-gandhi/) established that a procedure which takes away liberty must be fair [@w:Maneka Gandhi; @w:Maneka Gandhi v. Union of India].

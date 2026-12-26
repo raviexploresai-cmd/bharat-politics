@@ -3,7 +3,7 @@ title: "M. M. Ismail"
 summary: "Chief Justice of Madras and scholar of the Tamil Ramayana of Kamban, who resigned in 1981 when he was transferred."
 known: [Chief Justice of the Madras High Court 1979-81, Scholar of the Kamba Ramayanam, Acting Governor of Tamil Nadu 1980]
 related: [states/tamil-nadu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 M. M. Ismail was born at Nagore on 8 February 1921. He took a degree in mathematics at Presidency College, studied law and became a judge of the Delhi High Court in February 1967. He moved to Madras that November and was Chief Justice there from November 1979 [@w:M. M. Ismail].

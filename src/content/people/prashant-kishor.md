@@ -4,7 +4,7 @@ summary: "Election strategist for parties of every side, who founded the Jan Sur
 known: [Election campaigns, Jan Suraaj Party]
 aliases: [PK]
 related: [parties/jan-suraaj, states/bihar, people/narendra-modi, people/nitish-kumar, people/mamata-banerjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prashant Kishor was born in Rohtas district of [Bihar](/states/bihar/) on 20 March 1977 and worked in a public health programme of the United Nations. From 2011 he worked on the campaigns of [Narendra Modi](/people/narendra-modi/) in Gujarat and in the national election of 2014 [@w:Prashant Kishor].

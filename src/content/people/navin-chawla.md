@@ -3,7 +3,7 @@ title: "Navin Chawla"
 summary: "Chief Election Commissioner during most of the election of 2009, whom a colleague had tried to have removed, and a biographer of Mother Teresa."
 known: [General election of 2009, Biography of Mother Teresa, Third gender on the voters' lists]
 related: [people/n-gopalaswami, history/emergency, people/s-y-quraishi, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chawla was born in New Delhi on 30 July 1945 and joined the Indian Administrative Service in 1969. He knew Mother Teresa and wrote her biography [@w:Navin Chawla].

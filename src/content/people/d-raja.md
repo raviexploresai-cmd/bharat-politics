@@ -4,7 +4,7 @@ summary: "General secretary of the CPI since 2019, and the first Dalit to lead a
 known: [First Dalit general secretary of a major communist party]
 aliases: [Doraisamy Raja]
 related: [parties/cpi, states/tamil-nadu, ideologies/communism, movements/dalit-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Doraisamy Raja was born on 3 June 1949 in a village in what is now Vellore district of [Tamil Nadu](/states/tamil-nadu/), to a Dalit family. He was the first graduate of the village. He rose through the All India Youth Federation, of which he was general secretary from 1985 to 1990 [@w:D. Raja].

@@ -4,7 +4,7 @@ summary: "Founder of the MDMK, a speaker known for his support of the Tamils of 
 known: [MDMK, Support for Sri Lankan Tamils, Detention under POTA]
 aliases: [V. Gopalsamy, Vaiyapuri Gopalsamy, Vai. Gopalsamy]
 related: [parties/mdmk, parties/dmk, states/tamil-nadu, policies/anti-terror-law, history/ipkf, people/m-karunanidhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vaiko was born Vaiyapuri Gopalsamy on 22 May 1944 and trained as a lawyer. He joined the [DMK](/parties/dmk/) in 1964, entered the Rajya Sabha in 1978 and sat there for three terms [@w:Vaiko]. The party forced him out in 1993. He founded the [MDMK](/parties/mdmk/) the next year [@w:Marumalarchi Dravida Munnetra Kazhagam].

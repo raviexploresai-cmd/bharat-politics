@@ -4,7 +4,7 @@ summary: "Lawyer and journalist, the first woman to preside over the Rajya Sabha
 known: [First woman to preside over the Rajya Sabha, Quit India movement, Juvenile court in Bombay]
 aliases: [Violet Hari Alva]
 related: [constitution/parliament, movements/womens-movement, people/indira-gandhi, history/congress-split]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Alva was born in Ahmedabad on 24 April 1908. In 1944 she was the first woman to argue a case before a full bench of a High Court in India. She was imprisoned in the Quit India movement and took her baby son of five months to jail with her. After independence she led the juvenile court in Bombay [@w:Violet Alva].

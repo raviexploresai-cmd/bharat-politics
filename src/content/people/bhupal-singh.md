@@ -4,7 +4,7 @@ summary: "Ruler of Udaipur who was one of the first princes to join India, and t
 known: [Ruler of Mewar, Joining of the princely states]
 aliases: [Bhopal Singh, Maharana of Udaipur]
 related: [states/rajasthan, history/partition-and-integration, people/man-singh-ii, history/privy-purses]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhupal Singh was born in 1884. In 1921, after unrest in Mewar, his father had to hand him the real power in the state, and in 1930 he became its ruler, the Maharana of Udaipur [@w:Bhupal Singh].

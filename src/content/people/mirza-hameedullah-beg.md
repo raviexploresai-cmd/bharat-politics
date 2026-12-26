@@ -4,7 +4,7 @@ summary: "The Chief Justice appointed in 1977 over H. R. Khanna, who had dissent
 known: [Supersession of H. R. Khanna, Minorities Commission]
 aliases: [M. H. Beg]
 related: [people/h-r-khanna, cases/adm-jabalpur, cases/maneka-gandhi, people/a-n-ray, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Beg was born in Lucknow in 1913. His father was Chief Justice of Hyderabad State. He studied at Trinity College, Cambridge, and was called to the bar in England in 1941. He became a judge of the Allahabad High Court in 1963 and Chief Justice of the Himachal Pradesh High Court in January 1971 [@w:Mirza Hameedullah Beg].

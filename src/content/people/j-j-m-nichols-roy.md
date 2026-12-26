@@ -4,7 +4,7 @@ summary: "Khasi pastor and minister in Assam whose work led to the elected distr
 known: [Sixth Schedule, Autonomous district councils]
 aliases: [James Joy Mohan Nichols Roy]
 related: [constitution/scheduled-areas, states/meghalaya, states/assam, people/gopinath-bordoloi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 James Joy Mohan Nichols Roy was born in June 1884 in the Khasi Hills, the son of a labourer, and became a Christian minister. In 1918 he started a cooperative that sold fruit and ran motor transport for the hill people. In 1921 he was the first person from a tribe to join the government of Assam [@w:James Joy Mohan Nichols Roy].

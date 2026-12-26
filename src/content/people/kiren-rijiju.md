@@ -3,7 +3,7 @@ title: "Kiren Rijiju"
 summary: "Minister from Arunachal Pradesh who criticised the way in which judges are chosen, and later handled the waqf law."
 known: [Dispute over the collegium, Waqf law of 2025, Minister for parliamentary affairs]
 related: [parties/bjp, states/arunachal-pradesh, contemporary/waqf-law]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kiren Rijiju was born at Nafra in [Arunachal Pradesh](/states/arunachal-pradesh/) on 19 November 1971 and studied law in Delhi. He won the Lok Sabha seat of Arunachal West for the [BJP](/parties/bjp/) in 2004 and lost it in 2009 by 1,314 votes. He has won it at every election since [@w:Kiren Rijiju; @india-election-data].

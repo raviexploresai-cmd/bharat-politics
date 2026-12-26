@@ -3,7 +3,7 @@ title: "R. Venkataramani"
 summary: "Attorney General since October 2022, who argued that voters have no right to know who gave money through electoral bonds."
 known: [Electoral bonds case, Attorney General since 2022]
 related: [cases/electoral-bonds-verdict, history/electoral-bonds, people/k-k-venugopal, constitution/attorney-general, states/puducherry]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Venkataramani was born in [Puducherry](/states/puducherry/) on 13 April 1950. He became a lawyer in Tamil Nadu in 1977 and moved to the Supreme Court in 1979, which named him a senior lawyer in 1997. He was a member of the Law Commission in 2010 and 2013. The Court put him in charge of finishing the homes that the builder Amrapali had left incomplete [@w:R. Venkataramani].

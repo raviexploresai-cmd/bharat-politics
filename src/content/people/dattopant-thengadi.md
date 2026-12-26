@@ -4,7 +4,7 @@ summary: "RSS organiser who founded the Bharatiya Mazdoor Sangh, which became on
 known: [Bharatiya Mazdoor Sangh, Bharatiya Kisan Sangh, Swadeshi Jagaran Manch]
 aliases: [Dattatreya Bapurao Thengadi]
 related: [movements/labour-movement, ideologies/hindu-nationalism, parties/bjs, people/deendayal-upadhyaya]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dattopant Thengadi was born at Arvi in Wardha district in November 1920 and was a full-time worker of the Rashtriya Swayamsevak Sangh all his life. He learned union work in 1950 and 1951 with the Congress's trade union federation [@w:Dattopant Thengadi].

@@ -4,7 +4,7 @@ summary: "Chemist and chairman of the Union Public Service Commission who was Go
 known: [Chairman of the Union Public Service Commission 1974-77, Governor of Bihar twice, Governor of West Bengal and of Haryana]
 aliases: [A. R. Kidwai]
 related: [states/bihar, states/haryana, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Akhlaqur Rahman Kidwai was born on 1 July 1921 at Baragaon in the Barabanki district of the United Provinces. He took his degree at Jamia Millia Islamia in 1940 and a doctorate at Cornell in 1950. He was professor of chemistry at Aligarh Muslim University and dean of its science faculty, and chairman of the Union Public Service Commission from 1974 to 1977 [@w:Akhlaqur Rahman Kidwai].

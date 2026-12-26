@@ -3,7 +3,7 @@ title: "Arjan Singh"
 summary: "Head of the Air Force in the war of 1965, the only officer to be made Marshal of the Indian Air Force, and Lieutenant Governor of Delhi."
 known: [Chief of the Air Staff in the war of 1965, Marshal of the Indian Air Force, Lieutenant Governor of Delhi 1989-90]
 related: [states/delhi, history/war-of-1965]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Arjan Singh was born at Lyallpur, now in Pakistan, on 15 April 1919. He fought in Burma in the Second World War. On 15 August 1947 he led the first fly-past over the Red Fort. He was Chief of the Air Staff from 1964 to 1969 and led the Air Force in the [war of 1965](/history/war-of-1965/), for which he received the Padma Vibhushan [@w:Arjan Singh].

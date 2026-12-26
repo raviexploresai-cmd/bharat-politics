@@ -3,7 +3,7 @@ title: "Abhishek Banerjee"
 summary: "Nephew of Mamata Banerjee, general secretary of the Trinamool Congress, and the man whom its rebels blamed for the defeat of 2026."
 known: [Trinamool Congress, Diamond Harbour]
 related: [parties/aitc, states/west-bengal, contemporary/trinamool-split, contemporary/state-elections-2026, people/mamata-banerjee, people/mukul-roy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Abhishek Banerjee was born in Calcutta on 7 November 1987. He is a nephew of [Mamata Banerjee](/people/mamata-banerjee/). In 2011, the year in which the [Trinamool Congress](/parties/aitc/) came to power in [West Bengal](/states/west-bengal/), he became head of its youth wing. In June 2021 he became the party's general secretary [@w:Abhishek Banerjee (politician)].

@@ -3,7 +3,7 @@ title: "Yogendra Yadav"
 summary: "Political scientist who studied Indian elections, helped to found the Aam Aadmi Party, and later challenged the revision of the voter lists in the Supreme Court."
 known: [Study of elections, Aam Aadmi Party, Swaraj India, Case against the revision of electoral rolls]
 related: [parties/aap, movements/farmers-movements, contemporary/special-intensive-revision, movements/anti-corruption, states/haryana]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Yogendra Yadav was born in what is now [Haryana](/states/haryana/) on 5 September 1963. He was a fellow of the Centre for the Study of Developing Societies in Delhi, and founded Lokniti, its programme of research on elections. He was one of two chief advisers for school textbooks on democratic politics that came out in 2006 [@w:Yogendra Yadav].

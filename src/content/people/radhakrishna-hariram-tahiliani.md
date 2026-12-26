@@ -4,7 +4,7 @@ summary: "Naval pilot and Chief of the Naval Staff who was Governor of Sikkim an
 known: [Chief of the Naval Staff 1984-87, Governor of Sikkim 1990-94, Transparency International India]
 aliases: [R. H. Tahiliani]
 related: [states/sikkim, people/nar-bahadur-bhandari, movements/anti-corruption]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Radhakrishna Hariram Tahiliani was born on 12 May 1930 and joined the Navy in 1950. In May 1961 he was the first naval pilot to land on the deck of the aircraft carrier INS Vikrant. He was Chief of the Naval Staff from December 1984 to November 1987 [@w:Radhakrishna Hariram Tahiliani].

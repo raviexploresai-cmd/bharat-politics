@@ -3,7 +3,7 @@ title: "Sitaram Kesri"
 summary: "President of the Congress from 1996 to 1998, who withdrew its support from two Prime Ministers within a year."
 known: [Withdrawal of support from two United Front governments, Congress president before Sonia Gandhi]
 related: [parties/inc, states/bihar, history/united-front, history/coalition-era, elections/1998]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sitaram Kesri was born in 1919 at Danapur in [Bihar](/states/bihar/). He was arrested several times between 1930 and 1942 for political work. He won the Lok Sabha seat of Katihar for the [Congress](/parties/inc/) in 1967, and then sat in the Rajya Sabha for Bihar until 2000. He was a minister under Indira Gandhi, Rajiv Gandhi and Narasimha Rao, and treasurer of the party from 1980 [@w:Sitaram Kesri].

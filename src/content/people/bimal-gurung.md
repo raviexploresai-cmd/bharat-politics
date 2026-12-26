@@ -4,7 +4,7 @@ summary: "Founder of the Gorkha Janmukti Morcha, who renewed the demand for Gork
 known: [Gorkha Janmukti Morcha, Gorkhaland Territorial Administration, Strike of 2017]
 aliases: []
 related: [states/west-bengal, movements/statehood-movements, people/subhash-ghisingh, people/mamata-banerjee]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bimal Gurung was born in July 1964 and took part in the Gorkhaland campaign of 1986 to 1988 under [Subhash Ghisingh](/people/subhash-ghisingh/). In 2007 he turned against Ghisingh and founded the Gorkha Janmukti Morcha [@w:Bimal Gurung].

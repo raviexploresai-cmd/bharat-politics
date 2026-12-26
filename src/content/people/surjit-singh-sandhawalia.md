@@ -3,7 +3,7 @@ title: "Surjit Singh Sandhawalia"
 summary: "Chief Justice of the Punjab and Haryana High Court and then of Patna, who acted as Governor of Haryana and of Punjab."
 known: [Chief Justice of two High Courts, Acting Governor of Haryana 1979-80]
 related: [states/haryana, states/punjab]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Surjit Singh Sandhawalia was born at Lyallpur, now in Pakistan, on 27 July 1925. He was Chief Justice of the Punjab and Haryana High Court from July 1978 to November 1983 and of the Patna High Court from 1983 to 1987 [@w:Surjit Singh Sandhawalia].

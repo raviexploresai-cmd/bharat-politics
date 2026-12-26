@@ -3,7 +3,7 @@ title: "Kamla Beniwal"
 summary: "Minister in Rajasthan for decades whose appointment of a Lokayukta in Gujarat was upheld by the Supreme Court and who was dismissed in 2014."
 known: [Deputy Chief Minister of Rajasthan, Governor of Gujarat from 2009 to 2014, Dismissal as Governor of Mizoram in August 2014]
 related: [states/gujarat, states/rajasthan, states/mizoram, people/narendra-modi, centre-state/governors, policies/lokpal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kamla Beniwal was born in the Jhunjhunu district of [Rajasthan](/states/rajasthan/) on 12 January 1927 and took part in the independence movement. In 1954 she won a seat in the State Assembly and became the first woman minister in Rajasthan. She held office in most [Congress](/parties/inc/) governments there until 2003 and was Deputy Chief Minister at the end [@w:Kamla Beniwal].

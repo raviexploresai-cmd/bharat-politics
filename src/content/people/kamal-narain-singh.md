@@ -4,7 +4,7 @@ summary: "The Chief Justice with the shortest term, seventeen days in 1991."
 known: [Shortest term as Chief Justice, Thirteenth Law Commission]
 aliases: [K. N. Singh]
 related: [people/ranganath-misra, people/m-h-kania, constitution/supreme-court, policies/environment-protection]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Singh was born in 1926 and studied in Allahabad. He practised civil, constitutional and tax law from 1957, became a judge of the Allahabad High Court in 1970 and joined the Supreme Court in 1986 [@w:Kamal Narain Singh].

@@ -3,7 +3,7 @@ title: "Tamilisai Soundararajan"
 summary: "Doctor and president of the BJP in Tamil Nadu who was the first woman Governor of Telangana."
 known: [President of the BJP in Tamil Nadu, First woman Governor of Telangana, Lieutenant Governor of Puducherry]
 related: [states/telangana, states/puducherry, states/tamil-nadu, people/k-chandrashekar-rao, contemporary/governors-assent, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tamilisai Soundararajan was born on 2 June 1961 near the southern border of [Tamil Nadu](/states/tamil-nadu/) and became a specialist in obstetrics. She was president of the [BJP](/parties/bjp/) in the State and lost the Lok Sabha election of 2019 in Thoothukkudi [@w:Tamilisai Soundararajan].

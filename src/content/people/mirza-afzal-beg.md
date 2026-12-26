@@ -4,7 +4,7 @@ summary: "Sheikh Abdullah's closest colleague, who carried out land reform, led 
 known: [Land reform in Kashmir, Plebiscite Front, Accord of 1975]
 aliases: [Mirza Mohammad Afzal Beg]
 related: [states/jammu-and-kashmir, people/sheikh-abdullah, parties/jkn, policies/land-reform]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mirza Afzal Beg, from Anantnag, was a leader of the [National Conference](/parties/jkn/) and one of the State's members in the Constituent Assembly of India. As Revenue Minister from 1948 he drafted the land reforms of 1950, which took land from large owners. He also worked on the Delhi Agreement of 1952 [@w:Mirza Afzal Beg].

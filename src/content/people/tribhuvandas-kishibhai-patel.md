@@ -4,7 +4,7 @@ summary: "Congress worker who founded the milk cooperative at Anand in 1946 and 
 known: [Amul, Cooperative movement]
 aliases: [Tribhuvandas Patel]
 related: [policies/white-revolution, people/verghese-kurien, states/gujarat, people/vallabhbhai-patel]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tribhuvandas Patel was born at Anand in October 1903. He followed Gandhi and [Vallabhbhai Patel](/people/vallabhbhai-patel/) in the freedom movement and was jailed repeatedly [@w:Tribhuvandas Kishibhai Patel].

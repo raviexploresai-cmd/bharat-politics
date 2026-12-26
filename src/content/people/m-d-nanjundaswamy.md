@@ -4,7 +4,7 @@ summary: "Founder of Karnataka's farmers' association, who led campaigns against
 known: [Karnataka Rajya Raitha Sangha, Campaigns against multinational companies]
 aliases: [Mahantha Devaru Nanjundaswamy, Professor Nanjundaswamy]
 related: [states/karnataka, movements/farmers-movements, policies/foreign-trade, people/sharad-joshi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 M. D. Nanjundaswamy was born on 13 February 1936. He studied law in The Hague, in Germany and in France, and came back to India in 1964. In 1975 he helped to start the [JP movement](/movements/jp-movement/) in [Karnataka](/states/karnataka/) [@w:M. D. Nanjundaswamy].

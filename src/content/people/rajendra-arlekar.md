@@ -4,7 +4,7 @@ summary: "Former Speaker of the Goa Assembly who has been Governor of Himachal P
 known: [Speaker of the Goa Assembly from 2012 to 2015, Governor of four States, Formation of the first TVK government in Tamil Nadu]
 aliases: [Rajendra Vishwanath Arlekar]
 related: [states/tamil-nadu, states/kerala, states/bihar, states/himachal-pradesh, states/goa, people/c-joseph-vijay, people/pinarayi-vijayan, centre-state/governors]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajendra Vishwanath Arlekar was born in Goa, then ruled by Portugal, on 23 April 1954. He was elected to the Assembly of [Goa](/states/goa/) for the [BJP](/parties/bjp/) in 2002 and 2012. While he was Speaker, from 2012 to 2015, the Assembly became the first in India to work without paper. He was then a minister until 2017 [@w:Rajendra Arlekar].

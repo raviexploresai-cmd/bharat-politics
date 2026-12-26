@@ -3,7 +3,7 @@ title: "Jairamdas Daulatram"
 summary: "Leader from Sindh who was shot in the salt campaign of 1930, and Governor of Assam when India took over Tawang."
 known: [Tawang 1951, Salt campaign of 1930, First Indian Governor of Bihar]
 related: [states/bihar, states/assam, states/arunachal-pradesh, constitution/making, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Daulatram was born in Karachi on 21 July 1891. He was one of Gandhi's helpers in Sindh. In 1930 a police bullet hit him in the thigh, when a crowd protested outside a court in Karachi, and he was in prison again during the Quit India movement [@w:Jairamdas Daulatram].

@@ -3,7 +3,7 @@ title: "Virendra Kataria"
 summary: "President of the Punjab Congress who was removed as Lieutenant Governor of Puducherry in July 2014."
 known: [President of the Congress in Punjab, Member of the Rajya Sabha, Removal as Lieutenant Governor of Puducherry in 2014]
 related: [states/puducherry, states/punjab, centre-state/governors, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Virendra Kataria was born on 20 April 1931 and came from Abohar in [Punjab](/states/punjab/). He spent his life in the [Congress](/parties/inc/), led its State unit and was a member of the Rajya Sabha from 1992 to 1998 [@w:Virendra Kataria].

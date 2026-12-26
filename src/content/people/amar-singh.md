@@ -3,7 +3,7 @@ title: "Amar Singh"
 summary: "General secretary of the Samajwadi Party who was known for his links with business and film, and for his part in the confidence vote of 2008."
 known: [Samajwadi Party, Confidence vote of 2008]
 related: [parties/sp, states/uttar-pradesh, history/indo-us-nuclear-deal, history/upa-years, people/mulayam-singh-yadav]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Amar Singh was born at Azamgarh in [Uttar Pradesh](/states/uttar-pradesh/) on 27 January 1956. He became general secretary of the [Samajwadi Party](/parties/sp/) and a close adviser of [Mulayam Singh Yadav](/people/mulayam-singh-yadav/), and was elected to the Rajya Sabha four times [@w:Amar Singh (Uttar Pradesh politician)].

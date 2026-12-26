@@ -3,7 +3,7 @@ title: "N. Gopalaswami"
 summary: "The Chief Election Commissioner who asked the President to remove a colleague, Navin Chawla, and was refused."
 known: [Recommendation against Navin Chawla, Uttar Pradesh election of 2007]
 related: [people/navin-chawla, people/pratibha-patil, constitution/election-commission-of-india, history/upa-years]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gopalaswami was born on 21 April 1944. He joined the Indian Administrative Service in 1966 and worked in Gujarat until 1992, and then for the central government. He was Chief Election Commissioner from 30 June 2006 to 20 April 2009 [@w:N. Gopalaswami].

@@ -4,7 +4,7 @@ summary: "Freedom fighter who resigned as a minister in 1969 for a separate Tela
 known: [Telangana movement, Resignation of 1969]
 aliases: []
 related: [states/telangana, history/telangana, movements/statehood-movements, people/k-chandrashekar-rao]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Konda Laxman Bapuji was born in Adilabad district in September 1915. He took part in the Quit India Movement in 1942 and then in the struggle against the Nizam. He was elected to the Assembly from Asifabad in 1952, and joined the protests of that year against jobs for people from outside [@w:Konda Laxman Bapuji].

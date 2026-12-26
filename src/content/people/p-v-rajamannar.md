@@ -3,7 +3,7 @@ title: "P. V. Rajamannar"
 summary: "Chief Justice of Madras for thirteen years, whose committee asked in 1971 for much stronger States."
 known: [Rajamannar Committee, Fourth Finance Commission, Sangeet Natak Akademi]
 related: [constitution/federalism, people/m-karunanidhi, states/tamil-nadu, parties/dmk, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajamannar was born on 1 May 1901. He became a judge in Madras in 1945 and its first Indian Chief Justice in 1948, and he held that post until 1961. He acted as Governor from October 1957 to January 1958. He was also the first head of the Sangeet Natak Akademi, the national academy of music, dance and drama [@w:P. V. Rajamannar].

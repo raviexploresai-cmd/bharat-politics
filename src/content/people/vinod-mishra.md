@@ -4,7 +4,7 @@ summary: "Leader who brought the CPI(ML) Liberation from underground armed strug
 known: [CPI(ML) Liberation, Indian People's Front]
 aliases: []
 related: [parties/cpiml, movements/naxalism, states/bihar, movements/dalit-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vinod Mishra was born in Jabalpur in March 1947. As a student he joined the groups that followed the Naxalbari revolt [@w:Vinod Mishra].

@@ -4,7 +4,7 @@ summary: "Judge who dissented in the first great case on personal liberty and le
 known: [States Reorganisation Commission, Dissent in Gopalan's case]
 aliases: [Saiyid Fazl Ali]
 related: [history/states-reorganisation, cases/a-k-gopalan, states/assam, states/odisha, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Fazl Ali was born on 19 September 1886. He was a judge in Patna from 1928 and its Chief Justice from 1943. In 1950 he was one of the first judges of the [Supreme Court](/constitution/supreme-court/) [@w:Fazl Ali]. In [Gopalan's case](/judiciary/cases/a-k-gopalan/) that year he was in the minority with a wider view of personal liberty, which the Court accepted twenty-eight years later [@ik-gopalan; @ik-maneka].

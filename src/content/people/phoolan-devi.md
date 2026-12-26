@@ -4,7 +4,7 @@ summary: "Village girl who became the leader of a gang of bandits and, after 11 
 known: [Behmai, Surrender of 1983, Mirzapur]
 aliases: [Bandit Queen]
 related: [states/uttar-pradesh, parties/sp, movements/backward-class-movements, people/mulayam-singh-yadav]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Phoolan Devi was born in August 1963 in a poor family of boatmen in Uttar Pradesh. She was married at 11 and was abused by several men. She joined a gang of bandits that robbed villages of higher castes, and many people of the backward castes saw her as a heroine [@w:Phoolan Devi].

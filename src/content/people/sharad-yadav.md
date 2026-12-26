@@ -3,7 +3,7 @@ title: "Sharad Yadav"
 summary: "Socialist leader who pressed for the Mandal report as a minister in 1990 and was the first president of the Janata Dal (United)."
 known: [Mandal Commission, Janata Dal (United)]
 related: [parties/jdu, parties/janata-dal, states/bihar, history/mandal-commission, movements/jp-movement, people/v-p-singh, people/nitish-kumar, people/lalu-prasad-yadav]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sharad Yadav was born on 1 July 1947 in what is now Madhya Pradesh and trained as an engineer. He was jailed for his part in student protests. In 1974, aged 27 and still in jail, he won a Lok Sabha by-election at Jabalpur, a seat that the Congress had held. The [JP movement](/movements/jp-movement/) was then at its height [@w:Sharad Yadav].

@@ -3,7 +3,7 @@ title: "Narayan Dutta Ojha"
 summary: "Chief Justice of Madhya Pradesh who acted as Governor in December 1987 and then joined the Supreme Court."
 known: [Chief Justice of the Madhya Pradesh High Court 1987, Judge of the Supreme Court 1988-91]
 related: [states/madhya-pradesh, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Narayan Dutta Ojha was born on 19 January 1926. He was acting Chief Justice of the Allahabad High Court for some weeks in 1986 and Chief Justice of [Madhya Pradesh](/states/madhya-pradesh/) in 1987 [@w:Narayan Dutta Ojha].

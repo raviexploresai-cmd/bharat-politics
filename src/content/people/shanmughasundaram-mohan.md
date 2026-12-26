@@ -3,7 +3,7 @@ title: "Shanmughasundaram Mohan"
 summary: "Advocate General of Madras and Supreme Court judge who acted as Governor of Karnataka in 1990."
 known: [Judge of the Supreme Court 1991-95, Acting Governor of Karnataka 1990]
 related: [states/karnataka, states/tamil-nadu, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shanmughasundaram Mohan was born at Udumalpet on 11 February 1930 and became an advocate in Madras in 1954. He was Advocate General of the State from 1971 and a judge of the Madras High Court from 1974 [@w:Shanmughasundaram Mohan].

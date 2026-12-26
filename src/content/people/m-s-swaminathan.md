@@ -4,7 +4,7 @@ summary: "Plant scientist of the Green Revolution, who later chaired the farmers
 known: [Green Revolution, National Commission on Farmers, Bharat Ratna]
 aliases: [Mankombu Sambasivan Swaminathan]
 related: [policies/green-revolution, policies/farm-support, movements/farmers-movements, policies/food-security]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Swaminathan was born at Kumbakonam in August 1925. He joined the Indian Agricultural Research Institute in Delhi in 1947. In the 1960s he worked with the American plant breeder Norman Borlaug and with farmers to spread wheat that gave much higher yields, the start of the [Green Revolution](/policies/green-revolution/) [@w:M. S. Swaminathan].

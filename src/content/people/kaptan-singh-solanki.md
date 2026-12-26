@@ -3,7 +3,7 @@ title: "Kaptan Singh Solanki"
 summary: "Teacher and BJP organiser from Madhya Pradesh who was Governor of Haryana, with charge of Punjab, and then of Tripura."
 known: [Member of the Rajya Sabha for Madhya Pradesh, Governor of Haryana from 2014 to 2018, Governor of Tripura]
 related: [states/haryana, states/punjab, states/tripura, states/madhya-pradesh, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kaptan Singh Solanki was born in the Bhind district of [Madhya Pradesh](/states/madhya-pradesh/) on 1 July 1939. He taught in schools and then at a college in Gwalior until 1999. He sat in the Rajya Sabha for the [BJP](/parties/bjp/) from August 2009 [@w:Kaptan Singh Solanki].

@@ -4,7 +4,7 @@ summary: "Lawyer from Hyderabad who sat in the Rajya Sabha for eighteen years an
 known: [Governor of Uttar Pradesh, Governor of Orissa, Rajya Sabha]
 aliases: [Nawab Mir Akbar Ali Khan]
 related: [states/uttar-pradesh, states/odisha, states/telangana, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Akbar Ali Khan was born in Hyderabad on 20 November 1899, in a landowning family from Bidar. In 1939 he prepared a plan to settle the quarrels between Hindus and Muslims in the state. He sat in the Rajya Sabha for eighteen years, and for twelve of them he was one of those who presided when its two heads were away [@w:Akbar Ali Khan (politician)].

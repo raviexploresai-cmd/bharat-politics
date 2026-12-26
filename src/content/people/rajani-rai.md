@@ -3,7 +3,7 @@ title: "Rajani Rai"
 summary: "Teacher and Bharatiya Janata Party leader from Nagpur who was Lieutenant Governor of Puducherry from 1998 to 2002."
 known: [Lieutenant Governor of Puducherry 1998-2002]
 related: [states/puducherry, states/maharashtra, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Rajani Rai came from Nagpur in [Maharashtra](/states/maharashtra/) and was an academic. She was a leader of the Jana Sangh and later of the [Bharatiya Janata Party](/parties/bjp/) [@w:Rajani Rai].

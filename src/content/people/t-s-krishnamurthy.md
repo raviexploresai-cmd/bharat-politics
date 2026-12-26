@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who ran the general election of 2004, 
 known: [General election of 2004, First tax officer in the post, Cricket board election]
 aliases: [Taruvai Subayya Krishnamurthy]
 related: [history/upa-2004, constitution/election-commission-of-india, people/james-michael-lyngdoh, cases/nota]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Krishnamurthy was born in 1941 and joined the income tax service in 1963. He was the first officer of that service to become a Secretary to the central government, and then Chief Election Commissioner. He had been a member of the Commission since January 2000 [@w:T. S. Krishnamurthy].

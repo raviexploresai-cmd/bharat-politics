@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who brought in voting machines, and wh
 known: [Voting machines, General elections of 1998 and 1999, Minister of Sports]
 aliases: [Manohar Singh Gill]
 related: [people/t-n-seshan, people/manmohan-singh, states/punjab, constitution/election-commission-of-india, history/vajpayee-era]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gill was born in 1936 in the Tarn Taran district of Punjab and joined the Indian Administrative Service in 1958. He was in charge of the Himalayan district of Lahaul and Spiti during the war with China, and later wrote a book about it. He was a mountaineer [@w:M. S. Gill].

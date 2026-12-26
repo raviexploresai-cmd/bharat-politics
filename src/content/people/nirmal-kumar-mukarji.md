@@ -3,7 +3,7 @@ title: "Nirmal Kumar Mukarji"
 summary: "Last serving member of the Indian Civil Service, moved out of the Home Ministry on the morning of the Emergency, and Governor of Punjab in 1990."
 known: [Last member of the Indian Civil Service in office, Cabinet Secretary 1977-80, Governor of Punjab 1989-90]
 related: [states/punjab, history/emergency, history/punjab-crisis, people/v-p-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nirmal Kumar Mukarji was born in Delhi on 9 January 1921. His father was principal of St Stephen's College. He came first in the last intake of the Indian Civil Service, in 1943. After the war of 1971 he was Home Secretary, and he clashed with the Prime Minister, [Indira Gandhi](/people/indira-gandhi/), and those around her. On the morning the [Emergency](/history/emergency/) was declared he was moved to the Ministry of Civil Aviation [@w:Nirmal Kumar Mukarji].

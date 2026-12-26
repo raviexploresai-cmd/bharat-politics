@@ -3,7 +3,7 @@ title: "Naresh Chandra"
 summary: "Civil servant who was Cabinet Secretary, Governor of Gujarat and ambassador in Washington when India tested nuclear weapons."
 known: [Cabinet Secretary 1990-92, Governor of Gujarat 1995-96, Ambassador to the United States 1996-2001]
 related: [states/gujarat, history/pokhran-1998, states/rajasthan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Naresh Chandra was born in Allahabad on 1 August 1934 and entered the Indian Administrative Service in 1956. He was Chief Secretary of [Rajasthan](/states/rajasthan/), and then Secretary for water resources, for defence and for home in the Union government. He was Cabinet Secretary from December 1990 to July 1992 [@w:Naresh Chandra].

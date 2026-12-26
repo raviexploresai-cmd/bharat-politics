@@ -4,7 +4,7 @@ summary: "A senior constitutional lawyer who was Attorney General from 2017 to 2
 known: [Attorney General 2017 to 2022, Constitution of Bhutan, Privacy and Aadhaar cases]
 aliases: [Kottayan Katankot Venugopal]
 related: [cases/puttaswamy, cases/ashoka-kumar-thakur, people/mukul-rohatgi, people/r-venkataramani, constitution/attorney-general]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Venugopal was born at Kanhangad, now in [Kerala](/states/kerala/), on 6 September 1931 and became a lawyer in 1954. He led the Supreme Court Bar Association three times, advised Bhutan on its new constitution and helped the Supreme Court as a neutral adviser in the case on telecom licences. He defended [L. K. Advani](/people/l-k-advani/) in the case about the demolition of the Babri mosque. He received the Padma Vibhushan in 2015 [@w:K. K. Venugopal].

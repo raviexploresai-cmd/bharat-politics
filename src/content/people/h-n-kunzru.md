@@ -4,7 +4,7 @@ summary: "Independent parliamentarian for almost forty years and one of the thre
 known: [States Reorganisation Commission, National Cadet Corps, Declined the Bharat Ratna]
 aliases: [Hriday Nath Kunzru, Hridya Nath Kunzru]
 related: [history/states-reorganisation, documents/states-reorganisation-report, constitution/making, parliament/rajya-sabha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hriday Nath Kunzru was born in Allahabad in October 1887. He joined the Servants of India Society, which Gopal Krishna Gokhale had founded, and became its president for life in 1936. Between 1921 and 1964 he sat in the legislature of the United Provinces, the central legislature, the Constituent Assembly and the Rajya Sabha [@w:H. N. Kunzru].

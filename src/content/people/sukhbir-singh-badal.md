@@ -3,7 +3,7 @@ title: "Sukhbir Singh Badal"
 summary: "President of the Shiromani Akali Dal and former Deputy Chief Minister of Punjab, who survived an attack at the Golden Temple in 2024."
 known: [Shiromani Akali Dal, Deputy Chief Minister of Punjab]
 related: [parties/sad, states/punjab, history/farm-laws, people/parkash-singh-badal, people/harsimrat-kaur-badal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sukhbir Singh Badal was born at Faridkot on 9 July 1962, the son of [Parkash Singh Badal](/people/parkash-singh-badal/), who was five times Chief Minister of [Punjab](/states/punjab/). He won Faridkot in the Lok Sabha elections of 1996, 1998 and 2004 [@w:Sukhbir Singh Badal; @india-election-data].

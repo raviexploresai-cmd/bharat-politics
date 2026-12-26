@@ -4,7 +4,7 @@ summary: "Doctor and civil liberties campaigner in Chhattisgarh whose conviction
 known: [People's Union for Civil Liberties, Sedition case]
 aliases: []
 related: [states/chhattisgarh, movements/civil-liberties, movements/naxalism, people/shankar-guha-niyogi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Binayak Sen, born in January 1950, is a doctor for children who worked among miners and tribal people in Chhattisgarh. He helped to set up the hospital of a workers' union there. As a leader of the People's Union for Civil Liberties he criticised the government for violations of human rights in its campaign against the [Maoists](/movements/naxalism/) [@w:Binayak Sen].

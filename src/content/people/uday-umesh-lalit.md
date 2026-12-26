@@ -4,7 +4,7 @@ summary: "Chief Justice for 74 days in 2022, who came straight from the bar and 
 known: [Dissent on the 10 per cent quota, Constitution benches every day]
 aliases: [U. U. Lalit]
 related: [cases/janhit-abhiyan, cases/shayara-bano, cases/ayodhya-verdict, people/s-m-sikri]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lalit was born at Solapur in 1957 and was a leading criminal lawyer. In 2011 the Supreme Court chose him to prosecute the case on telecom licences. He was made a judge of the Court on 13 August 2014 without having served in a High Court, the second future Chief Justice after [S. M. Sikri](/people/s-m-sikri/) to come straight from the bar [@w:Uday Umesh Lalit; @w:S. M. Sikri].

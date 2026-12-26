@@ -4,7 +4,7 @@ summary: "Chief Justice from 1998 to 2001, known for judgments against torture i
 known: [D. K. Basu guidelines on arrest, Narmada judgment, National Human Rights Commission]
 aliases: [A. S. Anand]
 related: [movements/environmental-movements, movements/rights-campaigns, constitution/fundamental-rights, people/madan-mohan-punchhi, states/jammu-and-kashmir]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anand was born in Jammu and Kashmir in 1936 and took a doctorate in law in London in 1963. He became a judge of the High Court of Jammu and Kashmir in 1975, when he was 38, and joined the Supreme Court on 18 November 1991 [@w:Adarsh Sein Anand].

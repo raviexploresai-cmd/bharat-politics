@@ -4,7 +4,7 @@ summary: "Head of Tripura's former royal family and founder of the Tipra Motha P
 known: [Tipra Motha Party, Greater Tipraland, Accord of March 2024]
 aliases: [Pradyot Manikya, Bubagra]
 related: [states/tripura, parties/tmp, history/citizenship-amendment, movements/regional-autonomy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pradyot Deb Barma was born in New Delhi in July 1978. His father sat in Parliament and his mother was a minister in [Tripura](/states/tripura/). He edited a magazine and led the Congress in the State until 2019, when he resigned in a dispute over a citizenship case [@w:Pradyot Bikram Manikya Deb Barma].

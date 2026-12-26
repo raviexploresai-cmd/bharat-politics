@@ -4,7 +4,7 @@ summary: "Socialist from Odisha who took hunger in Kalahandi to the courts and h
 known: [Kalahandi hunger case, Samayik Varta, Samajwadi Jan Parishad]
 aliases: [Kishen Pattnaik, Kishan Patnaik]
 related: [ideologies/socialism, states/odisha, policies/food-security, people/ram-manohar-lohia]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kishen Pattanayak was born in 1930 in Kalahandi, a poor forest district of [Odisha](/states/odisha/), and worked as a teacher. In 1962 he won the Lok Sabha seat of Sambalpur for the Socialist Party [@w:Kishen Pattnaik].

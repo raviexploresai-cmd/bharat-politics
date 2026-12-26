@@ -4,7 +4,7 @@ summary: "A lawyer from Bihar who argued for the government through the 1970s an
 known: [Kesavananda case, Indira Gandhi's election case, Solicitor General]
 aliases: [L. N. Sinha]
 related: [constitution/attorney-general, cases/kesavananda-bharati, cases/indira-nehru-gandhi-v-raj-narain, people/lalit-mohan-sharma, states/bihar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sinha was born in Gaya on 1 April 1907. He practised there from 1930 and at the Patna High Court from 1939, and was Advocate General of [Bihar](/states/bihar/) from 1965 to 1972 [@livelaw-daphtary-sinha; @lawchronicle-ln-sinha].

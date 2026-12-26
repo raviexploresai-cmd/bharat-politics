@@ -4,7 +4,7 @@ summary: "Communist who led the unions and the movement for freedom from France 
 known: [Freedom of French India, Trade unions in Pondicherry]
 aliases: [Varadarajulu Kailasa Subbiah]
 related: [states/puducherry, parties/cpi, history/partition-and-integration, movements/labour-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Subbiah was born in Pondicherry, then a French colony, in February 1911. He is seen as the founder of its trade unions. In July 1936 the French police fired on striking textile workers and killed twelve of them [@w:V. Subbiah].

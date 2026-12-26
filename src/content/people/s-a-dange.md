@@ -4,7 +4,7 @@ summary: "A founder of Indian communism and leader of its trade unions, who was 
 known: [Founder of the Communist Party of India, All India Trade Union Congress]
 aliases: [Shripad Amrit Dange]
 related: [parties/cpi, parties/cpim, movements/labour-movement, history/indira-gandhi-years]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shripad Amrit Dange was born in October 1899 in the Nasik district and became one of the first Indian communists. The British tried him in the conspiracy cases of Kanpur in 1924 and Meerut. He spent 13 years in jail in all [@w:Shripad Amrit Dange].

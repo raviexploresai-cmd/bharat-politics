@@ -4,7 +4,7 @@ summary: "Former judge of the Supreme Court who sat on the triple talaq, Ayodhya
 known: [Judge of the Supreme Court from 2017 to 2023, Member of the bench in the Ayodhya case, Governor of Andhra Pradesh]
 aliases: [S. Abdul Nazeer]
 related: [states/andhra-pradesh, cases/shayara-bano, cases/ayodhya-verdict, cases/demonetisation-verdict, people/n-chandrababu-naidu, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Syed Abdul Nazeer was born on 5 January 1958. He was a judge of the Karnataka High Court before he went to the [Supreme Court](/constitution/supreme-court/) in February 2017 [@w:Syed Abdul Nazeer].

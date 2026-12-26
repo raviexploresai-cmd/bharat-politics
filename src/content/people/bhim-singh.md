@@ -4,7 +4,7 @@ summary: "Lawyer from Jammu who founded the National Panthers Party and won a le
 known: [Jammu and Kashmir National Panthers Party, Legal aid for prisoners]
 aliases: [Professor Bhim Singh]
 related: [states/jammu-and-kashmir, movements/civil-liberties, parties/inc, parties/jkpdp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhim Singh was born in August 1941 in the hills of Jammu and studied law in London. As a young man he crossed the Sahara on a motorcycle. He led the youth wing of the Congress in Jammu and Kashmir and was elected to the Assembly in 1977 [@w:Bhim Singh (politician)].

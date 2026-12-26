@@ -3,7 +3,7 @@ title: "Navjot Singh Sidhu"
 summary: "Cricketer and television personality who won Amritsar for the BJP, joined the Congress and led it in Punjab for ten weeks in 2021."
 known: [Amritsar, President of the Punjab Congress in 2021]
 related: [parties/inc, parties/bjp, states/punjab, people/amarinder-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Navjot Singh Sidhu was born at Patiala on 20 October 1963 and played cricket for India. He joined the [BJP](/parties/bjp/) in 2004 and won the Lok Sabha seat of Amritsar that year and in 2009 [@w:Navjot Singh Sidhu; @india-election-data].

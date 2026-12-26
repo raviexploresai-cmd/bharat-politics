@@ -3,7 +3,7 @@ title: "S. V. Gupte"
 summary: "The Attorney General of the Janata years, who spoke for the government in Maneka Gandhi's passport case."
 known: [Maneka Gandhi case, Special courts for Emergency offences]
 related: [cases/maneka-gandhi, history/janata-government, people/niren-de, people/lal-narayan-sinha, constitution/attorney-general]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gupte was Attorney General from 1 April 1977 to 8 August 1979, while the [Janata government](/history/janata-government/) was in office. He followed [Niren De](/people/niren-de/), who had held the post during the Emergency [@w:Attorney General of India].

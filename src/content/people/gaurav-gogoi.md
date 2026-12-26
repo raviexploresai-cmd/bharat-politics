@@ -3,7 +3,7 @@ title: "Gaurav Gogoi"
 summary: "Deputy leader of the Congress in the Lok Sabha and its president in Assam, who moved the no-confidence motion of 2023 over Manipur."
 known: [No-confidence motion of August 2023, Leading the Congress in Assam]
 related: [parties/inc, states/assam, people/tarun-gogoi, history/manipur-violence, contemporary/state-elections-2026]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gaurav Gogoi was born in Delhi on 4 September 1982. His father, [Tarun Gogoi](/people/tarun-gogoi/), was Chief Minister of [Assam](/states/assam/) for fifteen years. He trained as an engineer and in public administration. He won the Lok Sabha seat of Kaliabor for the [Congress](/parties/inc/) in 2014 and 2019, and Jorhat in 2024 [@w:Gaurav Gogoi; @india-election-data].

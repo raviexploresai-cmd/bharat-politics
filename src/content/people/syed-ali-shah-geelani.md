@@ -4,7 +4,7 @@ summary: "Kashmiri separatist who was three times a member of the Assembly and t
 known: [Hurriyat Conference, Tehreek-e-Hurriyat, Jamaat-e-Islami Kashmir]
 aliases: [S. A. S. Geelani]
 related: [states/jammu-and-kashmir, movements/kashmir-insurgency, history/article-370, people/yasin-malik]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Syed Ali Shah Geelani was born in northern Kashmir in September 1929. He joined the Jamaat-e-Islami in 1953 and became one of its best-known leaders. He won the Assembly seat of Sopore in 1972, 1977 and 1987. He gave it up in August 1989, saying that the election of 1987 had been rigged [@w:Syed Ali Shah Geelani].

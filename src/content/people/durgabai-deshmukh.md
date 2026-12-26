@@ -4,7 +4,7 @@ summary: "Lawyer and freedom campaigner who sat in the Constituent Assembly and 
 known: [Constituent Assembly, Central Social Welfare Board, Andhra Mahila Sabha]
 aliases: [G. Durgabai]
 related: [constitution/making, movements/womens-movement, history/planning-commission, policies/women-safety]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Durgabai was born in Rajahmundry in July 1909. The British jailed her three times between 1930 and 1933. In 1937 she founded the Andhra Mahila Sabha, an institution for women's education and health, and in 1942 she took a degree in law and began to practise at Madras [@w:Durgabai Deshmukh].

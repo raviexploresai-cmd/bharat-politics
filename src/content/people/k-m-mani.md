@@ -4,7 +4,7 @@ summary: "Leader of the Kerala Congress (M), who won the same Assembly seat for 
 known: [Kerala Congress (M), Pala constituency, Finance Minister of Kerala]
 aliases: [Karingozhackal Mani Mani]
 related: [parties/kecm, parties/kec, states/kerala, people/oommen-chandy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 K. M. Mani was born on 30 January 1933 in the princely state of Travancore and practised as a lawyer. He joined the [Kerala Congress](/parties/kec/) in 1965, and won Pala that year. He won it at each of the next 12 elections too, and held it until he died [@w:K. M. Mani; @india-election-data].

@@ -3,7 +3,7 @@ title: "Konda Madhava Reddy"
 summary: "Chief Justice of the Bombay High Court who acted as Governor of Maharashtra for six weeks in 1985."
 known: [Chief Justice of the Bombay High Court, Acting Governor of Maharashtra 1985]
 related: [states/maharashtra, states/telangana]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Konda Madhava Reddy was born on 21 October 1923. His father, Konda Venkata Ranga Reddy, was a Congress leader and Deputy Chief Minister of [Andhra Pradesh](/states/andhra-pradesh/). The son became a judge of the High Court there and in 1973 inquired into a police firing at Cuddapah [@w:Konda Madhava Reddy].

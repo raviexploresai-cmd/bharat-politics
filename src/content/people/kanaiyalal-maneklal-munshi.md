@@ -4,7 +4,7 @@ summary: "Gujarati novelist and lawyer who helped to draft the Constitution, dea
 known: [Drafting Committee, Bharatiya Vidya Bhavan, Hyderabad 1948]
 aliases: [Kanaiyalal Maneklal Munshi, Kanhaiyalal Munshi]
 related: [constitution/making, states/gujarat, states/uttar-pradesh, history/partition-and-integration, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Munshi was born at Bharuch in [Gujarat](/states/gujarat/) on 30 December 1887. He was a lawyer in Bombay and one of the best-known writers in Gujarati. He was in prison for two years from 1932, and in 1938 he founded the Bharatiya Vidya Bhavan, a trust for education and culture [@w:Kanaiyalal Maneklal Munshi].

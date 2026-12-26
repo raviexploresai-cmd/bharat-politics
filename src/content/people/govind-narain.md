@@ -3,7 +3,7 @@ title: "Govind Narain"
 summary: "Home Secretary during the war of 1971 and Defence Secretary after it, and Governor of Karnataka from 1977 to 1983."
 known: [Home Secretary during the 1971 war, Defence Secretary 1973-75, Governor of Karnataka 1977-83]
 related: [states/karnataka, history/bangladesh-war]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Govind Narain was born at Mainpuri on 5 May 1916 and entered the Indian Civil Service in 1939. From 1951 to 1954 he was adviser and secretary to the King of Nepal. He was later Chief Secretary of [Uttar Pradesh](/states/uttar-pradesh/) [@w:Govind Narain].

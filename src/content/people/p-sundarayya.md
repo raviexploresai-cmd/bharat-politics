@@ -4,7 +4,7 @@ summary: "First general secretary of the CPI(M) and a leader of the armed peasan
 known: [First general secretary of the CPI(M), Telangana struggle]
 aliases: [Puchalapalli Sundarayya, Comrade PS]
 related: [parties/cpim, movements/land-and-tenancy, states/andhra-pradesh, states/telangana]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Puchalapalli Sundarayya was born in May 1913 in Nellore district to a landowning family, and dropped the caste name Reddy. He left college at 17 to follow Gandhi. In jail he met communists, and after his release he organised farm workers against bonded labour [@w:Puchalapalli Sundarayya].

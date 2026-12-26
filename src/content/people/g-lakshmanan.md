@@ -4,7 +4,7 @@ summary: "Deputy Speaker of the Lok Sabha from 1980 to 1984, from the Dravida Mu
 known: [Deputy Speaker 1980 to 1984]
 aliases: [Govindaswamy Lakshmanan]
 related: [parties/dmk, states/tamil-nadu, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lakshmanan was born at Arantangi, now in [Tamil Nadu](/states/tamil-nadu/), on 12 February 1924 [@w:G. Lakshmanan].

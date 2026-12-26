@@ -3,7 +3,7 @@ title: "Prakash Karat"
 summary: "General secretary of the CPI(M) from 2005 to 2015, who took the Left out of its support for Manmohan Singh’s government over the nuclear deal."
 known: [Withdrawal of Left support in 2008, General secretary of the CPI(M)]
 related: [parties/cpim, history/indo-us-nuclear-deal, ideologies/communism, movements/student-movements, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prakash Karat was born in Burma on 7 February 1948. He studied in Madras, Edinburgh and at Jawaharlal Nehru University in Delhi. He was an aide to [A. K. Gopalan](/people/a-k-gopalan/), who led the [CPI(M)](/parties/cpim/) in Parliament. He was president of the Students Federation of India from 1974 to 1979, and worked underground for a year and a half during the [Emergency](/history/emergency/) [@w:Prakash Karat].

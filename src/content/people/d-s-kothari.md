@@ -4,7 +4,7 @@ summary: "Physicist who chaired the education commission of 1964–66, whose rep
 known: [Kothari Commission, University Grants Commission]
 aliases: [Daulat Singh Kothari]
 related: [policies/education-policy, policies/right-to-education]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Daulat Singh Kothari was born in Udaipur in July 1906. He lost his father to the plague in 1918, and his mother brought him up. A physicist, he was scientific adviser to the Ministry of Defence from 1948 to 1961, and then headed the University Grants Commission until 1973 [@w:Daulat Singh Kothari].

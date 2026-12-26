@@ -4,7 +4,7 @@ summary: "Chief Justice of the Bombay High Court during the Emergency, who uphel
 known: [Chief Justice of the Bombay High Court 1972-78, The lawyers' meeting case of the Emergency]
 aliases: [Ramanlal Maneklal Kantawala]
 related: [states/maharashtra, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ramanlal Maneklal Kantawala was born on 6 October 1916 and enrolled as an advocate at the Bombay High Court in 1941. He worked in the chambers of Natwarlal Bhagwati, who later became a judge of the Supreme Court. He was a judge from 1962 and Chief Justice from 1972 to 1978 [@w:R. M. Kantawala].

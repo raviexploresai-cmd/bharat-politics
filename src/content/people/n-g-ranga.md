@@ -4,7 +4,7 @@ summary: "Farmers' leader from Andhra who sat in Parliament between 1930 and 199
 known: [Farmers' movement, Swatantra Party, Long service in Parliament]
 aliases: [Gogineni Ranga Nayukulu, Acharya Ranga]
 related: [parties/swatantra, movements/farmers-movements, states/andhra-pradesh, people/minoo-masani]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gogineni Ranga Nayukulu was born in Guntur district in November 1900 and studied at Oxford. In 1936 he was the general secretary of the first All India Kisan Sabha, the peasants' union, with Swami [Sahajanand Saraswati](/people/sahajanand-saraswati/) as president [@w:N. G. Ranga].

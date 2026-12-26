@@ -3,7 +3,7 @@ title: "Surendra Nath"
 summary: "Police officer who was Governor of Punjab as elected government returned, and who died in an air crash in July 1994."
 known: [Governor of Punjab 1991-94, Death in an air crash in 1994]
 related: [states/punjab, states/himachal-pradesh, history/punjab-crisis, people/beant-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Surendra Nath, born in 1926, was an officer of the Indian Police Service. His father was the Lahore publisher Mahashe Rajpal [@w:Surendra Nath].

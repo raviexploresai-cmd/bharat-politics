@@ -4,7 +4,7 @@ summary: "Congress member of Parliament whose questions exposed financial scanda
 known: [Mundhra affair of 1958, Member for Rae Bareli]
 aliases: [Feroze Jehangir Gandhi]
 related: [people/indira-gandhi, people/rajiv-gandhi, history/nehru-era, parliament/debates]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Feroze Gandhi was born in Bombay in September 1912 to a Parsi family. He left college to join the freedom movement and was jailed several times. In March 1942 he married [Indira Nehru](/people/indira-gandhi/), the daughter of Jawaharlal Nehru, and both were arrested that August [@w:Feroze Gandhi].

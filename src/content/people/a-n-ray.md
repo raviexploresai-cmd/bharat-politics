@@ -4,7 +4,7 @@ summary: "The Chief Justice appointed over three senior judges in 1973, who led 
 known: [Supersession of 1973, ADM Jabalpur judgment]
 aliases: [Ajit Nath Ray]
 related: [cases/kesavananda-bharati, cases/adm-jabalpur, cases/r-c-cooper, history/emergency, people/h-r-khanna]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ray was born in 1912 and studied at Presidency College in Calcutta and at Oxford. He became a judge of the Calcutta High Court in 1957 and of the Supreme Court in August 1969. He was the only one of eleven judges to uphold the first law on [bank nationalisation](/judiciary/cases/r-c-cooper/) [@w:A. N. Ray; @ik-cooper].

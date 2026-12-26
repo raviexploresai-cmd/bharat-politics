@@ -4,7 +4,7 @@ summary: "Lawyer from Dhanbad who helped to found the Jharkhand Mukti Morcha and
 known: [Jharkhand Mukti Morcha, Shivaji Samaj]
 aliases: [Binod Babu]
 related: [states/jharkhand, parties/jmm, people/shibu-soren, people/a-k-roy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Binod Bihari Mahato was born in Dhanbad district in September 1923 and practised law there from 1956. In 1967 he founded the Shivaji Samaj, which fought moneylenders and harmful customs among the Kudmi, a farming community [@w:Binod Bihari Mahato].

@@ -4,7 +4,7 @@ summary: "Socialist and peasant leader from Pune, Deputy Speaker of the Lok Sabh
 known: [Khadilkar formula on bonus, Peasants and Workers Party]
 aliases: [R. K. Khadilkar]
 related: [parties/pwp, movements/labour-movement, states/maharashtra, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khadilkar was born in the Ratnagiri district of [Maharashtra](/states/maharashtra/) on 15 December 1905. He went to prison several times between 1930 and 1945 in the freedom movement, and was a founder of the Congress Socialist Party in 1934 [@w:Raghunath Keshav Khadilkar].

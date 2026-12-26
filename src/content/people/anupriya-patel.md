@@ -4,7 +4,7 @@ summary: "Leader of the Apna Dal (Soneylal) and Union minister of state, whose p
 known: [Apna Dal (Soneylal), Mirzapur]
 aliases: [Anupriya Singh Patel]
 related: [parties/apna-dal-s, parties/apna-dal, states/uttar-pradesh, movements/backward-class-movements]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anupriya Patel was born at Kanpur on 28 April 1981. Her father, Sone Lal Patel, had founded the [Apna Dal](/parties/apna-dal/), a party based among the Kurmis, a farming community of [Uttar Pradesh](/states/uttar-pradesh/). He died in October 2009 [@w:Anupriya Patel; @w:Apna Dal (Soneylal)].

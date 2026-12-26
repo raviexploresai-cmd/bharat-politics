@@ -3,7 +3,7 @@ title: "Vijay Kumar Malhotra"
 summary: "Leader of the Jana Sangh and the BJP in Delhi for more than forty years, who beat Manmohan Singh at the polls in 1999."
 known: [Defeat of Manmohan Singh in 1999, Chief Executive Councillor of Delhi, Sports administration]
 related: [parties/bjp, parties/bjs, states/delhi, elections/1999]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vijay Kumar Malhotra was born in Lahore on 3 December 1931. In 1967 he became head of the government of [Delhi](/states/delhi/), whose title was then Chief Executive Councillor. He won a seat in the city's Metropolitan Council for the [Jana Sangh](/parties/bjs/) in 1972 and the Lok Sabha seat of South Delhi in 1977. He led the [BJP](/parties/bjp/) in Delhi from 1980 to 1984 [@w:Vijay Kumar Malhotra; @india-election-data].

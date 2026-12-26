@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who ran the general election of 2014 a
 known: [General election of 2014, Paper trail for voting machines, NOTA]
 aliases: [Veeravalli Sundaram Sampath]
 related: [cases/nota, people/amit-shah, people/narendra-modi, history/since-2014, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sampath was born on 16 January 1950 and spent most of his career as an administrator in Andhra Pradesh. He was Chief Election Commissioner from 11 June 2012 to 15 January 2015 [@w:V. S. Sampath].

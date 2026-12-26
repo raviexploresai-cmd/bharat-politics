@@ -4,7 +4,7 @@ summary: "Mayor of Delhi and Jana Sangh leader who went underground in the Emerg
 known: [Mayor of Delhi, Governor of Sikkim 2001-02, Governor of Goa 2002-04, The removal of four Governors in 2004]
 aliases: [Kedarnath Sahani]
 related: [states/goa, states/sikkim, states/delhi, history/emergency, parties/bjs, parties/bjp, centre-state/governors]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kidar Nath Sahani was born at Rawalpindi, now in Pakistan, on 24 October 1926. He was a full-time worker of the Rashtriya Swayamsevak Sangh and a leader of the Jana Sangh and later of the [Bharatiya Janata Party](/parties/bjp/). He was Mayor of [Delhi](/states/delhi/) and headed its Metropolitan Council. During the [Emergency](/history/emergency/) he went underground, left the country and worked abroad against the government [@w:Kidar Nath Sahani].

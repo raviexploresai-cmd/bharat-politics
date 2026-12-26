@@ -3,7 +3,7 @@ title: "Shaukatullah Shah Ansari"
 summary: "Doctor and diplomat who led the international commission in Laos and was Governor of Orissa."
 known: [International commission in Laos, Governor of Orissa]
 related: [states/odisha, people/jawaharlal-nehru, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ansari was born at Yusufpur near Ghazipur in [Uttar Pradesh](/states/uttar-pradesh/) on 12 May 1908 and became a doctor. In 1951 the voters of Bidar in Hyderabad State elected him to the first Lok Sabha. He lost in 1957 [@w:Shaukatullah Shah Ansari].

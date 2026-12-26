@@ -4,7 +4,7 @@ summary: "Congress organiser from Kerala who was Governor of Gujarat during the 
 known: [Governor of Gujarat 1973 to 1978, Nav Nirman movement]
 aliases: [Kambanthodath Kunhan Viswanathan]
 related: [states/gujarat, states/kerala, people/chimanbhai-patel, movements/student-movements, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Viswanathan was born at Mattancheri in Cochin on 4 November 1914. He was elected to the legislature of Cochin in 1948 and to the first Assembly of [Kerala](/states/kerala/). He was general secretary of the State Congress from 1966, and after the party split in 1969 he rebuilt [Indira Gandhi's](/people/indira-gandhi/) part of it there [@w:K. K. Viswanathan].

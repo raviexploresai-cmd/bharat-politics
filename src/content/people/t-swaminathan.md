@@ -4,7 +4,7 @@ summary: "The Chief Election Commissioner who ran the election of 1977, held as 
 known: [General election of 1977, Cabinet Secretary]
 aliases: [Thirumalraya Swaminathan]
 related: [history/emergency, history/janata-government, people/indira-gandhi, constitution/election-commission-of-india]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Swaminathan was a member of the Indian Civil Service. He was Cabinet Secretary, the head of the civil service, from December 1970 to November 1972, and so during the war of 1971 [@w:T. Swaminathan]. He was Chief Election Commissioner from 7 February 1973 to 17 June 1977 [@w:T. Swaminathan].

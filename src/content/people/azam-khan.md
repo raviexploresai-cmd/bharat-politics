@@ -4,7 +4,7 @@ summary: "A founder of the Samajwadi Party and ten times member of the Assembly 
 known: [Samajwadi Party, Rampur, Mohammad Ali Jauhar University]
 aliases: [Mohammad Azam Khan]
 related: [parties/sp, states/uttar-pradesh, people/mulayam-singh-yadav, people/akhilesh-yadav]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Azam Khan was born at Rampur in [Uttar Pradesh](/states/uttar-pradesh/) on 14 August 1948 and studied law at Aligarh. He organised bidi workers, weavers and rickshaw pullers against the influence of the former ruling family of Rampur. He was elected to the Assembly from Rampur ten times and was one of the founders of the [Samajwadi Party](/parties/sp/) [@w:Azam Khan (politician)].

@@ -4,7 +4,7 @@ summary: "Finance Minister of Gujarat for many years who, as Governor of Karnata
 known: [Finance Minister and Speaker in Gujarat, Governor of Karnataka from 2014 to 2021, Invitation to B. S. Yediyurappa in May 2018]
 aliases: [Vajubhai Rudabhai Vala]
 related: [states/karnataka, states/gujarat, people/b-s-yediyurappa, people/h-d-kumaraswamy, constitution/governor, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vajubhai Vala was born in Rajkot on 23 January 1937 and was in prison for eleven months during the [Emergency](/history/emergency/). He was elected to the Assembly of [Gujarat](/states/gujarat/) from Rajkot and was a minister from 1998 to 2012, most of the time for finance. From December 2012 to August 2014 he was Speaker of the Assembly [@w:Vajubhai Vala].

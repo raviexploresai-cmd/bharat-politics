@@ -4,7 +4,7 @@ summary: "Editor of the RSS weeklies and one of the first people arrested in the
 known: [Editor of Organiser and Panchjanya, The Midnight Knock, Lieutenant Governor of Puducherry 2002-03]
 aliases: [Kewalram Ratanmal Malkani]
 related: [states/puducherry, history/emergency, parties/bjs, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kewalram Ratanmal Malkani was born at Hyderabad in Sindh, now in Pakistan, on 19 November 1921. He was with the Jana Sangh from its start and edited both Organiser and Panchjanya, weeklies close to the Rashtriya Swayamsevak Sangh. He is believed to have been the first person arrested in the [Emergency](/history/emergency/), two hours after midnight on 25 June 1975, and was among the last to be freed, in March 1977. He told the story in The Midnight Knock [@w:K. R. Malkani].

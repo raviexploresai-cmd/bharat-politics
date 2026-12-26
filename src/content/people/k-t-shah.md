@@ -4,7 +4,7 @@ summary: "Economist who tried to have the words secular, federal and socialist p
 known: [Secular and socialist amendments of 1948, Presidential election of 1952]
 aliases: [Khushal Talaksi Shah]
 related: [constitution/making, constitution/preamble, ideologies/secularism, people/rajendra-prasad]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khushal Talaksi Shah, born in 1888, studied at the London School of Economics and practised law in Bombay from 1914. In 1938 he joined the National Planning Committee that the Congress set up under Jawaharlal Nehru [@w:K. T. Shah].

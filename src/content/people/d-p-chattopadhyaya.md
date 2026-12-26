@@ -4,7 +4,7 @@ summary: "Philosopher and Union commerce minister who edited a history of scienc
 known: [Indian Council of Philosophical Research, History of Indian Science and Philosophy, Governor of Rajasthan 1990-91]
 aliases: [Debi Prasad Chattopadhyaya]
 related: [states/rajasthan, states/west-bengal, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Debi Prasad Chattopadhyaya was born in the Bakarganj district of Bengal, now in Bangladesh, on 5 November 1933 and studied at the University of Calcutta. He was Deputy Minister of Health and later Minister of Commerce in the Union government [@w:D. P. Chattopadhyaya].

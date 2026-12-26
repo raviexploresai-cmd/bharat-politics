@@ -3,7 +3,7 @@ title: "Ram Dulari Sinha"
 summary: "Freedom fighter and Union minister who was the first woman from Bihar to become a Governor."
 known: [Minister of State for Home 1984-85, Governor of Kerala 1988-90, First woman from Bihar to be a Governor]
 related: [states/bihar, states/kerala, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ram Dulari Sinha was born at Manikpur in Bihar on 8 December 1922. She was the first woman in the province to take a master's degree. She took part in the freedom movement, was elected to the first [Bihar](/states/bihar/) assembly, and won Patna for the Lok Sabha in 1962. From 1971 to 1977 she was a minister in the State [@w:Ram Dulari Sinha].

@@ -4,7 +4,7 @@ summary: "Police officer who resigned over Operation Blue Star, won a seat from 
 known: [Shiromani Akali Dal (Amritsar), Win from jail in 1989, Sangrur by-election of 2022]
 aliases: []
 related: [parties/sad, states/punjab, history/operation-blue-star, history/punjab-crisis]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Simranjit Singh Mann was born in Shimla in May 1945 and joined the Indian Police Service. He resigned in June 1984 in protest at [Operation Blue Star](/history/operation-blue-star/). He was arrested that November and spent five years in jail [@w:Simranjit Singh Mann].

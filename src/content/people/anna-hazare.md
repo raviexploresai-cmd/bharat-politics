@@ -4,7 +4,7 @@ summary: "Former soldier and village reformer whose fasts in 2011 forced a debat
 known: [Ralegan Siddhi, Anti-corruption movement of 2011, Lokpal]
 aliases: [Kisan Baburao Hazare]
 related: [states/maharashtra, history/anti-corruption-movement, movements/anti-corruption, policies/lokpal, people/arvind-kejriwal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kisan Baburao Hazare, called Anna, was born in Maharashtra in June 1937 and joined the army in 1960. After his discharge in 1975 he settled in the village of Ralegan Siddhi and helped its people to store water and irrigate their fields. In 1991 he began a movement against corruption in the State [@w:Anna Hazare].

@@ -4,7 +4,7 @@ summary: "Chief Justice of the Bombay High Court who twice acted as Governor of 
 known: [Chief Justice in Bombay]
 aliases: [Hashmatrai Khubchand Chainani]
 related: [states/maharashtra, constitution/high-courts]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chainani was born on 29 February 1904 and studied in Cambridge. He began as a judge in Poona in 1933 and became Chief Justice of the Bombay High Court in 1958 [@w:H. K. Chainani].

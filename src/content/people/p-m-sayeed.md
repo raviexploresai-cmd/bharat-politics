@@ -4,7 +4,7 @@ summary: "Member for Lakshadweep for 37 years without a break, who lost the seat
 known: [Ten elections won in a row, Deputy Speaker 1998 to 2004]
 aliases: [Padanatha Mohammed Sayeed]
 related: [states/lakshadweep, parties/inc, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sayeed was born on the island of Andrott in [Lakshadweep](/states/lakshadweep/) on 10 May 1941. In 1967, at the age of 26, he was elected to the Lok Sabha. He then won every election until 1999, ten in a row. No other member has sat in the house for so long without a break [@w:P. M. Sayeed].

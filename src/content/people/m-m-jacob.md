@@ -4,7 +4,7 @@ summary: "Congress politician from Kerala, Deputy Chairman of the Rajya Sabha in
 known: [Governor of Meghalaya 1995 to 2007]
 aliases: [Mundakkal Mathew Jacob]
 related: [states/meghalaya, states/kerala, constitution/governor, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jacob was born on 9 August 1926. He worked in youth and cooperative organisations in [Kerala](/states/kerala/), among them the federation that sells the rubber of small growers. He entered the Rajya Sabha for the Congress in 1982, was its Deputy Chairman for eight months in 1986, and then a minister of state at different times until 1993 [@w:M. M. Jacob].

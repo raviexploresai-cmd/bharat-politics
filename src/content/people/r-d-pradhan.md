@@ -4,7 +4,7 @@ summary: "Home Secretary who worked on the Punjab, Assam and Mizoram settlements
 known: [The Assam and Mizoram accords, Union Home Secretary 1985-86, Governor of Arunachal Pradesh 1987-90]
 aliases: [Ram D. Pradhan]
 related: [states/arunachal-pradesh, history/assam-accord, movements/peace-accords, history/punjab-accord, people/rajiv-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ram D. Pradhan was born on 27 June 1928 and joined the Indian Administrative Service in 1952. From 1960 to 1965 he was private secretary to [Yashwantrao Chavan](/people/yashwantrao-chavan/), Chief Minister of Maharashtra and then Defence Minister. He was later Chief Secretary of [Maharashtra](/states/maharashtra/) [@w:R. D. Pradhan].

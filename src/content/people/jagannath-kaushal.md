@@ -3,7 +3,7 @@ title: "Jagannath Kaushal"
 summary: "Lawyer from Patiala who was Governor of Bihar from 1976 to 1979 and Law Minister of the Union from 1982 to 1985."
 known: [Governor of Bihar 1976-79, Union Law Minister 1982-85]
 related: [states/bihar, states/chandigarh, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jagannath Kaushal was born at Patiala on 23 April 1915 and began to practise law there in 1937. He sat in the first Rajya Sabha from 1952 and stayed until 1964. He was then Advocate General of [Punjab](/states/punjab/). In 1966 he became a judge of the High Court, but resigned after nine months and went back to the Bar [@w:Jagannath Kaushal].

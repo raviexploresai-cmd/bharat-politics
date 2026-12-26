@@ -4,7 +4,7 @@ summary: "Scottish Conservative politician who was the last British Governor of 
 known: [Secretary of State for Scotland from 1938 to 1940, Governor of Bombay from 1943 to 1948, Acting Viceroy]
 aliases: [Lord Clydesmuir, David John Colville]
 related: [states/maharashtra, people/b-g-kher, history/partition-and-integration, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 John Colville was born in Lanarkshire in Scotland on 13 February 1894, into a family that owned steelworks. He was wounded in the First World War. He sat in the British House of Commons from 1929 as a Conservative, held posts in trade and the Treasury and was Secretary of State for Scotland from 1938 to 1940 [@wp-john-colville].

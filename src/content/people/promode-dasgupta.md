@@ -4,7 +4,7 @@ summary: "Organiser who built the CPI(M) in West Bengal and led it from 1964 unt
 known: [CPI(M) in West Bengal, Left Front]
 aliases: [PDG, Pramode Dasgupta]
 related: [parties/cpim, states/west-bengal, people/jyoti-basu]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Promode Dasgupta was born in July 1910 in a village that is now in Bangladesh [@w:Promode Dasgupta].

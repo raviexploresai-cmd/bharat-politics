@@ -3,7 +3,7 @@ title: "Manoranjan Bhakta"
 summary: "Congress leader who represented the Andaman and Nicobar Islands in eight Lok Sabhas between 1977 and 2009."
 known: [Andaman and Nicobar Islands]
 related: [states/andaman-and-nicobar-islands, parties/inc, people/bishnu-pada-ray]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Manoranjan Bhakta was born in Barisal district of Bengal, now in Bangladesh, on 10 April 1939. He was head of the village council at Diglipur, in the north of the [Andaman Islands](/states/andaman-and-nicobar-islands/), from 1961 to 1971 [@w:Manoranjan Bhakta].

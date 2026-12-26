@@ -4,7 +4,7 @@ summary: "Congress member for Jabalpur for most of the years from 1957 to 1974 a
 known: [Hindi as national language, Lok Sabha member for Jabalpur]
 aliases: [Govind Das]
 related: [constitution/official-languages, movements/anti-hindi-agitations, parliament/lok-sabha, states/madhya-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Govind Das was born in October 1896 into a rich family of bankers in Jabalpur that was loyal to the British. He joined the Non-cooperation Movement in 1920 and was jailed five times, for eight years in all [@w:Seth Govind Das].

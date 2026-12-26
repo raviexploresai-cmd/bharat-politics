@@ -4,7 +4,7 @@ summary: "Civil servant from Gujarat who was the first Lieutenant Governor of Ja
 known: [First Lieutenant Governor of Jammu and Kashmir, Comptroller and Auditor General from 2020 to 2024]
 aliases: [Girish Chandra Murmu]
 related: [states/jammu-and-kashmir, constitution/comptroller-and-auditor-general, history/article-370, people/manoj-sinha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Girish Chandra Murmu was born in the Mayurbhanj district of [Odisha](/states/odisha/) on 21 November 1959. He joined the Indian Administrative Service in Gujarat, where he worked closely with Chief Minister [Narendra Modi](/people/narendra-modi/), and later in the Union Finance Ministry [@w:G. C. Murmu].

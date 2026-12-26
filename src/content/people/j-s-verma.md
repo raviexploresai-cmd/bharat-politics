@@ -4,7 +4,7 @@ summary: "Chief Justice in 1997–98, who wrote the Vishaka and Vineet Narain ju
 known: [Vishaka guidelines, Hindutva judgment, Justice Verma Committee]
 aliases: [Jagdish Sharan Verma]
 related: [cases/vishaka, cases/vineet-narain, cases/ramesh-prabhoo, cases/judges-cases, history/gujarat-2002, policies/women-safety]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Verma was born at Satna in 1933. As a judge of the Madhya Pradesh High Court he was one of the few who released people detained in the [Emergency](/history/emergency/), before the Supreme Court ended such petitions. He joined the Supreme Court in June 1989 [@w:J. S. Verma].

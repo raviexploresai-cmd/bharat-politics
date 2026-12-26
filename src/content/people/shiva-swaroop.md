@@ -3,7 +3,7 @@ title: "Shiva Swaroop"
 summary: "Police officer who was the last Lieutenant Governor of Arunachal Pradesh before it became a State."
 known: [Last Lieutenant Governor of Arunachal Pradesh 1985-87]
 related: [states/arunachal-pradesh, states/nagaland]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shiva Swaroop was a police officer. From 1975 to 1981 he held a senior post of the Central Reserve Police Force in [Nagaland](/states/nagaland/) [@w:Shiva Swaroop].

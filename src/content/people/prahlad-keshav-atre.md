@@ -4,7 +4,7 @@ summary: "Marathi writer, editor and orator who was a leading voice of the campa
 known: [Samyukta Maharashtra movement, The newspaper Maratha]
 aliases: [Acharya Atre, Pralhad Keshav Atre]
 related: [states/maharashtra, movements/statehood-movements, history/states-reorganisation, people/s-a-dange]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pralhad Keshav Atre was born near Pune in August 1898. He was a teacher, playwright, film maker and poet. His film *Shyamchi Aai* won the first national award for the best feature film [@w:Pralhad Keshav Atre].

@@ -4,7 +4,7 @@ summary: "Cabinet Secretary from 1972 to 1977, and Governor of West Bengal and t
 known: [Cabinet Secretary during the Emergency, Governor of West Bengal 1981-83, Governor of Punjab 1983-84]
 aliases: [Bhairab Dutt Pande]
 related: [states/punjab, states/west-bengal, history/operation-blue-star, history/emergency]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bhairab Dutt Pande was born in the Almora district on 17 March 1917 and entered the Indian Civil Service in 1939. He was Cabinet Secretary from November 1972 to March 1977, which includes the whole of the [Emergency](/history/emergency/) [@w:B. D. Pande].

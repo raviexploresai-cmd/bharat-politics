@@ -3,7 +3,7 @@ title: "Gulsher Ahmad"
 summary: "Barrister and Speaker from Madhya Pradesh who resigned as Governor of Himachal Pradesh in 1993 after campaigning for his son."
 known: [Speaker of the Madhya Pradesh assembly, Resignation as Governor in 1993]
 related: [states/himachal-pradesh, states/madhya-pradesh, constitution/election-commission-of-india, people/t-n-seshan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Gulsher Ahmad was born on 3 August 1921 and became a barrister in England. He was a Congress leader of [Madhya Pradesh](/states/madhya-pradesh/), where he was elected to the assembly from Amarpatan and served as its Speaker. He also sat in the Lok Sabha for Satna [@w:Gulsher Ahmad].

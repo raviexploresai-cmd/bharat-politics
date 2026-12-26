@@ -4,7 +4,7 @@ summary: "Chief Justice of Madhya Pradesh from 1978 to 1984, later Lokayukt, who
 known: [Chief Justice of the Madhya Pradesh High Court 1978-84, Lokayukt of Madhya Pradesh 1992-97]
 aliases: [Guru Prasanna Singh]
 related: [states/madhya-pradesh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Guru Prasanna Singh was born on 3 January 1922. He was Chief Justice of the High Court of [Madhya Pradesh](/states/madhya-pradesh/) from 1978 to 1984 [@w:G. P. Singh].

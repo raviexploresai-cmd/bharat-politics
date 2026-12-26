@@ -4,7 +4,7 @@ summary: "Leader of the peasant revolt in Telangana who won the biggest margin i
 known: [Telangana rebellion, Record win in 1952]
 aliases: [Raavi Narayana Reddy]
 related: [states/telangana, movements/land-and-tenancy, parties/cpi, elections/1951]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ravi Narayana Reddy was born in June 1908 in what is now Telangana, then part of the State of Hyderabad. He led the Andhra Mahasabha, which turned from a cultural body into a movement of peasants, and joined the Communist Party [@w:Ravi Narayana Reddy; @w:Telangana Rebellion].

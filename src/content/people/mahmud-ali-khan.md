@@ -4,7 +4,7 @@ summary: "Lawyer and Janata Party member of the Lok Sabha who was Governor of Ma
 known: [Member of the Lok Sabha for Hapur, Governor of Madhya Pradesh from 1990 to 1993]
 aliases: [Kunwar Mahmud Ali Khan]
 related: [states/madhya-pradesh, states/uttar-pradesh, people/sunder-lal-patwa, history/babri-demolition, cases/s-r-bommai]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mahmud Ali Khan was born in a village of the Meerut district on 16 June 1920. He joined the [Congress](/parties/inc/) in 1938 and practised law in Meerut from 1950. He was elected to the [Uttar Pradesh](/states/uttar-pradesh/) Assembly in 1957 and was a member of the State's Public Service Commission from 1968. He joined the movement of [Jayaprakash Narayan](/people/jayaprakash-narayan/) in 1974 and won Hapur in the Lok Sabha for the Janata Party in 1977 [@fpj-mahmud-ali-khan-2023].

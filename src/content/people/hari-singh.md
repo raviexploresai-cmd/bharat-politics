@@ -4,7 +4,7 @@ summary: "Last ruling Maharaja of Jammu and Kashmir, who signed its accession to
 known: [Accession of Jammu and Kashmir]
 aliases: [Maharaja Hari Singh]
 related: [states/jammu-and-kashmir, documents/instrument-of-accession, history/partition-and-integration, people/karan-singh]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hari Singh, of the Dogra dynasty, became Maharaja of Jammu and Kashmir in 1923. Protests by his Muslim subjects in 1931 led to an inquiry and to a first elected assembly, with limited powers. When the British left in 1947 he hoped to remain independent and signed a standstill agreement with Pakistan [@w:Hari Singh].

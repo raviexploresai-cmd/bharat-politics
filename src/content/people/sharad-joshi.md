@@ -4,7 +4,7 @@ summary: "Founder of the farmers' organisation Shetkari Sanghatana, who asked fo
 known: [Shetkari Sanghatana, Free markets for farmers, Shetkari Mahila Aghadi]
 aliases: [Sharad Anantrao Joshi]
 related: [states/maharashtra, movements/farmers-movements, policies/farm-support, ideologies/economic-liberalism, people/mahendra-singh-tikait]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sharad Joshi was born at Satara on 3 September 1935. He worked in the Indian Postal Service from 1958 to 1968, and then until 1977 for the Universal Postal Union at Bern in Switzerland [@w:Sharad Anantrao Joshi].

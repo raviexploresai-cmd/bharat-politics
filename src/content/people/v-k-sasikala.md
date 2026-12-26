@@ -4,7 +4,7 @@ summary: "Close companion of J. Jayalalithaa, chosen to succeed her in February 
 known: [AIADMK, Disproportionate assets case]
 aliases: [Sasikala, Chinnamma, Sasikala Natarajan]
 related: [parties/aiadmk, states/tamil-nadu, people/j-jayalalithaa, people/o-panneerselvam, people/edappadi-k-palaniswami]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 V. K. Sasikala was born on 18 August 1954. She became a close friend of [J. Jayalalithaa](/people/j-jayalalithaa/) in the 1980s and moved into her house in Chennai in 1987. She held no public office [@w:V. K. Sasikala].

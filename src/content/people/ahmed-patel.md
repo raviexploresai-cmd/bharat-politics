@@ -4,7 +4,7 @@ summary: "Political secretary to Sonia Gandhi and one of the most powerful men i
 known: [Political secretary to Sonia Gandhi, Rajya Sabha election of 2017]
 aliases: [Ahmedbhai Muhamedbhai Patel]
 related: [parties/inc, states/gujarat, history/upa-years, history/upa-2004, people/sonia-gandhi, people/rajiv-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ahmed Patel was born in Bharuch district of [Gujarat](/states/gujarat/) on 21 August 1949. He won the Lok Sabha seat of Bharuch for the [Congress](/parties/inc/) in 1977, 1980 and 1984. In 1985 he became parliamentary secretary to [Rajiv Gandhi](/people/rajiv-gandhi/) [@w:Ahmed Patel].

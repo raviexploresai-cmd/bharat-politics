@@ -4,7 +4,7 @@ summary: "Governor of Assam when India became independent, who signed an agreeme
 known: [Agreement with the Nagas in 1947]
 aliases: [Akbar Hydari]
 related: [states/assam, states/nagaland, movements/insurgency-and-peace, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Hydari was born on 12 October 1894 and joined the Indian Civil Service. He looked after the Indian workers on the plantations of Ceylon from 1927 to 1929, and sat in the Viceroy's council from 1945. He was the last Governor of [Assam](/states/assam/) whom the British appointed, in 1947, and he stayed in office after independence [@w:Muhammad Saleh Akbar Hydari].

@@ -4,7 +4,7 @@ summary: "A leader of the Naxalbari uprising of 1967 who later gave up the armed
 known: [Naxalbari uprising, Founder of the CPI(ML)]
 aliases: [Krishna Kumar Sanyal]
 related: [movements/naxalism, people/charu-majumdar, parties/cpiml, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kanu Sanyal was one of the main leaders of the revolt of peasants at Naxalbari in north Bengal in 1967, from which the [Naxalite movement](/movements/naxalism/) takes its name. In 1969 he announced the new Communist Party of India (Marxist-Leninist) at a rally in Calcutta on Lenin's birthday [@w:Kanu Sanyal].

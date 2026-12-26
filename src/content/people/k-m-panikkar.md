@@ -4,7 +4,7 @@ summary: "Historian and diplomat, ambassador to China as the Communists took pow
 known: [Ambassador to China, States Reorganisation Commission, Historian of Malabar]
 aliases: [Sardar Panikkar, Kavalam Madhava Panikkar]
 related: [history/states-reorganisation, documents/states-reorganisation-report, policies/non-alignment, history/partition-and-integration]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kavalam Madhava Panikkar was born in Travancore in June 1895 and studied at Oxford. He taught history at Aligarh and Calcutta and edited the Hindustan Times. He then served the princes, and in 1944 became chief minister, or dewan, of Bikaner [@w:K. M. Panikkar].

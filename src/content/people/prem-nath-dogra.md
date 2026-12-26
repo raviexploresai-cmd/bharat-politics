@@ -4,7 +4,7 @@ summary: "Leader in Jammu who campaigned for the full integration of the State w
 known: [Jammu Praja Parishad, Campaign against a separate status for the State]
 aliases: [Pandit Prem Nath Dogra]
 related: [states/jammu-and-kashmir, history/article-370, people/syama-prasad-mookerjee, parties/bjs]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Prem Nath Dogra was born in Jammu district in October 1884. In 1947 he was one of the founders of the Praja Parishad, a party of Jammu close to the Rashtriya Swayamsevak Sangh [@w:Prem Nath Dogra].

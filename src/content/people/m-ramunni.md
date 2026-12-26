@@ -4,7 +4,7 @@ summary: "Fighter pilot from Kerala in the Second World War who became an admini
 known: [Pilot in the Arakan campaign, Administrator of Lakshadweep from 1961 to 1965, Adviser to Governors in the north-east]
 aliases: [Moorkoth Ramunni, Murkot Ramunny]
 related: [states/lakshadweep, states/kerala, states/nagaland, constitution/union-territories]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Moorkoth Ramunni, a son of the writer Moorkoth Kumaran, was born on 15 September 1915. He was the first military pilot from [Kerala](/states/kerala/) and flew a Hurricane fighter against the Japanese in the Arakan campaign. He later led the first team of instructors at the National Defence Academy [@wp-moorkoth-ramunni].

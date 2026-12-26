@@ -4,7 +4,7 @@ summary: "Lawyer and founder of the Bhim Army, a Dalit organisation, who won the
 known: [Bhim Army, Aazad Samaj Party (Kanshi Ram)]
 aliases: [Chandra Shekhar Aazad, Chandrashekhar Azad Ravan]
 related: [parties/aspkr, states/uttar-pradesh, movements/dalit-movement, ideologies/ambedkarite-thought, people/kanshi-ram, people/mayawati]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Chandrashekhar Azad comes from a Dalit family of Chhutmalpur in Saharanpur district of [Uttar Pradesh](/states/uttar-pradesh/), and is a lawyer. He is not the revolutionary of the same name who died in 1931. In the middle of the 2010s he and two others founded the Bhim Army, which runs free schools for Dalits [@w:Chandrashekhar Azad (politician); @w:Bhim Army].

@@ -4,7 +4,7 @@ summary: "Economist and campaigner who helped to draft the law that guarantees w
 known: [Employment guarantee, Right to food]
 aliases: [Jean Dreze]
 related: [policies/mgnrega, policies/food-security, movements/rights-campaigns, policies/midday-meals]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jean Drèze was born in Leuven in Belgium in January 1959. He has lived in India since 1979 and took Indian citizenship in 2002. He has written books on hunger and on public services with the economist Amartya Sen [@w:Jean Drèze].

@@ -4,7 +4,7 @@ summary: "Head of the Special Protection Group who was Governor of Goa from 2012
 known: [Director of the Special Protection Group, Governor of Goa]
 aliases: [Bharat Vir Wanchoo]
 related: [states/goa, centre-state/governors]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Bharat Vir Wanchoo was born on 15 October 1951 and served in the Indian Police Service and the Intelligence Bureau. He worked in the Special Protection Group, which was set up in 1985 to guard the Prime Minister, and was its director from 2004 until he retired in October 2011 [@w:B. V. Wanchoo].

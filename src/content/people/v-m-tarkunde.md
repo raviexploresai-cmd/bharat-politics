@@ -4,7 +4,7 @@ summary: "Judge who left the Bombay High Court and became a leader of the civil 
 known: [People's Union for Civil Liberties, Citizens for Democracy, Radical humanism]
 aliases: [Vithal Mahadeo Tarkunde]
 related: [movements/civil-liberties, movements/anti-emergency-resistance, people/m-n-roy, people/jayaprakash-narayan]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vithal Mahadeo Tarkunde was born at Saswad near Pune in July 1909 and qualified as a barrister in London. In 1942 he gave up his practice to work for the Radical Democratic Party of [M. N. Roy](/people/m-n-roy/), and he was its general secretary from 1944 [@w:V. M. Tarkunde].

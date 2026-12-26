@@ -4,7 +4,7 @@ summary: "India's first Health Minister, from 1947 to 1957, and the first woman 
 known: [First Health Minister, All India Institute of Medical Sciences, Constituent Assembly]
 aliases: [Rajkumari Amrit Kaur]
 related: [policies/public-health, movements/womens-movement, constitution/making, people/jawaharlal-nehru]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Amrit Kaur was born in Lucknow in February 1887. Her father came from the ruling family of Kapurthala and had left it after a quarrel over the succession. She went to school and university in England. For 16 years she was Mahatma Gandhi's secretary, and the British jailed her for her part in the Salt March of 1930 [@w:Amrit Kaur].

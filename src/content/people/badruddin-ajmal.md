@@ -4,7 +4,7 @@ summary: "Perfume merchant and cleric who founded the All India United Democrati
 known: [All India United Democratic Front, Dhubri]
 aliases: [Maulana Badruddin Ajmal]
 related: [states/assam, parties/aiudf, parties/inc, history/assam-accord]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Badruddin Ajmal was born at Hojai in Assam in February 1950, the son of the founder of a perfume business. He studied at the Islamic seminary of Deoband and heads the Assam branch of the Jamiat Ulema-e-Hind. The foundation of his family runs schools, colleges and hospitals [@w:Badruddin Ajmal].

@@ -4,7 +4,7 @@ summary: "Chief Justice for six weeks in 2002, who first used the judges' own pr
 known: [Danial Latifi judgment, In-house inquiries into judges]
 aliases: [G. B. Patnaik]
 related: [cases/shah-bano, history/shah-bano, people/bhupinder-nath-kirpal, states/odisha]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Pattanaik was born in Cuttack in 1937. He became a judge of the Orissa High Court in 1983 and Chief Justice of the Patna High Court in 1995 before he joined the Supreme Court [@w:Gopal Ballav Pattanaik].

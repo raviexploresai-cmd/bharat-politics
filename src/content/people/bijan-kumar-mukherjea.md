@@ -4,7 +4,7 @@ summary: "The fourth Chief Justice, a scholar of Hindu law who refused the post 
 known: [Shirur Mutt judgment, Refused to supersede a senior]
 aliases: [B. K. Mukherjea]
 related: [people/mehr-chand-mahajan, people/sudhi-ranjan-das, constitution/fundamental-rights, constitution/supreme-court]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mukherjea was born in 1891 and took degrees in history and law at Calcutta, with gold medals in law. He became a judge of the Calcutta High Court in 1936 and of the Federal Court in October 1948 [@w:Bijan Kumar Mukherjea].

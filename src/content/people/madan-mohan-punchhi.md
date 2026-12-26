@@ -4,7 +4,7 @@ summary: "Chief Justice in 1998, whose dispute with the government over appointm
 known: [Punchhi Commission, Third Judges case]
 aliases: [M. M. Punchhi]
 related: [cases/judges-cases, centre-state/sarkaria-commission, centre-state/governors, people/j-s-verma]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Punchhi was born in 1933 at Pakpattan, now in Pakistan. He became a judge of the Punjab and Haryana High Court in October 1979 and of the Supreme Court in October 1989 [@w:Madan Mohan Punchhi]. In the [judges case](/judiciary/cases/judges-cases/) of 1993 he dissented and said that the President must consult the Chief Justice, whose view did not depend on other judges [@sco-punchhi].

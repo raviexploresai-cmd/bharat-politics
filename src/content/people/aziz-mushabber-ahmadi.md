@@ -4,7 +4,7 @@ summary: "Chief Justice from 1994 to 1997, whose dissent on Ayodhya and whose ru
 known: [Dissent on Ayodhya land, Bhopal charges ruling of 1996, Tribunals judgment]
 aliases: [A. M. Ahmadi]
 related: [cases/s-r-bommai, cases/indra-sawhney, history/bhopal-disaster, history/ayodhya, history/babri-demolition]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ahmadi was born in Surat in 1932. He became a judge of the city court in Ahmedabad in 1964 and of the Gujarat High Court in 1976, and joined the Supreme Court in December 1988. He was Chief Justice from October 1994 to March 1997 [@w:Aziz Mushabber Ahmadi].

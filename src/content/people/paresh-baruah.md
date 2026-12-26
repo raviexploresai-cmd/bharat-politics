@@ -4,7 +4,7 @@ summary: "Military chief of the United Liberation Front of Asom, who refused the
 known: [United Liberation Front of Asom (Independent)]
 aliases: [Paresh Barua]
 related: [states/assam, movements/insurgency-and-peace, people/arabinda-rajkhowa]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Paresh Baruah was born in 1957 at Jeraigaon in Dibrugarh district. He is one of the founders of the United Liberation Front of Asom and its chief of staff. The group, banned in India since 1990, wants to separate [Assam](/states/assam/) from India [@w:Paresh Baruah; @w:United Liberation Front of Asom].

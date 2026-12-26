@@ -4,7 +4,7 @@ summary: "Socialist who led the tenants' struggle at Kagodu and influenced a gen
 known: [Kagodu struggle of tenants, Socialism in Karnataka]
 aliases: []
 related: [states/karnataka, movements/land-and-tenancy, people/ram-manohar-lohia, people/d-devaraj-urs]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shantaveri Gopala Gowda was born in March 1923 near Thirthahalli in the Kingdom of Mysore and took part in the Quit India Movement as a student. He was a follower of [Ram Manohar Lohia](/people/ram-manohar-lohia/) [@w:Shantaveri Gopala Gowda].

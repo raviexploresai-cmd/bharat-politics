@@ -4,7 +4,7 @@ summary: "Head of India’s foreign intelligence agency who was twice Governor o
 known: [Head of the Research and Analysis Wing, Governor of Jammu and Kashmir 1990-93 and 1998-2003]
 aliases: [Gary Saxena, G. C. Saxena]
 related: [states/jammu-and-kashmir, movements/kashmir-insurgency, people/farooq-abdullah, people/mufti-mohammad-sayeed]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Girish Chandra Saxena was born at Agra on 5 January 1928. He joined the Indian Police Service in 1950 and headed the police in several districts of [Uttar Pradesh](/states/uttar-pradesh/). He retired as director of the Research and Analysis Wing, which gathers intelligence abroad, and then advised [Rajiv Gandhi](/people/rajiv-gandhi/) until January 1988 [@w:Girish Chandra Saxena].

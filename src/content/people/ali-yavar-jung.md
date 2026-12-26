@@ -3,7 +3,7 @@ title: "Ali Yavar Jung"
 summary: "Diplomat from Hyderabad who was ambassador in five capitals, head of two universities and Governor of Maharashtra."
 known: [Ambassador in Cairo and Washington, Aligarh Muslim University, Governor of Maharashtra]
 related: [states/maharashtra, states/telangana, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ali Yavar Jung was born in Hyderabad in February 1906 and studied at Oxford. He was a minister in the government of the Nizam in 1946 and 1947, and twice head of the Osmania University [@w:Ali Yavar Jung].

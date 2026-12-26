@@ -4,7 +4,7 @@ summary: "Former queen of Gwalior who helped to bring down a Congress government
 known: [Founder member of the BJP, Fall of the Madhya Pradesh government in 1967]
 aliases: [Rajmata Scindia, Vijayaraje Scindia]
 related: [parties/bjp, parties/bjs, states/madhya-pradesh, movements/ram-janmabhoomi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Vijaya Raje was born at Sagar in October 1919 and married the last ruling Maharaja of Gwalior. She entered the Lok Sabha for the Congress in 1957. She left the party in 1967, joined the [Jana Sangh](/parties/bjs/) and went into State politics. That July she helped a group of Congress members to break away, and the government of [Dwarka Prasad Mishra](/people/dwarka-prasad-mishra/) fell [@w:Vijaya Raje Scindia; @w:Dwarka Prasad Mishra].

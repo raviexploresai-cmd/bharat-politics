@@ -3,7 +3,7 @@ title: "Jignesh Mevani"
 summary: "Lawyer who led the Dalit march to Una in 2016 and has sat in the Gujarat Assembly for Vadgam since 2017."
 known: [Una march of 2016, Land for Dalits]
 related: [parties/inc, states/gujarat, movements/dalit-movement, movements/land-and-tenancy]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Jignesh Mevani was born in Ahmedabad on 11 December 1980. He was a journalist and then a lawyer who took up cases of Dalits to whom the state had promised land [@w:Jignesh Mevani].

@@ -3,7 +3,7 @@ title: "Kalraj Mishra"
 summary: "BJP leader from Uttar Pradesh and Union minister who, as Governor of Rajasthan, disputed the calling of the Assembly in 2020."
 known: [President of the BJP in Uttar Pradesh, Union minister for small industries, Governor of Rajasthan from 2019 to 2024]
 related: [states/rajasthan, states/himachal-pradesh, states/uttar-pradesh, people/ashok-gehlot, constitution/governor, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kalraj Mishra was born in the Ghazipur district of [Uttar Pradesh](/states/uttar-pradesh/) on 1 July 1941. He led the youth wing of the Janata Party in 1979 and was a minister in Uttar Pradesh from 1997 to 2000. In 2014 he won Deoria for the [BJP](/parties/bjp/) and was Union minister for small industries until 2017 [@w:Kalraj Mishra].

@@ -4,7 +4,7 @@ summary: "Civil servant from Karnataka who was principal secretary to H. D. Deve
 known: [Principal secretary to Prime Minister H. D. Deve Gowda, Governor of Goa 1998]
 aliases: [Tumkur Ramaiah Satishchandran]
 related: [states/goa, states/karnataka, people/h-d-deve-gowda, history/united-front]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Tumkur Ramaiah Satishchandran was born on 14 April 1929 and entered the Indian Administrative Service in 1953. He was Power Secretary of the Union government and Chief Secretary of [Karnataka](/states/karnataka/) from December 1983 [@w:T. R. Satishchandran].

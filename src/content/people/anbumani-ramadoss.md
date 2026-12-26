@@ -3,7 +3,7 @@ title: "Anbumani Ramadoss"
 summary: "Union Health Minister from 2004 to 2009, who began the National Rural Health Mission and tightened the rules on tobacco. He leads the PMK."
 known: [National Rural Health Mission, Rules on tobacco, Pattali Makkal Katchi]
 related: [parties/pmk, states/tamil-nadu, policies/public-health, history/upa-years, people/s-ramadoss]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anbumani Ramadoss was born at Puducherry on 9 October 1968, the son of [S. Ramadoss](/people/s-ramadoss/), and trained as a doctor in Madras. He led the youth wing of his father's party, the [Pattali Makkal Katchi](/parties/pmk/) [@w:Anbumani Ramadoss].

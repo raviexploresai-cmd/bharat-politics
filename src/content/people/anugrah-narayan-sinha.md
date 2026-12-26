@@ -4,7 +4,7 @@ summary: "Gandhian from the Champaran campaign who was Deputy Chief Minister and
 known: [Champaran Satyagraha, First Deputy Chief Minister of Bihar]
 aliases: [Bihar Vibhuti, Anugrah Babu]
 related: [parties/inc, states/bihar, history/nehru-era, people/rajendra-prasad, people/mahatma-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Anugrah Narayan Sinha was born on 18 June 1887 in the Gaya region of what is now [Bihar](/states/bihar/) and became a lawyer. In 1917 he left his practice to join [Mahatma Gandhi's](/people/mahatma-gandhi/) campaign for the indigo farmers of Champaran [@w:Anugrah Narayan Sinha].

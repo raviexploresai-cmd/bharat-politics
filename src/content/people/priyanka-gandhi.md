@@ -4,7 +4,7 @@ summary: "General secretary of the Congress, who entered Parliament from Wayanad
 known: [Campaigns in Uttar Pradesh, MP for Wayanad]
 aliases: [Priyanka Gandhi]
 related: [parties/inc, states/uttar-pradesh, states/kerala, people/rahul-gandhi, people/sonia-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Priyanka Gandhi Vadra was born in Delhi on 12 January 1972, daughter of [Rajiv Gandhi](/people/rajiv-gandhi/) and [Sonia Gandhi](/people/sonia-gandhi/) and sister of [Rahul Gandhi](/people/rahul-gandhi/). For years she ran the family's campaigns in Amethi and Rae Bareli and held no post. In January 2019 she became a general secretary of the [Congress](/parties/inc/), in charge of eastern [Uttar Pradesh](/states/uttar-pradesh/), and from 2020 of the whole state [@w:Priyanka Gandhi].

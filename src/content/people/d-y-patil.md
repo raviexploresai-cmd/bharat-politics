@@ -4,7 +4,7 @@ summary: "Maharashtra politician and founder of many private colleges who was Go
 known: [Founder of the D. Y. Patil group of colleges, Member of the Maharashtra Assembly for Panhala, Governor of Tripura and of Bihar]
 aliases: [Dnyandeo Yashwantrao Patil]
 related: [states/bihar, states/tripura, states/maharashtra, people/jitan-ram-manjhi, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dnyandeo Yashwantrao Patil was born at Ambap in the Kolhapur district on 22 October 1935. He entered the municipal council of Kolhapur for the [Congress](/parties/inc/) in 1957 and was elected to the Assembly of [Maharashtra](/states/maharashtra/) from Panhala in 1967 and 1972. He then founded medical, engineering and other colleges, which carry his name, and received the Padma Shri in 1991 [@w:D. Y. Patil].

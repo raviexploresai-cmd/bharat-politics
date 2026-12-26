@@ -4,7 +4,7 @@ summary: "Freedom fighter from Satara whose choice of Chief Minister in Haryanaâ
 known: [Governor of Uttar Pradesh 1977-80, The Haryana swearing-in of 1982]
 aliases: [G. D. Tapase]
 related: [states/haryana, states/uttar-pradesh, people/bhajan-lal, people/devi-lal, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ganpatrao Devji Tapase was born on 30 October 1909. He took part in the freedom movement and was elected to the Bombay assembly from Satara in 1946 and 1952. He sat in the Rajya Sabha from 1962 to 1968. He was Governor of [Uttar Pradesh](/states/uttar-pradesh/) from October 1977 to February 1980 and then of [Haryana](/states/haryana/) until June 1984 [@w:Ganpatrao Devji Tapase].

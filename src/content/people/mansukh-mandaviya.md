@@ -3,7 +3,7 @@ title: "Mansukh Mandaviya"
 summary: "Health minister from 2021 to 2024 during the second half of the pandemic, and since then minister for labour and for sports."
 known: [Covid-19 vaccination, Labour codes, Sports law of 2025]
 related: [parties/bjp, states/gujarat, policies/labour-codes, policies/public-health, history/covid-19]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Mansukh Mandaviya was born at Hanol in [Gujarat](/states/gujarat/) on 1 June 1972. He was elected to the Gujarat Assembly from Palitana in 2002, as its youngest member. He sat in the Rajya Sabha for the [BJP](/parties/bjp/), and in 2024 won the Lok Sabha seat of Porbandar by 3,83,612 votes [@w:Mansukh Mandaviya; @india-election-data].

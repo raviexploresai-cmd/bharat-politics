@@ -4,7 +4,7 @@ summary: "Congress leader from Kerala who was Governor of six States and resigne
 known: [Convener of the United Democratic Front in Kerala, Governor of Nagaland and of Jharkhand, Governor of Maharashtra from 2010 to 2014]
 aliases: [Kateekal Sankaranarayanan]
 related: [states/maharashtra, states/kerala, states/nagaland, states/jharkhand, centre-state/governors, parties/inc]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Kateekal Sankaranarayanan was born in Palakkad on 15 October 1932. He was a minister in Congress governments of [Kerala](/states/kerala/) under K. Karunakaran and [A. K. Antony](/people/a-k-antony/). From 1985 to 2001 he was convener of the United Democratic Front, the alliance led by the [Congress](/parties/inc/) [@w:K. Sankaranarayanan].

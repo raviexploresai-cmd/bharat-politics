@@ -4,7 +4,7 @@ summary: "Chief Justice in 1993–94, who later led the National Human Rights Co
 known: [National Human Rights Commission, Review of the Constitution, Anti-defection judgment]
 aliases: [Manepalli Narayanarao Venkatachaliah]
 related: [cases/kihoto-hollohan, history/bhopal-disaster, people/kalyan-singh, constitution/supreme-court, constitution/amendments]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Venkatachaliah was born on 25 October 1929 and studied at Mysore and Bangalore. He became a judge of the Karnataka High Court in 1975 and joined the Supreme Court on 5 October 1987 [@w:M. N. Venkatachaliah].

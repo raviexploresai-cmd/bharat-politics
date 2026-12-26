@@ -4,7 +4,7 @@ summary: "The first Dalit and the first Keralite to be Chief Justice, who upheld
 known: [First Dalit Chief Justice, Reservation for backward classes in colleges, National Human Rights Commission]
 aliases: [Konakuppakatil Gopinathan Balakrishnan]
 related: [cases/ashoka-kumar-thakur, policies/reservations, people/b-r-gavai, states/kerala, movements/dalit-movement]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Balakrishnan was born in 1945 at Kaduthuruthy in Travancore and began to practise in 1968. He became a judge of the Kerala High Court in 1985 and of the Supreme Court on 8 June 2000. He was acting Governor of Gujarat for two months in 1999 [@w:K. G. Balakrishnan].

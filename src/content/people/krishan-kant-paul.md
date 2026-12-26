@@ -4,7 +4,7 @@ summary: "Commissioner of Delhi Police who was Governor of Meghalaya and then of
 known: [Commissioner of Delhi Police from 2004 to 2007, Governor of Meghalaya, Governor of Uttarakhand from 2015 to 2018]
 aliases: [K. K. Paul]
 related: [states/uttarakhand, states/meghalaya, people/harish-rawat, constitution/governor]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Krishan Kant Paul was born on 6 February 1948 and joined the Indian Police Service. He was Commissioner of Police in Delhi from February 2004 to July 2007 and then a member of the Union Public Service Commission [@w:Krishan Kant Paul].

@@ -4,7 +4,7 @@ summary: "A follower of B. R. Ambedkar and leader of the Republican Party of Ind
 known: [Republican Party of India, Deputy Chairman of the Rajya Sabha]
 aliases: [Rajabhau Khobragade, Bhaurao Dewaji Khobragade]
 related: [people/b-r-ambedkar, parties/rpi, movements/dalit-movement, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khobragade, known as Rajabhau, was born at Chandrapur, now in [Maharashtra](/states/maharashtra/), on 25 September 1925. On the advice of [B. R. Ambedkar](/people/b-r-ambedkar/) he went to London in 1950 to study law, and paid his own way. In 1956 he became a Buddhist together with Ambedkar [@w:B. D. Khobragade].

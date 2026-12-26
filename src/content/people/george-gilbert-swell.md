@@ -4,7 +4,7 @@ summary: "Teacher and hill leader who helped to create Meghalaya, was Deputy Spe
 known: [Meghalaya, Presidential election of 1992, All Party Hill Leaders Conference]
 aliases: [G. G. Swell]
 related: [states/meghalaya, parties/aphlc, movements/statehood-movements, people/shankar-dayal-sharma]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Swell was born at Laitkynsew in the Khasi Hills, now in [Meghalaya](/states/meghalaya/), on 5 August 1923. He studied English in Calcutta, taught in Ethiopia for some years and then in Shillong. He was one of the leaders of the campaign for a State of the hill people apart from [Assam](/states/assam/), which led to Meghalaya [@w:George Gilbert Swell].

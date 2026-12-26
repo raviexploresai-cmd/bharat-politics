@@ -3,7 +3,7 @@ title: "Sudha Yadav"
 summary: "Chemist from Haryana who entered politics after her husband was killed in the Kargil war and has been Governor of Karnataka since October 2026."
 known: [Member of the Lok Sabha for Mahendragarh, Member of the National Commission for Backward Classes, Governor of Karnataka]
 related: [states/karnataka, states/haryana, history/kargil-war, people/d-k-shivakumar, people/narendra-modi, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Sudha Yadav took a master's degree and a doctorate in chemistry at what is now the Indian Institute of Technology in Roorkee. Her husband, Sukhbir Singh Yadav, an officer of the Border Security Force, was killed in the [Kargil war](/history/kargil-war/) of 1999 [@w:Sudha Yadav].

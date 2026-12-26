@@ -4,7 +4,7 @@ summary: "Botanist and civil servant who settled the refugees of Partition in Pu
 known: [Refugees of Partition in Punjab, Chandigarh, Punjab Agricultural University]
 aliases: [M. S. Randhawa]
 related: [states/chandigarh, states/punjab, history/partition-and-integration]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Randhawa was born at Zira in [Punjab](/states/punjab/) on 2 February 1909 and joined the Indian Civil Service in 1934. He was the head of the administration in Delhi when India became independent. From 1949 he led the work in Punjab of giving homes and land to the people driven out by Partition [@w:Mohinder Singh Randhawa].

@@ -4,7 +4,7 @@ summary: "Leader of the movement to separate Ladakh from Kashmir, twice its memb
 known: [Union Territory for Ladakh, Ladakh Autonomous Hill Development Council]
 aliases: []
 related: [states/ladakh, contemporary/ladakh, states/jammu-and-kashmir, people/kushok-bakula-rinpoche]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Thupstan Chhewang was born at Shey near Leh in September 1947. He led campaigns for the people of [Ladakh](/states/ladakh/) to be recognised as Scheduled Tribes and for the region to become a Union Territory [@w:Thupstan Chhewang].

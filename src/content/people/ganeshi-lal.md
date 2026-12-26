@@ -3,7 +3,7 @@ title: "Ganeshi Lal"
 summary: "Mathematics professor and president of the BJP in Haryana who was Governor of Odisha from 2018 to 2023."
 known: [President of the BJP in Haryana, Governor of Odisha from 2018 to 2023]
 related: [states/odisha, states/haryana, people/naveen-patnaik, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ganeshi Lal was born in Sirsa, now in [Haryana](/states/haryana/), on 1 March 1941. He taught in government colleges of the State from 1964 to 1991 and then went into politics with the [BJP](/parties/bjp/). He was president of the party in Haryana from 2003 to 2006 [@w:Ganeshi Lal].

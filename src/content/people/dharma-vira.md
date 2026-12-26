@@ -3,7 +3,7 @@ title: "Dharma Vira"
 summary: "Cabinet Secretary, and the Governor who dismissed West Bengal's first government without the Congress in 1967."
 known: [Dismissal of the United Front in 1967, National Police Commission, Cabinet Secretary]
 related: [states/west-bengal, people/ajoy-mukherjee, people/prafulla-chandra-ghosh, constitution/governor, history/fourth-general-elections-1967]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dharma Vira was born at Bijnor in [Uttar Pradesh](/states/uttar-pradesh/) on 20 January 1906 and joined the Indian Civil Service. He was ambassador in Prague and Cabinet Secretary from 1964 to 1966 [@w:Dharma Vira].

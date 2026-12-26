@@ -4,7 +4,7 @@ summary: "The first Sikh Chief Justice, who led the bench that struck down the g
 known: [Judicial appointments judgment, Arunachal Pradesh judgment, First Sikh Chief Justice]
 aliases: [J. S. Khehar]
 related: [cases/njac, cases/nabam-rebia, cases/shayara-bano, cases/puttaswamy, people/t-s-thakur]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Khehar was born in Nairobi in 1952 and studied in Chandigarh. He became a judge of the Punjab and Haryana High Court in February 1999, led the High Courts of Uttarakhand and Karnataka, and joined the Supreme Court on 13 September 2011 [@w:Jagdish Singh Khehar].

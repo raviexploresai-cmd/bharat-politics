@@ -4,7 +4,7 @@ summary: "The only Dalit woman in the Constituent Assembly, and the first woman 
 known: [Constituent Assembly, First Scheduled Caste woman graduate]
 aliases: []
 related: [constitution/making, movements/dalit-movement, movements/womens-movement, people/b-r-ambedkar]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Dakshayani Velayudhan was born in July 1912 on the island of Mulavukad near Cochin, into the Pulaya community. She was the first woman from the Scheduled Castes in India to take a degree, and became a teacher [@w:Dakshayani Velayudhan].

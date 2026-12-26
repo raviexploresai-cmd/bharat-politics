@@ -4,7 +4,7 @@ summary: "Doctor and union leader who led the great strike of Bombay's textile w
 known: [Bombay textile strike of 1982]
 aliases: [Dutta Samant, Dattatray Samant]
 related: [states/maharashtra, movements/labour-movement, elections/1984]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Datta Samant was born on the Konkan coast in November 1932 and practised as a doctor in Ghatkopar, a suburb of Bombay. Many of his patients were factory workers, and he began to fight for them. He was elected to the Assembly for the Congress in 1972, but was arrested in 1975 during the Emergency [@w:Dutta Samant].

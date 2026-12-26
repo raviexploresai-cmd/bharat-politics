@@ -4,7 +4,7 @@ summary: "Governor of the Reserve Bank of India when high-value notes were withd
 known: [Reserve Bank of India, Demonetisation]
 aliases: [Urjit Ravindra Patel]
 related: [history/demonetisation, policies/banking, cases/demonetisation-verdict]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Urjit Patel was born in Nairobi in October 1963 and studied in London, Oxford and Yale. He worked at the International Monetary Fund and was a deputy governor of the Reserve Bank from January 2013 [@w:Urjit Patel].

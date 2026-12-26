@@ -4,7 +4,7 @@ summary: "Union leader of the iron-ore miners of Chhattisgarh, who was shot dead
 known: [Chhattisgarh Mukti Morcha, Shaheed Hospital]
 aliases: [Dhiresh Guha Niyogi]
 related: [states/chhattisgarh, movements/labour-movement, people/binayak-sen]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Shankar Guha Niyogi was born in Assam in February 1943 and came to Bhilai to work in the coke ovens of its steel plant. He joined the struggles of the steelworkers, and was jailed several times during the Emergency [@w:Shankar Guha Niyogi].

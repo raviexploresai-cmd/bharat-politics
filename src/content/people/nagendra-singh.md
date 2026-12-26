@@ -3,7 +3,7 @@ title: "Nagendra Singh"
 summary: "A civil servant from the ruling family of Dungarpur who was Chief Election Commissioner for four months and later President of the World Court."
 known: [International Court of Justice, Constituent Assembly, Chief Election Commissioner]
 related: [constitution/making, constitution/election-commission-of-india, states/rajasthan, people/r-s-pathak]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Nagendra Singh was born on 18 March 1914 in the princely state of Dungarpur, now in [Rajasthan](/states/rajasthan/). His elder brother was its last ruler. He studied at Cambridge, joined the Indian Civil Service and was a member of the [Constituent Assembly](/constitution/making/) [@w:Nagendra Singh].

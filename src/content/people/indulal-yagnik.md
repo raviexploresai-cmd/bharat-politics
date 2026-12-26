@@ -4,7 +4,7 @@ summary: "Leader of the Mahagujarat movement, which won a separate State for Guj
 known: [Mahagujarat movement, Lok Sabha member for Ahmedabad]
 aliases: [Indu Chacha]
 related: [states/gujarat, movements/statehood-movements, history/states-reorganisation, people/morarji-desai]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Indulal Yagnik was born at Nadiad in February 1892. He helped to start the journal *Young India* in 1915, was secretary of the Congress in Gujarat, and was jailed by the British. He later worked with the peasants' union, the Kisan Sabha, and also made films [@w:Indulal Yagnik].

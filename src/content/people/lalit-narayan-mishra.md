@@ -4,7 +4,7 @@ summary: "Railway Minister killed by a bomb at Samastipur in January 1975."
 known: [Samastipur bomb of 1975, Railway Minister]
 aliases: [L. N. Mishra]
 related: [states/bihar, people/jagannath-mishra, movements/railway-strike-1974, people/indira-gandhi]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Lalit Narayan Mishra was born in Bihar in February 1923 and entered the Lok Sabha as a Congress member in the 1950s. Indira Gandhi made him Minister of Foreign Trade, where he brought in [Manmohan Singh](/people/manmohan-singh/) as an adviser. He became Railway Minister in February 1973 [@w:Lalit Narayan Mishra].

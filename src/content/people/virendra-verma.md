@@ -3,7 +3,7 @@ title: "Virendra Verma"
 summary: "Farmers’ leader from Shamli and long a minister in Uttar Pradesh, who was Governor of Punjab and of Himachal Pradesh."
 known: [Sugar cane growers' cooperatives, Governor of Punjab 1990, Governor of Himachal Pradesh 1990-93]
 related: [states/punjab, states/himachal-pradesh, states/uttar-pradesh, history/babri-demolition]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Virendra Verma was born at Shamli in the United Provinces on 18 September 1916. He headed the Congress in the Muzaffarnagar district from 1950 to 1959, entered the assembly of [Uttar Pradesh](/states/uttar-pradesh/) in 1952 and was a minister there several times. He was active in the cooperatives of sugar cane growers for decades [@w:Virendra Verma].

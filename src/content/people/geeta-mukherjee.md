@@ -4,7 +4,7 @@ summary: "Communist member of the Lok Sabha from West Bengal who led the committ
 known: [Women's reservation, National Federation of Indian Women]
 aliases: [Gita Mukherjee, Geetadi]
 related: [constitution/womens-reservation, movements/womens-movement, parties/cpi, states/west-bengal]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Geeta Mukherjee was born in Calcutta in January 1924 and joined the council of the Communist Party in Bengal in 1946. She was elected to the Assembly of West Bengal from Panskura Purba in 1967 and held the seat until 1977 [@w:Geeta Mukherjee].

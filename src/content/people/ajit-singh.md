@@ -4,7 +4,7 @@ summary: "Son of Charan Singh and founder of the Rashtriya Lok Dal, who was a mi
 known: [Rashtriya Lok Dal, Civil Aviation Minister]
 aliases: [Chaudhary Ajit Singh]
 related: [parties/rld, states/uttar-pradesh, movements/farmers-movements, people/charan-singh, people/jayant-chaudhary]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 Ajit Singh was born on 12 February 1939, the son of [Charan Singh](/people/charan-singh/). He worked in the computer industry in the United States for about 15 years. He entered the Rajya Sabha in 1986, when his father was ill, and took over a part of his party [@w:Ajit Singh (politician, born 1939)].

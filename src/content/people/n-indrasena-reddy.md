@@ -4,7 +4,7 @@ summary: "BJP leader from Hyderabad who has been Governor of Tripura since Octob
 known: [Three times a member of the Andhra Pradesh Assembly, President of the BJP in Andhra Pradesh, Governor of Tripura]
 aliases: [Nallu Indrasena Reddy]
 related: [states/tripura, states/telangana, people/manik-saha, parties/bjp]
-verified: "2026-12-25"
+verified: "2026-12-26"
 ---
 
 N. Indrasena Reddy represented Malakpet in Hyderabad in the Assembly of undivided [Andhra Pradesh](/states/andhra-pradesh/). He was elected for the [BJP](/parties/bjp/) in 1983, when he was 30, and again in 1985 and 1999. In 2003 he became president of the party in the State [@w:N. Indrasena Reddy].
