@@ -10,7 +10,7 @@ What to write, collect or check next, most useful first. Each item says what is 
 
 ## 2. People
 
-* **Biographies.** 763 are written, among them all 417 Chief Ministers and everybody who is here for another reason than an office: leaders of parties and movements, makers of the Constitution, scientists and officials. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: 51 Chief Justices; 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
+* **Biographies.** 814 are written, among them all 417 Chief Ministers, every Chief Justice of India and everybody who is here for another reason than an office: leaders of parties and movements, makers of the Constitution, scientists and officials. Every other person has offices, dates, party and sources, and the line "A written biography has not been added yet." Still to write, in this order: 25 Chief Election Commissioners; 14 Attorneys General; 11 Deputy Speakers and 11 Deputy Chairmen of the Rajya Sabha; then other Union ministers and Governors.
 * **Portraits.** 806 of 1,337 people have a freely licensed photograph.
 * Comptrollers and Auditors General, Union ministers outside the four main ministries, and State ministers.
 * Rajpramukhs and Chief Commissioners of the units that ended by 1956.
