@@ -40,7 +40,7 @@ test('every Chief Minister, Prime Minister, President and Chief Justice has a bi
     assert.ok((t.match(/End of term:/g) ?? []).length >= terms.filter((x) => x.end).length, `${id}: a term without an ending`);
   }
   // the other offices whose holders all have one
-  for (const x of json('src/data/tenures.json')) if (['prime-minister', 'president', 'chief-justice'].includes(x.office)) assert.doesNotMatch(page(x.person), /A written biography has not been added yet/, x.person);
+  for (const x of json('src/data/tenures.json')) if (['prime-minister', 'president', 'chief-justice', 'cec', 'attorney-general'].includes(x.office)) assert.doesNotMatch(page(x.person), /A written biography has not been added yet/, x.person);
   // events belong to the term they happened in and to the State of that time; the change of office itself is not listed again
   assert.match(during(page('c-rajagopalachari')), /Andhra State formed/); assert.doesNotMatch(during(page('k-kamaraj')), /Andhra State formed/);
   assert.match(page('rabri-devi'), /during this term/); assert.doesNotMatch(during(page('rabri-devi')), /Lalu Prasad steps down/);

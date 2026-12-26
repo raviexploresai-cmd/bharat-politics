@@ -192,6 +192,15 @@
 "note": "Datelined Guwahati, 3 September. The newspaper’s archive page shows a wrong year."
 },
 {
+"id": "at-shakdher-2026",
+"kind": "analysis",
+"title": "Right men in right places",
+"publisher": "The Arunachal Times",
+"date": "2026-03-04",
+"url": "https://arunachaltimes.in/index.php/2026/03/04/right-men-in-right-places-2/",
+"accessed": "2026-12-26"
+},
+{
 "id": "bab-balakrishnan-2017",
 "kind": "news",
 "title": "PIL in Supreme Court on disproportionate assets of former CJI KG Balakrishnan withdrawn",
@@ -210,6 +219,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bab-rafale-2019",
+"kind": "news",
+"title": "Rafale: Attorney General KK Venugopal says 'stolen files' reports wholly incorrect",
+"publisher": "Bar and Bench",
+"date": "2019-03",
+"url": "https://www.barandbench.com/news/rafale-attorney-general-kk-venugopal-stolen-files-wholly-incorrect",
+"accessed": "2026-12-26"
+},
+{
 "id": "bab-sir-2026",
 "kind": "news",
 "title": "SIR: 10 highlights from Supreme Court verdict",
@@ -217,6 +235,15 @@
 "publisher": "Bar and Bench",
 "date": "2026-05-27",
 "url": "https://www.barandbench.com/amp/story/news/sir-10-highlights-from-supreme-court-verdict",
+"accessed": "2026-12-26"
+},
+{
+"id": "bab-vahanvati-2013",
+"kind": "news",
+"title": "2G trial: Attorney General deposes as prosecution witness",
+"publisher": "Bar and Bench",
+"date": "2013-02-27",
+"url": "https://www.barandbench.com/news/2g-trial-attorney-general-deposes-prosecution-witness-cbi-court-ex-telecom-minister-raja",
 "accessed": "2026-12-26"
 },
 {
@@ -307,6 +334,36 @@
 "note": "Abstract only"
 },
 {
+"id": "bs-aadhaar-roll-2015",
+"kind": "news",
+"title": "SC order on Aadhar puts brakes on EC's project",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2015-08-14",
+"url": "https://www.business-standard.com/amp/article/pti-stories/sc-order-on-aadhar-puts-brakes-on-ec-s-project-115081401014_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-aap-cec-2018",
+"kind": "news",
+"title": "CEC repaying debt to PM: AAP on MLAs disqualification issue",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2018-01-19",
+"url": "https://business-standard.com/article/pti-stories/cec-repaying-debt-to-pm-aap-on-mlas-disqualification-issue-118011900909_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-aap20-2018",
+"kind": "news",
+"title": "20 AAP MLAs: chronology",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2018-03-23",
+"url": "https://www.business-standard.com/amp/article/pti-stories/20-aap-mlas-chronology-118032300884_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-ahmadi-ngo-2010",
 "kind": "news",
 "title": "Bhopal gas tragedy case: NGO hits out at ex-CJI",
@@ -372,6 +429,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bs-chawla-2009",
+"kind": "news",
+"title": "President rejects CEC's proposal",
+"publisher": "Business Standard",
+"date": "2009-03-02",
+"url": "https://www.business-standard.com/article/economy-policy/president-rejects-cec-39-s-proposal-109030200105_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-coal-2014",
 "kind": "news",
 "title": "SC cancels 214 coal blocks",
@@ -389,6 +455,16 @@
 "publisher": "Business Standard",
 "date": "2015-04-27",
 "url": "https://www.business-standard.com/article/news-ians/cji-writes-to-modi-over-njac-115042700251_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-evm-2017",
+"kind": "news",
+"title": "Issue of EVM tampering stands closed, says CEC",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2017-06-03",
+"url": "https://www.business-standard.com/article/pti-stories/issue-of-evm-tampering-stands-closed-says-cec-117060300696_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -504,6 +580,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-quattrocchi-2009",
+"kind": "news",
+"title": "Quattrocchi out of CBI, Interpol lists",
+"publisher": "Business Standard",
+"date": "2009-04-28",
+"url": "https://www.business-standard.com/article/economy-policy/quattrocchi-out-of-cbi-interpol-lists-109042800161_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-sabharwal-2017",
 "kind": "news",
 "title": "SC quashes contempt action against 4 scribes by Delhi HC",
@@ -511,6 +596,16 @@
 "publisher": "Business Standard",
 "date": "2017-01-02",
 "url": "https://www.business-standard.com/article/pti-stories/sc-quashes-contempt-action-against-4-scribes-by-delhi-hc-117010200772_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-sampath-2014",
+"kind": "news",
+"title": "Modi denied rally permission on security grounds: CEC",
+"author": "IANS",
+"publisher": "Business Standard",
+"date": "2014-05-08",
+"url": "https://www.business-standard.com/article/news-ians/modi-denied-rally-permission-on-security-grounds-cec-114050801043_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -551,6 +646,25 @@
 "date": "2019-09-29",
 "url": "https://business-standard.com/amp/article/pti-stories/ec-cuts-sikkim-cm-s-disqualification-period-by-5-years-paves-way-to-contest-assembly-polls-119092900555_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-trivedi-2015",
+"kind": "news",
+"title": "Eminent bureaucrat RK Trivedi no more",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2015-11-19",
+"url": "https://www.business-standard.com/article/pti-stories/eminent-bureaucrat-rk-trivedi-no-more-115111900725_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-vahanvati-2013",
+"kind": "news",
+"title": "Vahanvati denies seeing CBI report, let alone changing it",
+"publisher": "Business Standard",
+"date": "2013-05-02",
+"url": "https://business-standard.com/amp/article/current-affairs/vahanvati-denies-seeing-cbi-report-let-alone-changing-it-113050100729_1.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "bt-bonds-2024",
@@ -704,6 +818,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dc-quraishi-2025",
+"kind": "news",
+"title": "Quraishi hits back at Dubey",
+"publisher": "Deccan Chronicle",
+"date": "2025-04-22",
+"url": "https://www.deccanchronicle.com/nation/quraishi-hits-back-at-dubey-1874284",
+"accessed": "2026-12-26"
+},
+{
 "id": "dc-tn-funds",
 "kind": "news",
 "title": "Tamil Nadu: Centre denies withholding Samagra Shiksha funds in full",
@@ -720,6 +843,15 @@
 "date": "2024-02-14",
 "url": "https://www.deccanherald.com/india/uttar-pradesh/behmai-massacre-verdict-after-43-years-one-from-phoolan-devis-gang-gets-life-2894698",
 "accessed": "2026-12-25"
+},
+{
+"id": "dh-cow-calf-2024",
+"kind": "news",
+"title": "Why the cow and calf symbol granted to Indira-led Congress stirred controversy",
+"publisher": "Deccan Herald",
+"date": "2024",
+"url": "https://deccanherald.com/elections/india/lok-sabha-elections-2024-trivia-why-the-cow-and-calf-symbol-granted-to-indira-led-congress-stirred-controversy-2956716",
+"accessed": "2026-12-26"
 },
 {
 "id": "dh-gavai-shoe-2025",
@@ -845,6 +977,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dh-rajiv-2025",
+"kind": "news",
+"title": "Rajiv Kumar's term ends: outgoing CEC flags urban apathy, bats for remote voting",
+"publisher": "Deccan Herald",
+"date": "2025-02-17",
+"url": "https://www.deccanherald.com/india/rajiv-kumars-term-ends-outgoing-cec-flags-urban-apathy-bats-for-remote-voting-mechanisms-in-farewell-speech-3409395",
+"accessed": "2026-12-26"
+},
+{
 "id": "dh-rampur-2024",
 "kind": "news",
 "title": "Two PAC constables sentenced to life imprisonment for gang-rape of Uttarakhand activist",
@@ -852,6 +993,15 @@
 "date": "2024-03-18",
 "url": "https://www.deccanherald.com/india/uttar-pradesh/two-pac-constables-sentenced-to-life-imprisonment-for-gang-rape-of-uttarakand-activist-2941618",
 "accessed": "2026-12-24"
+},
+{
+"id": "dh-senvarma-2019",
+"kind": "news",
+"title": "When the CEC read the tea leaves correctly",
+"publisher": "Deccan Herald",
+"date": "2019",
+"url": "https://www.deccanherald.com/india/when-the-cec-read-the-tea-leaves-correctly-723998.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "dh-siang-2026",
@@ -889,6 +1039,15 @@
 "date": "2024-04-14",
 "url": "https://www.deccanherald.com/elections/andhra-pradesh/government-volunteer-system-becomes-eye-of-political-storm-in-run-up-to-polls-in-andhra-pradesh-2977453",
 "accessed": "2026-12-25"
+},
+{
+"id": "dh-vote-without-fear-2024",
+"kind": "news",
+"title": "When the ECI launched the 'vote without fear' campaign",
+"publisher": "Deccan Herald",
+"date": "2024-04-18",
+"url": "https://www.deccanherald.com/elections/india/lok-sabha-elections-2024-trivia-when-the-eci-launched-the-vote-without-fear-campaign-2984141",
+"accessed": "2026-12-26"
 },
 {
 "id": "dh-yasin-2026",
@@ -1018,6 +1177,15 @@
 "date": "1985-07-24",
 "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850724mousettlementpunjab.pdf",
 "accessed": "2026-12-24"
+},
+{
+"id": "domainb-rknagar-2017",
+"kind": "news",
+"title": "Poll panel cancels R K Nagar bypoll; cites bribery, corruption",
+"publisher": "Domain-b",
+"date": "2017-04-10",
+"url": "https://www.domain-b.com/economy/Govt/20170410_corruption.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "drishti-punchhi",
@@ -5462,6 +5630,49 @@
 "note": "Read in the constituency-level transcription india-lok-sabha-results (MIT licence). Totals on this site are added up from its rows."
 },
 {
+"id": "eci-leap-1967",
+"kind": "official",
+"title": "Leap of Faith: Journey of Indian Elections, page 71",
+"publisher": "Election Commission of India",
+"date": "2022",
+"url": "https://www.eci.gov.in/EBooks/Leap-of-Faith/files/basic-html/page71.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "eci-leap-1971",
+"kind": "official",
+"title": "Leap of Faith: Journey of Indian Elections, page 82",
+"publisher": "Election Commission of India",
+"date": "2022",
+"url": "https://www.eci.gov.in/EBooks/Leap-of-Faith/files/basic-html/page82.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "eci-leap-1977",
+"kind": "official",
+"title": "Leap of Faith, volume 2, page 88",
+"publisher": "Election Commission of India",
+"url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page88.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "eci-leap-1980",
+"kind": "official",
+"title": "Leap of Faith, volume 2, page 99",
+"publisher": "Election Commission of India",
+"url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page99.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "eci-reforms-2004",
+"kind": "document",
+"title": "Proposed electoral reforms",
+"publisher": "Election Commission of India",
+"date": "2004-07",
+"url": "https://www.scobserver.in/wp-content/uploads/2026/11/ECIs-proposed-electoral-reforms-2004.pdf",
+"accessed": "2026-12-26"
+},
+{
 "id": "eci-results",
 "kind": "data",
 "title": "Indian election results after TCPD",
@@ -5516,6 +5727,15 @@
 "date": "2026-06-08",
 "url": "https://thefederal.com/category/states/south/tamil-nadu/dmk-exits-india-bloc-new-anti-bjp-alliance-congress-245925",
 "accessed": "2026-12-24"
+},
+{
+"id": "federal-rajiv-2025",
+"kind": "news",
+"title": "Chief Election Commissioner Rajiv Kumar: retirement and controversies",
+"publisher": "The Federal",
+"date": "2025-02-15",
+"url": "https://thefederal.com/category/news/chief-election-commissioner-rajiv-kumar-retirement-controversies-171853",
+"accessed": "2026-12-26"
 },
 {
 "id": "federal-thackerays-2025",
@@ -5647,6 +5867,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "gujarat-reference-2002",
+"kind": "official",
+"title": "Leap of Faith: Journey of Indian Elections, page 117",
+"publisher": "Election Commission of India",
+"date": "2022",
+"url": "https://www.eci.gov.in/EBooks/Leap-of-Faith/files/basic-html/page117.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "gulf-bhojshala",
 "kind": "news",
 "title": "Top court refuses to restore Friday namaz at Bhojshala, orders nearby prayer space",
@@ -5654,6 +5883,15 @@
 "date": "2026-07-14",
 "url": "https://gulfnews.com/world/asia/india/highly-sensitive-top-court-refuses-to-restore-friday-namaz-at-bhojshala-orders-nearby-prayer-space-1.500607428",
 "accessed": "2026-12-24"
+},
+{
+"id": "gulf-jaya-2006",
+"kind": "news",
+"title": "Poll panel recommends disqualification of Jaya",
+"publisher": "Gulf News",
+"date": "2006-03-07",
+"url": "https://gulfnews.com/world/asia/india/poll-panel-recommends-disqualification-of-jaya-1.227830",
+"accessed": "2026-12-26"
 },
 {
 "id": "gulfnews-gowda-1997",
@@ -5742,6 +5980,15 @@
 "url": "https://www.hrw.org/report/2007/10/17/protecting-killers/policy-impunity-punjab-india",
 "accessed": "2026-12-24",
 "note": "Covers disappearances and secret cremations in Amritsar district and the murder of Jaswant Singh Khalra."
+},
+{
+"id": "ie-symbols-2024",
+"kind": "news",
+"title": "The Congress symbols of 1971",
+"publisher": "The Indian Express",
+"date": "2024-04-15",
+"url": "https://www.pressreader.com/india/the-indian-express/20240415/282097756746095",
+"accessed": "2026-12-26"
 },
 {
 "id": "ik-aadhaar-2018",
@@ -6462,6 +6709,14 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "lawchronicle-ln-sinha",
+"kind": "analysis",
+"title": "LN Sinha: Attorney General who once represented a private party",
+"publisher": "Law Chronicle",
+"url": "https://bihar.lawchronicle.com/article/ln-sinha-attorney-general-who-once-represented-a-private-party",
+"accessed": "2026-12-26"
+},
+{
 "id": "lci-195-ramaswami",
 "kind": "report",
 "title": "195th Report on the Judges (Inquiry) Bill, 2005: the Ramaswami matter",
@@ -6496,6 +6751,15 @@
 "publisher": "LiveLaw",
 "date": "2025",
 "url": "https://www.livelaw.in/articles/51-chief-justices-india-jurimetric-constitutional-legacy-296501",
+"accessed": "2026-12-26"
+},
+{
+"id": "livelaw-aap20-2018",
+"kind": "news",
+"title": "Office of profit row: here is what the Delhi HC said while setting aside disqualification of 20 AAP MLAs",
+"publisher": "LiveLaw",
+"date": "2018-03-23",
+"url": "https://www.livelaw.in/amp/office-profit-row-delhi-hc-said-setting-aside-disqualification-20-aap-mlas",
 "accessed": "2026-12-26"
 },
 {
@@ -6544,6 +6808,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "livelaw-bhushan-2020",
+"kind": "news",
+"title": "Attorney General requests SC to not punish Prashant Bhushan in contempt case",
+"publisher": "LiveLaw",
+"date": "2020-08-20",
+"url": "https://www.livelaw.in/top-stories/attorney-general-requests-sc-to-not-punish-prashant-bhushan-in-contempt-case-161701",
+"accessed": "2026-12-26"
+},
+{
 "id": "livelaw-cg58",
 "kind": "news",
 "title": "Supreme Court stays HC order striking down Chhattisgarh law providing 58% reservation in jobs and admissions",
@@ -6551,6 +6824,14 @@
 "date": "2023-05-01",
 "url": "https://www.livelaw.in/amp/top-stories/supreme-court-chattisgarh-government-stay-high-court-hc-order-striking-down-fifty-eight-per-cent-reservation-policy-227698",
 "accessed": "2026-12-24"
+},
+{
+"id": "livelaw-daphtary-sinha",
+"kind": "analysis",
+"title": "1st of April: two stalwarts at the Bar",
+"publisher": "LiveLaw",
+"url": "https://www.livelaw.in/articles/april-1-legal-legends-ck-daphtary-lal-narayan-sinha-528485",
+"accessed": "2026-12-26"
 },
 {
 "id": "livelaw-delkar-2025",
@@ -6648,12 +6929,30 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "livelaw-rafale-2019",
+"kind": "news",
+"title": "\"Didn't Say That Rafale Documents Were Stolen; Meant Petitioners Used Photocopies Of Secret Documents\", AG Clarifies",
+"publisher": "LiveLaw",
+"date": "2019-03-08",
+"url": "https://www.livelaw.in/top-stories/didnt-say-that-rafale-documents-were-stolen-meant-petitioners-used-photocopies-of-secret-documents-ag-clarifies-143428",
+"accessed": "2026-12-26"
+},
+{
 "id": "livelaw-sabarimala-2026",
 "kind": "news",
 "title": "Sabarimala reference: Supreme Court 9-judge bench reserves verdict after 16 days' hearing",
 "publisher": "LiveLaw",
 "date": "2026-05-14",
 "url": "https://www.livelaw.in/top-stories/supreme-court-sabarimala-reference-verdict-reserved-534228",
+"accessed": "2026-12-26"
+},
+{
+"id": "livelaw-setalvad-2020",
+"kind": "analysis",
+"title": "Remembering Mr. Law: a tribute to M. C. Setalvad",
+"publisher": "LiveLaw",
+"date": "2020-11-12",
+"url": "https://www.livelaw.in/amp/columns/remembering-mr-law-a-tribute-to-mc-setalvad-165798",
 "accessed": "2026-12-26"
 },
 {
@@ -6826,6 +7125,24 @@
 "date": "2025-08-30",
 "url": "https://www.onmanorama.com/news/kerala/2025/08/30/ck-janu-quits-nda.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "manupatra-maneka-1978",
+"kind": "judgment",
+"title": "Maneka Gandhi v. Union of India (text with the list of lawyers)",
+"publisher": "Manupatra Academy",
+"date": "1978-01-25",
+"url": "https://www.manupatracademy.com/assets/pdf/subjectwise-case-guide/MANU-SC-0133-1978.pdf",
+"accessed": "2026-12-26"
+},
+{
+"id": "millennium-rawat-2018",
+"kind": "news",
+"title": "More cash seized in polls after notes ban: ex-CEC Rawat",
+"publisher": "Millennium Post",
+"date": "2018-12-03",
+"url": "https://www.millenniumpost.in/big-stories/more-cash-seized-in-polls-after-notes-ban-ex-cec-rawat-330210",
+"accessed": "2026-12-26"
 },
 {
 "id": "millennium-sathasivam-2014",
@@ -7279,6 +7596,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "outlook-arora-2019",
+"kind": "news",
+"title": "Lavasa dissent letter: CEC Arora denies rift, says members need not be clones of each other",
+"publisher": "Outlook",
+"date": "2019-05-18",
+"url": "https://www.outlookindia.com/national/india-news-cec-sunil-arora-says-members-not-clones-calls-reports-on-lavasa-dissent-unsavoury-news-330539",
+"accessed": "2026-12-26"
+},
+{
 "id": "outlook-baghel-2026",
 "kind": "news",
 "title": "SC Dismisses ED, Chhattisgarh Government Pleas Against Chaitanya Baghel's Bail",
@@ -7334,6 +7660,14 @@
 "date": "2026-10-12",
 "url": "https://outlookindia.com/national/inside-the-election-commission-from-a-single-cec-to-a-three-member-body",
 "accessed": "2026-12-25"
+},
+{
+"id": "outlook-eci-history",
+"kind": "analysis",
+"title": "Inside the Election Commission: from a single CEC to a three-member body",
+"publisher": "Outlook",
+"url": "https://www.outlookindia.com/national/inside-the-election-commission-from-a-single-cec-to-a-three-member-body",
+"accessed": "2026-12-26"
 },
 {
 "id": "outlook-inamdar-2005",
@@ -7416,6 +7750,15 @@
 "date": "2026-10-28",
 "url": "https://www.outlookindia.com/elections/punjab-heads-to-the-polls-the-key-political-developments-shaping-the-2027-contest",
 "accessed": "2026-12-24"
+},
+{
+"id": "outlook-rawat-2018",
+"kind": "news",
+"title": "Demonetisation had absolutely no impact on black money: outgoing CEC O P Rawat",
+"publisher": "Outlook",
+"date": "2018-12-02",
+"url": "https://www.outlookindia.com/national/demonetisation-had-absolutely-no-impact-on-black-money-outgoing-cec-o-p-rawat-news-321082",
+"accessed": "2026-12-26"
 },
 {
 "id": "outlook-speaker-july",
@@ -7671,6 +8014,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "quint-rawat-2018",
+"kind": "news",
+"title": "Electoral bonds a danger to democracy: ex-CEC OP Rawat",
+"publisher": "The Quint",
+"date": "2018-12-13",
+"url": "https://www.thequint.com/news/india/electoral-bonds-threat-to-democracy-former-cec-op-rawat",
+"accessed": "2026-12-26"
+},
+{
 "id": "rajras-phases",
 "kind": "analysis",
 "title": "Political Evolution and Phases of Rajasthan",
@@ -7678,6 +8030,24 @@
 "url": "https://rajras.in/ras/pre/rajasthan/polity/political-evolution-and-phases/",
 "accessed": "2026-12-25",
 "note": "Study notes on the politics of the State."
+},
+{
+"id": "sadiq-ali-1971",
+"kind": "judgment",
+"title": "Sadiq Ali v. Election Commission of India",
+"publisher": "Supreme Court of India",
+"date": "1971-11-11",
+"url": "https://www.legalauthority.in/judgement/sadiq-ali-and-anr-etc-vs-election-commission-of-india-and-others-etc-34425",
+"accessed": "2026-12-26"
+},
+{
+"id": "sc-special-courts-1978",
+"kind": "judgment",
+"title": "In re the Special Courts Bill, 1978",
+"publisher": "Supreme Court of India",
+"date": "1978-12-01",
+"url": "https://www.scobserver.in/wp-content/uploads/2025/07/In-re-The-Special-Courts-Bill-1978.pdf",
+"accessed": "2026-12-26"
 },
 {
 "id": "scc-hp-2024",
@@ -7696,6 +8066,15 @@
 "date": "2018-12-12",
 "url": "https://www.scconline.com/blog/post/2018/12/12/puducherry-assembly-concurrence-of-cm-not-required-for-center-to-nominate-member-to-legislative-assembly-of-uts/",
 "accessed": "2026-12-24"
+},
+{
+"id": "scc-vijayabhaskar-2021",
+"kind": "law-report",
+"title": "Madras High Court's remarks harsh, metaphor inappropriate, but can't be expunged",
+"publisher": "SCC Online",
+"date": "2021-05-06",
+"url": "https://www.scconline.com/blog/post/2021/05/06/madras-high-courts-remarks-harsh-metaphor-inappropriate-but-cant-be-expunged-supreme-court-junks-ecs-plea-seeking-restrain-on-media-reporting-court-proceedings/",
+"accessed": "2026-12-26"
 },
 {
 "id": "sci-obc-mp-2026",
@@ -8195,6 +8574,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "scroll-quraishi-2025",
+"kind": "news",
+"title": "'Judge by talent, not religion': ex-CEC SY Quraishi after BJP MP calls him 'Muslim commissioner'",
+"publisher": "Scroll",
+"date": "2025-04-21",
+"url": "https://scroll.in/latest/1081561/judge-by-talent-not-religion-ex-cec-sy-quraishi-after-bjp-mp-calls-him-muslim-commissioner",
+"accessed": "2026-12-26"
+},
+{
 "id": "scroll-rajbhar-2023",
 "kind": "news",
 "title": "Om Prakash Rajbhar rejoins NDA, ends alliance with Samajwadi Party",
@@ -8314,6 +8702,15 @@
 "date": "2026-02-15",
 "url": "https://www.siasat.com/1954-speaker-removal-debate-nehru-said-congress-mps-not-bound-by-whip-3349661/",
 "accessed": "2026-12-25"
+},
+{
+"id": "siasat-venkataramani-2023",
+"kind": "news",
+"title": "Electoral bonds scheme: citizens don't have right to know source of funds, says AG",
+"publisher": "Siasat Daily",
+"date": "2023-10-30",
+"url": "https://www.siasat.com/electoral-bonds-scheme-citizens-dont-have-right-to-know-source-of-funds-says-ag-2777377/",
+"accessed": "2026-12-26"
 },
 {
 "id": "sikkimexpress-subba-2022",
@@ -8744,6 +9141,15 @@
 "publisher": "The Tribune",
 "date": "2002-11-01",
 "url": "https://www.tribuneindia.com/2002/20021101/main1.htm",
+"accessed": "2026-12-26"
+},
+{
+"id": "tribune-rohatgi-2022",
+"kind": "news",
+"title": "Mukul Rohatgi declines offer of appointment as Attorney General",
+"publisher": "The Tribune",
+"date": "2022-09-25",
+"url": "https://www.tribuneindia.com/news/nation/mukul-rohatgi-declines-offer-of-appointment-as-attorney-general-435255",
 "accessed": "2026-12-26"
 },
 {
@@ -13853,6 +14259,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Ashok_Gehlot&oldid=1352431619",
 "accessed": "2026-12-24",
 "note": "Revision 1352431619 of 2026-05-04."
+},
+{
+"id": "w:Ashok Lavasa",
+"kind": "encyclopedia",
+"title": "Ashok Lavasa",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ashok_Lavasa&oldid=1347690681",
+"accessed": "2026-12-24",
+"note": "Revision 1347690681 of 2026-04-08."
 },
 {
 "id": "w:Ashok Singhal",
@@ -22135,6 +22550,15 @@
 "note": "Revision 1352009760 of 2026-05-01."
 },
 {
+"id": "w:Jaya Bachchan",
+"kind": "encyclopedia",
+"title": "Jaya Bachchan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Jaya_Bachchan&oldid=1347393468",
+"accessed": "2026-12-24",
+"note": "Revision 1347393468 of 2026-04-06."
+},
+{
 "id": "w:Jayachamarajendra Wadiyar",
 "kind": "encyclopedia",
 "title": "Jayachamarajendra Wadiyar",
@@ -22502,6 +22926,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=K._G._Kannabiran&oldid=1337762865",
 "accessed": "2026-12-24",
 "note": "Revision 1337762865 of 2026-02-11."
+},
+{
+"id": "w:K. J. Rao",
+"kind": "encyclopedia",
+"title": "K. J. Rao",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=K._J._Rao&oldid=1343517592",
+"accessed": "2026-12-24",
+"note": "Revision 1343517592 of 2026-03-14."
 },
 {
 "id": "w:K. K. Shailaja",
@@ -27580,6 +28013,15 @@
 "note": "Revision 1349892872 of 2026-04-19."
 },
 {
+"id": "w:National Electoral Roll Purification and Authentication Programme",
+"kind": "encyclopedia",
+"title": "National Electoral Roll Purification and Authentication Programme",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=National_Electoral_Roll_Purification_and_Authentication_Programme&oldid=1331728126",
+"accessed": "2026-12-24",
+"note": "Revision 1331728126 of 2026-01-07."
+},
+{
 "id": "w:National Food Security Act, 2013",
 "kind": "encyclopedia",
 "title": "National Food Security Act, 2013",
@@ -27749,6 +28191,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=National_Students%27_Union_of_India&oldid=1353296491",
 "accessed": "2026-12-24",
 "note": "Revision 1353296491 of 2026-05-09."
+},
+{
+"id": "w:National Voters' Day",
+"kind": "encyclopedia",
+"title": "National Voters' Day",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=National_Voters%27_Day&oldid=1260676029",
+"accessed": "2026-12-24",
+"note": "Revision 1260676029 of 2024-12-02."
 },
 {
 "id": "w:National e-Governance Plan",
@@ -29702,6 +30153,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Prasanta_Chandra_Mahalanobis&oldid=1353302081",
 "accessed": "2026-12-24",
 "note": "Revision 1353302081 of 2026-05-09."
+},
+{
+"id": "w:Prashant Bhushan",
+"kind": "encyclopedia",
+"title": "Prashant Bhushan",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prashant_Bhushan&oldid=1353363054",
+"accessed": "2026-12-24",
+"note": "Revision 1353363054 of 2026-05-09."
 },
 {
 "id": "w:Prashant Kishor",
@@ -35284,6 +35744,15 @@
 "note": "Revision 1350453584 of 2026-04-22."
 },
 {
+"id": "w:Umlesh Yadav",
+"kind": "encyclopedia",
+"title": "Umlesh Yadav",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Umlesh_Yadav&oldid=1352088219",
+"accessed": "2026-12-24",
+"note": "Revision 1352088219 of 2026-05-01."
+},
+{
 "id": "w:Unification of Karnataka",
 "kind": "encyclopedia",
 "title": "Unification of Karnataka",
@@ -36926,6 +37395,24 @@
 "date": "2026-03-25",
 "url": "https://m.thewire.in/article/history/arrested-25-times-rammanohar-lohia-always-stood-by-his-beliefs",
 "accessed": "2026-12-25"
+},
+{
+"id": "wire-rajiv-2025",
+"kind": "news",
+"title": "EC emerging as 'convenient scapegoat': Rajiv Kumar on last day",
+"publisher": "The Wire",
+"date": "2025-02-18",
+"url": "https://thewire.in/government/ec-emerging-as-convenient-scapegoat-rajiv-kumar-last-day",
+"accessed": "2026-12-26"
+},
+{
+"id": "wire-rohatgi-2017",
+"kind": "news",
+"title": "Former AG Mukul Rohatgi says he never intended to contest India's right to privacy",
+"publisher": "The Wire",
+"date": "2017-09-13",
+"url": "https://thewire.in/government/former-ag-mukul-rohatgi-india-right-to-privacy",
+"accessed": "2026-12-26"
 },
 {
 "id": "wire-sad-bjp-2026",
