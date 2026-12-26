@@ -12964,7 +12964,12 @@
 },
 {
 "id": "r-s-pathak",
-"name": "R. S. Pathak"
+"name": "R. S. Pathak",
+"born": "1924-11-25",
+"died": "2007-11-17",
+"edu": "Allahabad University",
+"desc": "18th Chief Justice of India",
+"article": "Raghunandan Swarup Pathak"
 },
 {
 "id": "r-s-sarkaria",
@@ -14246,7 +14251,12 @@
 },
 {
 "id": "s-m-sikri",
-"name": "S. M. Sikri"
+"name": "S. M. Sikri",
+"born": "1908-04-26",
+"birthPlace": "Lahore",
+"died": "1992-09-24",
+"desc": "13th Chief Justice of India",
+"article": "S. M. Sikri"
 },
 {
 "id": "s-mallikarjunaiah",

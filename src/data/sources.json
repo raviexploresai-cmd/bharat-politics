@@ -261,6 +261,15 @@
 "note": "Abstract only"
 },
 {
+"id": "bs-ahmadi-ngo-2010",
+"kind": "news",
+"title": "Bhopal gas tragedy case: NGO hits out at ex-CJI",
+"publisher": "Business Standard",
+"date": "2010-06-10",
+"url": "https://www.business-standard.com/article/economy-policy/bhopal-gas-tragedy-case-ngo-hits-out-at-ex-cji-110061000133_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-apna-dal-2021",
 "kind": "news",
 "title": "BJP ally Apna Dal demands caste-based census, ministry for OBC welfare",
@@ -269,6 +278,15 @@
 "date": "2021-08-08",
 "url": "https://business-standard.com/article/current-affairs/bjp-ally-apna-dal-demands-caste-based-census-ministry-for-obc-welfare-121080800671_1.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "bs-bhopal-2011",
+"kind": "news",
+"title": "SC refuses to reopen 1996 order on Bhopal tragedy",
+"publisher": "Business Standard",
+"date": "2011-05-12",
+"url": "https://www.business-standard.com/article/economy-policy/sc-refuses-to-reopen-1996-order-on-bhopal-tragedy-111051200141_1.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "bs-bonds-2025",
@@ -380,6 +398,15 @@
 "date": "2017-03-18",
 "url": "https://www.business-standard.com/amp/article/companies/posco-closes-last-chapter-in-odisha-project-117031700810_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-punchhi-1997",
+"kind": "news",
+"title": "Bar opposes panel to probe Punchhi's conduct",
+"publisher": "Business Standard",
+"date": "1997-11-11",
+"url": "https://www.business-standard.com/article/specials/bar-opposes-panel-to-probe-punchhis-conduct-197111101025_1.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "bs-siddaramaiah-2026",
@@ -513,6 +540,15 @@
 "url": "https://lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf",
 "accessed": "2026-12-24",
 "note": "Dates of commencement were read from the footnotes in an open transcription of the official text (AIBOTS/ConstitutionOfIndia on Hugging Face), because the site itself could not be opened from the build machine."
+},
+{
+"id": "csm-bhopal-1991",
+"kind": "news",
+"title": "India affirms Bhopal settlement, reopens Carbide's criminal case",
+"publisher": "The Christian Science Monitor",
+"date": "1991-10-07",
+"url": "https://www.csmonitor.com/layout/set/amphtml/1991/1007/07042.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "datameet-maps",
@@ -739,6 +775,34 @@
 "date": "2026-10-14",
 "url": "https://www.deccanherald.com/india/delhi-hc-asks-for-report-on-non-appearance-of-yasin-malik-in-terror-case-4182157",
 "accessed": "2026-12-25"
+},
+{
+"id": "digiscr-shirur-1954",
+"kind": "judgment",
+"title": "Commissioner, Hindu Religious Endowments, Madras v. Sri Lakshmindra Thirtha Swamiar of Sri Shirur Mutt, judgment of 16 March 1954",
+"author": "Supreme Court of India",
+"publisher": "Digital Supreme Court Reports",
+"date": "1954-03-16",
+"url": "https://digiscr.sci.gov.in/view_judgment?id=OTIw",
+"accessed": "2026-12-26"
+},
+{
+"id": "dna-ahmadi-2010",
+"kind": "news",
+"title": "Supreme Court accepts Ahmadi's resignation from Bhopal Hospital Trust",
+"publisher": "DNA",
+"date": "2010-07-19",
+"url": "https://dnaindia.com/india/report-supreme-court-accepts-ahmadis-resignation-from-bhopal-hospital-trust-1411700",
+"accessed": "2026-12-26"
+},
+{
+"id": "dna-moily-2010",
+"kind": "news",
+"title": "Judiciary diluted charges in Bhopal gas case, converted it to section meant for accident: Veerappa Moily",
+"publisher": "DNA",
+"date": "2010-06-13",
+"url": "https://www.dnaindia.com/india/report-judiciary-diluted-charges-in-bhopal-gas-case-converted-it-to-section-meant-for-accident-veerappa-moily-1395578",
+"accessed": "2026-12-26"
 },
 {
 "id": "doc-ambedkar-speech",
@@ -6249,6 +6313,14 @@
 "note": "Library record checked. The argument is summarised here from later literature."
 },
 {
+"id": "kutchehry-keshav-singh",
+"kind": "analysis",
+"title": "Special Reference No. 1 of 1964: the Keshav Singh case",
+"publisher": "Court Kutchehry",
+"url": "https://courtkutchehry.com/blog/special-reference-no-1-of-1964-keshav-singh-case",
+"accessed": "2026-12-26"
+},
+{
 "id": "lawchakra-gogoi-2026",
 "kind": "news",
 "title": "Akhil Gogoi: Supreme Court dismisses NIA plea, 3 Gauhati HC paragraphs not precedent",
@@ -6256,6 +6328,16 @@
 "date": "2026-12",
 "url": "https://lawchakra.in/supreme-court/akhil-gogoi-nia-plea/",
 "accessed": "2026-12-25"
+},
+{
+"id": "lci-195-ramaswami",
+"kind": "report",
+"title": "195th Report on the Judges (Inquiry) Bill, 2005: the Ramaswami matter",
+"author": "Law Commission of India",
+"publisher": "Advocate Khoj",
+"date": "2006",
+"url": "https://www.advocatekhoj.com/library/lawreports/judgesbill2005/19.php",
+"accessed": "2026-12-26"
 },
 {
 "id": "leaflet-waqf",
@@ -6274,6 +6356,15 @@
 "date": "2026-04-17",
 "url": "https://www.livelaw.in/top-stories/centre-brings-2023-womens-reservation-law-into-force-from-april-16-while-parliament-debates-new-amendments-530608",
 "accessed": "2026-12-24"
+},
+{
+"id": "livelaw-51-cjis",
+"kind": "analysis",
+"title": "The 51 Chief Justices of India (1950–2025): a jurimetric and constitutional legacy",
+"publisher": "LiveLaw",
+"date": "2025",
+"url": "https://www.livelaw.in/articles/51-chief-justices-india-jurimetric-constitutional-legacy-296501",
+"accessed": "2026-12-26"
 },
 {
 "id": "livelaw-abhishek-2026",
@@ -6301,6 +6392,15 @@
 "date": "2023-05-24",
 "url": "https://www.livelaw.in/news-updates/up-court-acquits-sp-leader-azam-khan-2019-hate-speech-case-disqualification-mla-229394",
 "accessed": "2026-12-25"
+},
+{
+"id": "livelaw-bench-1975",
+"kind": "analysis",
+"title": "“This Bench Is Dissolved”",
+"publisher": "LiveLaw",
+"date": "2025",
+"url": "https://www.livelaw.in/amp/articles/review-of-kesavananda-bharati-judgment-and-basic-structure-doctrine-analysis-309659",
+"accessed": "2026-12-26"
 },
 {
 "id": "livelaw-cg58",
@@ -6463,6 +6563,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "livelaw-venkataramiah",
+"kind": "news",
+"title": "Story of Bombay HC refusing contempt action against an ex-CJI, E. S. Venkataramiah",
+"publisher": "LiveLaw",
+"date": "2020",
+"url": "https://www.livelaw.in/top-stories/story-of-bombay-hc-refusing-contempt-action-against-an-ex-cji-e-s-venkatramaih-161734",
+"accessed": "2026-12-26"
+},
+{
 "id": "livelaw-yadav-2026",
 "kind": "news",
 "title": "SIR: lack of formal appeals doesn’t mean there were no wrongful deletions, Yogendra Yadav to Supreme Court",
@@ -6570,6 +6679,16 @@
 "url": "https://www.independent.org/tir/2024-fall/toward-a-free-economy/",
 "accessed": "2026-12-25",
 "note": "Review of a book published by Princeton University Press in 2023"
+},
+{
+"id": "ndl-reference-1964",
+"kind": "judgment",
+"title": "Special Reference No. 1 of 1964 (privileges of the Uttar Pradesh Assembly), opinion of 30 September 1964, headnote",
+"author": "Supreme Court of India",
+"publisher": "National Digital Library of India",
+"date": "1964-09-30",
+"url": "https://www.ndl.gov.in/lw_document/supreme_court_india/supreme_court/3619",
+"accessed": "2026-12-26"
 },
 {
 "id": "newsfirst-bankipur-2026",
@@ -6833,6 +6952,15 @@
 "date": "2026-09-07",
 "url": "https://newsonair.gov.in/hm-amit-shah-says-zonal-councils-become-instrumental-for-development-and-public-welfare/",
 "accessed": "2026-12-24"
+},
+{
+"id": "oneindia-ahmadi-2010",
+"kind": "news",
+"title": "Former Chief Justice Ahmadi rejects criticism of Bhopal verdict",
+"publisher": "Oneindia",
+"date": "2010-06-08",
+"url": "https://www.oneindia.com/2010/06/08/formerchief-justice-ahmadi-rejects-criticism-of-bhopal.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "oneindia-dmdk-2006",
@@ -7322,6 +7450,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "quint-cji-controversies",
+"kind": "news",
+"title": "Past controversies over the Chief Justice of India and the High Courts",
+"publisher": "The Quint",
+"date": "2018",
+"url": "https://www.thequint.com/news/india/past-controversies-supreme-court-high-court-cji",
+"accessed": "2026-12-26"
+},
+{
 "id": "rajras-phases",
 "kind": "analysis",
 "title": "Political Evolution and Phases of Rajasthan",
@@ -7368,6 +7505,46 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "sco-a-n-ray",
+"kind": "analysis",
+"title": "A. N. Ray",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/a-n-ray/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-ahmadi",
+"kind": "analysis",
+"title": "A. M. Ahmadi",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/a-m-ahmadi/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-b-p-sinha",
+"kind": "analysis",
+"title": "B. P. Sinha",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/justice-bhuvaneshwar-prasad-sinha/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-beg",
+"kind": "analysis",
+"title": "M. H. Beg",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/m-h-beg/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-bhagwati",
+"kind": "analysis",
+"title": "P. N. Bhagwati",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/p-n-bhagwati/",
+"accessed": "2026-12-26"
+},
+{
 "id": "sco-chandigarh-2024",
 "kind": "analysis",
 "title": "Supreme Court declares AAP's Kuldeep Kumar as the Mayor of Chandigarh",
@@ -7375,6 +7552,190 @@
 "date": "2024-02-20",
 "url": "https://www.scobserver.in/journal/supreme-court-declares-aaps-kuldeep-kumar-as-the-mayor-of-chandigarh-sets-aside-old-election-results-of-tampered-ballot-papers/amp/",
 "accessed": "2026-12-24"
+},
+{
+"id": "sco-essential-practices",
+"kind": "analysis",
+"title": "Essential religious practices",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/court-in-review/essential-religious-practices",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-first-eight",
+"kind": "analysis",
+"title": "The first eight judges of the Supreme Court",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/75-years-of-sc/the-first-eight-judges-of-the-supreme-court/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-gajendragadkar",
+"kind": "analysis",
+"title": "P. B. Gajendragadkar",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/justice-pralhad-balacharya-gajendragadkar/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-j-c-shah",
+"kind": "analysis",
+"title": "J. C. Shah",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/j-c-shah/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-j-s-verma",
+"kind": "analysis",
+"title": "J. S. Verma",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/j-s-verma/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-k-n-singh",
+"kind": "analysis",
+"title": "K. N. Singh",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/k-n-singh/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-kania-nehru",
+"kind": "analysis",
+"title": "Kania and Nehru",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/journal/kania-and-nehru/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-l-m-sharma",
+"kind": "analysis",
+"title": "L. M. Sharma",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/l-m-sharma/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-m-h-kania",
+"kind": "analysis",
+"title": "M. H. Kania",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/m-h-kania/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-mukharji",
+"kind": "analysis",
+"title": "Sabyasachi Mukharji",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/sabyasachi-mukharji/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-mukherjea",
+"kind": "analysis",
+"title": "Bijan Kumar Mukherjea",
+"publisher": "Supreme Court Observer",
+"url": "https://scobserver.in/?p=10398",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-pathak",
+"kind": "analysis",
+"title": "R. S. Pathak",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/r-s-pathak/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-punchhi",
+"kind": "analysis",
+"title": "M. M. Punchhi",
+"publisher": "Supreme Court Observer",
+"url": "https://scobserver.in/?p=1574",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-ranganath-misra",
+"kind": "analysis",
+"title": "Ranganath Mishra",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/ranganath-mishra/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-s-r-das",
+"kind": "analysis",
+"title": "S. R. Das",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/s-r-das/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-sarkar",
+"kind": "analysis",
+"title": "A. K. Sarkar",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/justice-amal-kumar-sarkar/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-sastri",
+"kind": "analysis",
+"title": "M. Patanjali Sastri",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/mandakulathur-patanjali-sastri/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-sikri",
+"kind": "analysis",
+"title": "S. M. Sikri",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/s-m-sikri/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-superseded",
+"kind": "analysis",
+"title": "How many times has the senior-most judge of the Supreme Court been superseded?",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/journal/how-many-times-has-the-senior-most-judge-of-the-supreme-court-been-superseded/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-venkatachaliah",
+"kind": "analysis",
+"title": "M. N. Venkatachaliah",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/m-n-venkatachaliah/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-venkataramiah",
+"kind": "analysis",
+"title": "E. S. Venkataramaiah",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/e-s-venkataramaiah/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-wanchoo",
+"kind": "analysis",
+"title": "K. N. Wanchoo",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/kailas-nath-wanchoo/",
+"accessed": "2026-12-26"
+},
+{
+"id": "sco-y-v-chandrachud",
+"kind": "analysis",
+"title": "Y. V. Chandrachud",
+"publisher": "Supreme Court Observer",
+"url": "https://www.scobserver.in/judges/y-v-chandrachud/",
+"accessed": "2026-12-26"
 },
 {
 "id": "scobserver-6a",
@@ -8561,6 +8922,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1967_Indian_general_election&oldid=1350428463",
 "accessed": "2026-12-24",
 "note": "Revision 1350428463 of 2026-04-21."
+},
+{
+"id": "w:1967 Indian presidential election",
+"kind": "encyclopedia",
+"title": "1967 Indian presidential election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1967_Indian_presidential_election&oldid=1336719451",
+"accessed": "2026-12-24",
+"note": "Revision 1336719451 of 2026-02-05."
 },
 {
 "id": "w:1967 Kerala Legislative Assembly election",
@@ -15538,6 +15908,15 @@
 "note": "Revision 1353358735 of 2026-05-09."
 },
 {
+"id": "w:Chief Justice of India",
+"kind": "encyclopedia",
+"title": "Chief Justice of India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Chief_Justice_of_India&oldid=1353822675",
+"accessed": "2026-12-24",
+"note": "Revision 1353822675 of 2026-05-12."
+},
+{
 "id": "w:Chief Minister of Andhra Pradesh",
 "kind": "encyclopedia",
 "title": "Chief Minister of Andhra Pradesh",
@@ -15986,6 +16365,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Collegium_system&oldid=1351732028",
 "accessed": "2026-12-24",
 "note": "Revision 1351732028 of 2026-04-29."
+},
+{
+"id": "w:Committee on Judicial Accountability and Judicial Reforms",
+"kind": "encyclopedia",
+"title": "Committee on Judicial Accountability and Judicial Reforms",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Committee_on_Judicial_Accountability_and_Judicial_Reforms&oldid=1350082399",
+"accessed": "2026-12-24",
+"note": "Revision 1350082399 of 2026-04-20."
 },
 {
 "id": "w:Committee on Public Undertakings",
@@ -23404,6 +23792,15 @@
 "note": "Revision 1353331877 of 2026-05-09."
 },
 {
+"id": "w:Law Commission of India",
+"kind": "encyclopedia",
+"title": "Law Commission of India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Law_Commission_of_India&oldid=1351236664",
+"accessed": "2026-12-24",
+"note": "Revision 1351236664 of 2026-04-26."
+},
+{
 "id": "w:Laxmi Mall Singhvi",
 "kind": "encyclopedia",
 "title": "Laxmi Mall Singhvi",
@@ -25753,6 +26150,15 @@
 "note": "Revision 1352312221 of 2026-05-03."
 },
 {
+"id": "w:Mohan Kumaramangalam",
+"kind": "encyclopedia",
+"title": "Mohan Kumaramangalam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mohan_Kumaramangalam&oldid=1349873052",
+"accessed": "2026-12-24",
+"note": "Revision 1349873052 of 2026-04-19."
+},
+{
 "id": "w:Mohan Lal Sukhadia",
 "kind": "encyclopedia",
 "title": "Mohan Lal Sukhadia",
@@ -26642,6 +27048,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=National_Advisory_Council_%28India%29&oldid=1303918134",
 "accessed": "2026-12-24",
 "note": "Revision 1303918134 of 2025-08-02."
+},
+{
+"id": "w:National Commission to review the working of the Constitution",
+"kind": "encyclopedia",
+"title": "National Commission to review the working of the Constitution",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=National_Commission_to_review_the_working_of_the_Constitution&oldid=1343939551",
+"accessed": "2026-12-24",
+"note": "Revision 1343939551 of 2026-03-17."
 },
 {
 "id": "w:National Dairy Development Board",
@@ -29542,6 +29957,15 @@
 "note": "Revision 1350123491 of 2026-04-20."
 },
 {
+"id": "w:Raghunandan Swarup Pathak",
+"kind": "encyclopedia",
+"title": "Raghunandan Swarup Pathak",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Raghunandan_Swarup_Pathak&oldid=1352963920",
+"accessed": "2026-12-24",
+"note": "Revision 1352963920 of 2026-05-07."
+},
+{
 "id": "w:Raghunath Keshav Khadilkar",
 "kind": "encyclopedia",
 "title": "Raghunath Keshav Khadilkar",
@@ -30791,6 +31215,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=S._M._Shrinagesh&oldid=1353503193",
 "accessed": "2026-12-24",
 "note": "Revision 1353503193 of 2026-05-10."
+},
+{
+"id": "w:S. M. Sikri",
+"kind": "encyclopedia",
+"title": "S. M. Sikri",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=S._M._Sikri&oldid=1349504432",
+"accessed": "2026-12-24",
+"note": "Revision 1349504432 of 2026-04-17."
 },
 {
 "id": "w:S. Mallikarjunaiah",
