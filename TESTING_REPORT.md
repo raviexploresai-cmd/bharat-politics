@@ -2,7 +2,7 @@
 
 What was tested, how, and what came out. A test that was not run is listed as not run.
 
-**Last full run: 26 December 2026** (Indian time), on Linux with Node.js 22.24 and Google Chrome. Speed and the links to other sites were last measured on 25 December, before the newest 322 biographies.
+**Last full run: 26 December 2026** (Indian time), on Linux with Node.js 22.24 and Google Chrome. Speed and the links to other sites were last measured on 25 December, before the newest 427 biographies.
 
 ## Results
 
