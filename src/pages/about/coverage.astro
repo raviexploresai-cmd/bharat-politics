@@ -31,7 +31,7 @@ const withArt = await c('parties');
     <li><strong>Assembly elections:</strong> {assembly.length}, of which {sum('seats') + assembly.filter((a) => unit(a.u).kind === 'former').filter((a) => read(`public/data/ae/${a.u}-${aeKey(a)}.json`)?.acs?.length).length} have results for every seat.</li>
     <li><strong>Heads of government:</strong> every Prime Minister and every Chief Minister since 1947, with dates, party and how each term ended.</li>
     <li><strong>National history:</strong> {hist} articles. <strong>Policies:</strong> {pol}. <strong>Movements:</strong> {mov}. <strong>Judgments:</strong> {cases}. <strong>Constitutional amendments:</strong> all {amend}. <strong>Developments since 2024:</strong> {contemp}. <strong>Documents:</strong> {docs}.</li>
-    <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {bios} have a written biography, and the rest are records only.</li>
+    <li><strong>People:</strong> {num(people.length)} have a page with offices and dates. {num(bios)} have a written biography, and the other {num(people.length - bios)}, all of them Governors or administrators, are records only.</li>
     <li><strong>Parties:</strong> {main} have a page with their record, colour and line of descent. {withArt} have a written profile, and the others a short note with its sources.</li>
   </ul>
 

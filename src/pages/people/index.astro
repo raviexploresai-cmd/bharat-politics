@@ -6,7 +6,7 @@ import ListFilter from '@/components/ui/ListFilter.astro';
 import { getCollection } from 'astro:content';
 import { people, person, termsOf, unit, party, OFFICE, tenures } from '@/lib/data';
 import { headline } from '@/lib/people';
-import { yearOf } from '@/lib/format';
+import { num, yearOf } from '@/lib/format';
 const docs = await getCollection('people');
 const has = new Set(docs.map((d) => d.id));
 const office: [string, string][] = [['figure', 'Other public figures'], ...[...new Set(tenures.map((t) => t.office))].sort((a, b) => Object.keys(OFFICE).indexOf(a) - Object.keys(OFFICE).indexOf(b)).map((o) => [o, OFFICE[o]] as [string, string])];
@@ -15,8 +15,8 @@ const letters = [...new Set(list.map((p) => p.name[0].toUpperCase()))].sort();
 const life = (p: (typeof people)[number]) => (p.born || p.died ? `${p.born ? yearOf(p.born) : ''}–${p.died ? yearOf(p.died) : ''}` : '');
 const feature = docs.filter((d) => person(d.id).img).sort((a, b) => a.data.order - b.data.order || a.id.localeCompare(b.id)).slice(0, 12);
 ---
-<Base title="Political personalities" description={`${list.length} people who have held high office in India since 1947, from Prime Ministers and Governors to judges and Election Commissioners.`} kind="People" aliases={['leaders', 'politicians', 'biographies']} weight={3}>
-  <PageHead title="Political personalities" lead={`${list.length} people who held high office or shaped public life after 1947. ${docs.length} have a written biography; the others have a page made from the record of the offices they held.`} crumbs={[{ title: 'People and parties' }, { title: 'Personalities' }]} />
+<Base title="Political personalities" description={`${num(list.length)} people who have held high office in India since 1947, from Prime Ministers and Governors to judges and Election Commissioners.`} kind="People" aliases={['leaders', 'politicians', 'biographies']} weight={3}>
+  <PageHead title="Political personalities" lead={`${num(list.length)} people who held high office or shaped public life after 1947. ${num(docs.length)} have a written biography; the others have a page made from the record of the offices they held.`} crumbs={[{ title: 'People and parties' }, { title: 'Personalities' }]} />
   <div class="wrap">
     <nav class="jump" aria-label="Lists by office"><a href="/prime-ministers/">Prime Ministers</a><a href="/presidents/">Presidents and Vice-Presidents</a><a href="/chief-ministers/">Chief Ministers</a><a href="/parliament/officers/">Speakers, ministers and leaders of the opposition</a><a href="/judiciary/">Chief Justices</a><a href="/constitution/election-commission/">Election Commissioners</a></nav>
     <ul class="feat">{feature.map((d) => <li><a href={`/people/${d.id}/`}><Portrait id={d.id} size="s" /><b>{person(d.id).name}</b></a></li>)}</ul>

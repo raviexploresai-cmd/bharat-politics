@@ -64,6 +64,25 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "aj-lakshadweep-2021",
+"kind": "news",
+"title": "Residents of India’s Lakshadweep islands resent government’s new moves",
+"author": "Muhammed Afsal, AP",
+"publisher": "Al Jazeera",
+"date": "2021-05-28",
+"url": "https://www.aljazeera.com/amp/news/2021/5/28/residents-of-indias-lakshadweep-resent-bjp-administrators-moves",
+"accessed": "2026-12-26"
+},
+{
+"id": "aj-shanmuganathan-2017",
+"kind": "news",
+"title": "India: Governor resigns after “ladies club” allegations",
+"publisher": "Al Jazeera",
+"date": "2017-01-27",
+"url": "https://www.aljazeera.com/news/2017/1/27/india-governor-resigns-after-ladies-club-allegations",
+"accessed": "2026-12-26"
+},
+{
 "id": "aj-trade-2026",
 "kind": "news",
 "title": "India to buy $500bn of US goods under trade deal: how did they get here?",
@@ -295,6 +314,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bnb-muda-2026",
+"kind": "news",
+"title": "MUDA case: Relief for CM Siddaramaiah as Bengaluru court accepts Lokayukta closure report",
+"author": "Arna Chatterjee",
+"publisher": "Bar and Bench",
+"date": "2026-01-28",
+"url": "https://www.barandbench.com/news/litigation/muda-case-relief-for-cm-siddaramaiah-as-bengaluru-court-accepts-lokayukta-closure-report",
+"accessed": "2026-12-26"
+},
+{
 "id": "bnb-tmc-dec",
 "kind": "news",
 "title": "Supreme Court directs that plea for rebel TMC MPs’ disqualification not be deleted from December 14 hearing list",
@@ -373,6 +402,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-alva-2014",
+"kind": "news",
+"title": "Governor Naik to take charge of Rajasthan as Alva completes tenure",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2014-08-05",
+"url": "https://business-standard.com/article/pti-stories/guv-naik-to-take-charge-of-rajasthan-as-alva-completes-tenure-114080501090_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-apna-dal-2021",
 "kind": "news",
 "title": "BJP ally Apna Dal demands caste-based census, ministry for OBC welfare",
@@ -393,12 +432,32 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-bedi-2020",
+"kind": "news",
+"title": "High Court sets aside single judge’s order against Kiran Bedi",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2020-03-11",
+"url": "https://business-standard.com/amp/article/pti-stories/hc-sets-aside-single-judge-s-order-against-kiran-bedi-120031101540_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-bhopal-2011",
 "kind": "news",
 "title": "SC refuses to reopen 1996 order on Bhopal tragedy",
 "publisher": "Business Standard",
 "date": "2011-05-12",
 "url": "https://www.business-standard.com/article/economy-policy/sc-refuses-to-reopen-1996-order-on-bhopal-tragedy-111051200141_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-bihar-vc-2013",
+"kind": "news",
+"title": "Supreme Court quashes appointment of Vice-Chancellors in Bihar universities",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2013-08-19",
+"url": "https://www.business-standard.com/article/pti-stories/sc-quashes-appointment-of-vcs-in-bihar-universities-113081901075_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -409,6 +468,16 @@
 "date": "2025-04-04",
 "url": "https://www.business-standard.com/india-news/sc-rejects-plea-to-review-ruling-on-electoral-bonds-fund-confiscation-125040400601_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-bose-2024",
+"kind": "news",
+"title": "Supreme Court to examine governor’s immunity in molestation case: what is Article 361?",
+"author": "Vasudha Mukherjee",
+"publisher": "Business Standard",
+"date": "2024-07-19",
+"url": "https://business-standard.com/india-news/sc-to-examine-governor-immunity-over-molestation-row-what-is-article-361-124071900715_1.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "bs-cec-removal",
@@ -458,6 +527,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-delhi-hc-2016",
+"kind": "news",
+"title": "High Court rules LG has primacy over Delhi administration, AAP government to move Supreme Court",
+"author": "IANS",
+"publisher": "Business Standard",
+"date": "2016-08-04",
+"url": "https://www.business-standard.com/article/news-ians/hc-rules-lg-has-primacy-over-delhi-administration-aap-government-to-move-sc-roundup-116080401584_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-evm-2017",
 "kind": "news",
 "title": "Issue of EVM tampering stands closed, says CEC",
@@ -475,6 +554,16 @@
 "date": "2013-01-22",
 "url": "https://business-standard.com/amp/article/current-affairs/bjp-dumps-nitin-gadkari-gives-rajnath-singh-his-job-113012200591_1.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "bs-goa-2017",
+"kind": "news",
+"title": "Goa: Supreme Court refuses to stay Parrikar’s swearing-in, orders floor test on March 16",
+"author": "ANI",
+"publisher": "Business Standard",
+"date": "2017-03-14",
+"url": "https://www.business-standard.com/article/news-ani/goa-sc-refuses-to-stay-parrikar-s-swearing-in-orders-floor-test-on-march-16-117031400308_1.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "bs-governors-2004",
@@ -495,6 +584,26 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bs-jk-dissolution-2018",
+"kind": "news",
+"title": "Jammu and Kashmir Governor dissolves Assembly after PDP, Lone stake claim",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2018-11-21",
+"url": "https://business-standard.com/amp/article/politics/jammu-and-kashmir-governor-dissolves-assembly-after-pdp-lone-stakes-claim-118112101277_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-jung-2016",
+"kind": "news",
+"title": "Jung resigns as Delhi Lt Gov, leaves centre, AAP taken aback",
+"author": "IANS",
+"publisher": "Business Standard",
+"date": "2016-12-23",
+"url": "https://www.business-standard.com/article/current-affairs/jung-resigns-as-delhi-lt-gov-leaves-centre-aap-taken-aback-116122201194_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-kabir-2013",
 "kind": "news",
 "title": "Ex-CJI denies allegations by Gujarat HC CJ",
@@ -502,6 +611,37 @@
 "publisher": "Business Standard",
 "date": "2013-07-23",
 "url": "https://www.business-standard.com/article/pti-stories/ex-cji-denies-allegations-by-gujarat-hc-cj-113072301017_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-karnataka-2010a",
+"kind": "news",
+"title": "Governor recommends President’s Rule in state",
+"author": "BS Reporter",
+"publisher": "Business Standard",
+"date": "2010-10-12",
+"url": "https://www.business-standard.com/article/economy-policy/governor-recommends-president-s-rule-in-state-110101200001_1.html",
+"accessed": "2026-12-26",
+"note": "First trust vote of October 2010 in Karnataka"
+},
+{
+"id": "bs-karnataka-2010b",
+"kind": "news",
+"title": "BJP government in Karnataka wins second trust vote",
+"author": "BS Reporter",
+"publisher": "Business Standard",
+"date": "2010-10-15",
+"url": "https://www.business-standard.com/article/economy-policy/bjp-govt-in-k-taka-wins-2nd-trust-vote-110101500053_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-kataria-2014",
+"kind": "news",
+"title": "President removes Puducherry Lt. Governor",
+"author": "ANI",
+"publisher": "Business Standard",
+"date": "2014-07-12",
+"url": "https://www.business-standard.com/article/news-ani/president-removes-puducherry-lt-governor-114071200293_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -552,6 +692,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "bs-narayanan-2014",
+"kind": "news",
+"title": "AgustaWestland case: CBI questions West Bengal Governor",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2014-06-27",
+"url": "https://www.business-standard.com/article/current-affairs/agusta-case-cbi-questions-west-bengal-governor-114062700610_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-nicobar-ngt-2026",
 "kind": "news",
 "title": "NGT clears Great Nicobar infra project, says adequate safeguards provided",
@@ -589,12 +739,43 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-punjab-bills-2023",
+"kind": "news",
+"title": "Governors cannot keep bills pending indefinitely without any action: Supreme Court",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2023-11-24",
+"url": "https://www.business-standard.com/india-news/governors-cannot-keep-bills-pending-indefinitely-without-any-action-sc-123112400296_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-quattrocchi-2009",
 "kind": "news",
 "title": "Quattrocchi out of CBI, Interpol lists",
 "publisher": "Business Standard",
 "date": "2009-04-28",
 "url": "https://www.business-standard.com/article/economy-policy/quattrocchi-out-of-cbi-interpol-lists-109042800161_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-qureshi-2014",
+"kind": "news",
+"title": "Home Secretary admits suggesting to Uttarakhand Governor to quit",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2014-10-15",
+"url": "https://www.business-standard.com/article/pti-stories/home-secy-admits-suggesting-to-u-khand-gov-to-quit-114101500892_1.html",
+"accessed": "2026-12-26",
+"note": "Affidavit in the Supreme Court"
+},
+{
+"id": "bs-qureshi-2015",
+"kind": "news",
+"title": "Mizoram Governor Aziz Qureshi sacked",
+"author": "IANS",
+"publisher": "Business Standard",
+"date": "2015-03-28",
+"url": "https://www.business-standard.com/article/news-ians/mizoram-governor-aziz-qureshi-sacked-115032800523_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -667,12 +848,32 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-up-lokayukta-2016",
+"kind": "news",
+"title": "UP Governor refers controversial Lokayukta Bill to President",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2016-05-06",
+"url": "https://www.business-standard.com/article/pti-stories/up-guv-refers-controversial-lokayukta-bill-to-prez-116050601241_1.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "bs-vahanvati-2013",
 "kind": "news",
 "title": "Vahanvati denies seeing CBI report, let alone changing it",
 "publisher": "Business Standard",
 "date": "2013-05-02",
 "url": "https://business-standard.com/amp/article/current-affairs/vahanvati-denies-seeing-cbi-report-let-alone-changing-it-113050100729_1.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "bs-zeliang-2017",
+"kind": "news",
+"title": "Zeliang appointed new Nagaland Chief Minister",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2017-07-19",
+"url": "https://www.business-standard.com/article/pti-stories/zeliang-appointed-new-nagaland-cm-117071900536_1.html",
 "accessed": "2026-12-26"
 },
 {
@@ -738,6 +939,26 @@
 "date": "2026-09-18",
 "url": "https://www.businesstoday.in/india/story/ec-temporarily-freezes-tmcs-jora-phool-symbol-allots-separate-symbols-names-to-mamata-ritabrata-factions-556446-2026-09-18",
 "accessed": "2026-12-24"
+},
+{
+"id": "bw-manipur-2023",
+"kind": "news",
+"title": "Centre constitutes peace committee in Manipur",
+"author": "BW Online Bureau",
+"publisher": "BW Businessworld",
+"date": "2023-06-10",
+"url": "https://businessworld.in/article/centre-constitutes-peace-committee-in-manipur-480041",
+"accessed": "2026-12-26"
+},
+{
+"id": "c360-kerala-2022",
+"kind": "news",
+"title": "Kerala governor issues show-cause to VCs of nine universities who refuse to resign",
+"author": "PTI",
+"publisher": "Careers360",
+"date": "2022-10-24",
+"url": "https://news.careers360.com/kerala-governor-issues-show-cause-notices-vcs-of-nine-universities-who-refuse-resign",
+"accessed": "2026-12-26"
 },
 {
 "id": "cag-waiver",
@@ -845,6 +1066,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dh-acharya-2015",
+"kind": "news",
+"title": "Assam Governor lands in another controversy",
+"author": "DHNS",
+"publisher": "Deccan Herald",
+"date": "2015-11-23",
+"url": "https://www.deccanherald.com/amp/story/india%2Fassam-guv-lands-another-controversy-2161948",
+"accessed": "2026-12-26"
+},
+{
 "id": "dh-behmai-2024",
 "kind": "news",
 "title": "Behmai massacre verdict: after 43 years, one from Phoolan Devi's gang gets life",
@@ -860,6 +1091,16 @@
 "publisher": "Deccan Herald",
 "date": "2024",
 "url": "https://deccanherald.com/elections/india/lok-sabha-elections-2024-trivia-why-the-cow-and-calf-symbol-granted-to-indira-led-congress-stirred-controversy-2956716",
+"accessed": "2026-12-26"
+},
+{
+"id": "dh-delkar-2025",
+"kind": "news",
+"title": "Supreme Court dismisses plea against quashing FIR in ex-MP Mohan Delkar’s suicide case",
+"author": "Ashish Tripathi",
+"publisher": "Deccan Herald",
+"date": "2025-08-18",
+"url": "https://www.deccanherald.com/amp/story/india%2Fsupreme-court-dismisses-plea-against-quashing-fir-in-ex-mp-mohan-delkars-suicide-case-3685332",
 "accessed": "2026-12-26"
 },
 {
@@ -938,6 +1179,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "dh-manipur-2023",
+"kind": "news",
+"title": "Setback to peace efforts in Manipur as Kuki groups refuse to be part of peace committee",
+"author": "Sumir Karmakar",
+"publisher": "Deccan Herald",
+"date": "2023-06-12",
+"url": "https://www.deccanherald.com/national/east-and-northeast/setback-to-peace-efforts-in-manipur-as-kuki-groups-refuse-to-be-part-of-peace-committee-1227252.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "dh-mevani-2023",
 "kind": "news",
 "title": "Gujarat court acquits Jignesh Mevani, six others in 2016 unlawful assembly, rioting case",
@@ -995,6 +1246,16 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dh-rajasthan-2020",
+"kind": "news",
+"title": "Rajasthan assembly session from August 14",
+"author": "Sagar Kulkarni",
+"publisher": "Deccan Herald",
+"date": "2020-07-30",
+"url": "https://www.deccanherald.com/national/rajasthan-assembly-session-from-august-14-867263.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "dh-rajiv-2025",
 "kind": "news",
 "title": "Rajiv Kumar's term ends: outgoing CEC flags urban apathy, bats for remote voting",
@@ -1011,6 +1272,17 @@
 "date": "2024-03-18",
 "url": "https://www.deccanherald.com/india/uttar-pradesh/two-pac-constables-sentenced-to-life-imprisonment-for-gang-rape-of-uttarakand-activist-2941618",
 "accessed": "2026-12-24"
+},
+{
+"id": "dh-sankaranarayanan-2014",
+"kind": "news",
+"title": "Maharashtra Governor quits after transfer order",
+"author": "DHNS",
+"publisher": "Deccan Herald",
+"date": "2014-08-25",
+"url": "https://www.deccanherald.com/india/mrashtra-guv-quits-transfer-order-2216203",
+"accessed": "2026-12-26",
+"note": "Governors who left after the change of government in 2014"
 },
 {
 "id": "dh-senvarma-2019",
@@ -1048,6 +1320,16 @@
 "date": "2026-12-16",
 "url": "https://deccanherald.com/india/trinamool-submits-petitions-seeking-disqualification-of-20-rebel-mps-kirti-azad-for-defying-whip-on-delimitation-bills-4256429",
 "accessed": "2026-12-24"
+},
+{
+"id": "dh-tripathi-2017",
+"kind": "news",
+"title": "Rajnath speaks to West Bengal Governor, Chief Minister, asks them to resolve differences",
+"author": "Shemin Joy",
+"publisher": "Deccan Herald",
+"date": "2017-07-05",
+"url": "https://www.deccanherald.com/india/rajnath-speaks-wb-guv-cm-2013044",
+"accessed": "2026-12-26"
 },
 {
 "id": "dh-volunteers-2024",
@@ -6947,6 +7229,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "livelaw-muda-2026",
+"kind": "news",
+"title": "Closure Report In MUDA Case Against Ex-CM Siddaramaiah, Others ‘Inconclusive’: Activist Tells Karnataka High Court",
+"author": "Sebin James",
+"publisher": "LiveLaw",
+"date": "2026-08-14",
+"url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-activist-snehamayi-krishna-b-report-muda-scam-545843",
+"accessed": "2026-12-26"
+},
+{
 "id": "livelaw-patkar-2025",
 "kind": "news",
 "title": "Supreme Court affirms Medha Patkar's conviction in Delhi LG VK Saxena's defamation case; sets aside penalty",
@@ -7037,6 +7329,16 @@
 "date": "2025-12-12",
 "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-disposes-of-plea-seeking-to-quash-observations-against-father-stan-swamy-in-elgar-parishad-bhima-koregaon-case-313076",
 "accessed": "2026-12-25"
+},
+{
+"id": "livelaw-telangana-2023",
+"kind": "law-report",
+"title": "Governors should return bills as soon as possible: Supreme Court in Telangana government’s plea against Governor",
+"author": "Padmakshi Sharma",
+"publisher": "LiveLaw",
+"date": "2023-04-24",
+"url": "https://www.livelaw.in/top-stories/governors-should-decide-on-bills-as-soon-as-possible-supreme-court-observes-in-telangana-governments-plea-against-governor-227078",
+"accessed": "2026-12-26"
 },
 {
 "id": "livelaw-tg-quota",
@@ -7190,6 +7492,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "modi-bhardwaj",
+"kind": "official",
+"title": "Shri Narendra Modi writes to Prime Minister on the recall of Karnataka Governor Shri H. R. Bhardwaj",
+"publisher": "narendramodi.in",
+"url": "https://narendramodi.in/ka/shri-narendra-modi-writes-to-prime-minister-on-the-recall-of-karnataka-governor-shri-h-r-bhardwaj",
+"accessed": "2026-12-26",
+"note": "Statement of one side"
+},
+{
 "id": "morung-cms-2018",
 "kind": "news",
 "title": "All You Need To Know: Chief Ministers of Nagaland",
@@ -7266,6 +7577,16 @@
 "date": "2023-12-04",
 "url": "https://www.newslaundry.com/2023/12/04/the-aap-of-mizoram-how-a-new-party-won-a-landslide-majority-in-mizoram",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsmill-yadav-2026",
+"kind": "news",
+"title": "Sudha Yadav sworn in as Karnataka Governor at Raj Bhavan Bengaluru",
+"author": "ANI",
+"publisher": "The News Mill",
+"date": "2026-10-16",
+"url": "https://thenewsmill.com/2026/10/sudha-yadav-sworn-in-as-karnataka-governor-at-raj-bhavan-bengaluru/",
+"accessed": "2026-12-26"
 },
 {
 "id": "newsonair-6a",
@@ -7367,6 +7688,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-governors-2026",
+"kind": "news",
+"title": "President Murmu appoints six governors; Rajendra Vishwanath Arlekar moved to Tamil Nadu and O. P. Mathur to Keralam",
+"publisher": "News On AIR",
+"date": "2026-10-13",
+"url": "https://newsonair.gov.in/prez-murmu-appoints-six-governors-rajendra-vishwanath-arlekar-moved-to-tamil-nadu-op-mathur-to-keralam/",
+"accessed": "2026-12-26"
+},
+{
 "id": "newsonair-jadhav",
 "kind": "news",
 "title": "Narendra Jadhav Committee presents three-language policy report for schools in Maharashtra",
@@ -7448,6 +7778,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-tvk-2026",
+"kind": "news",
+"title": "Vijay stakes claim to form government in Tamil Nadu with support of Congress, VCK, IUML, Left parties",
+"publisher": "News On AIR",
+"date": "2026-05-09",
+"url": "https://newsonair.gov.in/c-joseph-vijay-led-tvk-claims-support-of-120-mlas-to-form-govt-in-tamil-nadu/",
+"accessed": "2026-12-26"
+},
+{
 "id": "newsonair-ucc-gujarat",
 "kind": "news",
 "title": "Gujarat Assembly passes Uniform Civil Code Bill after 7-hour debate",
@@ -7527,6 +7866,24 @@
 "date": "2026-12-04",
 "url": "https://www.oneindia.com/india/after-delimitation-bills-is-one-nation-one-election-bjps-next-move-2029-target-jpc-report-explai-8279165.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "onm-arlekar-2025",
+"kind": "news",
+"title": "Onmanorama Explains: Kerala University, Bharat Mata and registrar suspension row",
+"publisher": "Onmanorama",
+"date": "2025-07-07",
+"url": "https://www.onmanorama.com/news/kerala/2025/07/07/kerala-university-registrar-suspension-bharat-mata-controversy-explained.amp.html",
+"accessed": "2026-12-26"
+},
+{
+"id": "onm-sinha-2025",
+"kind": "news",
+"title": "Pahalgam terror attack was a security failure: J&K Lt Governor Manoj Sinha",
+"publisher": "Onmanorama",
+"date": "2025-07-14",
+"url": "https://www.onmanorama.com/news/india/2025/07/14/pahalgam-terror-attack-security-failure-jammu-and-kashmir-governor-manoj-sinha.amp.html",
+"accessed": "2026-12-26"
 },
 {
 "id": "onmanorama-bmc-2026",
@@ -8593,6 +8950,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "scroll-bose-2024",
+"kind": "news",
+"title": "‘Engineered narrative’: West Bengal governor denies sexual harassment allegations against him",
+"publisher": "Scroll.in",
+"date": "2024-05-03",
+"url": "https://scroll.in/latest/1067389/engineered-narrative-west-bengal-governor-denies-sexual-harassment-allegations-against-him",
+"accessed": "2026-12-26"
+},
+{
 "id": "scroll-harivansh-2020",
 "kind": "news",
 "title": "Order in House must for division, clarifies Rajya Sabha deputy after reports allege rule-breaking",
@@ -8620,6 +8986,33 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "scroll-kerala-2023",
+"kind": "news",
+"title": "Kerala governor clears one pending bill, reserves seven for president’s assent",
+"publisher": "Scroll.in",
+"date": "2023-11",
+"url": "https://scroll.in/latest/1059786/kerala-governor-clears-one-pending-bill-reserves-seven-for-presidents-assent-after-sc-rap",
+"accessed": "2026-12-26"
+},
+{
+"id": "scroll-malik-2025",
+"kind": "news",
+"title": "CBI files chargesheet against Satya Pal Malik, six others in Kiru hydropower corruption case",
+"publisher": "Scroll.in",
+"date": "2025-05-23",
+"url": "https://scroll.in/latest/1082704/cbi-files-chargesheet-against-satya-pal-malik-six-others-in-kiru-hydropower-corruption-case",
+"accessed": "2026-12-26"
+},
+{
+"id": "scroll-manipur-arms-2025",
+"kind": "news",
+"title": "Manipur: Meitei group Arambai Tenggol gives up 246 weapons in largest surrender",
+"publisher": "Scroll.in",
+"date": "2025-02-28",
+"url": "https://scroll.in/latest/1079721/manipur-meitei-group-arambai-tenggol-gives-up-246-weapons-in-largest-surrender",
+"accessed": "2026-12-26"
+},
+{
 "id": "scroll-quraishi-2025",
 "kind": "news",
 "title": "'Judge by talent, not religion': ex-CEC SY Quraishi after BJP MP calls him 'Muslim commissioner'",
@@ -8645,6 +9038,15 @@
 "date": "2022-03-16",
 "url": "https://scroll.in/latest/1019683/scroll_in",
 "accessed": "2026-12-25"
+},
+{
+"id": "scroll-vemula-2024",
+"kind": "news",
+"title": "Telangana Police to reopen investigation into Dalit scholar Rohith Vemula’s suicide case",
+"publisher": "Scroll.in",
+"date": "2024-05-04",
+"url": "https://scroll.in/latest/1067432/telangana-police-to-reopen-investigation-into-dalit-scholar-rohith-vemulas-suicide-case",
+"accessed": "2026-12-26"
 },
 {
 "id": "scroll-worship-2024",
@@ -8843,6 +9245,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "theprint-bais-2022",
+"kind": "news",
+"title": "Why the Jharkhand Governor is holding up the Soren verdict",
+"author": "Shanker Arnimesh",
+"publisher": "ThePrint",
+"date": "2022-09-03",
+"url": "https://theprint.in/politics/not-just-disqualification-a-poll-ban-why-jharkhand-governors-holding-up-soren-verdict/1113523",
+"accessed": "2026-12-26"
+},
+{
 "id": "theprint-belagavi-2026",
 "kind": "news",
 "title": "Karnataka turns 70, so does its border dispute with Maharashtra",
@@ -9011,6 +9423,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "theweek-uikey-2022",
+"kind": "news",
+"title": "Have sought clarification on 11 points: Chhattisgarh Governor Uikey on quota bill row",
+"author": "Sravani Sarkar",
+"publisher": "The Week",
+"date": "2022-12-13",
+"url": "https://www.theweek.in/news/india/2022/12/13/have-sought-clarification-on-11-points-chhattisgarh-governor-uikey-in-quota-bill-row.html",
+"accessed": "2026-12-26"
+},
+{
 "id": "thewire-ljp-2021",
 "kind": "news",
 "title": "LJP dispute: Chirag Paswan, Pashupati Paras factions given separate names, poll symbols",
@@ -9056,6 +9478,16 @@
 "date": "2026-10-09",
 "url": "https://www.thenewsminute.com/amp/story/news/a-one-man-election-commission-inside-the-allegations-against-cec-gyanesh-kumar",
 "accessed": "2026-12-24"
+},
+{
+"id": "tnm-gehlot-2026",
+"kind": "news",
+"title": "Karnataka Governor doesn’t read full speech, here are portions he objected to",
+"author": "TNM Staff",
+"publisher": "The News Minute",
+"date": "2026-01-22",
+"url": "https://www.thenewsminute.com/karnataka/karnataka-governor-doesnt-read-full-speech-here-are-portions-he-objected-to",
+"accessed": "2026-12-26"
 },
 {
 "id": "tnm-pmk-manifesto-2019",
@@ -9133,6 +9565,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "tribune-bose-2026",
+"kind": "news",
+"title": "My resignation as Bengal Governor conscious decision: C. V. Ananda Bose",
+"author": "PTI",
+"publisher": "The Tribune",
+"date": "2026-03-08",
+"url": "https://www.tribuneindia.com/news/india/my-resignation-as-bengal-guv-conscious-decision-cv-ananda-bose/",
+"accessed": "2026-12-26"
+},
+{
 "id": "tribune-dpdp",
 "kind": "news",
 "title": "Govt notifies Digital Personal Data Protection Rules; rollout in phases",
@@ -9168,6 +9610,16 @@
 "date": "2019-12-06",
 "url": "https://www.tribuneindia.com/news/archive/nation/ajit-pawar-gets-acb-clean-chit-in-vidarbha-irrigation-scam-870997",
 "accessed": "2026-12-25"
+},
+{
+"id": "tribune-kataria-2015",
+"kind": "news",
+"title": "Rajasthan Home Minister Kataria discharged in Sohrabuddin case",
+"author": "PTI",
+"publisher": "The Tribune",
+"date": "2015-02-27",
+"url": "https://www.tribuneindia.com/news/archive/nation/rajasthan-home-minister-kataria-discharged-in-sohrabuddin-case-47085",
+"accessed": "2026-12-26"
 },
 {
 "id": "tribune-ljp-freeze-2021",
@@ -9262,6 +9714,16 @@
 "date": "2026-10-15",
 "url": "https://telanganatoday.com/editorial-fresh-hope-for-naga-settlement",
 "accessed": "2026-12-24"
+},
+{
+"id": "tt-sharma-2026",
+"kind": "news",
+"title": "Dinesh Sharma sworn in as lieutenant governor of Andaman and Nicobar",
+"author": "PTI",
+"publisher": "Telangana Today",
+"date": "2026-09-15",
+"url": "https://telanganatoday.com/dinesh-sharma-sworn-in-as-lieutenant-governor-of-andaman-and-nicobar",
+"accessed": "2026-12-26"
 },
 {
 "id": "tt-sir-june",
@@ -20211,6 +20673,15 @@
 "note": "Revision 1340836373 of 2026-02-28."
 },
 {
+"id": "w:Gurjeet Singh Aujla",
+"kind": "encyclopedia",
+"title": "Gurjeet Singh Aujla",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Gurjeet_Singh_Aujla&oldid=1350592947",
+"accessed": "2026-12-24",
+"note": "Revision 1350592947 of 2026-04-22."
+},
+{
 "id": "w:Gurmeet Ram Rahim Singh",
 "kind": "encyclopedia",
 "title": "Gurmeet Ram Rahim Singh",
@@ -30786,6 +31257,15 @@
 "note": "Revision 1349882215 of 2026-04-19."
 },
 {
+"id": "w:R. A. Mehta",
+"kind": "encyclopedia",
+"title": "R. A. Mehta",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=R._A._Mehta&oldid=1303838644",
+"accessed": "2026-12-24",
+"note": "Revision 1303838644 of 2025-08-02."
+},
+{
 "id": "w:R. D. Pradhan",
 "kind": "encyclopedia",
 "title": "R. D. Pradhan",
@@ -33259,6 +33739,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sharda_Mukherjee&oldid=1349567195",
 "accessed": "2026-12-24",
 "note": "Revision 1349567195 of 2026-04-17."
+},
+{
+"id": "w:Shashi Tharoor",
+"kind": "encyclopedia",
+"title": "Shashi Tharoor",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Shashi_Tharoor&oldid=1353256366",
+"accessed": "2026-12-24",
+"note": "Revision 1353256366 of 2026-05-09."
 },
 {
 "id": "w:Shashikala Kakodkar",
@@ -35799,6 +36288,15 @@
 "note": "Revision 1350452787 of 2026-04-22."
 },
 {
+"id": "w:Udayanraje Bhosale",
+"kind": "encyclopedia",
+"title": "Udayanraje Bhosale",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Udayanraje_Bhosale&oldid=1350452808",
+"accessed": "2026-12-24",
+"note": "Revision 1350452808 of 2026-04-22."
+},
+{
 "id": "w:Uddhav Thackeray",
 "kind": "encyclopedia",
 "title": "Uddhav Thackeray",
@@ -37021,6 +37519,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Vodafone_India&oldid=1350854798",
 "accessed": "2026-12-24",
 "note": "Revision 1350854798 of 2026-04-24."
+},
+{
+"id": "w:Vohra Report",
+"kind": "encyclopedia",
+"title": "Vohra Report",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Vohra_Report&oldid=1340251539",
+"accessed": "2026-12-24",
+"note": "Revision 1340251539 of 2026-02-24."
 },
 {
 "id": "w:Voice of the People Party (Meghalaya)",
