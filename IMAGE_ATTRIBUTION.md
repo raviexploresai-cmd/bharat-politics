@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/docs.mjs from the data. Do not edit by hand: change the data and run "npm run docs". -->
 
-All 975 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
+All 979 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
 
 ## Rules followed
 
@@ -19,7 +19,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 
 | Licence | Pictures |
 |---|--:|
-| GODL-India | 513 |
+| GODL-India | 517 |
 | Public domain | 169 |
 | CC BY-SA 4.0 | 102 |
 | CC BY-SA 3.0 | 45 |
@@ -107,7 +107,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | 2023-08-30 | The Vikram lander on the Moon | Indian Space Research Organisation | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp](https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp) |
 | 2025-11-25 | The Ram temple at Ayodhya | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Ram Janambhoomi Mandir, Ayodhya Dham.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg) |
 
-## Portraits (909)
+## Portraits (913)
 
 | Person | Made by | Licence | Original |
 |---|---|---|---|
@@ -632,6 +632,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Mohan Lal Sukhadia | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mohan Lal Sukhadia 1988 stamp of India.jpg](https://commons.wikimedia.org/wiki/File%3AMohan_Lal_Sukhadia_1988_stamp_of_India.jpg) |
 | Mohan Yadav | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mohan Yadav, Chief Minister of Madhya Pradesh.jpg](https://commons.wikimedia.org/wiki/File%3AMohan_Yadav%2C_Chief_Minister_of_Madhya_Pradesh.jpg) |
 | Mohinder Singh Randhawa | Fredericknoronha | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Chandigarh, India rose garden bust of Dr Randhawa 5.jpg](https://commons.wikimedia.org/wiki/File%3AChandigarh%2C_India_rose_garden_bust_of_Dr_Randhawa_5.jpg) |
+| Mohite Subodh Baburao | Parliament of India, Lok Sabha | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Subodh Mohite.jpg](https://commons.wikimedia.org/wiki/File%3ASubodh_Mohite.jpg) |
 | Mohsina Kidwai | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mohsina Kidwai (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMohsina_Kidwai_%28cropped%29.jpg) |
 | Morarji Desai | US EMBASSY NEW DELHI | Public domain | [Morarji Desai During his visit to the United States of America (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMorarji_Desai_During_his_visit_to_the_United_States_of_America_%28cropped%29.jpg) |
 | Motilal Vora | Santosh Kumar Shukla | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Motilal Vora.jpg](https://commons.wikimedia.org/wiki/File%3AMotilal_Vora.jpg) |
@@ -639,6 +640,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Mufti Mohammad Sayeed | Prime Minister's Office, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mufti Mohammad Sayeed.jpg](https://commons.wikimedia.org/wiki/File%3AMufti_Mohammad_Sayeed.jpg) |
 | Mukul Roy | ETV Andhra Pradesh | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Mukul Roy.png](https://commons.wikimedia.org/wiki/File%3AMukul_Roy.png) |
 | Mukul Sangma | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mukul Sangma 2014.jpg](https://commons.wikimedia.org/wiki/File%3AMukul_Sangma_2014.jpg) |
+| Mukul Wasnik | Ministry of Social Justice and Empowerment | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mukul Wasnik (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AMukul_Wasnik_%28cropped%29.jpg) |
 | Mukut Mithi | Vice President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Mukut Mithi.jpg](https://commons.wikimedia.org/wiki/File%3AMukut_Mithi.jpg) |
 | Mulayam Singh Yadav | Planning Commission | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Uttar Pradesh Chief Minister Shri.Mulayam Singh Yadav, addressing at the National Development Council 52nd Meeting, at Vigyan Bhawan, New Delhi on December 9, 2006.jpg](https://commons.wikimedia.org/wiki/File%3AUttar_Pradesh_Chief_Minister_Shri.Mulayam_Singh_Yadav%2C_addressing_at_the_National_Development_Council_52nd_Meeting%2C_at_Vigyan_Bhawan%2C_New_Delhi_on_December_9%2C_2006.jpg) |
 | Murasoli Maran | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Murasoli Maran 2004 stamp of India.jpg](https://commons.wikimedia.org/wiki/File%3AMurasoli_Maran_2004_stamp_of_India.jpg) |
@@ -757,6 +759,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | R. D. Pradhan | Vice President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [R. D. Pradhan.jpg](https://commons.wikimedia.org/wiki/File%3AR._D._Pradhan.jpg) |
 | R. K. Mathur | President's Secretariat, India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [R. K. Mathur.png](https://commons.wikimedia.org/wiki/File%3AR._K._Mathur.png) |
 | R. K. Shanmukham Chetty | Government of India work | Public domain | [R. K. Shanmukham Chetty.jpg](https://commons.wikimedia.org/wiki/File%3AR._K._Shanmukham_Chetty.jpg) |
+| R. K. Singh | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Raj Kumar Singh with PM Modi (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ARaj_Kumar_Singh_with_PM_Modi_%28cropped%29.jpg) |
 | R. N. Ravi | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [R.N. Ravi.jpg](https://commons.wikimedia.org/wiki/File%3AR.N._Ravi.jpg) |
 | R. Sankar | Government of Kerala (India) | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [R. Sankar, Indian politician.jpg](https://commons.wikimedia.org/wiki/File%3AR._Sankar%2C_Indian_politician.jpg) |
 | R. V. Janakiraman | Aravindmadhu391 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [R.V.Janakiraman2 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AR.V.Janakiraman2_%28cropped%29.jpg) |
@@ -1002,6 +1005,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Virbhadra Singh | Snjsharma | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Virbhadra Singh HP.jpg](https://commons.wikimedia.org/wiki/File%3AVirbhadra_Singh_HP.jpg) |
 | Viren J. Shah | Biswarup Ganguly | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Viren J Shah - Kolkata 2004-05-02 1366.jpg](https://commons.wikimedia.org/wiki/File%3AViren_J_Shah_-_Kolkata_2004-05-02_1366.jpg) |
 | Virendra Kataria | Dr. Arun Pratap Sikarwar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Virendra Kataria Ji at Agra.jpg](https://commons.wikimedia.org/wiki/File%3AVirendra_Kataria_Ji_at_Agra.jpg) |
+| Virendra Kumar Khatik | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Virendra Kumar Khatik with PM Modi (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVirendra_Kumar_Khatik_with_PM_Modi_%28cropped%29.jpg) |
 | Virendra Verma | Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Virendra Verma Lok Sabha photo.jpg](https://commons.wikimedia.org/wiki/File%3AVirendra_Verma_Lok_Sabha_photo.jpg) |
 | Vishnu Deo Sai | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Vishnu Deo Sai, Chief Minister of Chhattisgarh.jpg](https://commons.wikimedia.org/wiki/File%3AVishnu_Deo_Sai%2C_Chief_Minister_of_Chhattisgarh.jpg) |
 | Vishnu Kant Shastri | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Vishnu Kant Shastri (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AVishnu_Kant_Shastri_%28cropped%29.jpg) |
