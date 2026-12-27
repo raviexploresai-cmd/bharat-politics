@@ -18,15 +18,15 @@ It is a static website. It needs no server, no database, no account and no paid 
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
 | Heads of other Union ministries | 1,271 terms in 35 ministries, from railways to culture |
-| People | 1,539 with offices and dates, of whom 1,258 have a written biography |
+| People | 1,539 with offices and dates, of whom 1,353 have a written biography |
 | Parties | 224 with a page: 115 written profiles and 109 short notes |
 | Timeline | 556 events, 283 of them in the states |
 | Constitution | 33 topics, all 107 amendments and 44 judgments |
 | Articles on history, policy, movements and ideas | 61 on national history, 58 on policies and laws, 25 on movements, 18 on ideologies |
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
-| Pictures | 872, each with its maker and licence |
-| Sources | 4,423 |
+| Pictures | 975, each with its maker and licence |
+| Sources | 4,463 |
 <!-- counts:end -->
 
 Things a reader can do with it:

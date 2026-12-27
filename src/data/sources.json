@@ -537,6 +537,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-dhawan-2018",
+"kind": "news",
+"title": "Indira Gandhi's powerful aide R.K. Dhawan dead",
+"publisher": "Business Standard",
+"date": "2018-08-06",
+"url": "https://www.business-standard.com/article/news-ians/indira-gandhi-s-powerful-aide-r-k-dhawan-dead-118080601317_1.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "bs-dutt-2024",
 "kind": "news",
 "title": "Senior IAS officer Vikram Dev Dutt takes over as new coal secretary",
@@ -1085,6 +1094,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "ddi-tytler-2024",
+"kind": "news",
+"title": "Congress leader Jagdish Tytler to face trial in 1984 Sikh killings case",
+"publisher": "DD India",
+"date": "2024-09-13",
+"url": "https://ddindia.co.in/2024/09/congress-leader-jagdish-tytler-to-face-trial-in-1984-sikh-killings-case/",
+"accessed": "2026-12-26"
+},
+{
 "id": "dh-acharya-2015",
 "kind": "news",
 "title": "Assam Governor lands in another controversy",
@@ -1093,6 +1111,15 @@
 "date": "2015-11-23",
 "url": "https://www.deccanherald.com/amp/story/india%2Fassam-guv-lands-another-controversy-2161948",
 "accessed": "2026-12-26"
+},
+{
+"id": "dh-arunnehru-2013",
+"kind": "news",
+"title": "Ex-minister Arun Nehru passes away",
+"publisher": "Deccan Herald",
+"date": "2013-07",
+"url": "https://www.deccanherald.com/india/ex-minister-arun-nehru-passes-2273692",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-behmai-2024",
@@ -6051,6 +6078,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "etv-tytler-2026",
+"kind": "news",
+"title": "No witness appears in 1984 riot case against Jagdish Tytler, hearing deferred",
+"publisher": "ETV Bharat",
+"date": "2026-01-06",
+"url": "https://www.etvbharat.com/en/bharat/no-witness-appears-in-1984-riot-case-against-jagdish-tytler-hearing-deferred-enn26010606275",
+"accessed": "2026-12-26"
+},
+{
 "id": "factly-noconf",
 "kind": "report",
 "title": "Since Independence, every ‘no-confidence’ motion taken up by the Lok Sabha was defeated except one",
@@ -6347,6 +6383,14 @@
 "publisher": "The Indian Express",
 "date": "2024-04-15",
 "url": "https://www.pressreader.com/india/the-indian-express/20240415/282097756746095",
+"accessed": "2026-12-26"
+},
+{
+"id": "iimc-sher-singh",
+"kind": "official",
+"title": "Prof. Sher Singh, chief guest at the second convocation, 12 May 1967",
+"publisher": "Archives of the Indian Institute of Management Calcutta",
+"url": "https://iimc-archives.iimcal.ac.in/items/show/1209",
 "accessed": "2026-12-26"
 },
 {
@@ -7503,6 +7547,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "ls-malaviya-1963",
+"kind": "official",
+"title": "Statement on the resignation of K. D. Malaviya, Lok Sabha Debates",
+"author": "Jawaharlal Nehru",
+"publisher": "Lok Sabha Secretariat",
+"date": "1963-08-17",
+"url": "https://eparlib.nic.in/bitstream/123456789/994775/1/03_V_17-08-1963_p82_p89_PII.pdf",
+"accessed": "2026-12-26"
+},
+{
 "id": "ls-nnc-ban-1972",
 "kind": "official",
 "title": "Statement on the Naga National Council and the suspension of operations in Nagaland, 1 September 1972",
@@ -7514,6 +7568,15 @@
 "note": "Statement to the Lok Sabha by the Minister of State for Home Affairs."
 },
 {
+"id": "ls-obituary-1991",
+"kind": "official",
+"title": "Obituary references, Lok Sabha Debates",
+"publisher": "Lok Sabha Secretariat",
+"date": "1991-02-21",
+"url": "https://eparlib.nic.in/bitstream/123456789/811111/1/09_VII_21021991_p30_p31_PII.pdf",
+"accessed": "2026-12-26"
+},
+{
 "id": "ls-pondicherry-1991",
 "kind": "official",
 "title": "Orders relating to Pondicherry, papers laid on the Table",
@@ -7522,6 +7585,15 @@
 "url": "https://eparlib.nic.in/bitstream/123456789/8728/1/10_I_09081991_p166_p166_T259.pdf",
 "accessed": "2026-12-25",
 "note": "Orders of 12 January, 4 March and 4 July 1991."
+},
+{
+"id": "ls-rahman-2004",
+"kind": "official",
+"title": "Obituary reference to Fazlur Rahman, Lok Sabha Debates",
+"publisher": "Lok Sabha Secretariat",
+"date": "2004-06-10",
+"url": "https://eparlib.nic.in/bitstream/123456789/729053/1/89.pdf",
+"accessed": "2026-12-26"
 },
 {
 "id": "lsd-nagaland-1992",
@@ -7615,6 +7687,15 @@
 "publisher": "The Morung Express",
 "date": "2022-01-20",
 "url": "https://morungexpress.com/arunachal-pradesh-cabinet-decides-to-confer-arunachal-ratna-to-former-lt-governor-raja",
+"accessed": "2026-12-26"
+},
+{
+"id": "mt-resign-1994",
+"kind": "news",
+"title": "Indian ministers resign",
+"publisher": "The Moscow Times",
+"date": "1994-12-23",
+"url": "https://www.themoscowtimes.com/archive/indian-ministers-resign",
 "accessed": "2026-12-26"
 },
 {
@@ -7966,6 +8047,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "oneindia-sharma-2007",
+"kind": "news",
+"title": "Recalling orders on Capt Satish Sharma was a mistake: SC",
+"publisher": "Oneindia",
+"date": "2007-01-20",
+"url": "https://www.oneindia.com/2007/01/20/recalling-orders-on-capt-satish-sharma-was-a-mistake-sc-1169285616.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "onm-arlekar-2025",
 "kind": "news",
 "title": "Onmanorama Explains: Kerala University, Bharat Mata and registrar suspension row",
@@ -8240,6 +8330,15 @@
 "publisher": "Outlook",
 "date": "2018-12-02",
 "url": "https://www.outlookindia.com/national/demonetisation-had-absolutely-no-impact-on-black-money-outgoing-cec-o-p-rawat-news-321082",
+"accessed": "2026-12-26"
+},
+{
+"id": "outlook-shankaranand",
+"kind": "magazine",
+"title": "How the government protects a politician from prosecution",
+"author": "Paranjoy Guha Thakurta",
+"publisher": "Outlook",
+"url": "https://outlookindia.com/national/how-the-government-protects-a-politician-from-prosecution-news-212694",
 "accessed": "2026-12-26"
 },
 {
@@ -8541,6 +8640,15 @@
 "date": "2010-05-07",
 "url": "https://api.sci.gov.in/jonew/judis/36321.pdf",
 "accessed": "2026-12-26"
+},
+{
+"id": "sc-kalpnath-1997",
+"kind": "judgment",
+"title": "Kalpnath Rai v. State (through CBI)",
+"publisher": "Supreme Court of India",
+"date": "1997-11-06",
+"url": "https://future.indiankanoon.org/doc/162303",
+"accessed": "2026-12-28"
 },
 {
 "id": "sc-raghukul-tilak-1979",
@@ -9410,6 +9518,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "theprint-herald-2026",
+"kind": "news",
+"title": "National Herald case: Delhi court directs Swamy to appear for cross-examination on Jan 13",
+"publisher": "ThePrint",
+"date": "2026-12-19",
+"url": "https://theprint.in/india/national-herald-case-delhi-court-directs-swamy-to-appear-for-cross-examination-on-jan-13/3131040/",
+"accessed": "2026-12-28"
+},
+{
 "id": "theprint-isc-2022",
 "kind": "news",
 "title": "PM-headed Inter-State Council reconstituted",
@@ -9490,6 +9607,16 @@
 "date": "2023-01-17",
 "url": "https://theprint.in/politics/founded-for-dalit-cause-winning-less-than-1-vote-what-ails-rpia-in-maharashtra/1317133",
 "accessed": "2026-12-25"
+},
+{
+"id": "theprint-sukhram-2022",
+"kind": "news",
+"title": "Himachal king-maker, telecom trailblazer, corruption convict: Sukh Ram leaves complex legacy",
+"author": "Unnati Sharma",
+"publisher": "ThePrint",
+"date": "2022-05-12",
+"url": "https://theprint.in/politics/himachal-king-maker-telecom-trailblazer-corruption-convict-sukh-ram-leaves-complex-legacy/953261",
+"accessed": "2026-12-28"
 },
 {
 "id": "theprint-syl-2026",
@@ -9576,6 +9703,14 @@
 "date": "2026-07-01",
 "url": "https://thewire.in/government/states-yet-to-notify-vb-g-ram-g-can-stick-with-mgnrega-for-six-months",
 "accessed": "2026-12-24"
+},
+{
+"id": "tli-kidwai",
+"kind": "news",
+"title": "The untold story of a stalwart and patriot of India's first cabinet",
+"publisher": "The Logical Indian",
+"url": "https://thelogicalindian.com/rewind/the-untold-story-of-stalwart-and-patriot-of-indias-first-cabinet/",
+"accessed": "2026-12-26"
 },
 {
 "id": "tnm-ahinda-2021",
@@ -11164,6 +11299,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=1990_Pondicherry_Legislative_Assembly_election&oldid=1353133947",
 "accessed": "2026-12-24",
 "note": "Revision 1353133947 of 2026-05-08."
+},
+{
+"id": "w:1990 airlift of Indians from Kuwait",
+"kind": "encyclopedia",
+"title": "1990 airlift of Indians from Kuwait",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=1990_airlift_of_Indians_from_Kuwait&oldid=1332436306",
+"accessed": "2026-12-24",
+"note": "Revision 1332436306 of 2026-01-11."
 },
 {
 "id": "w:1991 Indian economic crisis",
@@ -14469,6 +14613,15 @@
 "note": "Revision 1352803340 of 2026-05-06."
 },
 {
+"id": "w:Anadi Charan Das",
+"kind": "encyclopedia",
+"title": "Anadi Charan Das",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Anadi_Charan_Das&oldid=1349766617",
+"accessed": "2026-12-24",
+"note": "Revision 1349766617 of 2026-04-18."
+},
+{
 "id": "w:Anand Sharma",
 "kind": "encyclopedia",
 "title": "Anand Sharma",
@@ -15432,6 +15585,15 @@
 "note": "Revision 1347240924 of 2026-04-05."
 },
 {
+"id": "w:Azamgarh Lok Sabha constituency",
+"kind": "encyclopedia",
+"title": "Azamgarh Lok Sabha constituency",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Azamgarh_Lok_Sabha_constituency&oldid=1348062493",
+"accessed": "2026-12-24",
+"note": "Revision 1348062493 of 2026-04-10."
+},
+{
 "id": "w:Aziz Mushabber Ahmadi",
 "kind": "encyclopedia",
 "title": "Aziz Mushabber Ahmadi",
@@ -15936,6 +16098,15 @@
 "note": "Revision 1349187204 of 2026-04-16."
 },
 {
+"id": "w:Banaras Hindu University",
+"kind": "encyclopedia",
+"title": "Banaras Hindu University",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Banaras_Hindu_University&oldid=1352018653",
+"accessed": "2026-12-24",
+"note": "Revision 1352018653 of 2026-05-01."
+},
+{
 "id": "w:Banarasi Das",
 "kind": "encyclopedia",
 "title": "Banarasi Das",
@@ -16159,6 +16330,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Beni_Prasad_Verma&oldid=1350822916",
 "accessed": "2026-12-24",
 "note": "Revision 1350822916 of 2026-04-24."
+},
+{
+"id": "w:Benipur Assembly constituency",
+"kind": "encyclopedia",
+"title": "Benipur Assembly constituency",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Benipur_Assembly_constituency&oldid=1349137853",
+"accessed": "2026-12-24",
+"note": "Revision 1349137853 of 2026-04-15."
 },
 {
 "id": "w:Best Bakery case",
@@ -19419,6 +19599,15 @@
 "note": "Revision 1352057072 of 2026-05-01."
 },
 {
+"id": "w:Disqualification of convicted representatives in India",
+"kind": "encyclopedia",
+"title": "Disqualification of convicted representatives in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Disqualification_of_convicted_representatives_in_India&oldid=1327491338",
+"accessed": "2026-12-24",
+"note": "Revision 1327491338 of 2025-12-14."
+},
+{
 "id": "w:District Development Council",
 "kind": "encyclopedia",
 "title": "District Development Council",
@@ -19921,6 +20110,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Electoral_bonds&oldid=1346510883",
 "accessed": "2026-12-24",
 "note": "Revision 1346510883 of 2026-04-01."
+},
+{
+"id": "w:Electoral reform in India",
+"kind": "encyclopedia",
+"title": "Electoral reform in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Electoral_reform_in_India&oldid=1347195794",
+"accessed": "2026-12-24",
+"note": "Revision 1347195794 of 2026-04-05."
 },
 {
 "id": "w:Electricity Act, 2003",
@@ -22441,6 +22639,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=I._C._Golaknath_and_Others_v._State_of_Punjab_and_Anothers&oldid=1320690200",
 "accessed": "2026-12-24",
 "note": "Revision 1320690200 of 2025-11-06."
+},
+{
+"id": "w:IISCO Steel Plant",
+"kind": "encyclopedia",
+"title": "IISCO Steel Plant",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=IISCO_Steel_Plant&oldid=1353807414",
+"accessed": "2026-12-24",
+"note": "Revision 1353807414 of 2026-05-12."
 },
 {
 "id": "w:INX Media case",
@@ -25134,6 +25341,15 @@
 "note": "Revision 1326320989 of 2025-12-08."
 },
 {
+"id": "w:Karni Sena",
+"kind": "encyclopedia",
+"title": "Karni Sena",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Karni_Sena&oldid=1353688545",
+"accessed": "2026-12-24",
+"note": "Revision 1353688545 of 2026-05-11."
+},
+{
 "id": "w:Karpoori Thakur",
 "kind": "encyclopedia",
 "title": "Karpoori Thakur",
@@ -25249,6 +25465,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Kerala&oldid=1353622681",
 "accessed": "2026-12-24",
 "note": "Revision 1353622681 of 2026-05-11."
+},
+{
+"id": "w:Kerala Bhasha Institute",
+"kind": "encyclopedia",
+"title": "Kerala Bhasha Institute",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kerala_Bhasha_Institute&oldid=1326400029",
+"accessed": "2026-12-24",
+"note": "Revision 1326400029 of 2025-12-08."
 },
 {
 "id": "w:Kerala Congress",
@@ -26538,6 +26763,15 @@
 "note": "Revision 1330599190 of 2026-01-01."
 },
 {
+"id": "w:List of Rajya Sabha members from Chhattisgarh",
+"kind": "encyclopedia",
+"title": "List of Rajya Sabha members from Chhattisgarh",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_Rajya_Sabha_members_from_Chhattisgarh&oldid=1348075746",
+"accessed": "2026-12-24",
+"note": "Revision 1348075746 of 2026-04-10."
+},
+{
 "id": "w:List of Rajya Sabha members from Madhya Pradesh",
 "kind": "encyclopedia",
 "title": "List of Rajya Sabha members from Madhya Pradesh",
@@ -26590,6 +26824,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=List_of_constituencies_of_the_Lok_Sabha&oldid=1353446334",
 "accessed": "2026-12-24",
 "note": "Revision 1353446334 of 2026-05-10."
+},
+{
+"id": "w:List of deputy chief ministers of Punjab, India",
+"kind": "encyclopedia",
+"title": "List of deputy chief ministers of Punjab, India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_deputy_chief_ministers_of_Punjab%2C_India&oldid=1338166582",
+"accessed": "2026-12-24",
+"note": "Revision 1338166582 of 2026-02-13."
 },
 {
 "id": "w:List of female chief ministers in India",
@@ -26925,6 +27168,15 @@
 "note": "Revision 1353829586 of 2026-05-12."
 },
 {
+"id": "w:List of members of the 7th Lok Sabha",
+"kind": "encyclopedia",
+"title": "List of members of the 7th Lok Sabha",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_members_of_the_7th_Lok_Sabha&oldid=1345098202",
+"accessed": "2026-12-24",
+"note": "Revision 1345098202 of 2026-03-24."
+},
+{
 "id": "w:List of political parties in India",
 "kind": "encyclopedia",
 "title": "List of political parties in India",
@@ -26950,6 +27202,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=List_of_prime_ministers_of_India&oldid=1352383766",
 "accessed": "2026-12-24",
 "note": "Revision 1352383766 of 2026-05-03."
+},
+{
+"id": "w:List of speakers of the Bihar Legislative Assembly",
+"kind": "encyclopedia",
+"title": "List of speakers of the Bihar Legislative Assembly",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_speakers_of_the_Bihar_Legislative_Assembly&oldid=1353189686",
+"accessed": "2026-12-24",
+"note": "Revision 1353189686 of 2026-05-08."
 },
 {
 "id": "w:List of special economic zones in India",
@@ -28320,6 +28581,15 @@
 "note": "Revision 1348118017 of 2026-04-10."
 },
 {
+"id": "w:Mau district",
+"kind": "encyclopedia",
+"title": "Mau district",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mau_district&oldid=1345019887",
+"accessed": "2026-12-24",
+"note": "Revision 1345019887 of 2026-03-23."
+},
+{
 "id": "w:Maulana Azad",
 "kind": "encyclopedia",
 "title": "Maulana Azad",
@@ -28662,6 +28932,15 @@
 "note": "Revision 1349029273 of 2026-04-15."
 },
 {
+"id": "w:Ministry of Education (India)",
+"kind": "encyclopedia",
+"title": "Ministry of Education (India)",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Education_%28India%29&oldid=1346505901",
+"accessed": "2026-12-24",
+"note": "Revision 1346505901 of 2026-04-01."
+},
+{
 "id": "w:Ministry of Environment, Forest and Climate Change",
 "kind": "encyclopedia",
 "title": "Ministry of Environment, Forest and Climate Change",
@@ -28786,6 +29065,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Railways_%28India%29&oldid=1351842836",
 "accessed": "2026-12-24",
 "note": "Revision 1351842836 of 2026-04-30."
+},
+{
+"id": "w:Ministry of Road Transport and Highways",
+"kind": "encyclopedia",
+"title": "Ministry of Road Transport and Highways",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Ministry_of_Road_Transport_and_Highways&oldid=1350670358",
+"accessed": "2026-12-24",
+"note": "Revision 1350670358 of 2026-04-23."
 },
 {
 "id": "w:Ministry of Rural Development (India)",
@@ -30894,6 +31182,15 @@
 "note": "Revision 1344911585 of 2026-03-23."
 },
 {
+"id": "w:Oil and Natural Gas Corporation",
+"kind": "encyclopedia",
+"title": "Oil and Natural Gas Corporation",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Oil_and_Natural_Gas_Corporation&oldid=1345524587",
+"accessed": "2026-12-24",
+"note": "Revision 1345524587 of 2026-03-26."
+},
+{
 "id": "w:Okram Ibobi Singh",
 "kind": "encyclopedia",
 "title": "Okram Ibobi Singh",
@@ -31468,6 +31765,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Pakistani_Instrument_of_Surrender&oldid=1352692045",
 "accessed": "2026-12-24",
 "note": "Revision 1352692045 of 2026-05-05."
+},
+{
+"id": "w:Palakkad railway division",
+"kind": "encyclopedia",
+"title": "Palakkad railway division",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Palakkad_railway_division&oldid=1317575986",
+"accessed": "2026-12-24",
+"note": "Revision 1317575986 of 2025-10-18."
 },
 {
 "id": "w:Panabaka Lakshmi",
@@ -32377,6 +32683,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Prasanta_Chandra_Mahalanobis&oldid=1353302081",
 "accessed": "2026-12-24",
 "note": "Revision 1353302081 of 2026-05-09."
+},
+{
+"id": "w:Prasar Bharati",
+"kind": "encyclopedia",
+"title": "Prasar Bharati",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prasar_Bharati&oldid=1352286417",
+"accessed": "2026-12-24",
+"note": "Revision 1352286417 of 2026-05-03."
 },
 {
 "id": "w:Prashant Bhushan",
@@ -34710,6 +35025,15 @@
 "note": "Revision 1311541147 of 2025-09-15."
 },
 {
+"id": "w:S. R. Sankaran",
+"kind": "encyclopedia",
+"title": "S. R. Sankaran",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=S._R._Sankaran&oldid=1341302811",
+"accessed": "2026-12-24",
+"note": "Revision 1341302811 of 2026-03-02."
+},
+{
 "id": "w:S. Rajendra Babu",
 "kind": "encyclopedia",
 "title": "S. Rajendra Babu",
@@ -36501,6 +36825,15 @@
 "note": "Revision 1284732238 of 2025-04-09."
 },
 {
+"id": "w:Special Marriage Act, 1954",
+"kind": "encyclopedia",
+"title": "Special Marriage Act, 1954",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Special_Marriage_Act%2C_1954&oldid=1345408265",
+"accessed": "2026-12-24",
+"note": "Revision 1345408265 of 2026-03-25."
+},
+{
 "id": "w:Sri Prakasa",
 "kind": "encyclopedia",
 "title": "Sri Prakasa",
@@ -37957,6 +38290,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Thawar_Chand_Gehlot&oldid=1353130684",
 "accessed": "2026-12-24",
 "note": "Revision 1353130684 of 2026-05-08."
+},
+{
+"id": "w:Thazhthapattor Munnetra Kazhagam",
+"kind": "encyclopedia",
+"title": "Thazhthapattor Munnetra Kazhagam",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Thazhthapattor_Munnetra_Kazhagam&oldid=1307553179",
+"accessed": "2026-12-24",
+"note": "Revision 1307553179 of 2025-08-24."
 },
 {
 "id": "w:The Civil Liability for Nuclear Damage Act, 2010",
@@ -39417,6 +39759,15 @@
 "note": "Revision 1350459643 of 2026-04-22."
 },
 {
+"id": "w:Vijay Kumar Mishra",
+"kind": "encyclopedia",
+"title": "Vijay Kumar Mishra",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Vijay_Kumar_Mishra&oldid=1349223257",
+"accessed": "2026-12-24",
+"note": "Revision 1349223257 of 2026-04-16."
+},
+{
 "id": "w:Vijay Rupani",
 "kind": "encyclopedia",
 "title": "Vijay Rupani",
@@ -39982,6 +40333,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Yangmaso_Shaiza&oldid=1347358608",
 "accessed": "2026-12-24",
 "note": "Revision 1347358608 of 2026-04-06."
+},
+{
+"id": "w:Yashodhara Dasappa",
+"kind": "encyclopedia",
+"title": "Yashodhara Dasappa",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Yashodhara_Dasappa&oldid=1348441937",
+"accessed": "2026-12-24",
+"note": "Revision 1348441937 of 2026-04-12."
 },
 {
 "id": "w:Yashwant Singh Parmar",
