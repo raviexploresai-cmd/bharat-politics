@@ -14,7 +14,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
 | Heads of other Union ministries | 1,271 terms in 35 ministries, from railways to culture |
-| People | 1,539 with offices and dates, of whom 1,353 have a written biography |
+| People | 1,539 with offices and dates, of whom 1,460 have a written biography |
 | Parties | 224 with a page: 115 written profiles and 109 short notes |
 | Timeline | 556 events, 283 of them in the states |
 | Constitution | 33 topics, all 107 amendments and 44 judgments |
@@ -22,7 +22,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 975, each with its maker and licence |
-| Sources | 4,463 |
+| Sources | 4,536 |
 <!-- counts:end -->
 
 [STATE_COVERAGE_MATRIX.md](STATE_COVERAGE_MATRIX.md) gives the same for each State.
@@ -41,7 +41,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 
 | Part | What is there | What is missing |
 |---|---|---|
-| People | Offices, dates, party and sources for all 1,539. A written life for 1,353: every Prime Minister, President, Chief Minister, Chief Justice, Chief Election Commissioner and Attorney General of India, every presiding officer of both Houses, the holders of the four main ministries, and 255 leaders of parties and movements, makers of the Constitution, scientists and officials who held none of the offices recorded here | A written life for the other 186, 79 Governors and administrators, on whom the copy of Wikipedia used here has no article, and 107 Union ministers. A free portrait for four in ten |
+| People | Offices, dates, party and sources for all 1,539. A written life for 1,460: every Prime Minister, President, Chief Minister, Chief Justice, Chief Election Commissioner and Attorney General of India, every presiding officer of both Houses, everyone who has headed one of 39 major Union ministries, and 255 leaders of parties and movements, makers of the Constitution, scientists and officials who held none of the offices recorded here | A written life for the other 79, all of them Governors or administrators, on whom the copy of Wikipedia used here has no article. A free portrait for four in ten |
 | Parties | 224 pages | 109 of them have only a short sourced note. About 576 very small parties appear in tables by short name only |
 | State elections | 426 with party totals, 415 seat by seat | Stories of the campaigns. 42 have no polling day |
 | Chief Ministers' terms | Dates, parties, elections, coalitions and how it ended, for all 609 | The reason for the end of three. Events during the term for about two in three, because the timeline has none in those years |

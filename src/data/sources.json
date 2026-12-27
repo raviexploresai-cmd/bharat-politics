@@ -110,6 +110,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "aljazeera-fakenews-2018",
+"kind": "news",
+"title": "Modi government withdraws controversial order on 'fake news'",
+"author": "Saif Khalid",
+"publisher": "Al Jazeera",
+"date": "2018-04-03",
+"url": "https://www.aljazeera.com/news/2018/4/3/modi-government-withdraws-controversial-order-on-fake-news",
+"accessed": "2026-12-28"
+},
+{
 "id": "aljazeera-farm-2021",
 "kind": "news",
 "title": "India's Supreme Court stays implementation of new farm laws",
@@ -402,6 +412,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-alagh-2022",
+"kind": "news",
+"title": "Yoginder Alagh (1939–2022): an exceptionally generous economist departs",
+"author": "Nitin Desai",
+"publisher": "Business Standard",
+"date": "2022-12-06",
+"url": "https://business-standard.com/article/current-affairs/yoginder-alagh-1939-2022-an-exceptionally-generous-economist-departs-122120601083_1.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "bs-alva-2014",
 "kind": "news",
 "title": "Governor Naik to take charge of Rajasthan as Alva completes tenure",
@@ -420,6 +440,15 @@
 "date": "2021-08-08",
 "url": "https://business-standard.com/article/current-affairs/bjp-ally-apna-dal-demands-caste-based-census-ministry-for-obc-welfare-121080800671_1.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "bs-baishya-2025",
+"kind": "news",
+"title": "Two NDA candidates elected unopposed to Rajya Sabha from Assam",
+"publisher": "Business Standard",
+"date": "2025-06-13",
+"url": "https://www.business-standard.com/politics/two-nda-candidates-elected-unopposed-to-rajya-sabha-from-assam-125061300438_1.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "bs-balakrishnan-2015",
@@ -575,6 +604,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bs-giriraj-2015",
+"kind": "news",
+"title": "Giriraj regrets racist remarks against Sonia Gandhi",
+"author": "Press Trust of India",
+"publisher": "Business Standard",
+"date": "2015-04-20",
+"url": "https://www.business-standard.com/article/pti-stories/giriraj-regrets-racist-remarks-against-sonia-gandhi-115042000608_1.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "bs-goa-2017",
 "kind": "news",
 "title": "Goa: Supreme Court refuses to stay Parrikar’s swearing-in, orders floor test on March 16",
@@ -682,6 +721,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-maran-2018",
+"kind": "news",
+"title": "Illegal telephone exchange case: SC rejects Kalanithi Maran's plea",
+"author": "PTI",
+"publisher": "Business Standard",
+"date": "2018-08-17",
+"url": "https://www.business-standard.com/article/pti-stories/illegal-telephone-exchange-case-sc-rejects-kalanithi-maran-s-plea-118081701003_1.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "bs-mdmk-2014",
 "kind": "news",
 "title": "MDMK's manifesto ensures more power to states",
@@ -719,6 +768,16 @@
 "date": "2014-06-27",
 "url": "https://www.business-standard.com/article/current-affairs/agusta-case-cbi-questions-west-bengal-governor-114062700610_1.html",
 "accessed": "2026-12-26"
+},
+{
+"id": "bs-natarajan-2023",
+"kind": "news",
+"title": "CBI closes corruption case against ex-Union minister Jayanthi Natarajan",
+"author": "Press Trust of India",
+"publisher": "Business Standard",
+"date": "2023-11-28",
+"url": "https://business-standard.com/india-news/cbi-closes-corruption-case-against-ex-union-minister-jayanthi-natarajan-123112801089_1.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "bs-nicobar-ngt-2026",
@@ -808,6 +867,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bs-sahai-2012",
+"kind": "news",
+"title": "Sahai denies any link with coal block of SKS Ispat",
+"author": "Press Trust of India",
+"publisher": "Business Standard",
+"date": "2012-09-20",
+"url": "https://www.business-standard.com/article/pti-stories/sahai-denies-any-link-with-coal-block-of-sks-ispat-112092000474_1.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "bs-sampath-2014",
 "kind": "news",
 "title": "Modi denied rally permission on security grounds: CEC",
@@ -894,6 +963,15 @@
 "date": "2017-07-19",
 "url": "https://www.business-standard.com/article/pti-stories/zeliang-appointed-new-nagaland-cm-117071900536_1.html",
 "accessed": "2026-12-26"
+},
+{
+"id": "bt-aravalli-2025",
+"kind": "news",
+"title": "'No relaxations on Aravalli... mining banned in Delhi': Environment minister clarifies as pressure mounts",
+"publisher": "Business Today",
+"date": "2025-12-21",
+"url": "https://www.businesstoday.in/india/story/no-relaxations-on-aravallimining-banned-in-delhi-environment-minister-clarifies-as-pressure-mounts-507579-2025-12-21",
+"accessed": "2026-12-28"
 },
 {
 "id": "bt-bonds-2024",
@@ -989,6 +1067,14 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "caseon-gadakh",
+"kind": "law-report",
+"title": "Gadakh Yashwantrao Kankarrao v. E. V. alias Balasaheb Vikhe Patil (Supreme Court, 19 November 1993)",
+"publisher": "CaseOn",
+"url": "https://www.caseon.in/case/gadakh-yashwantrao-kankarrao-vs-ev-alias-balasaheb-vikhe-patil-and-ors",
+"accessed": "2026-12-28"
+},
+{
 "id": "catholicconnect-converts-2026",
 "kind": "news",
 "title": "Report on SC status for Dalit Christians and Muslims ready for submission",
@@ -1058,6 +1144,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "dawn-puri-2026",
+"kind": "news",
+"title": "India's oil minister denies wrongdoing in Epstein links, says met him '3 or maximum 4 times'",
+"author": "Reuters",
+"publisher": "Dawn",
+"date": "2026-02-11",
+"url": "https://www.dawn.com/news/1972547",
+"accessed": "2026-12-28"
+},
+{
 "id": "dc-janardhan-reddy-2014",
 "kind": "news",
 "title": "Remembering N. Janardhan Reddy",
@@ -1083,6 +1179,15 @@
 "date": "2025-04-22",
 "url": "https://www.deccanchronicle.com/nation/quraishi-hits-back-at-dubey-1874284",
 "accessed": "2026-12-26"
+},
+{
+"id": "dc-soz-2018",
+"kind": "news",
+"title": "Was never against Vajpayee, says Saifuddin Soz",
+"publisher": "Deccan Chronicle",
+"date": "2018-08-18",
+"url": "https://www.deccanchronicle.com/nation/current-affairs/180818/was-never-against-vajpayee-says-saifuddin-soz.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "dc-tn-funds",
@@ -1113,6 +1218,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "dh-anandsharma-2025",
+"kind": "news",
+"title": "Congress leader Anand Sharma quits as party's chairman of foreign affairs department",
+"publisher": "Deccan Herald",
+"date": "2025-08-10",
+"url": "https://www.deccanherald.com/india/congress-leader-anand-sharma-quits-as-partys-chairman-of-foreign-affairs-department-3674472",
+"accessed": "2026-12-28"
+},
+{
 "id": "dh-arunnehru-2013",
 "kind": "news",
 "title": "Ex-minister Arun Nehru passes away",
@@ -1129,6 +1243,15 @@
 "date": "2024-02-14",
 "url": "https://www.deccanherald.com/india/uttar-pradesh/behmai-massacre-verdict-after-43-years-one-from-phoolan-devis-gang-gets-life-2894698",
 "accessed": "2026-12-25"
+},
+{
+"id": "dh-chiranjeevi-2025",
+"kind": "news",
+"title": "Chiranjeevi rules out active role in politics, says will keep films close to my heart in this birth",
+"publisher": "Deccan Herald",
+"date": "2025-02-12",
+"url": "https://www.deccanherald.com/india/chiranjeevi-rules-out-active-role-in-politics-says-will-keep-films-close-to-my-heart-in-this-birth-3401968",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-cow-calf-2024",
@@ -1196,6 +1319,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "dh-ibrahim-2025",
+"kind": "news",
+"title": "New regional party in State: Ibrahim",
+"publisher": "Deccan Herald",
+"date": "2025-12-15",
+"url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-regional-party-in-state-ibrahim-3831006",
+"accessed": "2026-12-28"
+},
+{
 "id": "dh-iuml-2019",
 "kind": "news",
 "title": "IUML is not a communal organisation: KPA Majeed",
@@ -1204,6 +1336,15 @@
 "date": "2019-04-12",
 "url": "https://www.deccanherald.com/specials/iuml-is-not-a-communal-organisation-kpa-majeed-728310.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "dh-jalappa-2021",
+"kind": "news",
+"title": "Former Union minister R L Jalappa dies at 96",
+"publisher": "Deccan Herald",
+"date": "2021-12-17",
+"url": "https://www.deccanherald.com/india/karnataka/former-union-minister-rl-jalappa-dies-at-96-1062011.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-jayant-2024",
@@ -1216,6 +1357,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "dh-jitendra-2026",
+"kind": "news",
+"title": "Congress leader Jitendra Singh steps down as in-charge of Assam over 'deeply disappointing' election results",
+"publisher": "Deccan Herald",
+"date": "2026-05-04",
+"url": "https://www.deccanherald.com/india/assam/congress-leader-jitendra-singh-steps-down-as-in-charge-of-assam-over-deeply-disappointing-election-results-3990977",
+"accessed": "2026-12-28"
+},
+{
 "id": "dh-khandu-cbi-2026",
 "kind": "news",
 "title": "Supreme Court orders CBI probe into allegations against Arunachal CM Pema Khandu over allotment of public contracts to his kin",
@@ -1223,6 +1373,16 @@
 "date": "2026-04-06",
 "url": "https://www.deccanherald.com/india/arunachal-pradesh/supreme-court-orders-cbi-probe-into-allegations-against-arunachal-cm-pema-khandu-over-allotment-of-public-contracts-to-his-kin-3957536",
 "accessed": "2026-12-24"
+},
+{
+"id": "dh-kishoredeo-2024",
+"kind": "news",
+"title": "Former Union Minister Kishore Chandra Deo quits TDP",
+"author": "Press Trust of India",
+"publisher": "Deccan Herald",
+"date": "2024-02-15",
+"url": "https://www.deccanherald.com/india/andhra-pradesh/former-union-minister-kishore-chandra-deo-quits-tdp-2896119",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-maharashtra-cms-2010",
@@ -1243,6 +1403,15 @@
 "date": "2023-06-12",
 "url": "https://www.deccanherald.com/national/east-and-northeast/setback-to-peace-efforts-in-manipur-as-kuki-groups-refuse-to-be-part-of-peace-committee-1227252.html",
 "accessed": "2026-12-26"
+},
+{
+"id": "dh-maran-2017",
+"kind": "news",
+"title": "Maran brothers discharged in Aircel-Maxis case",
+"publisher": "Deccan Herald",
+"date": "2017-02-03",
+"url": "https://www.deccanherald.com/india/maran-brothers-discharged-aircel-maxis-1989527",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-mata-prasad-2021",
@@ -1340,6 +1509,24 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dh-rasheed-2022",
+"kind": "news",
+"title": "Rasheed murder: book chronicles case that rocked Bengaluru",
+"publisher": "Deccan Herald",
+"date": "2022-10-19",
+"url": "https://www.deccanherald.com/amp/story/india/karnataka/bengaluru/rasheed-murder-book-chronicles-case-that-rocked-b-luru-1154848.html",
+"accessed": "2026-12-28"
+},
+{
+"id": "dh-sanjivani-2024",
+"kind": "news",
+"title": "Sanjivani case: Shekhawat got relief in Rajasthan HC due to SOG's U-turn under BJP govt, says Gehlot",
+"publisher": "Deccan Herald",
+"date": "2024-09-27",
+"url": "https://deccanherald.com/india/rajasthan/sanjivani-case-shekhawat-got-relief-in-rajasthan-hc-due-to-sogs-u-turn-under-bjp-govt-says-gehlot-3209596",
+"accessed": "2026-12-28"
+},
+{
 "id": "dh-sankaranarayanan-2014",
 "kind": "news",
 "title": "Maharashtra Governor quits after transfer order",
@@ -1396,6 +1583,15 @@
 "date": "2017-07-05",
 "url": "https://www.deccanherald.com/india/rajnath-speaks-wb-guv-cm-2013044",
 "accessed": "2026-12-26"
+},
+{
+"id": "dh-veerendrakumar-2020",
+"kind": "news",
+"title": "Veerendra Kumar: a minister for hardly 48 hours in Kerala",
+"publisher": "Deccan Herald",
+"date": "2020-05-29",
+"url": "https://www.deccanherald.com/amp/story/india/veerendra-kumar-a-minister-for-hardly-48-hours-in-kerala-843150.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "dh-volunteers-2024",
@@ -1608,6 +1804,15 @@
 "date": "2026-09-18",
 "url": "https://www.dtnext.in/news/tamilnadu/tn-bypolls-2026-c-ve-shanmugam-sp-velumani-not-in-aiadmk-list-of-star-campaigners",
 "accessed": "2026-12-24"
+},
+{
+"id": "dtnext-alagiri-2025",
+"kind": "news",
+"title": "Land grab case: Alagiri to face full trial as Madras HC reverses relief",
+"publisher": "DT Next",
+"date": "2025-03-05",
+"url": "https://www.dtnext.in/amp/story/news/tamilnadu/land-grab-case-alagiri-to-face-full-trial-as-madras-hc-reverses-relief-825103",
+"accessed": "2026-12-28"
 },
 {
 "id": "dtnext-hindutva-2024",
@@ -6194,6 +6399,25 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "fpj-ncp-2026",
+"kind": "news",
+"title": "Major shake-up in NCP: Sunetra Pawar's sons elevated, senior leaders reassigned",
+"publisher": "The Free Press Journal",
+"date": "2026-05-13",
+"url": "https://www.freepressjournal.in/mumbai/major-shake-up-in-ncp-sunetra-pawars-sons-elevated-senior-leaders-reassigned",
+"accessed": "2026-12-28"
+},
+{
+"id": "fpj-sawant-2026",
+"kind": "news",
+"title": "Arvind Sawant urges Om Birla to reject any split in Shiv Sena (UBT) amid 'Operation Tiger' rumours",
+"author": "Indo-Asian News Service",
+"publisher": "The Free Press Journal",
+"date": "2026-06-17",
+"url": "https://www.freepressjournal.in/mumbai/arvind-sawant-urges-om-birla-to-reject-any-split-in-shiv-sena-ubt-amid-operation-tiger-rumours",
+"accessed": "2026-12-28"
+},
+{
 "id": "fpj-tejashwi-2026",
 "kind": "news",
 "title": "Bihar: Tejashwi Yadav appointed RJD’s national working president",
@@ -6356,6 +6580,16 @@
 "url": "https://www.historytoday.com/print/pdf/node/49094/debug",
 "accessed": "2026-12-24",
 "note": "Used for the Indian count of dead, missing and captured in 1962."
+},
+{
+"id": "hitavada-sks-2026",
+"kind": "news",
+"title": "Coal scam: Delhi court acquits SKS Ispat Ltd, ex-Union Minister, 3 others",
+"publisher": "The Hitavada",
+"date": "2026-05-27",
+"url": "https://www.thehitavada.com//Encyc/2026/5/27/coal-scam-delhi-court-acquits-sks-ispat-ltd-ex-union-minister-3-others.html",
+"accessed": "2026-12-28",
+"note": "The text of the report says that the acquitted director is the brother of the former minister."
 },
 {
 "id": "hrw-manipur-2026",
@@ -6986,6 +7220,15 @@
 "note": "Transcribed from the Election Commission's statistical reports. Source of the election tables on this site."
 },
 {
+"id": "indiablooms-giriraj-2014",
+"kind": "news",
+"title": "ECI bans Giriraj Singh from campaigning in Bihar, J'khand",
+"publisher": "India Blooms",
+"date": "2014-04-22",
+"url": "https://www.indiablooms.com/news/eci-bans-giriraj-singh-from-campaigning-in-bihar-jkhand/details",
+"accessed": "2026-12-28"
+},
+{
 "id": "indiatodayne-btc-2025",
 "kind": "news",
 "title": "Assam: BPF sweeps BTC polls, secures 28 seats while UPPL manages 7 and BJP 5 seats",
@@ -7296,6 +7539,16 @@
 "note": "High Court order of 25 February 2026; Supreme Court notice of 4 May 2026."
 },
 {
+"id": "livelaw-irani-2025",
+"kind": "news",
+"title": "Delhi High Court sets aside CIC order on inspection of Smriti Irani's Class 10 and 12 records",
+"author": "Nupur Thapliyal",
+"publisher": "LiveLaw",
+"date": "2025-08-25",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-smriti-irani-school-class-10-class-12-records-cic-301906",
+"accessed": "2026-12-28"
+},
+{
 "id": "livelaw-jk-2025",
 "kind": "news",
 "title": "“Jammu & Kashmir has progressed, people are happy”: Union tells Supreme Court, gets 4 weeks to respond to plea for statehood",
@@ -7303,6 +7556,16 @@
 "date": "2025-10-10",
 "url": "https://www.livelaw.in/top-stories/jammu-kashmir-has-progressed-people-are-happy-union-tells-supreme-court-gets-4-weeks-to-respond-to-plea-for-statehood-306505",
 "accessed": "2026-12-24"
+},
+{
+"id": "livelaw-karat-2026",
+"kind": "news",
+"title": "Supreme Court dismisses Brinda Karat's review plea against clean chit to BJP leaders in hate speech case",
+"author": "LiveLaw News Network",
+"publisher": "LiveLaw",
+"date": "2026-08-03",
+"url": "https://www.livelaw.in/amp/top-stories/supreme-court-dismisses-brinda-karats-review-plea-against-supreme-courts-clean-chit-to-bjp-leaders-in-hate-speech-case-543962",
+"accessed": "2026-12-28"
 },
 {
 "id": "livelaw-kurian-2026",
@@ -7710,6 +7973,15 @@
 "note": "Review of a book published by Princeton University Press in 2023"
 },
 {
+"id": "navbharat-vasan-2026",
+"kind": "news",
+"title": "Tamil Maanila Congress of G. K. Vasan quits the NDA (in Hindi)",
+"publisher": "Navbharat Live",
+"date": "2026-06-14",
+"url": "https://navbharatlive.com/india/tamil-maanila-congress-gk-vasan-quits-nda-alliance-tamil-nadu-nda-politics-1797944.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "ndl-reference-1964",
 "kind": "judgment",
 "title": "Special Reference No. 1 of 1964 (privileges of the Uttar Pradesh Assembly), opinion of 30 September 1964, headnote",
@@ -7718,6 +7990,33 @@
 "date": "1964-09-30",
 "url": "https://www.ndl.gov.in/lw_document/supreme_court_india/supreme_court/3619",
 "accessed": "2026-12-26"
+},
+{
+"id": "newkerala-patel-2026",
+"kind": "news",
+"title": "MP Minister Prahlad Patel calls for result-oriented grassroots governance",
+"publisher": "New Kerala",
+"date": "2026-04-09",
+"url": "https://www.newkerala.com/news/a/mp-minister-prahlad-patel-calls-result-oriented-grassroots-governance-314.htm",
+"accessed": "2026-12-28"
+},
+{
+"id": "newkerala-rcp-2026",
+"kind": "news",
+"title": "'Nitish Kumar will continue to be my leader', says ex-Union Minister RCP Singh",
+"publisher": "New Kerala",
+"date": "2026-06-27",
+"url": "https://www.newkerala.com/news/a/nitish-kumar-will-continue-my-leader-ex-union-144.htm",
+"accessed": "2026-12-28"
+},
+{
+"id": "newsdrum-sanjivani-2024",
+"kind": "news",
+"title": "Gajendra Singh Shekhawat targets Gehlot after clean chit in Sanjivani case",
+"publisher": "NewsDrum",
+"date": "2024-09-26",
+"url": "https://www.newsdrum.in/national/gajendra-singh-shekhawat-targets-gehlot-after-clean-chit-in-sanjivani-case-7097067",
+"accessed": "2026-12-28"
 },
 {
 "id": "newsfirst-bankipur-2026",
@@ -7786,6 +8085,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-aravalli-2025",
+"kind": "news",
+"title": "Supreme Court orders formation of new expert committee on Aravalli range definition",
+"publisher": "All India Radio News",
+"date": "2025-12-29",
+"url": "https://www.newsonair.gov.in/supreme-court-orders-formation-of-new-expert-committee-on-aravalli-range-definition",
+"accessed": "2026-12-28"
+},
+{
 "id": "newsonair-assent",
 "kind": "news",
 "title": "Supreme Court rules no timelines for Governors on Bills",
@@ -7813,6 +8121,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-bjpteam-2026",
+"kind": "news",
+"title": "BJP announces new team of national office bearers",
+"publisher": "All India Radio News",
+"date": "2026-08-17",
+"url": "https://newsonair.gov.in/bjp-announces-new-team-of-national-office-bearers/",
+"accessed": "2026-12-28"
+},
+{
 "id": "newsonair-cec",
 "kind": "news",
 "title": "Notices to remove the Chief Election Commissioner rejected",
@@ -7820,6 +8137,15 @@
 "date": "2026-04-06",
 "url": "https://www.newsonair.gov.in/rs-chairman-cp-radhakrishnan-and-ls-speaker-om-bilra-reject-impeachment-notice-of-motion-against-cec-gyanesh-kumar",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsonair-committees-2026",
+"kind": "news",
+"title": "LS Speaker Om Birla reconstitutes several parliamentary committees",
+"publisher": "All India Radio News",
+"date": "2026-10-04",
+"url": "https://newsonair.gov.in/ls-speaker-om-birla-reconstitutes-several-parliamentary-committees/",
+"accessed": "2026-12-28"
 },
 {
 "id": "newsonair-dks-2026",
@@ -7930,6 +8256,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "newsonair-patil-2025",
+"kind": "news",
+"title": "Jagdish Vishwakarma elected new Gujarat BJP President, succeeds C R Paatil",
+"publisher": "All India Radio News",
+"date": "2025-10-04",
+"url": "https://www.newsonair.gov.in/jagdish-vishwakarma-elected-new-gujarat-bjp-president-succeeds-c-r-paatil",
+"accessed": "2026-12-28"
+},
+{
 "id": "newsonair-sacrilege-2026",
 "kind": "news",
 "title": "Punjab Assembly unanimously passes Jaagat Jot Sri Guru Granth Sahib Satkar Bill",
@@ -7955,6 +8290,15 @@
 "date": "2026-05-27",
 "url": "https://newsonair.gov.in/supreme-court-upholds-legality-of-ecis-special-intensive-revision-of-electoral-rolls/",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsonair-trivedi-2026",
+"kind": "news",
+"title": "India's High Commissioner to Bangladesh Dinesh Trivedi assumes office after presenting credentials",
+"publisher": "All India Radio News",
+"date": "2026-06-25",
+"url": "https://newsonair.gov.in/indias-high-commissioner-to-bangladesh-dinesh-trivedi-assumes-office-after-presenting-credentials/",
+"accessed": "2026-12-28"
 },
 {
 "id": "newsonair-tvk-2026",
@@ -8028,6 +8372,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "oneindia-azhagiri-2008",
+"kind": "news",
+"title": "Azhagiri, 12 others acquitted in Kiruttinan murder case",
+"author": "UNI",
+"publisher": "Oneindia",
+"date": "2008-05-08",
+"url": "https://www.oneindia.com/2008/05/08/azhagiri-12-others-acquitted-in-kiruttinan-murder-case-1210271542.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "oneindia-dmdk-2006",
 "kind": "news",
 "title": "Vijayakanth goes one step higher, promises 15 kg free rice",
@@ -8036,6 +8390,15 @@
 "date": "2006-04-07",
 "url": "https://www.oneindia.com/2006/04/07/vijayakanth-goes-one-step-higher-promises-15-kg-free-rice-1144411513.html",
 "accessed": "2026-12-25"
+},
+{
+"id": "oneindia-muthiah-2008",
+"kind": "news",
+"title": "HC sets aside conviction of former Speaker in wealth case",
+"publisher": "Oneindia",
+"date": "2008-11-19",
+"url": "https://www.oneindia.com/2008/11/19/hc-sets-aside-conviction-of-former-speaker-in-wealth-case-1227099906.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "oneindia-onoe-2026",
@@ -8056,6 +8419,15 @@
 "accessed": "2026-12-28"
 },
 {
+"id": "onm-aiyar-2026",
+"kind": "news",
+"title": "Mani Shankar Aiyar not connected to Congress, says party",
+"publisher": "Onmanorama",
+"date": "2026-02-16",
+"url": "https://www.onmanorama.com/news/kerala/2026/02/16/congress-mani-shankar-aiyar-vijayan-statement-pinarayi-vijayan.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "onm-arlekar-2025",
 "kind": "news",
 "title": "Onmanorama Explains: Kerala University, Bharat Mata and registrar suspension row",
@@ -8065,6 +8437,16 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "onm-javadekar-2026",
+"kind": "news",
+"title": "BJP state in-charge reshuffle: Kerala BJP new appointments",
+"author": "Onmanorama Staff",
+"publisher": "Onmanorama",
+"date": "2026-09-23",
+"url": "https://www.onmanorama.com/news/kerala/2026/09/23/bjp-state-in-charge-reshuffle-kerala-bjp-new-appointments.html",
+"accessed": "2026-12-28"
+},
+{
 "id": "onm-sinha-2025",
 "kind": "news",
 "title": "Pahalgam terror attack was a security failure: J&K Lt Governor Manoj Sinha",
@@ -8072,6 +8454,16 @@
 "date": "2025-07-14",
 "url": "https://www.onmanorama.com/news/india/2025/07/14/pahalgam-terror-attack-security-failure-jammu-and-kashmir-governor-manoj-sinha.amp.html",
 "accessed": "2026-12-26"
+},
+{
+"id": "onm-thomas-2026",
+"kind": "news",
+"title": "Kerala spent over ₹1 crore on KV Thomas' tenure as special representative in Delhi; RTI reply shows",
+"author": "Onmanorama Staff",
+"publisher": "Onmanorama",
+"date": "2026-07-21",
+"url": "https://www.onmanorama.com/news/kerala/2026/07/21/kerala-spent-over-1-crore-on-kv-thomas-honorarium-staff-salaries.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "onmanorama-bmc-2026",
@@ -8443,6 +8835,15 @@
 "date": "2022-04-07",
 "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1814446",
 "accessed": "2026-12-25"
+},
+{
+"id": "pib-shanmugam-2002",
+"kind": "official",
+"title": "Shri N. T. Shanmugam assumes charge as Food Processing Industry Minister",
+"publisher": "Press Information Bureau",
+"date": "2002-07-08",
+"url": "https://archive.pib.gov.in/release02/lyr2002/rjul2002/08072002/r080720026.html",
+"accessed": "2026-12-28"
 },
 {
 "id": "pie-neet-2026",
@@ -9599,6 +10000,35 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "theprint-patel-2024",
+"kind": "news",
+"title": "CBI closes Air India corruption case against Praful Patel, Ajit Pawar-led NCP MP",
+"publisher": "ThePrint",
+"date": "2024-03-28",
+"url": "https://theprint.in/india/cbi-closes-air-india-corruption-case-against-praful-patel-ajit-pawar-led-ncp-mp/2018968",
+"accessed": "2026-12-28"
+},
+{
+"id": "theprint-ray-2026",
+"kind": "news",
+"title": "Hotelier, convict, Biju confidante: how BJP-backed RS candidate defeated Naveen Patnaik after 24 yrs",
+"author": "Neelam Pandey, Mayank Kumar",
+"publisher": "ThePrint",
+"date": "2026-03-21",
+"url": "https://theprint.in/politics/hotelier-convict-biju-confidante-how-bjp-backed-rs-candidate-defeated-naveen-patnaik-after-24-yrs/2885286",
+"accessed": "2026-12-28"
+},
+{
+"id": "theprint-rksingh-2026",
+"kind": "news",
+"title": "Former Bihar BJP leader R K Singh to launch his own party",
+"author": "Press Trust of India",
+"publisher": "ThePrint",
+"date": "2026-04-18",
+"url": "https://theprint.in/india/former-bihar-bjp-leader-r-k-singh-to-launch-his-own-party/2908134/",
+"accessed": "2026-12-28"
+},
+{
 "id": "theprint-rpia-2023",
 "kind": "news",
 "title": "Founded for Dalit cause, winning less than 1% vote. What ails RPI(A) in Maharashtra",
@@ -9800,6 +10230,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "tnm-vemula-2016",
+"kind": "news",
+"title": "Rohith suicide: MHRD says sending repeated reminders to HCU was standard procedure",
+"author": "Press Trust of India",
+"publisher": "The News Minute",
+"date": "2016-01-20",
+"url": "https://www.thenewsminute.com/news/rohith-suicide-mhrd-says-sending-repeated-reminders-hcu-was-standard-procedure-37907",
+"accessed": "2026-12-28"
+},
+{
 "id": "tribune-aap-2026",
 "kind": "news",
 "title": "Jolt to AAP as RS Chairman okays merger of its seven MPs with BJP",
@@ -9952,6 +10392,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "tribune-tewari-2025",
+"kind": "news",
+"title": "Tewari again introduces Bill to dilute party whips' powers",
+"publisher": "The Tribune",
+"date": "2025-12-08",
+"url": "https://www.tribuneindia.com/news/india/tewari-again-introduces-bill-to-dilute-party-whips-powers",
+"accessed": "2026-12-28"
+},
+{
 "id": "tribune-uc-waste",
 "kind": "news",
 "title": "All 337 tonnes of waste of Union Carbide factory burnt to ashes at disposal unit in MP",
@@ -9996,6 +10445,16 @@
 "date": "2026-09-15",
 "url": "https://telanganatoday.com/dinesh-sharma-sworn-in-as-lieutenant-governor-of-andaman-and-nicobar",
 "accessed": "2026-12-26"
+},
+{
+"id": "tt-sinha-2026",
+"kind": "news",
+"title": "Won't desert Mamata Banerjee in difficult times: TMC MP Shatrughan Sinha",
+"author": "PTI",
+"publisher": "Telangana Today",
+"date": "2026-06-11",
+"url": "https://telanganatoday.com/wont-desert-mamata-banerjee-in-difficult-times-tmc-mp-shatrughan-sinha",
+"accessed": "2026-12-28"
 },
 {
 "id": "tt-sir-june",
@@ -11994,6 +12453,15 @@
 "note": "Revision 1326035820 of 2025-12-06."
 },
 {
+"id": "w:2012 Indian cabinet reshuffle",
+"kind": "encyclopedia",
+"title": "2012 Indian cabinet reshuffle",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2012_Indian_cabinet_reshuffle&oldid=1335984123",
+"accessed": "2026-12-24",
+"note": "Revision 1335984123 of 2026-02-01."
+},
+{
 "id": "w:2012 Indian presidential election",
 "kind": "encyclopedia",
 "title": "2012 Indian presidential election",
@@ -12001,6 +12469,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2012_Indian_presidential_election&oldid=1324035803",
 "accessed": "2026-12-24",
 "note": "Revision 1324035803 of 2025-11-25."
+},
+{
+"id": "w:2012 Telangana protests",
+"kind": "encyclopedia",
+"title": "2012 Telangana protests",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2012_Telangana_protests&oldid=1348472195",
+"accessed": "2026-12-24",
+"note": "Revision 1348472195 of 2026-04-12."
 },
 {
 "id": "w:2012 Uttar Pradesh Legislative Assembly election",
@@ -12858,6 +13335,15 @@
 "note": "Revision 1343611250 of 2026-03-15."
 },
 {
+"id": "w:2022 Indian National Congress leadership election",
+"kind": "encyclopedia",
+"title": "2022 Indian National Congress leadership election",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2022_Indian_National_Congress_leadership_election&oldid=1353426190",
+"accessed": "2026-12-24",
+"note": "Revision 1353426190 of 2026-05-10."
+},
+{
 "id": "w:2022 Indian presidential election",
 "kind": "encyclopedia",
 "title": "2022 Indian presidential election",
@@ -12919,6 +13405,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2022_Punjab_Legislative_Assembly_election&oldid=1353510434",
 "accessed": "2026-12-24",
 "note": "Revision 1353510434 of 2026-05-10."
+},
+{
+"id": "w:2022 Rajasthan political crisis",
+"kind": "encyclopedia",
+"title": "2022 Rajasthan political crisis",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2022_Rajasthan_political_crisis&oldid=1330602350",
+"accessed": "2026-12-24",
+"note": "Revision 1330602350 of 2026-01-01."
 },
 {
 "id": "w:2022 Uttar Pradesh Legislative Assembly election",
@@ -12991,6 +13486,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2023_Indian_Parliament_breach&oldid=1346098678",
 "accessed": "2026-12-24",
 "note": "Revision 1346098678 of 2026-03-29."
+},
+{
+"id": "w:2023 Indian wrestlers' protest",
+"kind": "encyclopedia",
+"title": "2023 Indian wrestlers' protest",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2023_Indian_wrestlers%27_protest&oldid=1350898146",
+"accessed": "2026-12-24",
+"note": "Revision 1350898146 of 2026-04-24."
 },
 {
 "id": "w:2023 Karnataka Legislative Assembly election",
@@ -13342,6 +13846,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=2025_Delhi_car_explosion&oldid=1352446850",
 "accessed": "2026-12-24",
 "note": "Revision 1352446850 of 2026-05-04."
+},
+{
+"id": "w:2025 IndiGo scheduling crisis",
+"kind": "encyclopedia",
+"title": "2025 IndiGo scheduling crisis",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=2025_IndiGo_scheduling_crisis&oldid=1347648758",
+"accessed": "2026-12-24",
+"note": "Revision 1347648758 of 2026-04-07."
 },
 {
 "id": "w:2025 Indian electoral controversy",
@@ -13999,6 +14512,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Air_India&oldid=1353862982",
 "accessed": "2026-12-24",
 "note": "Revision 1353862982 of 2026-05-12."
+},
+{
+"id": "w:Air India Flight 171",
+"kind": "encyclopedia",
+"title": "Air India Flight 171",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Air_India_Flight_171&oldid=1353687736",
+"accessed": "2026-12-24",
+"note": "Revision 1353687736 of 2026-05-11."
 },
 {
 "id": "w:Air pollution in Delhi",
@@ -16150,6 +16672,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Bangarappa_ministry&oldid=1332537168",
 "accessed": "2026-12-24",
 "note": "Revision 1332537168 of 2026-01-12."
+},
+{
+"id": "w:Bangaru Laxman",
+"kind": "encyclopedia",
+"title": "Bangaru Laxman",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Bangaru_Laxman&oldid=1347494492",
+"accessed": "2026-12-24",
+"note": "Revision 1347494492 of 2026-04-07."
 },
 {
 "id": "w:Bangla Congress",
@@ -18897,6 +19428,15 @@
 "note": "Revision 1349605729 of 2026-04-18."
 },
 {
+"id": "w:DMH-11 Mustard",
+"kind": "encyclopedia",
+"title": "DMH-11 Mustard",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=DMH-11_Mustard&oldid=1345695767",
+"accessed": "2026-12-24",
+"note": "Revision 1345695767 of 2026-03-27."
+},
+{
 "id": "w:Dadra and Nagar Haveli Lok Sabha constituency",
 "kind": "encyclopedia",
 "title": "Dadra and Nagar Haveli Lok Sabha constituency",
@@ -19120,6 +19660,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Death_of_Sohrabuddin_Sheikh&oldid=1351188236",
 "accessed": "2026-12-24",
 "note": "Revision 1351188236 of 2026-04-26."
+},
+{
+"id": "w:Deaths in November 2025",
+"kind": "encyclopedia",
+"title": "Deaths in November 2025",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Deaths_in_November_2025&oldid=1351754330",
+"accessed": "2026-12-24",
+"note": "Revision 1351754330 of 2026-04-29."
 },
 {
 "id": "w:Deen Dayal Upadhyaya Gram Jyoti Yojana",
@@ -19482,6 +20031,15 @@
 "note": "Revision 1352904144 of 2026-05-06."
 },
 {
+"id": "w:Dinakaran attack",
+"kind": "encyclopedia",
+"title": "Dinakaran attack",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Dinakaran_attack&oldid=1341007848",
+"accessed": "2026-12-24",
+"note": "Revision 1341007848 of 2026-02-28."
+},
+{
 "id": "w:Dinesh Goswami",
 "kind": "encyclopedia",
 "title": "Dinesh Goswami",
@@ -19626,6 +20184,15 @@
 "note": "Revision 1324754610 of 2025-11-29."
 },
 {
+"id": "w:Domestic violence in India",
+"kind": "encyclopedia",
+"title": "Domestic violence in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Domestic_violence_in_India&oldid=1349858395",
+"accessed": "2026-12-24",
+"note": "Revision 1349858395 of 2026-04-19."
+},
+{
 "id": "w:Donkupar Roy",
 "kind": "encyclopedia",
 "title": "Donkupar Roy",
@@ -19768,6 +20335,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Dwarka_Prasad_Mishra&oldid=1347551872",
 "accessed": "2026-12-24",
 "note": "Revision 1347551872 of 2026-04-07."
+},
+{
+"id": "w:E-NAM",
+"kind": "encyclopedia",
+"title": "E-NAM",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=E-NAM&oldid=1296669301",
+"accessed": "2026-12-24",
+"note": "Revision 1296669301 of 2025-06-21."
 },
 {
 "id": "w:E. K. Mawlong",
@@ -24900,6 +25476,15 @@
 "note": "Revision 1350014221 of 2026-04-19."
 },
 {
+"id": "w:Kailash Hospital",
+"kind": "encyclopedia",
+"title": "Kailash Hospital",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kailash_Hospital&oldid=1267096945",
+"accessed": "2026-12-24",
+"note": "Revision 1267096945 of 2025-01-03."
+},
+{
 "id": "w:Kailash Nath Katju",
 "kind": "encyclopedia",
 "title": "Kailash Nath Katju",
@@ -25357,6 +25942,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Karpoori_Thakur&oldid=1340685951",
 "accessed": "2026-12-24",
 "note": "Revision 1340685951 of 2026-02-27."
+},
+{
+"id": "w:Karunanidhi family",
+"kind": "encyclopedia",
+"title": "Karunanidhi family",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Karunanidhi_family&oldid=1353534015",
+"accessed": "2026-12-24",
+"note": "Revision 1353534015 of 2026-05-10."
 },
 {
 "id": "w:Kashiram Rana",
@@ -26241,6 +26835,15 @@
 "note": "Revision 1350966147 of 2026-04-25."
 },
 {
+"id": "w:Kuno National Park",
+"kind": "encyclopedia",
+"title": "Kuno National Park",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Kuno_National_Park&oldid=1343278597",
+"accessed": "2026-12-24",
+"note": "Revision 1343278597 of 2026-03-13."
+},
+{
 "id": "w:Kurmi",
 "kind": "encyclopedia",
 "title": "Kurmi",
@@ -26464,6 +27067,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Lalduhoma&oldid=1350029837",
 "accessed": "2026-12-24",
 "note": "Revision 1350029837 of 2026-04-19."
+},
+{
+"id": "w:Lalit Maken",
+"kind": "encyclopedia",
+"title": "Lalit Maken",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Lalit_Maken&oldid=1349682811",
+"accessed": "2026-12-24",
+"note": "Revision 1349682811 of 2026-04-18."
 },
 {
 "id": "w:Lalit Mohan Sharma",
@@ -26779,6 +27391,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=List_of_Rajya_Sabha_members_from_Madhya_Pradesh&oldid=1349674943",
 "accessed": "2026-12-24",
 "note": "Revision 1349674943 of 2026-04-18."
+},
+{
+"id": "w:List of Tamil people",
+"kind": "encyclopedia",
+"title": "List of Tamil people",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=List_of_Tamil_people&oldid=1348206051",
+"accessed": "2026-12-24",
+"note": "Revision 1348206051 of 2026-04-11."
 },
 {
 "id": "w:List of administrators of Chandigarh",
@@ -28732,6 +29353,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Meira_Paibi&oldid=1352425128",
 "accessed": "2026-12-24",
 "note": "Revision 1352425128 of 2026-05-04."
+},
+{
+"id": "w:Men's rights movement in India",
+"kind": "encyclopedia",
+"title": "Men's rights movement in India",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Men%27s_rights_movement_in_India&oldid=1338336377",
+"accessed": "2026-12-24",
+"note": "Revision 1338336377 of 2026-02-14."
+},
+{
+"id": "w:Mental Healthcare Act, 2017",
+"kind": "encyclopedia",
+"title": "Mental Healthcare Act, 2017",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Mental_Healthcare_Act%2C_2017&oldid=1345564076",
+"accessed": "2026-12-24",
+"note": "Revision 1345564076 of 2026-03-26."
 },
 {
 "id": "w:Midday Meal Scheme",
@@ -32595,6 +33234,15 @@
 "note": "Revision 1349169016 of 2026-04-16."
 },
 {
+"id": "w:Prakash Jadhav",
+"kind": "encyclopedia",
+"title": "Prakash Jadhav",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Prakash_Jadhav&oldid=1348281371",
+"accessed": "2026-12-24",
+"note": "Revision 1348281371 of 2026-04-11."
+},
+{
 "id": "w:Prakash Javadekar",
 "kind": "encyclopedia",
 "title": "Prakash Javadekar",
@@ -34755,6 +35403,15 @@
 "note": "Revision 1351327049 of 2026-04-27."
 },
 {
+"id": "w:Rishi Kumar",
+"kind": "encyclopedia",
+"title": "Rishi Kumar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Rishi_Kumar&oldid=1348299876",
+"accessed": "2026-12-24",
+"note": "Revision 1348299876 of 2026-04-11."
+},
+{
 "id": "w:Rohith Vemula",
 "kind": "encyclopedia",
 "title": "Rohith Vemula",
@@ -35842,6 +36499,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Seth_Govind_Das&oldid=1348385724",
 "accessed": "2026-12-24",
 "note": "Revision 1348385724 of 2026-04-12."
+},
+{
+"id": "w:Sethusamudram Shipping Canal Project",
+"kind": "encyclopedia",
+"title": "Sethusamudram Shipping Canal Project",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sethusamudram_Shipping_Canal_Project&oldid=1324052779",
+"accessed": "2026-12-24",
+"note": "Revision 1324052779 of 2025-11-25."
 },
 {
 "id": "w:Seventh Schedule to the Constitution of India",
@@ -37417,6 +38083,15 @@
 "url": "https://en.wikipedia.org/w/index.php?title=Sunil_Dutt&oldid=1352021341",
 "accessed": "2026-12-24",
 "note": "Revision 1352021341 of 2026-05-01."
+},
+{
+"id": "w:Sunil Kumar Jakhar",
+"kind": "encyclopedia",
+"title": "Sunil Kumar Jakhar",
+"publisher": "Wikipedia",
+"url": "https://en.wikipedia.org/w/index.php?title=Sunil_Kumar_Jakhar&oldid=1346551516",
+"accessed": "2026-12-24",
+"note": "Revision 1346551516 of 2026-04-01."
 },
 {
 "id": "w:Sunilam",
