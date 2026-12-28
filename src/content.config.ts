@@ -46,6 +46,8 @@ export const collections = {
   ideologies: defineCollection({ loader: md('ideologies'), schema: z.object({ ...base }) }),
   'centre-state': defineCollection({ loader: md('centre-state'), schema: z.object({ ...base, articles: z.array(z.coerce.string()).default([]) }) }),
   contemporary: defineCollection({ loader: md('contemporary'), schema: z.object({ ...base, eventDate: day, published: day, topic: z.string(), status: z.string() }) }),
+  /** What happened at one State election: src/content/state-elections/<unit>/<key>.md. The page takes its title and figures from the results. */
+  'state-elections': defineCollection({ loader: md('state-elections'), schema: z.object({ title: base.title, verified: day }) }),
   elections: defineCollection({ loader: md('elections'), schema: z.object({ ...base, year: z.number(), polled: z.string(), counted: z.string().optional() }) }),
   documents: defineCollection({ loader: md('documents'), schema: z.object({ ...base, date: day, type: z.string(), holder: z.string(), url: z.string().url() }) }),
 };

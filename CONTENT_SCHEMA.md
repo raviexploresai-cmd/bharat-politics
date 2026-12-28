@@ -59,6 +59,7 @@ Dates are `YYYY`, `YYYY-MM` or `YYYY-MM-DD`: give only what the source gives. Li
 | `centre-state` | `/centre-state/<id>/` | `articles` |
 | `contemporary` | `/contemporary/<id>/` | **`eventDate`**, **`published`**, **`topic`**, **`status`** |
 | `elections` | `/elections/general/<id>/` | **`year`**, **`polled`**, `counted` |
+| `state-elections` | section “What happened” of `/elections/states/<unit>/<key>/` | only **`title`** and **`verified`**; no `summary`. The file is `<unit>/<key>.md`, 45 to 180 words |
 | `documents` | `/archive/documents/<id>/` | **`date`**, **`type`**, **`holder`**, **`url`** |
 
 A party profile must have a section on how the party describes itself and one on how others describe it. A person, party, state or election has a page even without an article: it then shows the records alone and says that no article has been written.

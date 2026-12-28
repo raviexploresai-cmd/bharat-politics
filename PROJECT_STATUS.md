@@ -10,7 +10,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 |  | On the site |
 |---|---|
 | General elections, 1951–52 to 2024 | 18, with the winner and runner-up in every seat |
-| State elections, 1951–52 to 2026 | 426, of which 415 seat by seat |
+| State elections, 1951–52 to 2026 | 426, of which 415 seat by seat and all with a written account of what happened |
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
 | Heads of other Union ministries | 1,271 terms in 35 ministries, from railways to culture |
@@ -22,7 +22,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 979, each with its maker and licence |
-| Sources | 4,536 |
+| Sources | 4,756 |
 <!-- counts:end -->
 
 [STATE_COVERAGE_MATRIX.md](STATE_COVERAGE_MATRIX.md) gives the same for each State.
@@ -43,7 +43,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 |---|---|---|
 | People | Offices, dates, party and sources for all 1,539. A written life for 1,460: every Prime Minister, President, Chief Minister, Chief Justice, Chief Election Commissioner and Attorney General of India, every presiding officer of both Houses, everyone who has headed one of 39 major Union ministries, and 255 leaders of parties and movements, makers of the Constitution, scientists and officials who held none of the offices recorded here | A written life for the other 79, all of them Governors or administrators, on whom the copy of Wikipedia used here has no article. A free portrait for four in ten |
 | Parties | 224 pages | 109 of them have only a short sourced note. About 576 very small parties appear in tables by short name only |
-| State elections | 426 with party totals, 415 seat by seat | Stories of the campaigns. 42 have no polling day |
+| State elections | 426 with party totals, 415 seat by seat, all with a written account of what happened | 42 have no polling day |
 | Chief Ministers' terms | Dates, parties, elections, coalitions and how it ended, for all 609 | The reason for the end of three. Events during the term for about two in three, because the timeline has none in those years |
 | States | A written history of each | Districts in detail, ministers, members of the Assemblies |
 | Contemporary pages | 19, checked in December 2026 | They need rereading every three months |

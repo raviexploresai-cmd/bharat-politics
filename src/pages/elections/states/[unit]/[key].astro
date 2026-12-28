@@ -1,4 +1,5 @@
 ---
+import { getEntry, render } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import PageHead from '@/components/ui/PageHead.astro';
 import Sources from '@/components/ui/Sources.astro';
@@ -38,7 +39,10 @@ const second = a.parties.filter((p) => p[0] !== 'ind' && p[0] !== 'oth').sort((x
 const title = `${name} Legislative Assembly election, ${yr}`;
 const lp = party(l[0]);
 const lead = `${lp.name === 'Independents' ? 'Independents' : `The ${lp.name}`} won ${l[2]} of ${a.seats} seats${hung ? ', fewer than half' : ''}${l[4] ? `, with ${pct(l[4])} of the vote` : ''}.${second && second[2] > 0 ? ` The ${party(second[0]).name} came second with ${second[2]}.` : ''}${cm ? ` ${person(cm.person).name} was Chief Minister after the election.` : ''}`;
-const cites = [...new Set([...(a.source ? [`eci-ae-${a.u}-${aeKey(a)}`] : []), ...(a.wiki ? [`w:${a.wiki}`] : []), ...u.cites.slice(0, 1)])].filter((c) => sources.some((s) => s.id === c));
+const entry = await getEntry('state-elections', `${a.u}/${aeKey(a)}`);
+const story = entry && (await render(entry));
+// The references in the account are numbered in its own order, so they come first.
+const cites = [...new Set<string>([...(story?.remarkPluginFrontmatter.cites ?? []), ...(a.source ? [`eci-ae-${a.u}-${aeKey(a)}`] : []), ...(a.wiki ? [`w:${a.wiki}`] : []), ...u.cites.slice(0, 1)])].filter((c) => sources.some((s) => s.id === c));
 const ge = general.filter((g) => Math.abs(g.year - a.year) <= 1).map((g): Link => ({ id: `ge-${g.year}`, href: `/elections/general/${g.year}/`, title: `General election, ${g.year === 1951 ? '1951–52' : g.year}`, kind: 'General election' }));
 const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'State', summary: 'Governments, Chief Ministers, central rule and timeline.' }, ...ge];
 ---
@@ -56,6 +60,11 @@ const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'S
     {cm && <div class="cm"><dt>Chief Minister after the election</dt><dd><a href={`/people/${cm.person}/`}><span class="im"><Portrait id={cm.person} size="s" /></span>{person(cm.person).name}</a><span class="label blk"><i class="swatch" style={`--c:${partyColor(cm)}`}></i>{cm.party?.map((p) => party(p).abbr).join(', ')}, {fmtDate(cm.start)} to {cm.end ? fmtDate(cm.end) : 'present'} ({span(cm)})</span></dd></div>}
   </dl>
   {(a.note || a.year <= 1957 || a.notes) && <p class="wrap note"><span>{a.note} {Array.isArray(a.notes) && <Fragment>Note on the source: {a.notes.map((n: string) => n.replace(/\bAC no\./g, 'constituency no.')).join('; ')}. </Fragment>}{a.year <= 1957 && !a.extra && 'Some constituencies elected two or three members in this election, so voters had more than one vote and party vote shares are not exact.'}</span></p>}
+
+  {story && <section class="wrap sec" id="account">
+    <h2>What happened</h2>
+    <div class="prose"><story.Content /></div>
+  </section>}
 
   <section class="wrap sec" id="parties">
     <h2>Party results</h2>
@@ -80,7 +89,7 @@ const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'S
   ) : <section class="wrap sec"><h2>Constituency results</h2><p class="intro">Seat-by-seat results for this election are not in the open data used here. Party totals come from the source listed below.</p></section>}
 
   <div class="wrap">
-    <Sources cites={cites} verified={VERIFIED} />
+    <Sources cites={cites} verified={entry?.data.verified ?? VERIFIED} />
     <Related links={rel} />
     <nav class="pn" aria-label={`Other elections in ${u.name}`}>{prev ? <a href={aeHref(prev)}><span class="label">Previous</span><b class="year">{aeLabel(prev)}</b></a> : <span></span>}{next && <a class="n" href={aeHref(next)}><span class="label">Next</span><b class="year">{aeLabel(next)}</b></a>}</nav>
   </div>
@@ -98,6 +107,7 @@ const rel: Link[] = [{ id: 's', href: `/states/${a.u}/`, title: u.name, kind: 'S
   .note { padding-top: 1.2rem; }
   .note span { display: block; max-width: 44rem; }
   .sec { padding-top: var(--sec); }
+  .prose { margin-top: .8rem; }
   .intro { max-width: 42rem; margin: .7rem 0 1.4rem; }
   .bar { width: 26%; min-width: 7rem; }
   .bar i { display: block; height: .5rem; border-radius: 0 3px 3px 0; min-width: 1px; margin-top: .18rem; }

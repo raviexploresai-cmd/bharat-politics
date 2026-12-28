@@ -33,7 +33,6 @@ What to write, collect or check next, most useful first. Each item says what is 
 * Puducherry before 1964, Sikkim before 1979 and six seats of Manipur in 1990.
 * Second members of some seats in Madras State and Hyderabad, 1951–52: compare with the Commission's list of successful candidates.
 * Electors in 16 State elections of 2004 to 2007.
-* Written accounts of State elections. The pages now have results, charts, maps and notes, but no story of the campaign.
 * Elections to the Rajya Sabha.
 
 ## 5. Maps

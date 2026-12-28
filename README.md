@@ -14,7 +14,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 |  | On the site |
 |---|---|
 | General elections, 1951–52 to 2024 | 18, with the winner and runner-up in every seat |
-| State elections, 1951–52 to 2026 | 426, of which 415 seat by seat |
+| State elections, 1951–52 to 2026 | 426, of which 415 seat by seat and all with a written account of what happened |
 | States and Union Territories | 36 with a written history, and 18 former units with their dates, elections and governments |
 | Terms of office since 1947 | 2,032, of which 609 of Chief Ministers and 1,012 of Governors |
 | Heads of other Union ministries | 1,271 terms in 35 ministries, from railways to culture |
@@ -26,7 +26,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
 | Pictures | 979, each with its maker and licence |
-| Sources | 4,536 |
+| Sources | 4,756 |
 <!-- counts:end -->
 
 Things a reader can do with it:

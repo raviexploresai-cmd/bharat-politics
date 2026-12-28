@@ -8,7 +8,7 @@ First public release, online since 25 December 2026 at https://bharat-politics.b
 
 ### Contents
 
-* 18 general elections and 426 State elections, with maps from 1977.
+* 18 general elections and 426 State elections, with maps from 1977. Each State election has a written account of what led to it and what followed.
 * Portals and written histories for 36 States and Union Territories; data for 18 former units.
 * 2,032 terms of office, the heads of 35 more Union ministries (1,271 terms), 135 spells of central rule, 134 coalitions, 556 dated events.
 * 224 party pages and 1,539 pages of people. 1,460 of them have a written biography: every Prime Minister, Deputy Prime Minister, President and Vice President; every Speaker and Deputy Speaker, and every Deputy Chairman of the Rajya Sabha; everyone who has headed one of 39 major Union ministries since 1947; every Leader of the Opposition in either House; all 417 Chief Ministers since 1947; every Chief Justice of India, Chief Election Commissioner and Attorney General since 1950; and 255 leaders of parties and movements, makers of the Constitution, scientists and officials.
@@ -22,6 +22,8 @@ First public release, online since 25 December 2026 at https://bharat-politics.b
 
 These were wrong in the open data or in the reference articles, or had been misread. They are listed because other sites may still show the older figures.
 
+* **Names of candidates.** About 50 names of winners and runners-up in State elections were misprinted in the transcribed reports, such as “V. R> Reddy”. They have been repaired.
+* **Mizoram, 2018.** The Election Commission's table of seats has 27 winners of the Mizo National Front and four of the Congress. Reports after the count gave 26 and five. The page now says so.
 * Uttar Pradesh from November 1969 to February 1970 is now shown under the Congress (O), like Gujarat and Mysore: its Chief Minister, C. B. Gupta, was with that side after the split.
 * **Terms of office.** 27 were linked to another person of the same or a similar name.
 * **Jammu and Kashmir, 1947–48.** Mehr Chand Mahajan was its Prime Minister from October 1947 to 5 March 1948, when Sheikh Abdullah took over. The list used at first gave Mahajan three days. Abdullah had headed the emergency administration since 30 October 1947.

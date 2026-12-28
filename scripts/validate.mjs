@@ -221,10 +221,12 @@ begin('Articles');
 const LISTS = ['aliases', 'people', 'parties', 'units', 'related', 'further', 'founders', 'leaders', 'known'];
 for (const a of articles) {
   if (!ok(a.data, `${a.file}: no front matter`)) continue;
-  for (const k of ['title', 'summary', 'verified']) ok(a.data[k], `${a.file}: no ${k}`);
+  const account = a.collection === 'state-elections';
+  for (const k of account ? ['title', 'verified'] : ['title', 'summary', 'verified']) ok(a.data[k], `${a.file}: no ${k}`);
   for (const k of LISTS) if (a.data[k] != null) ok(Array.isArray(a.data[k]), `${a.file}: ${k} must be a list`);
   const words = a.body.replace(/\[@[^\]]+\]/g, '').split(/\s+/).filter(Boolean).length;
-  ok(words >= 60, `${a.file}: only ${words} words`);
+  ok(words >= (account ? 45 : 60), `${a.file}: only ${words} words`);
+  if (account) ok(assembly.some((x) => `${x.u}/${x.key ?? x.year}` === a.id), `${a.file}: no such State election in the data`);
   ok(!/\b(lorem ipsum|TODO|TBD|FIXME|coming soon|placeholder|to be added)\b/i.test(a.body), `${a.file}: unfinished text`);
   ok(!/\[\[(?!fact|official|allegation|court|scholarly|described|analysis|position|disputed)/.test(a.body), `${a.file}: unknown evidence label`);
   ok(!/  \n|\t/.test(a.body), `${a.file}: stray spaces`);

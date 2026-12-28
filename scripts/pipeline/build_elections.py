@@ -4,7 +4,7 @@ Input: a clone of github.com/sameerumralkar/india-lok-sabha-results (MIT), whose
 the Election Commission report each seat was parsed from. Output: src/data/elections/*.json (build time)
 and public/data/{ge,ae}/*.json (loaded by the explorers).
 """
-import difflib, csv, gzip, json, os, re, sys, collections
+import difflib, csv, gzip, html, json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from partymap import NAMES, eci, registry, ROOT
 from paths import ASSEMBLY_DB, ELECTIONS as SRC
@@ -22,7 +22,14 @@ KEEP = {'II','III','IV','VIII'}
 # table headings that the PDF transcription ran into the last name on a page
 JUNK = re.compile(r'\s*(?:%\s*Votes\b|\bCand Sl\b|\bCandidate Name\b|\bSex Age Category\b|\bGeneral Postal Total\b).*$', re.I | re.S)
 def person(n, year):
-    n = JUNK.sub('', n)
+    n = JUNK.sub('', html.unescape(html.unescape(n)))
+    n = re.sub(r"\s*(?:'+\s*E\s*'+|\[\s*E\s*\])\s*$", '', n, flags=re.I)   # an "E" for "elected" printed behind the name
+    n = re.sub(r'\bDR\s*\|\|\s*\.?', 'DR. ', n, flags=re.I)
+    n = re.sub(r'(?<=\b[A-Za-z])>', '.', re.sub(r'\\(?=O\b)', '/', n, flags=re.I)).replace('\\', '').rstrip('* ')     # slips of the transcription
+    n = re.sub(r'(?<=[A-Za-z])0(?=[A-Za-z])', 'O', n)
+    n = re.sub(r'"\s+(?=\w)', lambda m: '"' if n.count('"', 0, m.start()) % 2 == 0 else m[0], re.sub(r"'{2,}", '"', n))
+    n = re.sub(r'-Ë"$', '', n)
+    n = re.sub(r'\[\s*([^\]]+?)\s*\]', r'(\1)', n)
     n = re.sub(r'\s+', ' ', n.replace('\n', ' ')).strip(' .,')
     n = re.sub(r'^\d{1,2}[ .)]+(?=[A-Za-z(])', '', n)   # serial number
     if ',' in n and int(year) <= 1962:

@@ -18,6 +18,8 @@ const made = '<!-- Written by scripts/docs.mjs from the data. Do not edit by han
 const images = data('images'), sources = data('sources'), units = data('units'), assembly = data('elections/assembly'), general = data('elections/general'), dates = data('elections/assembly-dates');
 const tenures = data('tenures'), events = data('events'), rules = data('presidents-rule'), coalitions = data('coalitions'), income = data('state-economy').units, parties = data('parties'), people = data('people'), meta = data('meta');
 const articles = (c) => list(`src/content/${c}`).filter((f) => f.endsWith('.md')).length;
+/** State elections whose page has a written account: src/content/state-elections/<unit>/<key>.md */
+const accounts = list('src/content/state-elections').flatMap((u) => list(`src/content/state-elections/${u}`)).filter((f) => f.endsWith('.md')).length;
 const key = (a) => `${a.u}-${a.key ?? a.year}`;
 const seats = Object.fromEntries(list('public/data/ae').map((f) => [f.slice(0, -5), JSON.parse(read(`public/data/ae/${f}`))]));
 
@@ -156,7 +158,7 @@ ${gaps.join('\n')}
 const named = Object.entries(parties).filter(([id, p]) => !p.auto && !['ind', 'oth'].includes(id));
 const COUNTS = [
   ['General elections, 1951–52 to 2024', `${general.length}, with the winner and runner-up in every seat`],
-  ['State elections, 1951–52 to 2026', `${assembly.length}, of which ${Object.values(seats).filter((s) => s.acs?.length).length} seat by seat`],
+  ['State elections, 1951–52 to 2026', `${assembly.length}, of which ${Object.values(seats).filter((s) => s.acs?.length).length} seat by seat and ${accounts === assembly.length ? 'all' : accounts} with a written account of what happened`],
   ['States and Union Territories', `${now.length} with a written history, and ${then.length} former units with their dates, elections and governments`],
   ['Terms of office since 1947', `${n(tenures.length)}, of which ${n(tenures.filter((t) => t.office === 'chief-minister').length)} of Chief Ministers and ${n(tenures.filter((t) => t.office === 'governor').length)} of Governors`],
   ['Heads of other Union ministries', `${n(data('ministers').terms.length)} terms in ${data('ministers').ministries.length} ministries, from railways to culture`],

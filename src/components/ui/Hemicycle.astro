@@ -10,14 +10,18 @@ const paths = groups.filter((g) => g.seats > 0).map((g) => {
   const d = pts.slice(i, (i += g.seats)).map((p) => `M${p.x.toFixed(1)} ${p.y.toFixed(1)}h0`).join('');
   return { ...g, d };
 });
+// Small houses leave little room in the middle, so the line under the number is broken at its comma there.
+const room = Math.min(...pts.filter((p) => p.y > -10).map((p) => Math.abs(p.x))) - r;
+const lines = sub && sub.length * 1.46 + 1 > room ? sub.split(', ') : sub ? [sub] : [];
+const up = lines.length > 1 ? 3 : 0;
 const id = 'h' + Math.random().toString(36).slice(2, 8);
 ---
 <svg class:list={['hemi', cls]} viewBox="-106 -106 212 116" role="img" aria-labelledby={id}>
   <title id={id}>{title}</title>
   {majority && <line x1="0" x2="0" y1="-104" y2="-38" class="mid" />}
   {paths.map((p) => <path d={p.d} stroke={p.color} stroke-width={(r * 2).toFixed(2)} stroke-linecap="round" fill="none"><title>{`${p.label}: ${p.seats}`}</title></path>)}
-  {centre && <text x="0" y="-13" text-anchor="middle" class="c">{centre}</text>}
-  {sub && <text x="0" y="0" text-anchor="middle" class="s">{sub}</text>}
+  {centre && <text x="0" y={-13 - up} text-anchor="middle" class="c">{centre}</text>}
+  {lines.map((t, k) => <text x="0" y={k * 8 - (up && 5)} text-anchor="middle" class="s">{t}</text>)}
 </svg>
 <style>
   .hemi { width: 100%; height: auto; display: block; overflow: visible; }
