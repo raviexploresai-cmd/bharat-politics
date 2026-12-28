@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/docs.mjs from the data. Do not edit by hand: change the data and run "npm run docs". -->
 
-All 979 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
+All 984 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
 
 ## Rules followed
 
@@ -19,12 +19,12 @@ If you hold the rights to a picture here and think that its licence on Commons i
 
 | Licence | Pictures |
 |---|--:|
-| GODL-India | 517 |
+| GODL-India | 521 |
 | Public domain | 169 |
 | CC BY-SA 4.0 | 102 |
 | CC BY-SA 3.0 | 45 |
 | CC0 | 38 |
-| CC BY 3.0 | 32 |
+| CC BY 3.0 | 33 |
 | CC BY 4.0 | 30 |
 | CC BY-SA 2.0 | 22 |
 | CC BY 2.0 | 9 |
@@ -107,7 +107,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | 2023-08-30 | The Vikram lander on the Moon | Indian Space Research Organisation | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp](https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp) |
 | 2025-11-25 | The Ram temple at Ayodhya | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Ram Janambhoomi Mandir, Ayodhya Dham.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg) |
 
-## Portraits (913)
+## Portraits (918)
 
 | Person | Made by | Licence | Original |
 |---|---|---|---|
@@ -154,6 +154,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Anil Baijal | Vice President Office, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Lt. Governor of Delhi Anil Baijal.jpg](https://commons.wikimedia.org/wiki/File%3ALt._Governor_of_Delhi_Anil_Baijal.jpg) |
 | Anil Madhav Dave | bhagat singh | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Anil Dave.jpg](https://commons.wikimedia.org/wiki/File%3AAnil_Dave.jpg) |
 | Anna Hazare | ramesh\_lalwani | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Anna Hazare Jantar Mantar (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAnna_Hazare_Jantar_Mantar_%28cropped%29.jpg) |
+| Annpurna Devi | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Annpurna Devi Minister (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAnnpurna_Devi_Minister_%28cropped%29.jpg) |
 | Anugrah Narayan Sinha | Government of India Work (Expired and inclusion into free public domain) | Public domain | [Bihar Vibhuti Dr Anugrah Narayan Sinha,first Bihar Dy Chief Minister.jpg](https://commons.wikimedia.org/wiki/File%3ABihar_Vibhuti_Dr_Anugrah_Narayan_Sinha%2Cfirst_Bihar_Dy_Chief_Minister.jpg) |
 | Anupriya Patel | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [The official portrait of State Minister Anupriya Patel.jpg](https://commons.wikimedia.org/wiki/File%3AThe_official_portrait_of_State_Minister_Anupriya_Patel.jpg) |
 | Anurag Thakur | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Anurag Singh Thakur in July 2021.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Anurag_Singh_Thakur_in_July_2021.jpg) |
@@ -180,6 +181,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Ashok Gehlot | Prime Minister's Office | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [PM and Gehlot inaugurate various projects at Nathdwara 2023.jpg](https://commons.wikimedia.org/wiki/File%3APM_and_Gehlot_inaugurate_various_projects_at_Nathdwara_2023.jpg) |
 | Ashoke Kumar Sen | Government of India | Public domain | [Ashoke Sen official portrait.gif](https://commons.wikimedia.org/wiki/File%3AAshoke_Sen_official_portrait.gif) |
 | Ashwani Kumar | Ministry of Home Affairs | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [The Director, CBI, Shri Ashwani Kumar addressing the passing out Investiture Ceremony of directly recruited Sub-Inspectors of CBI, at CBI Academy Ghaziabad, Uttar Pradesh on November 14, 2009.jpg](https://commons.wikimedia.org/wiki/File%3AThe_Director%2C_CBI%2C_Shri_Ashwani_Kumar_addressing_the_passing_out_Investiture_Ceremony_of_directly_recruited_Sub-Inspectors_of_CBI%2C_at_CBI_Academy_Ghaziabad%2C_Uttar_Pradesh_on_November_14%2C_2009.jpg) |
+| Ashwani Kumar | Ministry of Science and Technology | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Ashwani Kumar Minister (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AAshwani_Kumar_Minister_%28cropped%29.jpg) |
 | Ashwini Vaishnaw | Ministry of Railways | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Ashwini Vaishnaw cropped.jpg](https://commons.wikimedia.org/wiki/File%3AAshwini_Vaishnaw_cropped.jpg) |
 | Asoka Mehta | Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Asoka Mehta Lok Sabha photo.jpg](https://commons.wikimedia.org/wiki/File%3AAsoka_Mehta_Lok_Sabha_photo.jpg) |
 | Atal Bihari Vajpayee | Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Atal Bihari Vajpayee (crop 2).jpg](https://commons.wikimedia.org/wiki/File%3AAtal_Bihari_Vajpayee_%28crop_2%29.jpg) |
@@ -240,6 +242,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Bhupinder Singh Hooda | World Economic Forum on Flickr / Matthew Jordaan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Bhupinder Singh Hooda in WEF, 2010.jpg](https://commons.wikimedia.org/wiki/File%3ABhupinder_Singh_Hooda_in_WEF%2C_2010.jpg) |
 | Bidhan Chandra Roy | Not recorded | Public domain | [Photograph of Dr. Bidhan Chandra Roy, 2nd Chief Minister of West Bengal.jpg](https://commons.wikimedia.org/wiki/File%3APhotograph_of_Dr._Bidhan_Chandra_Roy%2C_2nd_Chief_Minister_of_West_Bengal.jpg) |
 | Bijan Kumar Mukherjea | Not recorded | Public domain | [Bijan Kumar Mukherjea, 4th Chief Justice of India.jpg](https://commons.wikimedia.org/wiki/File%3ABijan_Kumar_Mukherjea%2C_4th_Chief_Justice_of_India.jpg) |
+| Bijoy Krishna Handique | Ministry of Development of North Eastern Region | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [The Union Minister for Mines and Development of North Eastern Region, Shri B.K. Handique addressing at the inauguration of the 59th Council Meeting of North Eastern Council, in New Delhi on September 28, 2010 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AThe_Union_Minister_for_Mines_and_Development_of_North_Eastern_Region%2C_Shri_B.K._Handique_addressing_at_the_inauguration_of_the_59th_Council_Meeting_of_North_Eastern_Council%2C_in_New_Delhi_on_September_28%2C_2010_%28cropped%29.jpg) |
 | Bijoy Kumar Hrangkhawl | Baruchterre86 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Bijoy Kumar Hrangkhawl in 2025.jpg](https://commons.wikimedia.org/wiki/File%3ABijoy_Kumar_Hrangkhawl_in_2025.jpg) |
 | Biju Patnaik | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Biju Patnaik 2018 stamp of India.jpg](https://commons.wikimedia.org/wiki/File%3ABiju_Patnaik_2018_stamp_of_India.jpg) |
 | Bimala Prasad Chaliha | Not recorded | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Bimala Prasad Chaliha.jpg](https://commons.wikimedia.org/wiki/File%3ABimala_Prasad_Chaliha.jpg) |
@@ -269,6 +272,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | C. Joseph Vijay | KiranSaphoto | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Vijay at Jana Nayagan's pooja ceremony.jpg](https://commons.wikimedia.org/wiki/File%3AVijay_at_Jana_Nayagan%27s_pooja_ceremony.jpg) |
 | C. K. Janu | Mullookkaaran | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [CK janu.jpg](https://commons.wikimedia.org/wiki/File%3ACK_janu.jpg) |
 | C. Kesavan | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [C Kesavan 2018 stamp of India.jpg](https://commons.wikimedia.org/wiki/File%3AC_Kesavan_2018_stamp_of_India.jpg) |
+| C. M. Ibrahim | Indian Media Book | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [C. M. Ibrahim (1).jpg](https://commons.wikimedia.org/wiki/File%3AC._M._Ibrahim_%281%29.jpg) |
 | C. M. Poonacha | Government of India | Public domain | [C M Poonacha.gif](https://commons.wikimedia.org/wiki/File%3AC_M_Poonacha.gif) |
 | C. N. Annadurai | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [CN Annadurai.jpg](https://commons.wikimedia.org/wiki/File%3ACN_Annadurai.jpg) |
 | C. P. Joshi | Ministry of Petroleum and Natural Gas | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [CP Joshi Official Portrail 2011.jpg](https://commons.wikimedia.org/wiki/File%3ACP_Joshi_Official_Portrail_2011.jpg) |
@@ -285,6 +289,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Chandra Bhanu Gupta | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandrabhanu Gupta 2025 stamp of India.jpg](https://commons.wikimedia.org/wiki/File%3AChandrabhanu_Gupta_2025_stamp_of_India.jpg) |
 | Chandra Shekhar | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandra Shekhar Singh 2010 stamp alt.jpg](https://commons.wikimedia.org/wiki/File%3AChandra_Shekhar_Singh_2010_stamp_alt.jpg) |
 | Chandrashekhar Azad | Shakeeb kpa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Chandrashekhar Azad Ravan (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChandrashekhar_Azad_Ravan_%28cropped%29.jpg) |
+| Chandresh Kumari Katoch | Ministry of Culture | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandresh Kumari Katoch assuming office in 2012 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AChandresh_Kumari_Katoch_assuming_office_in_2012_%28cropped%29.jpg) |
 | Chandulal Madhavlal Trivedi | Not recorded | Public domain | [Chandulal Madhavlal Trivedi.png](https://commons.wikimedia.org/wiki/File%3AChandulal_Madhavlal_Trivedi.png) |
 | Charan Singh | Charan Singh Archives | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Charan Singh Portrait.jpg](https://commons.wikimedia.org/wiki/File%3ACharan_Singh_Portrait.jpg) |
 | Charanjit Singh Channi | Wikiravidas | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Channi.jpg](https://commons.wikimedia.org/wiki/File%3AChanni.jpg) |

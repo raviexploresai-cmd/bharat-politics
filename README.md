@@ -25,7 +25,7 @@ It is a static website. It needs no server, no database, no account and no paid 
 | Articles on history, policy, movements and ideas | 61 on national history, 58 on policies and laws, 25 on movements, 18 on ideologies |
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
-| Pictures | 979, each with its maker and licence |
+| Pictures | 984, each with its maker and licence |
 | Sources | 4,756 |
 <!-- counts:end -->
 
