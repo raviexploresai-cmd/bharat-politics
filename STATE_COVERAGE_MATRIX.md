@@ -13,7 +13,7 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 
 | State or territory | Formed | Article | Elections | First | Seat by seat | Mapped | Dated | Chief Ministers | Governors | Central rule | Events | Coalitions | Income since 1960 |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| Andhra Pradesh | 1956-11-01 | 825 | 15 | 1957 | 15 | 11 | 15 | 24 | 24 | 2 | 20 | 2 | yes |
+| Andhra Pradesh | 1956-11-01 | 853 | 15 | 1957 | 15 | 11 | 15 | 24 | 24 | 2 | 20 | 2 | yes |
 | Arunachal Pradesh | 1987-02-20 | 530 | 11 | 1978 | 10 | 7 | 8 | 11 | 32 | 2 | 11 | – | yes |
 | Assam | 1950-01-26 | 754 | 16 | 1951 | 16 | 10 | 15 | 17 | 33 | 4 | 18 | 3 | yes |
 | Bihar | 1950-01-26 | 834 | 18 | 1951 | 16 | 10 | 18 | 34 | 43 | 8 | 17 | 9 | yes |
@@ -22,7 +22,7 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 | Gujarat | 1960-05-01 | 795 | 14 | 1962 | 12 | 8 | 8 | 22 | 27 | 5 | 18 | 3 | yes |
 | Haryana | 1966-11-01 | 803 | 14 | 1967 | 13 | 10 | 11 | 19 | 19 | 3 | 15 | 4 | yes |
 | Himachal Pradesh | 1971-01-25 | 531 | 14 | 1951 | 13 | 10 | 13 | 14 | 40 | 2 | 8 | 1 | yes |
-| Jharkhand | 2000-11-15 | 662 | 5 | 2005 | 4 | 4 | 5 | 13 | 12 | 3 | 10 | 8 | yes |
+| Jharkhand | 2000-11-15 | 682 | 5 | 2005 | 4 | 4 | 5 | 13 | 12 | 3 | 10 | 8 | yes |
 | Karnataka | 1956-11-01 | 874 | 15 | 1957 | 15 | 11 | 10 | 29 | 22 | 6 | 13 | 5 | yes |
 | Keralam | 1956-11-01 | 1,001 | 17 | 1957 | 17 | 12 | 17 | 23 | 37 | 7 | 19 | 15 | yes |
 | Madhya Pradesh | 1956-11-01 | 696 | 16 | 1951 | 16 | 11 | 16 | 26 | 30 | 3 | 14 | 2 | yes |
@@ -36,7 +36,7 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 | Rajasthan | 1949-03-30 | 673 | 16 | 1951 | 16 | 11 | 15 | 26 | 44 | 4 | 14 | 1 | yes |
 | Sikkim | 1975-05-16 | 479 | 10 | 1979 | 10 | 10 | 10 | 7 | 23 | 2 | 7 | – | yes |
 | Tamil Nadu | 1956-11-01 | 880 | 16 | 1957 | 16 | 12 | 16 | 26 | 36 | 4 | 26 | 2 | yes |
-| Telangana | 2014-06-02 | 613 | 3 | 2014 | 3 | 3 | 3 | 2 | 5 | – | 12 | – | yes |
+| Telangana | 2014-06-02 | 627 | 3 | 2014 | 3 | 3 | 3 | 2 | 5 | – | 12 | – | yes |
 | Tripura | 1972-01-21 | 506 | 12 | 1967 | 12 | 10 | 12 | 11 | 23 | 3 | 12 | 4 | yes |
 | Uttar Pradesh | 1950-01-26 | 903 | 18 | 1951 | 18 | 12 | 16 | 32 | 27 | 9 | 28 | 11 | yes |
 | Uttarakhand | 2000-11-09 | 635 | 5 | 2002 | 5 | 5 | 5 | 13 | 9 | 2 | 10 | 2 | yes |
@@ -44,12 +44,12 @@ What the site holds for each of the 28 states, 8 Union Territories and 18 former
 | Andaman and Nicobar Islands (UT) | 1956-11-01 | 381 | – | – | – | – | – | – | 15 | – | 5 | – | yes |
 | Chandigarh (UT) | 1966-11-01 | 456 | – | – | – | – | – | – | 30 | – | 7 | – | yes |
 | Dadra and Nagar Haveli and Daman and Diu (UT) | 2020-01-26 | 386 | – | – | – | – | – | – | 1 | – | 6 | – | no |
-| Delhi (UT) | 1956-11-01 | 769 | 12 | 1951 | 12 | 8 | 9 | 10 | 23 | 1 | 50 | 1 | yes |
+| Delhi (UT) | 1956-11-01 | 794 | 12 | 1951 | 12 | 8 | 9 | 10 | 23 | 1 | 50 | 1 | yes |
 | Jammu and Kashmir (UT) | 2019-10-31 | 727 | 13 | 1951 | 11 | 5 | 12 | 18 | 16 | 9 | 25 | 6 | yes |
 | Ladakh (UT) | 2019-10-31 | 472 | – | – | – | – | – | – | 4 | – | 10 | – | no |
 | Lakshadweep (UT) | 1956-11-01 | 420 | – | – | – | – | – | – | 36 | – | 5 | – | no |
 | Puducherry (UT) | 1962-08-16 | 434 | 15 | 1964 | 15 | 12 | 15 | 18 | 33 | 7 | 7 | 6 | yes |
-| **All** |  | **23,630** | **409** |  | **399** | **291** | **367** | **574** | **937** | **130** |  | **118** | **33** |
+| **All** |  | **23,717** | **409** |  | **399** | **291** | **367** | **574** | **937** | **130** |  | **118** | **33** |
 
 An event can belong to more than one state, so events are not added up.
 

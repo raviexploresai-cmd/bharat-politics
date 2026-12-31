@@ -14,7 +14,7 @@ alliances: "National Democratic Alliance (1999–2005, 2014–2018 and since 202
 status: "state"
 family: "regional"
 order: 16
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -39,7 +39,7 @@ Naidu governed until 2004 and drew software companies to Hyderabad. He was Chief
 
 ## Disputes
 
-[[allegation]] In September 2023 the YSR Congress government had Naidu arrested over funds for a skills scheme, and he spent 52 days in jail. He was later given bail. He says that the case was revenge [@w:N. Chandrababu Naidu].
+[[allegation]] In September 2023 the YSR Congress government had Naidu arrested over funds for a skills scheme, and he spent 52 days in jail. He was later given bail. He says that the case was revenge [@w:N. Chandrababu Naidu]. [[court]] A court closed the case against him in January 2026, after the police, by then under his own government, had found nothing against him [@bs-naidu-2026].
 
 ## Where it stands
 

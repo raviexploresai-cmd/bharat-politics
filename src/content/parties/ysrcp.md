@@ -14,7 +14,7 @@ alliances: "None"
 status: "state"
 family: "congress"
 order: 30
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -37,7 +37,7 @@ His government paid cash to mothers, farmers, weavers and others, put a voluntee
 
 ## Disputes
 
-[[allegation]] The Central Bureau of Investigation has charged Jagan Mohan Reddy with taking investments in his companies in return for favours from his father's government. He spent 16 months in jail in 2012–13, and the cases are not decided [@w:Y. S. Jagan Mohan Reddy].
+[[allegation]] The Central Bureau of Investigation has charged Jagan Mohan Reddy with taking investments in his companies in return for favours from his father's government. He spent 16 months in jail in 2012–13, and the cases are not decided [@w:Y. S. Jagan Mohan Reddy; @greatandhra-jagan-2026]. The party says that he is being pursued for political reasons [@newsmill-jagan-2026].
 
 ## Where it stands
 

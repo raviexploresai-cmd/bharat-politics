@@ -3,7 +3,7 @@ title: "P. Chidambaram"
 summary: "Lawyer who was Finance Minister four times between 1996 and 2014 and Home Minister after the attacks on Mumbai."
 known: [Budget of 1997, Home Minister after 26/11, INX Media case]
 related: [policies/economic-reforms, history/mumbai-attacks-2008, history/upa-years, history/telangana, policies/anti-terror-law]
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Finance
@@ -18,6 +18,6 @@ He moved to the Home Ministry on 30 November 2008, days after the attacks on Mum
 
 ## Cases
 
-[[allegation]] Investigators accuse him of clearing foreign investment in INX Media and Aircel in return for benefits to his son's companies. He was arrested in August 2019 and spent 105 days in custody before the Supreme Court gave him bail that December [@w:P. Chidambaram; @w:INX Media case].
+[[allegation]] Investigators accuse him of clearing foreign investment in INX Media and Aircel in return for benefits to his son's companies. He was arrested in August 2019 and spent 105 days in custody before the Supreme Court gave him bail that December [@w:P. Chidambaram; @w:INX Media case]. He has called the claims about Aircel "false" and "baseless" [@scroll-chidambaram-2018]. [[court]] The Union Government gave leave to prosecute him in February 2026. Neither case had come to trial by then [@tnm-chidambaram-2026].
 
 He is a member of the Rajya Sabha from Tamil Nadu and one of the Congress party's main speakers on the economy [@w:P. Chidambaram].

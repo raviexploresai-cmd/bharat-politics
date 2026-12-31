@@ -35,6 +35,18 @@ These were wrong in the open data or in the reference articles, or had been misr
 * **Names of constituencies.** 89 that were garbled in the transcription of the printed reports.
 * **Parties.** Founding and closing years of about 110 small parties replaced with sourced ones. The Forward Bloc's codes of 1951 and 1957 now lead to the right party.
 
+### Pages on living people checked again (31 December 2026)
+
+The claims on about 200 pages of living politicians and judges, and where other pages repeat them, were checked against their sources and against later news. 61 pages changed.
+
+* **Cases that had ended and were still shown as open, or with the ending left out.** N. Chandrababu Naidu (closed, January 2026), Raj Thackeray (acquitted, May 2026), Asaduddin Owaisi (acquitted, 2016), Hardik Patel (sedition cases withdrawn, 2025), Arabinda Rajkhowa (acquitted, August 2025), S. Ramadoss and Anbumani Ramadoss (two cases quashed, 2022), and Medha Patkar and V. K. Saxena (both acquitted in further cases, January 2026).
+* **Findings in a person's favour that were missing.** Farooq Khan, Nitin Gadkari, C. V. Ananda Bose, V. Shanmuganathan, Najma Heptulla and Navjot Singh Sidhu.
+* **Replies that were missing.** Sharad Bobde, D. Y. Chandrachud, Arvind Kejriwal, K. Kavitha, Revanth Reddy, Jagan Mohan Reddy, P. Chidambaram, Bhupesh Baghel and Gegong Apang.
+* **N. V. Ramana.** The page quoted the Supreme Court as calling the complaint against him "meritless". Its statement did not use that word.
+* **Ranjan Gogoi.** The page did not say that the complainant had left the inquiry because she was not allowed a lawyer.
+* **Delhi liquor policy case.** The discharge of February 2026 was in the case of the Central Bureau of Investigation. The Enforcement Directorate says that its own case goes on.
+* **New steps in court.** Hemant Soren, Lalu Prasad Yadav, Tejashwi Yadav, B. S. Yediyurappa, Bimal Gurung, Sonia Gandhi, M. K. Alagiri, Dayanidhi Maran, Jagdish Tytler and others.
+
 ### Site
 
 * Static site on Cloudflare's Free plan, with security headers, redirects, sitemap and its own 404 page.

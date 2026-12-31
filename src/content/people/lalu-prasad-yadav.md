@@ -4,7 +4,7 @@ summary: "Bihar’s Chief Minister from 1990 to 1997, who brought backward caste
 known: [Backward-class politics, Fodder scam, Railways]
 aliases: [Laloo Prasad]
 related: [states/bihar, parties/rjd, history/mandal-commission, history/united-front, constitution/parliament]
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Rise
@@ -21,7 +21,7 @@ About ₹940 crore had been embezzled from the state’s treasury through its an
 
 [[court]] He was convicted on 30 September 2013 and lost his seat in the Lok Sabha. More convictions followed. The High Court gave him bail in April 2021 [@w:Lalu Prasad Yadav; @w:Fodder Scam].
 
-[[allegation]] In January 2026 a court in Delhi framed charges against him and members of his family. The accusation is that jobs on the railways were given in return for land while he was minister. He and Rabri Devi pleaded not guilty [@air-land-jobs-2026; @tt-land-jobs-2026].
+[[allegation]] In January 2026 a court in Delhi framed charges against him and members of his family. The accusation is that jobs on the railways were given in return for land while he was minister. He and Rabri Devi pleaded not guilty [@air-land-jobs-2026; @tt-land-jobs-2026]. [[court]] In another case, about the lease of two railway hotels, charges were framed in October 2025. The Delhi High Court upheld them in November 2026 [@livelaw-irctc-2026].
 
 ## Railways
 

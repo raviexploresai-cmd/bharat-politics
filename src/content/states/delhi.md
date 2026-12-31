@@ -5,7 +5,7 @@ aliases: [New Delhi, NCT of Delhi, National Capital Territory, Delhi politics]
 people: [brahm-prakash, madan-lal-khurana, sahib-singh-verma, sushma-swaraj, sheila-dikshit, arvind-kejriwal, manish-sisodia, atishi-marlena, rekha-gupta, jagmohan]
 parties: [inc, bjp, aap, bjs, bsp]
 related: [cases/delhi-services, constitution/union-territories, history/anti-sikh-riots-1984, history/anti-corruption-movement, history/citizenship-amendment, history/farm-laws, policies/education-policy, policies/public-health]
-verified: "2026-12-24"
+verified: "2026-12-31"
 ---
 
 ## A capital that is also a state, almost
@@ -36,7 +36,7 @@ The city's municipal corporation, elected separately, was split into three in 20
 
 In 2021 the city handed its liquor trade to private shops, then withdrew the policy after a complaint that it favoured some traders. Central agencies arrested the deputy Chief Minister, Manish Sisodia, in 2023 and Kejriwal in March 2024. Kejriwal was the first Chief Minister to be arrested in office. The Supreme Court gave both bail in 2024, and Kejriwal resigned that September [@w:Arvind Kejriwal; @w:Manish Sisodia].
 
-[[court]] On 27 February 2026 a trial court discharged all 23 accused for lack of evidence. The Central Bureau of Investigation has challenged the order in the Delhi High Court [@newsonair-excise-2026; @livelaw-excise-2026].
+[[court]] On 27 February 2026 a trial court discharged all 23 accused for lack of evidence. The Central Bureau of Investigation has challenged the order in the Delhi High Court, which will hear it from 4 January 2027 [@newsonair-excise-2026; @livelaw-excise-2026; @lawchakra-excise-2026]. The Enforcement Directorate says that its own case, about money laundering, stands apart and goes on [@fpj-excise-2026].
 
 ## Government and policy
 

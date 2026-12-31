@@ -4,7 +4,7 @@ summary: "Leader of the Telugu Desam Party and the longest-serving Chief Ministe
 known: [Longest-serving Chief Minister of Andhra Pradesh, Growth of information technology in Hyderabad, Amaravati, Support to NDA governments]
 aliases: [CBN, Chandrababu, Nara Chandrababu Naidu]
 related: [parties/tdp, states/andhra-pradesh, history/telangana, contemporary/coalition-government-2024, history/coalition-era]
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Rise
@@ -19,6 +19,6 @@ He won the election of 1999 and gave outside support to Atal Bihari Vajpayee's c
 
 He won in the smaller State in 2014 and planned a new capital at Amaravati. His party left Narendra Modi's government in March 2018 because the State had not been given special category status, and won only 23 seats in 2019 [@w:N. Chandrababu Naidu].
 
-[[allegation]] In September 2023 the State police arrested him over spending on a skill development scheme. He and his party called the charges political, and the High Court gave him bail in November [@w:N. Chandrababu Naidu; @w:Telugu Desam Party].
+[[allegation]] In September 2023 the State police arrested him over spending on a skill development scheme. He and his party called the charges political, and the High Court gave him bail in November [@w:N. Chandrababu Naidu; @w:Telugu Desam Party]. [[court]] In January 2026, when he was Chief Minister again, the State police reported that they had found nothing to show that he had a part in it. A court at Vijayawada accepted the report and closed the case against him [@bs-naidu-2026].
 
 In June 2024 his alliance with the Jana Sena and the BJP won 164 of 175 seats. His party's members in the Lok Sabha became essential to the [coalition government](/contemporary/coalition-government-2024/) in Delhi [@w:N. Chandrababu Naidu; @w:2024 Andhra Pradesh Legislative Assembly election; @w:Third Modi ministry].

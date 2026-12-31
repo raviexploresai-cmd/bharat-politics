@@ -14,7 +14,7 @@ alliances: "Mahagathbandhan (Bihar) and INDIA alliance"
 status: "state"
 family: "janata"
 order: 22
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -35,7 +35,7 @@ The party ruled Bihar until 2005. Lalu Prasad was Union Railway Minister from 20
 
 ## Disputes
 
-[[court]] Lalu Prasad was convicted in the first of the fodder cases on 30 September 2013 and lost his seat in Parliament. He has been convicted in others since, and has been on bail for much of the time [@w:Fodder Scam; @w:Lalu Prasad Yadav]. [[allegation]] Investigators have also accused members of the family of taking land in return for railway jobs. They deny it [@w:Lalu Prasad Yadav].
+[[court]] Lalu Prasad was convicted in the first of the fodder cases on 30 September 2013 and lost his seat in Parliament. He has been convicted in others since, and has been on bail for much of the time [@w:Fodder Scam; @w:Lalu Prasad Yadav]. [[allegation]] Investigators have also accused members of the family of taking land in return for railway jobs. They deny it [@w:Lalu Prasad Yadav]. [[court]] Charges were framed in that case in January 2026 [@air-land-jobs-2026]. Charges in a case about the lease of two railway hotels were upheld by the Delhi High Court in November 2026 [@livelaw-irctc-2026].
 
 In May 2025 Lalu Prasad expelled his elder son, Tej Pratap Yadav [@w:Tej Pratap Yadav].
 

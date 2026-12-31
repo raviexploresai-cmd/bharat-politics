@@ -14,7 +14,7 @@ alliances: "INDIA alliance (2023–2025)"
 status: "national"
 family: "other"
 order: 7
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -49,7 +49,7 @@ In April 2026 seven of its ten Rajya Sabha members, led by Raghav Chadha, joined
 
 ## Disputes
 
-[[allegation]] The Central Bureau of Investigation and the Enforcement Directorate accused Kejriwal, Manish Sisodia and others of taking bribes over Delhi's liquor policy of 2021. Both men spent months in jail in 2023 and 2024. [[court]] On 27 February 2026 a Delhi court discharged them and 21 others for want of evidence. The Bureau has challenged the order [@w:2022 Delhi liquor policy case; @newsonair-excise-2026; @livelaw-excise-2026]. [[position]] The party says that the case was meant to destroy it.
+[[allegation]] The Central Bureau of Investigation and the Enforcement Directorate accused Kejriwal, Manish Sisodia and others of taking bribes over Delhi's liquor policy of 2021. Both men spent months in jail in 2023 and 2024. [[court]] On 27 February 2026 a Delhi court discharged them and 21 others for want of evidence. The Bureau has challenged the order [@w:2022 Delhi liquor policy case; @newsonair-excise-2026; @livelaw-excise-2026]. The Directorate says that its own case, about money laundering, goes on [@fpj-excise-2026]. [[position]] The party says that the case was meant to destroy it.
 
 ## Where it stands
 

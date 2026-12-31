@@ -5,7 +5,7 @@ aliases: [Jharkhand politics, Chota Nagpur]
 people: [birsa-munda, jaipal-singh-munda, binod-bihari-mahato, a-k-roy, shibu-soren, babulal-marandi, arjun-munda, madhu-koda, raghubar-das, stan-swamy, hemant-soren, champai-soren]
 parties: [jmm, bjp, inc, ajsu, rjd, jvm, jharkhand-party, cpiml]
 related: [movements/tribal-movements, movements/statehood-movements, history/new-states-2000, policies/tribal-development, policies/forest-rights, constitution/scheduled-areas, movements/land-acquisition]
-verified: "2026-12-24"
+verified: "2026-12-31"
 ---
 
 ## A long campaign
@@ -26,7 +26,7 @@ No party has ever won a majority on its own. Babulal Marandi of the BJP, the fir
 
 Raghubar Das of the BJP, the first Chief Minister who was not an Adivasi, was also the first to complete a term. His attempt to ease the tenancy laws so that Adivasi land could be used for other purposes had to be withdrawn [@w:Raghubar Das; @w:Pathalgadi movement].
 
-Hemant Soren, Shibu Soren's son, won in 2019 with the Congress and the Rashtriya Janata Dal. The Enforcement Directorate arrested him on 31 January 2024 in a land case, and he resigned. Champai Soren took his place. The High Court gave Hemant Soren bail in June, he returned to office in July, and that November his alliance won 56 of 81 seats, 34 of them for his own party [@w:Hemant Soren; @w:Champai Soren; @w:2024 Jharkhand Legislative Assembly election]. Shibu Soren died on 4 August 2025 [@w:Shibu Soren].
+Hemant Soren, Shibu Soren's son, won in 2019 with the Congress and the Rashtriya Janata Dal. The Enforcement Directorate arrested him on 31 January 2024 in a land case, and he resigned. Champai Soren took his place. The High Court gave Hemant Soren bail in June, he returned to office in July, and that November his alliance won 56 of 81 seats, 34 of them for his own party [@w:Hemant Soren; @w:Champai Soren; @w:2024 Jharkhand Legislative Assembly election]. In September 2026 a court framed charges against Hemant Soren in the land case, and he pleaded not guilty [@webindia-soren-2026]. Shibu Soren died on 4 August 2025 [@w:Shibu Soren].
 
 ## Government and policy
 

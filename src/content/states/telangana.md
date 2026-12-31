@@ -5,7 +5,7 @@ aliases: [Telangana politics, Hyderabad]
 people: [ravi-narayana-reddy, k-v-ranga-reddy, konda-laxman-bapuji, m-kodandaram, k-chandrashekar-rao, k-t-rama-rao, k-kavitha, asaduddin-owaisi, revanth-reddy]
 parties: [brs, inc, bjp, aimim, tdp, cpi]
 related: [history/telangana, movements/statehood-movements, movements/land-and-tenancy, policies/farm-support, contemporary/caste-census, centre-state/creating-states]
-verified: "2026-12-24"
+verified: "2026-12-31"
 ---
 
 ## How the state took shape
@@ -37,6 +37,6 @@ The Majlis-e-Ittehadul Muslimeen holds seven seats in the old city of Hyderabad 
 
 ## Points of dispute
 
-- **Family and power.** Opponents accused the K. Chandrashekar Rao government of concentrating authority in one family. The party said that voters had chosen its leaders. His daughter K. Kavitha was arrested in March 2024 in the Delhi liquor policy case and given bail that August. The party suspended her in September 2025 [@w:K. Kavitha; @w:K. Chandrashekar Rao].
+- **Family and power.** Opponents accused the K. Chandrashekar Rao government of concentrating authority in one family. The party said that voters had chosen its leaders. His daughter K. Kavitha was arrested in March 2024 in the Delhi liquor policy case and given bail that August. [[court]] A court discharged her in February 2026, and the investigators have appealed [@w:2022 Delhi liquor policy case]. The party suspended her in September 2025 [@w:K. Kavitha; @w:K. Chandrashekar Rao].
 - **17 September.** The day Hyderabad joined India in 1948 is called Liberation Day by the BJP, Integration Day by others, and is observed under different names by the Union and the state [@w:Hyderabad-Karnataka Liberation Day; @w:Indian annexation of Hyderabad; @w:2023 Telangana Legislative Assembly election].
 - **Unfinished division.** Shared assets, river water from the Krishna and power dues remain in dispute with Andhra Pradesh [@w:Andhra Pradesh Reorganisation Act, 2014].

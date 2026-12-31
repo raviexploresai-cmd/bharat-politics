@@ -10,7 +10,7 @@ people: [amit-shah, arvind-kejriwal, hemant-soren]
 related: [constitution/prime-minister, constitution/chief-minister, constitution/amendments, cases/lily-thomas]
 aliases: [130th Amendment Bill, 30 days custody, jailed ministers]
 order: 14
-verified: "2026-12-24"
+verified: "2026-12-31"
 ---
 
 ## Background
@@ -32,4 +32,4 @@ The Home Minister introduced the Constitution (130th Amendment) Bill on 20 Augus
 
 [[position]] Supporters say that no one should govern from a prison cell.
 
-[[position]] Opponents say that the Bill punishes people who have not been convicted. [[allegation]] They say that central agencies could be used to bring down state governments [@tt-130-july]. The delay in the Delhi case is part of their argument: in February 2026 a trial court discharged Mr Kejriwal and 22 others [@w:2022 Delhi liquor policy case].
+[[position]] Opponents say that the Bill punishes people who have not been convicted. [[allegation]] They say that central agencies could be used to bring down state governments [@tt-130-july]. The delay in the Delhi case is part of their argument: in February 2026 a trial court discharged Mr Kejriwal and 22 others, an order that the investigators have challenged [@w:2022 Delhi liquor policy case].

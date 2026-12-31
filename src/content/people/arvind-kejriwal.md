@@ -4,7 +4,7 @@ summary: "Former tax officer and campaigner for the right to information who fou
 known: [Aam Aadmi Party, Anti-corruption movement, Arrest in the liquor policy case]
 aliases: []
 related: [parties/aap, states/delhi, history/anti-corruption-movement, contemporary/arrested-ministers-bill]
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Campaigner
@@ -17,4 +17,4 @@ His first government, in December 2013, resigned after 49 days because it could 
 
 ## Arrest and defeat
 
-[[allegation]] In March 2024 the Enforcement Directorate arrested him over Delhi's liquor policy of 2021. He was the first Chief Minister to be arrested in office. The Supreme Court gave him bail in September and he resigned. His party lost the election of February 2025, and he lost his own seat [@w:Arvind Kejriwal; @w:2025 Delhi Legislative Assembly election]. [[court]] On 27 February 2026 a trial court discharged all 23 accused for want of evidence. The Central Bureau of Investigation has challenged the order [@newsonair-excise-2026; @livelaw-excise-2026].
+[[allegation]] In March 2024 the Enforcement Directorate arrested him over Delhi's liquor policy of 2021. He calls the case a political conspiracy [@ttoday-kejriwal-2026]. He was the first Chief Minister to be arrested in office. The Supreme Court gave him bail in September and he resigned. His party lost the election of February 2025, and he lost his own seat [@w:Arvind Kejriwal; @w:2025 Delhi Legislative Assembly election]. [[court]] On 27 February 2026 a trial court discharged all 23 accused for want of evidence. The Central Bureau of Investigation, which had brought the case, has challenged the order [@newsonair-excise-2026; @livelaw-excise-2026]. The High Court will hear the challenge from 4 January 2027 [@lawchakra-excise-2026]. The Enforcement Directorate says that its own case, about money laundering, stands apart and goes on [@fpj-excise-2026].

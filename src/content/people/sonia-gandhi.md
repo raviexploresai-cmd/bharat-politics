@@ -3,7 +3,7 @@ title: "Sonia Gandhi"
 summary: "Longest-serving president of the Congress. She led it back to power in 2004, declined to be Prime Minister and chaired the alliance that governed for ten years."
 known: [Congress president, Declined the Prime Ministership in 2004, National Advisory Council]
 related: [history/upa-2004, history/upa-years, policies/mgnrega, policies/right-to-information, policies/food-security]
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Into politics
@@ -22,4 +22,4 @@ In 2006 she gave up her seat over the rule on offices of profit, and won it back
 
 She was president until December 2017 and again from 2019 to 2022. She has been in the Rajya Sabha from Rajasthan since 2024 [@w:Sonia Gandhi].
 
-[[allegation]] In April 2025 the Enforcement Directorate accused her, Rahul Gandhi and others of money laundering over the company that published the *National Herald* newspaper. [[court]] In December 2025 a court in Delhi refused to take up the complaint. The Directorate appealed to the High Court [@w:National Herald case; @air-nh-2025; @air-nh-2026].
+[[allegation]] In April 2025 the Enforcement Directorate accused her, Rahul Gandhi and others of money laundering over the company that published the *National Herald* newspaper. [[court]] In December 2025 a court in Delhi refused to take up the complaint. The Directorate appealed to the High Court [@w:National Herald case; @air-nh-2025; @air-nh-2026]. The Gandhis told that court that the appeal was an "abuse of the process of law" [@tribune-herald-2026]. An older complaint by [Subramanian Swamy](/people/subramanian-swamy/) is also before a trial court, and its hearings resumed in December 2026 [@bab-herald-2026].

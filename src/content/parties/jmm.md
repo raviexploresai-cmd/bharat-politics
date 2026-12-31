@@ -14,7 +14,7 @@ alliances: "INDIA alliance"
 status: "state"
 family: "regional"
 order: 29
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -41,7 +41,7 @@ Shibu Soren was Chief Minister three times between 2005 and 2010, for less than 
 
 [[court]] Members of its parliamentary group were tried for taking money to vote for P. V. Narasimha Rao's government in July 1993, and one of them turned approver. The Supreme Court held in 1998 that the Constitution protected members who took a bribe and then voted. A larger bench overruled that decision in March 2024 [@w:Shibu Soren; @w:P. V. Narasimha Rao; @w:Sita Soren v. Union of India].
 
-[[allegation]] The Enforcement Directorate accuses Hemant Soren of taking land in Ranchi by fraud. The High Court gave him bail in June 2024 and said that there was reason to believe he was not guilty [@w:Hemant Soren].
+[[allegation]] The Enforcement Directorate accuses Hemant Soren of taking land in Ranchi by fraud. The High Court gave him bail in June 2024 and said that there was reason to believe he was not guilty [@w:Hemant Soren]. [[court]] A special court refused in June 2026 to drop the case. It framed charges on 30 September, and he pleaded not guilty [@tribal-soren-2026; @webindia-soren-2026].
 
 ## Where it stands
 

@@ -5,7 +5,7 @@ aliases: [Andhra politics, Seemandhra]
 people: [tanguturi-prakasam, potti-sreeramulu, n-g-ranga, p-sundarayya, neelam-sanjiva-reddy, p-v-narasimha-rao, n-t-rama-rao, n-chandrababu-naidu, y-s-rajasekhara-reddy, y-s-jagan-mohan-reddy, pawan-kalyan]
 parties: [tdp, ysrcp, inc, jana-sena, bjp, cpi, cpim, prp]
 related: [history/telangana, history/states-reorganisation, movements/statehood-movements, centre-state/creating-states, policies/health-insurance, centre-state/special-provisions, history/new-states-2000]
-verified: "2026-12-24"
+verified: "2026-12-31"
 ---
 
 ## How the state took shape
@@ -49,5 +49,5 @@ In March 2022 the High Court held that the legislature could not split the capit
 ## Points of dispute
 
 - **Special category status.** The Prime Minister promised it in Parliament in February 2014. The Union government later offered a financial package instead, and in 2018 the TDP left the national coalition over the issue [@w:Andhra Pradesh Reorganisation Act, 2014; @w:N. Chandrababu Naidu].
-- **Cases against leaders.** Jagan Mohan Reddy has faced cases over his assets since 2012, which are still to be decided. Naidu was arrested in September 2023 in a case about skill training funds and later released on bail. Each calls the action against them political [@w:Y. S. Jagan Mohan Reddy; @w:N. Chandrababu Naidu].
+- **Cases against leaders.** Jagan Mohan Reddy has faced cases over his assets since 2012, which are still to be decided. A court is to rule in January 2027 on whether six of them go to trial [@greatandhra-jagan-2026]. Naidu was arrested in September 2023 in a case about skill training funds and later released on bail. A court closed the case against him in January 2026 [@bs-naidu-2026]. Each calls the action against them political [@w:Y. S. Jagan Mohan Reddy; @w:N. Chandrababu Naidu].
 - **Polavaram.** The dam on the Godavari was made a national project at bifurcation. Costs, delays and the resettlement of Adivasi families remain in dispute [@w:Polavaram Project].

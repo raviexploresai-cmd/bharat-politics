@@ -230,6 +230,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "bab-amritpal-2026",
+"kind": "news",
+"title": "Punjab and Haryana High Court quashes trial court order allowing MP Amritpal Singh to attend Parliament",
+"publisher": "Bar and Bench",
+"date": "2026-12-28",
+"url": "https://www.barandbench.com/news/punjab-and-haryana-high-court-quashes-trial-court-order-allowing-mp-amritpal-singh-to-attend-parliament",
+"accessed": "2026-12-31"
+},
+{
 "id": "bab-balakrishnan-2017",
 "kind": "news",
 "title": "PIL in Supreme Court on disproportionate assets of former CJI KG Balakrishnan withdrawn",
@@ -246,6 +255,25 @@
 "date": "2020-08",
 "url": "https://www.barandbench.com/columns/nine-former-judges-who-spoke-of-corruption-what-ag-kk-venugopal-hinted-prashant-bhushan-hearing",
 "accessed": "2026-12-26"
+},
+{
+"id": "bab-gurung-2024",
+"kind": "news",
+"title": "Calcutta High Court overturns decision to drop Gorkha leader Bimal Gurung as accused in murder case",
+"author": "Anadi Tewari",
+"publisher": "Bar and Bench",
+"date": "2024-06-14",
+"url": "https://www.barandbench.com/news/calcutta-high-court-overturns-decision-drop-gorkha-leader-bimal-gurung-accused-murder-case",
+"accessed": "2026-12-31"
+},
+{
+"id": "bab-herald-2026",
+"kind": "news",
+"title": "Trial in National Herald case to resume as Subramanian Swamy withdraws appeal in Delhi High Court",
+"publisher": "Bar and Bench",
+"date": "2026-12-08",
+"url": "https://www.barandbench.com/news/trial-in-national-herald-case-to-resume-as-subramanian-swamy-withdraws-appeal-in-delhi-high-court",
+"accessed": "2026-12-31"
 },
 {
 "id": "bab-rafale-2019",
@@ -604,6 +632,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "bs-gadkari-2014",
+"kind": "news",
+"title": "No inquiry pending against Gadkari: IT department",
+"author": "Press Trust of India",
+"publisher": "Business Standard",
+"date": "2014-05-12",
+"url": "https://www.business-standard.com/article/pti-stories/no-inquiry-pending-against-gadkari-it-department-114051200595_1.html",
+"accessed": "2026-12-31"
+},
+{
 "id": "bs-giriraj-2015",
 "kind": "news",
 "title": "Giriraj regrets racist remarks against Sonia Gandhi",
@@ -758,6 +796,16 @@
 "date": "2024-10-01",
 "url": "https://business-standard.com/elections/haryana-elections/mayhem-in-meham-haryana-seat-that-earned-infamy-for-violent-elections-124100101233_1.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "bs-naidu-2026",
+"kind": "news",
+"title": "Andhra skill scam: CID gives clean chit to CM Naidu, court accepts report",
+"author": "Press Trust of India",
+"publisher": "Business Standard",
+"date": "2026-01-13",
+"url": "https://www.business-standard.com/india-news/andhra-cid-clean-chit-cm-naidu-skill-development-scam-case-accepts-agency-report-126011300766_1.html",
+"accessed": "2026-12-31"
 },
 {
 "id": "bs-narayanan-2014",
@@ -1075,6 +1123,15 @@
 "accessed": "2026-12-28"
 },
 {
+"id": "catch-owaisi-2016",
+"kind": "news",
+"title": "Asaduddin Owaisi and four others acquitted in 2005 Muthangi Masjid demolition case",
+"publisher": "Catch News",
+"date": "2016-12-29",
+"url": "https://www.catchnews.com/national-news/asaduddin-owaisi-and-four-others-acquitted-in-2005-muthangi-masjid-demolition-case-1483004437.html",
+"accessed": "2026-12-31"
+},
+{
 "id": "catholicconnect-converts-2026",
 "kind": "news",
 "title": "Report on SC status for Dalit Christians and Muslims ready for submission",
@@ -1181,6 +1238,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "dc-revanth-2015",
+"kind": "news",
+"title": "Revanth Reddy says he is innocent",
+"publisher": "Deccan Chronicle",
+"date": "2015-06-01",
+"url": "https://www.deccanchronicle.com/150601/nation-current-affairs/article/revanth-reddy-says-he-innocent",
+"accessed": "2026-12-31"
+},
+{
 "id": "dc-soz-2018",
 "kind": "news",
 "title": "Was never against Vajpayee, says Saifuddin Soz",
@@ -1243,6 +1309,16 @@
 "date": "2024-02-14",
 "url": "https://www.deccanherald.com/india/uttar-pradesh/behmai-massacre-verdict-after-43-years-one-from-phoolan-devis-gang-gets-life-2894698",
 "accessed": "2026-12-25"
+},
+{
+"id": "dh-bose-2024",
+"kind": "news",
+"title": "In-house preliminary inquiry dismisses molestation charges against Bengal Governor C V Ananda Bose",
+"author": "Press Trust of India",
+"publisher": "Deccan Herald",
+"date": "2024-07-21",
+"url": "https://www.deccanherald.com/india/west-bengal/in-house-preliminary-inquiry-dismisses-molestation-charges-against-bengal-governor-c-v-ananda-bose-3114328",
+"accessed": "2026-12-31"
 },
 {
 "id": "dh-chiranjeevi-2025",
@@ -1566,6 +1642,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "dh-thackeray-2026",
+"kind": "news",
+"title": "2008 railway exam assault: Raj Thackeray's role in instigating attack not proved, says court",
+"publisher": "Deccan Herald",
+"date": "2026-05-24",
+"url": "https://www.deccanherald.com/india/maharashtra/2008-railway-exam-assault-raj-thackerays-role-in-instigating-attack-not-proved-says-court-4014359",
+"accessed": "2026-12-31"
+},
+{
 "id": "dh-tmc-dec",
 "kind": "news",
 "title": "Trinamool submits petitions seeking disqualification of 20 rebel MPs, Kirti Azad for defying whip on delimitation Bills",
@@ -1629,6 +1714,15 @@
 "date": "1954-03-16",
 "url": "https://digiscr.sci.gov.in/view_judgment?id=OTIw",
 "accessed": "2026-12-26"
+},
+{
+"id": "dna-abhishek-2026",
+"kind": "news",
+"title": "Abhishek Banerjee slams BJP after being questioned for 11 hours by ED",
+"publisher": "DNA",
+"date": "2026-06-16",
+"url": "https://www.dnaindia.com/india/report-abhishek-banerjee-slams-bjp-after-being-questioned-for-11-hours-by-ed-says-even-if-you-slit-my-throat-i-won-t-cower-down-3213409",
+"accessed": "2026-12-31"
 },
 {
 "id": "dna-ahmadi-2010",
@@ -1831,6 +1925,15 @@
 "date": "2026-12-02",
 "url": "https://www.dtnext.in/news/national/law-minister-meghwal-tables-bills-including-one-on-delimitation-in-rajya-sabha",
 "accessed": "2026-12-25"
+},
+{
+"id": "dtnext-pmk-2022",
+"kind": "news",
+"title": "HC quashes FIRs filed against Ramadoss, Anbumani in L&O case",
+"publisher": "DT Next",
+"date": "2022-07-09",
+"url": "https://www.dtnext.in/city/2022/07/09/hc-quashes-firs-filed-against-ramadoss-anbumani-in-lo-case",
+"accessed": "2026-12-31"
 },
 {
 "id": "dtnext-ramadoss-2026",
@@ -6274,6 +6377,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "etv-baghel-2025",
+"kind": "news",
+"title": "‘Mogambo khush hua’: Bhupesh Baghel taunts Amit Shah over CBI FIR in Mahadev betting scam",
+"publisher": "ETV Bharat",
+"date": "2025-04-02",
+"url": "https://www.etvbharat.com/en/!bharat/bhupesh-baghel-called-amit-shah-mogambo-says-bjp-wants-to-murder-him-politically-enn25040204911",
+"accessed": "2026-12-31"
+},
+{
 "id": "etv-chambal-2022",
 "kind": "news",
 "title": "50 years of bandit surrender in Chambal",
@@ -6281,6 +6393,15 @@
 "date": "2022-04-13",
 "url": "https://etvbharat.com/english/bharat/50-years-of-bandit-surrender-in-chambal-generations-of-dacoits-bring-revolutionary-change-in-society/na20220413191427839",
 "accessed": "2026-12-25"
+},
+{
+"id": "etv-saxena-2026",
+"kind": "news",
+"title": "Delhi court acquits LG VK Saxena in 25-year-old defamation case filed by Medha Patkar",
+"publisher": "ETV Bharat",
+"date": "2026-01-29",
+"url": "https://www.etvbharat.com/en/bharat/delhi-court-acquits-lieutenant-governor-saxena-in-defamation-case-filed-by-medha-patkar-enn26012905053",
+"accessed": "2026-12-31"
 },
 {
 "id": "etv-tytler-2026",
@@ -6389,6 +6510,15 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "fpj-excise-2026",
+"kind": "news",
+"title": "ED calls Delhi excise case 'standalone', stands by money laundering probe after Kejriwal's discharge",
+"publisher": "The Free Press Journal",
+"date": "2026-02-27",
+"url": "https://www.freepressjournal.in/india/ed-calls-delhi-excise-case-standalone-stands-by-money-laundering-probe-after-kejriwals-discharge",
+"accessed": "2026-12-31"
+},
+{
 "id": "fpj-mahmud-ali-khan-2023",
 "kind": "news",
 "title": "Kunwar Mahmud Ali Khan Birthday: Must-Know Facts About The Famous Indian Politician And Advocate",
@@ -6484,6 +6614,24 @@
 "date": "2026-12-03",
 "url": "http://www.governancenow.com/news/regular-story/parliament-clears-delimitation-bill-opening-the-way-for-the-womens-quota",
 "accessed": "2026-12-24"
+},
+{
+"id": "greatandhra-jagan-2026",
+"kind": "news",
+"title": "Court to decide on CBI cases against Jagan on Jan 6",
+"publisher": "Great Andhra",
+"date": "2026-12-30",
+"url": "https://www.greatandhra.com/politics/andhra-news/court-to-decide-on-cbi-cases-against-jagan-on-jan-six/",
+"accessed": "2026-12-31"
+},
+{
+"id": "gs-hardik-2025",
+"kind": "news",
+"title": "Surat court accepts Gujarat govt's plea to withdraw case, acquits Hardik Patel, others in sedition case",
+"publisher": "Gujarat Samachar",
+"date": "2025-12-19",
+"url": "https://english.gujaratsamachar.com/news/gujarat/surat-court-accepts-gujarat-govts-plea-to-withdraw-case-acquits-hardik-patel-in-sedition-case",
+"accessed": "2026-12-31"
 },
 {
 "id": "gujarat-reference-2002",
@@ -7320,6 +7468,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "itne-ulfa-2025",
+"kind": "news",
+"title": "Assam: Special TADA court acquits 31 ULFA leaders in 34-year-old case",
+"publisher": "India Today NE",
+"date": "2025-08-20",
+"url": "https://www.indiatodayne.in/assam/story/ulfa-leaders-acquitted-34-year-old-tada-case-1264594-2025-08-20",
+"accessed": "2026-12-31"
+},
+{
 "id": "jpi-1976",
 "kind": "paper",
 "title": "Journal of Parliamentary Information, July 1976 (editorial note on the committee headed by Swaran Singh)",
@@ -7366,6 +7523,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "lawchakra-excise-2026",
+"kind": "news",
+"title": "Delhi HC to hear CBI plea against Kejriwal discharge on merits first",
+"publisher": "LawChakra",
+"date": "2026-12-21",
+"url": "https://lawchakra.in/high-court/delhi-high-court/kejriwal-discharge-merits/",
+"accessed": "2026-12-31"
+},
+{
 "id": "lawchakra-gogoi-2026",
 "kind": "news",
 "title": "Akhil Gogoi: Supreme Court dismisses NIA plea, 3 Gauhati HC paragraphs not precedent",
@@ -7373,6 +7539,24 @@
 "date": "2026-12",
 "url": "https://lawchakra.in/supreme-court/akhil-gogoi-nia-plea/",
 "accessed": "2026-12-25"
+},
+{
+"id": "lawchakra-kaul-2026",
+"kind": "news",
+"title": "“Too deferential to government”: Ex-SC judge Kaul's memoir targets Chandrachud; ex-CJI says govt has a role",
+"publisher": "LawChakra",
+"date": "2026-10-26",
+"url": "https://lawchakra.in/legal-updates/kaul-memoir-chandrachud/",
+"accessed": "2026-12-31"
+},
+{
+"id": "lawchakra-yasin-2026",
+"kind": "news",
+"title": "Delhi High Court directs Tihar to produce Yasin Malik before medical superintendent over health complaints",
+"publisher": "LawChakra",
+"date": "2026-12-09",
+"url": "https://lawchakra.in/high-court/delhi-high-court/yasin-malik-medical-check/",
+"accessed": "2026-12-31"
 },
 {
 "id": "lawchronicle-ln-sinha",
@@ -7456,6 +7640,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "livelaw-azad-2025",
+"kind": "news",
+"title": "'Larger conspiracy not ruled out': Allahabad High Court refuses to quash 2017 rioting FIRs against MP Chandrashekhar Ravan",
+"author": "Sparsh Upadhyay",
+"publisher": "LiveLaw",
+"date": "2025-12-18",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-larger-conspiracy-refuses-quash-2017-rioting-firs-mp-chandrashekhar-ravan-513699",
+"accessed": "2026-12-31"
+},
+{
 "id": "livelaw-azam-2023",
 "kind": "news",
 "title": "UP court acquits SP leader Azam Khan in 2019 hate speech case which led to his disqualification as an MLA",
@@ -7463,6 +7657,15 @@
 "date": "2023-05-24",
 "url": "https://www.livelaw.in/news-updates/up-court-acquits-sp-leader-azam-khan-2019-hate-speech-case-disqualification-mla-229394",
 "accessed": "2026-12-25"
+},
+{
+"id": "livelaw-azam-2026",
+"kind": "news",
+"title": "Supreme Court refuses to stay Azam Khan's conviction in dual PAN card case",
+"publisher": "LiveLaw",
+"date": "2026-12-16",
+"url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case-562838",
+"accessed": "2026-12-31"
 },
 {
 "id": "livelaw-bench-1975",
@@ -7528,6 +7731,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "livelaw-heptulla-2018",
+"kind": "news",
+"title": "Maulana Azad–Najma Heptullah morphed pic: 13 yrs on, CBI says photo morphed but not clear who did it",
+"publisher": "LiveLaw",
+"date": "2018-04-12",
+"url": "https://www.livelaw.in/maulana-azad-najma-heptullah-morphed-pic-13-yrs-cbi-says-photo-morphed-not-clear",
+"accessed": "2026-12-31"
+},
+{
 "id": "livelaw-hooda-2026",
 "kind": "news",
 "title": "Supreme Court Issues Notice On CBI Challenge To HC's Clean Chit To Bhupinder Hooda & AJL In Panchkula Land Allotment Case",
@@ -7547,6 +7759,15 @@
 "date": "2025-08-25",
 "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-smriti-irani-school-class-10-class-12-records-cic-301906",
 "accessed": "2026-12-28"
+},
+{
+"id": "livelaw-irctc-2026",
+"kind": "news",
+"title": "IRCTC scam: Delhi High Court upholds framing of corruption charges against Lalu Prasad Yadav, Rabri Devi, Tejashwi Yadav, ors",
+"publisher": "LiveLaw",
+"date": "2026-11-26",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/irctc-scam-delhi-high-court-upholds-framing-of-corruption-charges-against-lalu-prasad-yadav-rabri-devi-tejashwi-yadav-ors-560089",
+"accessed": "2026-12-31"
 },
 {
 "id": "livelaw-jk-2025",
@@ -7585,6 +7806,15 @@
 "date": "2026-01-20",
 "url": "https://www.livelaw.in/top-stories/contempt-of-court-supreme-court-flays-maneka-gandhi-for-remarks-on-stray-dog-case-order-519733",
 "accessed": "2026-12-25"
+},
+{
+"id": "livelaw-maran-2026",
+"kind": "news",
+"title": "Telephone exchange case: Supreme Court sets aside HC order allowing Dayanidhi Maran to summon BSNL and CBI officers as court witnesses",
+"publisher": "LiveLaw",
+"date": "2026-12-07",
+"url": "https://www.livelaw.in/top-stories/telephone-exchange-case-supreme-court-sets-aside-hc-order-allowing-dayanidhi-maran-to-summon-bsnl-cbi-officers-as-court-witnesses-561409",
+"accessed": "2026-12-31"
 },
 {
 "id": "livelaw-marital-2024",
@@ -7632,6 +7862,24 @@
 "date": "2019-03-08",
 "url": "https://www.livelaw.in/top-stories/didnt-say-that-rafale-documents-were-stolen-meant-petitioners-used-photocopies-of-secret-documents-ag-clarifies-143428",
 "accessed": "2026-12-26"
+},
+{
+"id": "livelaw-ramana-2021",
+"kind": "news",
+"title": "Supreme Court dismisses Andhra CM's complaint against Justice Ramana after confidential in-house enquiry",
+"publisher": "LiveLaw",
+"date": "2021-03-24",
+"url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-andhra-cms-complaint-against-justice-ramana-after-confidential-in-house-enquiry-171658",
+"accessed": "2026-12-31"
+},
+{
+"id": "livelaw-revanth-2026",
+"kind": "news",
+"title": "Supreme Court reserves judgment on Telangana CM Revanth Reddy's plea to quash case over 2015 cash-for-votes scam allegation",
+"publisher": "LiveLaw",
+"date": "2026-12-10",
+"url": "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963",
+"accessed": "2026-12-31"
 },
 {
 "id": "livelaw-sabarimala-2026",
@@ -7773,6 +8021,16 @@
 "accessed": "2026-12-25"
 },
 {
+"id": "livelaw-yediyurappa-2025",
+"kind": "news",
+"title": "Supreme Court stays trial against ex-Karnataka CM BS Yediyurappa in POCSO Act case",
+"author": "Anmol Kaur Bawa",
+"publisher": "LiveLaw",
+"date": "2025-12-02",
+"url": "https://www.livelaw.in/top-stories/supreme-court-stays-trial-against-ex-karnataka-cm-bs-yediyurappa-in-pocso-act-case-311888",
+"accessed": "2026-12-31"
+},
+{
 "id": "lokmat-tejashwi-2026",
 "kind": "news",
 "title": "Tejashwi Yadav pleads innocence, opts to face trial in land-for-jobs case",
@@ -7906,6 +8164,15 @@
 "accessed": "2026-12-26"
 },
 {
+"id": "minnambalam-alagiri-2025",
+"kind": "news",
+"title": "Supreme Court rejects M.K. Azhagiri's appeal in temple land encroachment case (in Tamil)",
+"publisher": "Minnambalam",
+"date": "2025-12-08",
+"url": "https://minnambalam.com/supreme-court-rejects-m-k-azhagiris-appeal-in-temple-land-encroachment-case/",
+"accessed": "2026-12-31"
+},
+{
 "id": "mizoram-governor-2026",
 "kind": "official",
 "title": "Governor’s address to the Mizoram Legislative Assembly, February 2026",
@@ -7951,6 +8218,15 @@
 "date": "2022-01-20",
 "url": "https://morungexpress.com/arunachal-pradesh-cabinet-decides-to-confer-arunachal-ratna-to-former-lt-governor-raja",
 "accessed": "2026-12-26"
+},
+{
+"id": "mp-gurung-2025",
+"kind": "news",
+"title": "West Bengal: Charges framed against 47 accused in Madan Tamang murder case",
+"publisher": "Millennium Post",
+"date": "2025-06-27",
+"url": "https://www.millenniumpost.in/nation/west-bengal-charges-framed-against-47-accused-in-madan-tamang-murder-case-616554",
+"accessed": "2026-12-31"
 },
 {
 "id": "mt-resign-1994",
@@ -8055,6 +8331,24 @@
 "date": "2023-12-04",
 "url": "https://www.newslaundry.com/2023/12/04/the-aap-of-mizoram-how-a-new-party-won-a-landslide-majority-in-mizoram",
 "accessed": "2026-12-24"
+},
+{
+"id": "newsmill-jagan-2026",
+"kind": "news",
+"title": "YSRCP alleges TDP coalition targeting Jagan Reddy politically",
+"publisher": "The News Mill",
+"date": "2026-10-13",
+"url": "https://thenewsmill.com/2026/10/ysrcp-alleges-tdp-coalition-targeting-jagan-reddy-politically/",
+"accessed": "2026-12-31"
+},
+{
+"id": "newsmill-tytler-2026",
+"kind": "news",
+"title": "Court summons witnesses in Jagdish Tytler 1984 Sikh riot case",
+"publisher": "The News Mill",
+"date": "2026-12-08",
+"url": "https://thenewsmill.com/2026/12/court-summons-witnesses-in-jagdish-tytler-1984-sikh-riot-case/",
+"accessed": "2026-12-31"
 },
 {
 "id": "newsmill-yadav-2026",
@@ -8482,6 +8776,15 @@
 "date": "2026-07-25",
 "url": "https://www.onmanorama.com/news/india/2026/07/25/union-education-minister-dharmendra-pradhan-resigns-cjp-student-protests-live.html",
 "accessed": "2026-12-24"
+},
+{
+"id": "onmanorama-patkar-2026",
+"kind": "news",
+"title": "Delhi court acquits activist Medha Patkar in 2006 TV programme defamation case",
+"publisher": "Onmanorama",
+"date": "2026-01-25",
+"url": "https://www.onmanorama.com/news/india/2026/01/25/medha-patkar-acquitted-defamation.html",
+"accessed": "2026-12-31"
 },
 {
 "id": "onmanorama-raja-2025",
@@ -9576,6 +9879,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "scroll-bobde-2021",
+"kind": "news",
+"title": "SC has highest respect for womanhood, did not ask rape accused to marry woman, says CJI Bobde",
+"publisher": "Scroll",
+"date": "2021-03-08",
+"url": "https://scroll.in/latest/988931/sc-has-highest-respect-for-womanhood-did-not-ask-rape-accused-to-marry-woman-says-cji-bobde",
+"accessed": "2026-12-31"
+},
+{
 "id": "scroll-bose-2024",
 "kind": "news",
 "title": "‘Engineered narrative’: West Bengal governor denies sexual harassment allegations against him",
@@ -9583,6 +9895,24 @@
 "date": "2024-05-03",
 "url": "https://scroll.in/latest/1067389/engineered-narrative-west-bengal-governor-denies-sexual-harassment-allegations-against-him",
 "accessed": "2026-12-26"
+},
+{
+"id": "scroll-chidambaram-2018",
+"kind": "news",
+"title": "Aircel-Maxis case: P Chidambaram says CBI claims against him are 'false and baseless'",
+"publisher": "Scroll",
+"date": "2018-11",
+"url": "https://scroll.in/latest/903344/scroll_in",
+"accessed": "2026-12-31"
+},
+{
+"id": "scroll-gogoi-2020",
+"kind": "news",
+"title": "Gogoi sexual harassment case: SC employee who complained against former CJI reinstated, says report",
+"publisher": "Scroll",
+"date": "2020-01",
+"url": "https://scroll.in/latest/950705/scroll_in",
+"accessed": "2026-12-31"
 },
 {
 "id": "scroll-harivansh-2020",
@@ -9655,6 +9985,15 @@
 "date": "2023-07",
 "url": "https://scroll.in/latest/1052702/om-prakash-rajbhar-rejoins-nda-ends-alliance-with-samjawadi-party",
 "accessed": "2026-12-25"
+},
+{
+"id": "scroll-shanmuganathan-2017",
+"kind": "news",
+"title": "No documentary proof to start inquiry into molestation charges against Shanmuganathan: Kiren Rijiju",
+"publisher": "Scroll",
+"date": "2017",
+"url": "https://scroll.in/latest/828012/scroll_in",
+"accessed": "2026-12-31"
 },
 {
 "id": "scroll-sori-2022",
@@ -10172,6 +10511,15 @@
 "accessed": "2026-12-24"
 },
 {
+"id": "tnm-chidambaram-2026",
+"kind": "news",
+"title": "ED gets Union govt nod to prosecute P Chidambaram in Aircel-Maxis, INX Media cases",
+"publisher": "The News Minute",
+"date": "2026-02-27",
+"url": "https://www.thenewsminute.com/news/ed-gets-union-govt-nod-to-prosecute-p-chidambaram-in-aircel-maxis-inx-media-cases",
+"accessed": "2026-12-31"
+},
+{
 "id": "tnm-gehlot-2026",
 "kind": "news",
 "title": "Karnataka Governor doesn’t read full speech, here are portions he objected to",
@@ -10180,6 +10528,15 @@
 "date": "2026-01-22",
 "url": "https://www.thenewsminute.com/karnataka/karnataka-governor-doesnt-read-full-speech-here-are-portions-he-objected-to",
 "accessed": "2026-12-26"
+},
+{
+"id": "tnm-kavitha-2022",
+"kind": "news",
+"title": "Delhi liquor scam: K Kavitha calls allegations against her bogus and false",
+"publisher": "The News Minute",
+"date": "2022-12-21",
+"url": "https://www.thenewsminute.com/article/delhi-liquor-scam-k-kavitha-calls-allegations-against-her-bogus-and-false-171175",
+"accessed": "2026-12-31"
 },
 {
 "id": "tnm-pmk-manifesto-2019",
@@ -10240,6 +10597,15 @@
 "accessed": "2026-12-28"
 },
 {
+"id": "tribal-soren-2026",
+"kind": "news",
+"title": "Setback to Hemant Soren, PMLA court refuses to drop land scam charges",
+"publisher": "The Indian Tribal",
+"date": "2026-06-08",
+"url": "https://theindiantribal.com/2026/06/08/setback-to-hemant-soren-pmla-court-refuses-to-drop-land-scam-charges/",
+"accessed": "2026-12-31"
+},
+{
 "id": "tribune-aap-2026",
 "kind": "news",
 "title": "Jolt to AAP as RS Chairman okays merger of its seven MPs with BJP",
@@ -10294,6 +10660,25 @@
 "date": "2021-02-18",
 "url": "https://www.tribuneindia.com/news/nation/sc-closes-suo-motu-proceedings-to-probe-conspiracy-to-frame-ex-cji-ranjan-gogoi-214196",
 "accessed": "2026-12-26"
+},
+{
+"id": "tribune-hardik-2025",
+"kind": "news",
+"title": "Court allows Gujarat govt's plea to withdraw sedition cases against Hardik Patel, 4 others",
+"author": "Press Trust of India",
+"publisher": "The Tribune",
+"date": "2025-03-02",
+"url": "https://www.tribuneindia.com/news/india/court-allows-gujarat-govts-plea-to-withdraw-sedition-cases-against-hardik-patel-4-others/",
+"accessed": "2026-12-31"
+},
+{
+"id": "tribune-herald-2026",
+"kind": "news",
+"title": "National Herald case: Sonia Gandhi, Rahul term ED's plea in Delhi HC 'abuse of process of law'",
+"publisher": "The Tribune",
+"date": "2026-09-23",
+"url": "https://www.tribuneindia.com/news/india/national-herald-case-sonia-rahul-term-eds-plea-in-delhi-hc-abuse-of-process-of-law/",
+"accessed": "2026-12-31"
 },
 {
 "id": "tribune-indore-nota",
@@ -10482,6 +10867,15 @@
 "date": "2024-07-23",
 "url": "https://telanganatoday.com/telangana-hc-discontent-over-progress-of-y-s-jagans-disproportionate-assets-case",
 "accessed": "2026-12-25"
+},
+{
+"id": "ttoday-kejriwal-2026",
+"kind": "news",
+"title": "Arvind Kejriwal discharged in excise case, calls it 'biggest political conspiracy'",
+"publisher": "Telangana Today",
+"date": "2026-02-27",
+"url": "https://telanganatoday.com/arvind-kejriwal-discharged-in-excise-case-calls-it-biggest-political-conspiracy",
+"accessed": "2026-12-31"
 },
 {
 "id": "ummid-azam-2026",
@@ -15823,9 +16217,9 @@
 "kind": "encyclopedia",
 "title": "2026 in India",
 "publisher": "Wikipedia",
-"url": "https://en.wikipedia.org/w/index.php?title=2026_in_India&oldid=1353802640",
+"url": "https://en.wikipedia.org/wiki/2026_in_India",
 "accessed": "2026-12-24",
-"note": "Revision 1353802640 of 2026-05-12."
+"note": "Read on the web on that date."
 },
 {
 "id": "w:2027 census of India",
@@ -43186,6 +43580,24 @@
 "url": "https://en.wikipedia.org/w/index.php?title=%C3%89douard_Goubert&oldid=1347060606",
 "accessed": "2026-12-24",
 "note": "Revision 1347060606 of 2026-04-04."
+},
+{
+"id": "webindia-soren-2026",
+"kind": "news",
+"title": "Our leader is innocent, will be acquitted: JMM's Manoj Pandey after charges framed against CM Soren in land scam case",
+"publisher": "WebIndia123",
+"date": "2026-10-01",
+"url": "https://news.webindia123.com/news/Articles/India/20261001/4505600.html",
+"accessed": "2026-12-31"
+},
+{
+"id": "week-udhayanidhi-2026",
+"kind": "news",
+"title": "Udhayanidhi Stalin's remark on Sanatana Dharma is 'hate speech', says Madras High Court",
+"publisher": "The Week",
+"date": "2026-01-21",
+"url": "https://www.theweek.in/news/india/2026/01/21/udhayanidhi-stalin-s-remark-on-sanatana-dharma-is-hate-speech-says-madras-high-court.html",
+"accessed": "2026-12-31"
 },
 {
 "id": "wiki-107",

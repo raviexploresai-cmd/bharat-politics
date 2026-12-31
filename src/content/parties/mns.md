@@ -14,7 +14,7 @@ alliances: "With Shiv Sena (UBT) in the civic elections of 2026"
 status: "state"
 family: "regional"
 order: 60
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -37,4 +37,4 @@ It fought the Mumbai civic election of January 2026 beside [Uddhav Thackeray's p
 
 ## Disputes
 
-[[fact]] In February 2008 its members attacked taxi drivers and other migrants from North India, and in October candidates at a railway examination. Raj Thackeray was arrested in both months and released on bail [@w:Maharashtra Navnirman Sena; @w:2008 attacks on Uttar Pradeshi and Bihari migrants in Maharashtra; @w:Raj Thackeray].
+[[fact]] In February 2008 its members attacked taxi drivers and other migrants from North India, and in October candidates at a railway examination. Raj Thackeray was arrested in both months and released on bail [@w:Maharashtra Navnirman Sena; @w:2008 attacks on Uttar Pradeshi and Bihari migrants in Maharashtra; @w:Raj Thackeray]. [[court]] In May 2026 a court acquitted him in the case about the examination [@dh-thackeray-2026].

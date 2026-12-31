@@ -14,7 +14,7 @@ alliances: "National Democratic Alliance"
 status: "registered"
 family: "regional"
 order: 47
-verified: "2026-12-25"
+verified: "2026-12-31"
 ---
 
 ## Origins
@@ -35,7 +35,7 @@ The party has changed sides often. It sat in Atal Bihari Vajpayee's and Manmohan
 
 ## Disputes
 
-[[allegation]] In 2012 and 2013 the party campaigned against marriages between castes. Chief Minister Jayalalithaa blamed it for the violence at Marakkanam in 2013. Ramadoss and his son were arrested, and protests by party workers damaged property [@w:Pattali Makkal Katchi; @w:S. Ramadoss].
+[[allegation]] In 2012 and 2013 the party campaigned against marriages between castes. Chief Minister Jayalalithaa blamed it for the violence at Marakkanam in 2013. Ramadoss and his son were arrested, and protests by party workers damaged property [@w:Pattali Makkal Katchi; @w:S. Ramadoss]. [[court]] In July 2022 the Madras High Court quashed two cases against both men over party meetings of 2012 and 2013 that had run past the hour allowed [@dtnext-pmk-2022].
 
 ## The split between father and son
 
