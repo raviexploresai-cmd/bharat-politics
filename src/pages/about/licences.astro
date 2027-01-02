@@ -31,7 +31,7 @@ const rows: [string, string, string, string][] = [
   </dl>
 
   <h2>Photographs</h2>
-  <p>Every picture comes from Wikimedia Commons, where its licence was read from the file's own page on 24 December 2026. Pictures of the Government of India are used under the Government Open Data Licence, only where Commons records that the release covers them. A photograph being on a government website was not taken as permission.</p>
+  <p>Every picture comes from Wikimedia Commons, where its licence was read from the file's own page between 24 and 28 December 2026. Pictures of the Government of India are used under the Government Open Data Licence, only where Commons records that the release covers them. A photograph being on a government website was not taken as permission.</p>
   <p>Pictures have been reduced in size and saved in a smaller format. {num(all.filter((i) => i.cropped).length)} portraits were cropped to one person and are marked in the list. Nothing else was altered. No picture was made or changed by an image generator. Under share-alike licences the smaller copies carry the licence of the original.</p>
   <ul class="kinds">{kinds.map(([k, n]) => <li>{URLS.has(k) ? <a href={URLS.get(k)}>{k}</a> : k} <span class="label">{n}</span></li>)}</ul>
 
