@@ -21,7 +21,7 @@ The site covers a great deal, but not everything. It does not claim that every p
 | Articles on history, policy, movements and ideas | 61 on national history, 58 on policies and laws, 25 on movements, 18 on ideologies |
 | Parliament, Centre–state relations, developments since 2024 | 11, 13 and 19 articles |
 | Archive | 26 documents and 66 photographs |
-| Pictures | 988, each with its maker and licence |
+| Pictures | 990, each with its maker and licence |
 | Sources | 4,801 |
 <!-- counts:end -->
 

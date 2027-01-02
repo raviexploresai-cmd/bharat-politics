@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/docs.mjs from the data. Do not edit by hand: change the data and run "npm run docs". -->
 
-All 988 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
+All 990 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
 
 ## Rules followed
 
@@ -19,7 +19,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 
 | Licence | Pictures |
 |---|--:|
-| GODL-India | 522 |
+| GODL-India | 524 |
 | Public domain | 169 |
 | CC BY-SA 4.0 | 103 |
 | CC BY-SA 3.0 | 46 |
@@ -107,7 +107,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | 2023-08-30 | The Vikram lander on the Moon | Indian Space Research Organisation | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp](https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp) |
 | 2025-11-25 | The Ram temple at Ayodhya | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Ram Janambhoomi Mandir, Ayodhya Dham.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg) |
 
-## Portraits (922)
+## Portraits (924)
 
 | Person | Made by | Licence | Original |
 |---|---|---|---|
@@ -205,6 +205,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | B. Shankaranand | Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [B. Shankaranand portrait.jpg](https://commons.wikimedia.org/wiki/File%3AB._Shankaranand_portrait.jpg) |
 | B. V. Keskar | Government of India | Public domain | [B. V. Keskar portrait.gif](https://commons.wikimedia.org/wiki/File%3AB._V._Keskar_portrait.gif) |
 | B. V. Wanchoo | Joel's Goa Pics from Goa, India | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Bharat Vir Wanchoo, Governor of Goa, India (14554691052).jpg](https://commons.wikimedia.org/wiki/File%3ABharat_Vir_Wanchoo%2C_Governor_of_Goa%2C_India_%2814554691052%29.jpg) |
+| Babagouda Patil | Parliament of India, Lok Sabha | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Babagouda Patil.jpg](https://commons.wikimedia.org/wiki/File%3ABabagouda_Patil.jpg) |
 | Babasaheb Bhosale | Phoenixhit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Babasaheb Bhosale.png](https://commons.wikimedia.org/wiki/File%3ABabasaheb_Bhosale.png) |
 | Babulal Gaur | bhagat singh | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Babulal Gaur (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABabulal_Gaur_%28cropped%29.jpg) |
 | Babulal Marandi | Jharkhand Legislative Assembly | Attribution | [Babulal Marandi.jpg](https://commons.wikimedia.org/wiki/File%3ABabulal_Marandi.jpg) |
@@ -214,6 +215,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Bal Thackeray | Shivraj1980 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Bal Thackeray (3x4 cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABal_Thackeray_%283x4_cropped%29.jpg) |
 | Baldev Singh | Not recorded | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [(From left) Kanhaiyalal M. Munshi, Sardar Baldev Singh and Dr. Babasaheb Ambedkar on the Greeneries of Indian Parliament..jpg](https://commons.wikimedia.org/wiki/File%3A%28From_left%29_Kanhaiyalal_M._Munshi%2C_Sardar_Baldev_Singh_and_Dr._Babasaheb_Ambedkar_on_the_Greeneries_of_Indian_Parliament..jpg) |
 | Balmiki Prasad Singh | Balmiki Prasad Singh | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Balmiki Prasad Singh.jpg](https://commons.wikimedia.org/wiki/File%3ABalmiki_Prasad_Singh.jpg) |
+| Balram Singh Yadav | Parliament of India, Lok Sabha | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Balram Singh Yadav portrait.jpg](https://commons.wikimedia.org/wiki/File%3ABalram_Singh_Yadav_portrait.jpg) |
 | Balwantrai Mehta | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Balwantrai Mehta 2000 stamp of India (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABalwantrai_Mehta_2000_stamp_of_India_%28cropped%29.jpg) |
 | Banarasi Das | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Banarasi Das 2013 stamp of India (cropped).jpg](https://commons.wikimedia.org/wiki/File%3ABanarasi_Das_2013_stamp_of_India_%28cropped%29.jpg) |
 | Banarsi Das Gupta | Ag1964 | Public domain | [Banarsi Das Gupta.jpeg](https://commons.wikimedia.org/wiki/File%3ABanarsi_Das_Gupta.jpeg) |

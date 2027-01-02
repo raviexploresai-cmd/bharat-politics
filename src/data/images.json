@@ -13838,6 +13838,36 @@
 "status": "licence read from Commons on 24 Dec 2026"
 },
 {
+"id": "p-babagouda-patil",
+"src": "/img/people/babagouda-patil.webp",
+"subject": "Babagouda Patil",
+"kind": "portrait",
+"file": "Babagouda Patil.jpg",
+"page": "https://commons.wikimedia.org/wiki/File%3ABabagouda_Patil.jpg",
+"licence": "GODL-India",
+"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"artist": "Parliament of India, Lok Sabha",
+"credit": "https://sansad.in/getFile/lssapi/MemberProfile/biodata_1_12/3895.jpg",
+"date": "1998",
+"desc": "Babagouda Patil",
+"status": "licence read from Commons on 24 Dec 2026"
+},
+{
+"id": "p-balram-singh-yadav",
+"src": "/img/people/balram-singh-yadav.webp",
+"subject": "Balram Singh Yadav",
+"kind": "portrait",
+"file": "Balram Singh Yadav portrait.jpg",
+"page": "https://commons.wikimedia.org/wiki/File%3ABalram_Singh_Yadav_portrait.jpg",
+"licence": "GODL-India",
+"licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+"artist": "Parliament of India, Lok Sabha",
+"credit": "[1]",
+"date": "1984",
+"desc": "Balram Singh Yadav",
+"status": "licence read from Commons on 24 Dec 2026"
+},
+{
 "id": "refugee-train",
 "src": "/img/archive/refugee-train.webp",
 "small": "/img/archive/refugee-train-640.webp",

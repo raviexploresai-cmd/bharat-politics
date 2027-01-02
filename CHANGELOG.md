@@ -15,7 +15,7 @@ First public release, online since 25 December 2026 at https://bharat-politics.b
 * For each term of a Chief Minister: party, the Assembly it rested on, the coalition, written events in the State during the term, how the term ended (575 of the 578 that have ended) and who came next.
 * 33 constitutional topics, 107 amendments, 44 judgments, 11 pages on Parliament.
 * 61 articles on national history, 58 on policies, 25 on movements, 18 on ideologies, 13 on Centre–State relations and 19 on developments since 2024.
-* 26 documents and 988 pictures with their licences.
+* 26 documents and 990 pictures with their licences.
 * Political atlas, eight data explorers and a search that knows nicknames, old names and spellings.
 
 ### Facts corrected while checking (25 December 2026)
