@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/docs.mjs from the data. Do not edit by hand: change the data and run "npm run docs". -->
 
-All 984 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
+All 988 pictures on the site come from Wikimedia Commons. This list gives the maker, the licence and the original of each. The same list, with a search box, is on the site at `/about/licences/`.
 
 ## Rules followed
 
@@ -19,14 +19,14 @@ If you hold the rights to a picture here and think that its licence on Commons i
 
 | Licence | Pictures |
 |---|--:|
-| GODL-India | 521 |
+| GODL-India | 522 |
 | Public domain | 169 |
-| CC BY-SA 4.0 | 102 |
-| CC BY-SA 3.0 | 45 |
+| CC BY-SA 4.0 | 103 |
+| CC BY-SA 3.0 | 46 |
 | CC0 | 38 |
 | CC BY 3.0 | 33 |
 | CC BY 4.0 | 30 |
-| CC BY-SA 2.0 | 22 |
+| CC BY-SA 2.0 | 23 |
 | CC BY 2.0 | 9 |
 | CC BY-SA 2.5 | 3 |
 | Attribution | 3 |
@@ -107,7 +107,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | 2023-08-30 | The Vikram lander on the Moon | Indian Space Research Organisation | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp](https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28with_text%29.webp) |
 | 2025-11-25 | The Ram temple at Ayodhya | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Ram Janambhoomi Mandir, Ayodhya Dham.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg) |
 
-## Portraits (918)
+## Portraits (922)
 
 | Person | Made by | Licence | Original |
 |---|---|---|---|
@@ -143,12 +143,14 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Amar Singh | World Economic Forum on Flickr | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Amar Singh at the India Economic Summit 2008 cropped.jpg](https://commons.wikimedia.org/wiki/File%3AAmar_Singh_at_the_India_Economic_Summit_2008_cropped.jpg) |
 | Amarinder Singh | Ministry of Home Affairs | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Amarinder Singh.jpg](https://commons.wikimedia.org/wiki/File%3AAmarinder_Singh.jpg) |
 | Amarsinh Chaudhary | Parliament of India, Lok Sabha | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Amarsinh Chaudhary Lok Sabha photo.jpg](https://commons.wikimedia.org/wiki/File%3AAmarsinh_Chaudhary_Lok_Sabha_photo.jpg) |
+| Ambika Soni | World Economic Forum from Cologny, Switzerland | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Ambika Soni.jpg](https://commons.wikimedia.org/wiki/File%3AAmbika_Soni.jpg) |
 | Amit Shah | Ministry of Home Affairs | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Shri Amit Shah in Raigad.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Amit_Shah_in_Raigad.jpg) |
 | Amolak Rattan Kohli | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [President A. P. J. Abdul Kalam being welcomed by the Governor of Mizoram Amolak Rattan Kohli at Lengpui Airport, Aizawl.jpg](https://commons.wikimedia.org/wiki/File%3APresident_A._P._J._Abdul_Kalam_being_welcomed_by_the_Governor_of_Mizoram_Amolak_Rattan_Kohli_at_Lengpui_Airport%2C_Aizawl.jpg) |
 | Amrit Kaur | No photographer credited | Public domain | [RajkumariAmritKaur1936.png](https://commons.wikimedia.org/wiki/File%3ARajkumariAmritKaur1936.png) |
 | Amritpal Singh | Historiansimar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Amritpal Singh Jallupur.jpg](https://commons.wikimedia.org/wiki/File%3AAmritpal_Singh_Jallupur.jpg) |
 | Anand Sharma | World Economic Forum | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Anand Sharma - World Economic Forum Annual Meeting 2012.jpg](https://commons.wikimedia.org/wiki/File%3AAnand_Sharma_-_World_Economic_Forum_Annual_Meeting_2012.jpg) |
 | Anandiben Patel | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Anandiben.jpg](https://commons.wikimedia.org/wiki/File%3AAnandiben.jpg) |
+| Anant Geete | Ministry of Heavy Industries | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Anant Geete in April 2017.jpg](https://commons.wikimedia.org/wiki/File%3AAnant_Geete_in_April_2017.jpg) |
 | Ananth Kumar | Ministry of Chemicals and Fertilizers | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [The Leader of Opposition, BThe Union Minister for Chemicals and Fertilizers, Shri Ananthkumar, in New Delhi on January 08, 2015 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AThe_Leader_of_Opposition%2C_BThe_Union_Minister_for_Chemicals_and_Fertilizers%2C_Shri_Ananthkumar%2C_in_New_Delhi_on_January_08%2C_2015_%28cropped%29.jpg) |
 | Anbumani Ramadoss | Ministry of Health and Family Welfare | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Anbumani Ramadoss briefing the media after his meeting with the Health Ministers of Polio affected states Delhi, UP, Bihar, Uttaranchal, Jharkhand, MP, Haryana and Maharashtra, in New Delhi on September 21, 2006.jpg](https://commons.wikimedia.org/wiki/File%3AAnbumani_Ramadoss_briefing_the_media_after_his_meeting_with_the_Health_Ministers_of_Polio_affected_states_Delhi%2C_UP%2C_Bihar%2C_Uttaranchal%2C_Jharkhand%2C_MP%2C_Haryana_and_Maharashtra%2C_in_New_Delhi_on_September_21%2C_2006.jpg) |
 | Anil Baijal | Vice President Office, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Lt. Governor of Delhi Anil Baijal.jpg](https://commons.wikimedia.org/wiki/File%3ALt._Governor_of_Delhi_Anil_Baijal.jpg) |
@@ -564,6 +566,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | M. C. Chagla | White House | Public domain | [Mohamed Ali Currim Chagla.jpg](https://commons.wikimedia.org/wiki/File%3AMohamed_Ali_Currim_Chagla.jpg) |
 | M. C. Setalvad | Not recorded | Public domain | [M.C. Setalvad.jpg](https://commons.wikimedia.org/wiki/File%3AM.C._Setalvad.jpg) |
 | M. G. Ramachandran | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [MGR portrait, from 2017 Stamp.jpg](https://commons.wikimedia.org/wiki/File%3AMGR_portrait%2C_from_2017_Stamp.jpg) |
+| M. K. Alagiri | Shaik Mydeen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [M K Alagiri.jpg](https://commons.wikimedia.org/wiki/File:M_K_Alagiri.jpg) |
 | M. K. Narayanan | Biswarup Ganguly | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Mayankote Kelath Narayanan - Kolkata 2013-01-07 2702 Cropped.JPG](https://commons.wikimedia.org/wiki/File%3AMayankote_Kelath_Narayanan_-_Kolkata_2013-01-07_2702_Cropped.JPG) |
 | M. K. Stalin | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [The Chief Minister of Tamil Nadu, Thiru MK Stalin.jpg](https://commons.wikimedia.org/wiki/File%3AThe_Chief_Minister_of_Tamil_Nadu%2C_Thiru_MK_Stalin.jpg) |
 | M. K. Vellodi | Photo Division, Government of India | Public domain | [M.K.Vellodi.jpg](https://commons.wikimedia.org/wiki/File%3AM.K.Vellodi.jpg) |
@@ -1025,6 +1028,7 @@ If you hold the rights to a picture here and think that its licence on Commons i
 | Yasin Malik | Prime Minister's Office | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Yasin Malik.jpg](https://commons.wikimedia.org/wiki/File%3AYasin_Malik.jpg) |
 | Yogendra Yadav (cropped) | Rizakmohammad | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Yogendra Yadav in a workshop.jpg](https://commons.wikimedia.org/wiki/File%3AYogendra_Yadav_in_a_workshop.jpg) |
 | Yogi Adityanath | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Yogiji in 2023.jpg](https://commons.wikimedia.org/wiki/File%3AYogiji_in_2023.jpg) |
+| Yoginder K Alagh | Gujarat Vishw Kosh Trust | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Shri Yogendra Alagh.jpg](https://commons.wikimedia.org/wiki/File%3AShri_Yogendra_Alagh.jpg) |
 | Zail Singh | President's Secretariat | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [President Giani Zail Singh (cropped).jpg](https://commons.wikimedia.org/wiki/File%3APresident_Giani_Zail_Singh_%28cropped%29.jpg) |
 | Zakir Husain | India Post, Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [President Zakir Husain 1998 stamp of India (cropped).jpg](https://commons.wikimedia.org/wiki/File%3APresident_Zakir_Husain_1998_stamp_of_India_%28cropped%29.jpg) |
 | Ziaur Rahman Ansari | Government of India | [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf) | [Ziaur Rahman Ansari Lok Sabha photo.jpg](https://commons.wikimedia.org/wiki/File%3AZiaur_Rahman_Ansari_Lok_Sabha_photo.jpg) |
